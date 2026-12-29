@@ -1,0 +1,37 @@
+# 缺失清单 — 实验室批次核查状态（第三切片，2026-12-30）
+
+生产法：按实验室/学院批次整表核，记录已查/未查/无公开名单与每批修正数。
+
+## 已查并整表扩入
+| 实验室/源 | 入边 | 备注 |
+|---|---|---|
+| HKUST ICDC alumni（Yue/Luong 等） | 21+2 | Supervisor 列整表；Zhao Zhang 一行与本人简历冲突已剔除（见核查日志） |
+| 澳门大学 Mak/Martins/Yong Chen | 20+25 | UM 学位论文库 + Martins CV「Ph.D. Theses Supervised」整表 |
+| Polimi DEIB 答辩公告（Levantino/Samori/Lacaita） | 17 | Supervisor 字段整表 |
+| TU Delft/UCD 学位论文库（Staszewski/Babaie/Long） | 17 | Promotor 记录 |
+| Hanumolu（Oregon State/UIUC IDEALS） | 10 | Director/Advisor 记录 |
+| Hajimiri（Caltech） | 8 | Wilts Prize Advisor 字段+论文致谢 |
+| Razavi（UCLA eScholarship） | 6 | 无 alumni 名单，逐篇 chair 核 |
+| Abidi（UCLA） | 4 | 逐篇核，覆盖不全 |
+| Galton（UCSD） | 4 | alumni 余约 15 人待核 |
+| Mike Shuo-Wei Chen（USC） | 3 | Advisor 字段页 |
+| 清华池保勇 thurid 指导列表 | 5 | 导师字段整表 |
+| 东工大 T2R2（Okada/Matsuzawa/Masu） | 7 | Supervised by 原文 |
+| Berkeley EECS 学位论文年份页 1990–2015 | 14 | [advisor: X] 整表过滤图中学生 |
+| Columbia Kinget | 16 | Academic Commons Thesis Advisors + 本人简历 Students Supervised |
+| UCLA Frank Chang | 6 | eScholarship Chair 逐篇 |
+| KAIST/UNIST Choi | 2 | 官方 Advisor 措辞 |
+
+## 查过无公开名单/无法证实（不凑数）
+- 西安电子科技大学 Zhangming Zhu：无博士导师原文（Depeng Sun 未入）。
+- 清华 Zhihua Wang/Wei Deng/Haikun Jia：thurid「导师:」检索无命中（入职较晚）。
+- 复旦 Ronghua Ni、电子科大 Zheng Wang：无学位论文导师字段原文。
+- Woogeun Rhee、Chulwoo Kim、Chun-Huat Heng、Fa Foster Dai 学生：无整表源。
+- Toronto Carusone：图中三人无 supervisor 原文（1 条非图中学生入边）。
+- Staszewski/Samori/Levantino/Mak/Martins/Chi/Zhihua Wang/Okada/Iizuka 本人导师：
+  Mak→Martins 已证实，其余仍未找到写明导师的公开页。
+
+## 未查/待后续批次
+- Galton alumni 余约 15 人、Razavi 约 24 名 PhD 余下、Kinget 2017–2022 advisee 13 人。
+- Suneui Park（毕业年待确认）、Taeho Seong、Wei Deng（T2R2 导师记录待定位）。
+- 140 篇未匹配论文：限速解除后顺序补。

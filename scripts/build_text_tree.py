@@ -1,0 +1,77 @@
+#!/usr/bin/env python3
+"""Generate a text-tree view (SEO/diff friendly) from verified advisor edges.
+
+Reads data/advisor_edges.csv, writes site/tree.html and docs/text-tree.md.
+Indentation denotes advisor->student; relation type shown when not phd.
+Only verified edges are included.
+"""
+import csv
+import html
+from collections import defaultdict
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+
+
+def load_edges():
+    path = ROOT / "data" / "advisor_edges.csv"
+    with open(path, newline="", encoding="utf-8") as f:
+        return [r for r in csv.DictReader(f) if r.get("status") == "verified"]
+
+
+def build_lines(edges):
+    children = defaultdict(list)
+    students = set()
+    for e in edges:
+        children[e["advisor"]].append(e)
+        students.add(e["student"])
+    for v in children.values():
+        v.sort(key=lambda e: (e.get("degree_year") or "9999", e["student"]))
+    roots = sorted(a for a in children if a not in students)
+    lines = []
+
+    def walk(name, depth, seen):
+        for e in children.get(name, []):
+            rel = "" if e["relation_type"] == "phd" else f" [{e['relation_type']}]"
+            year = f" {e['degree_year']}" if e.get("degree_year") else ""
+            inst = f" ({e['degree_institution']}{year})" if e.get("degree_institution") else ""
+            lines.append(("  " * depth + f"- {e['student']}{inst}{rel}", e))
+            if e["student"] not in seen:
+                walk(e["student"], depth + 1, seen | {e["student"]})
+
+    for r in roots:
+        lines.append((r, None))
+        walk(r, 1, {r})
+    return lines
+
+
+def main():
+    edges = load_edges()
+    lines = build_lines(edges)
+    md = ["# 芯谱 Silicon Genealogy — 师承文本树", "",
+          f"已证实师承边 {len(edges)} 条（每条证据见 data/advisor_edges.csv）。",
+          "缩进表示导师→学生；非 phd 关系显式标注。", ""]
+    md += [t for t, _ in lines]
+    (ROOT / "docs" / "text-tree.md").write_text("\n".join(md) + "\n", encoding="utf-8")
+
+    items = []
+    for text, e in lines:
+        if e is None:
+            items.append(f"<h2>{html.escape(text)}</h2>")
+        else:
+            depth = (len(text) - len(text.lstrip())) // 2
+            label = html.escape(text.strip()[2:])
+            items.append(
+                f'<div style="margin-left:{depth * 1.5}em">'
+                f'<a href="{html.escape(e["evidence_url"])}">{label}</a></div>')
+    page = ("<!DOCTYPE html><html lang=\"zh\"><head><meta charset=\"utf-8\">"
+            "<title>芯谱 Silicon Genealogy — 师承文本树</title></head><body>"
+            f"<h1>芯谱 Silicon Genealogy</h1><p>Verified advisor edges: {len(edges)}. "
+            "Indentation denotes advisor to student; links go to evidence.</p>"
+            + "\n".join(items) + "</body></html>\n")
+    (ROOT / "site" / "tree.html").write_text(page, encoding="utf-8")
+    print(f"text tree: {len(edges)} edges, {len(lines)} lines")
+
+
+if __name__ == "__main__":
+    main()

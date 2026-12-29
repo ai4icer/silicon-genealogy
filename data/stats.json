@@ -2,10 +2,10 @@
  "seed_rows": 1295,
  "attempted": 1295,
  "matched_papers": 1150,
- "persons": 3071,
+ "persons": 3156,
  "coauthor_edges": 11531,
- "advisor_edges_verified": 56,
- "stub_persons": 23,
+ "advisor_edges_verified": 224,
+ "stub_persons": 108,
  "persons_ge2_papers": 993,
  "institutions_covered": 41,
  "top_persons": [
