@@ -1,51 +1,53 @@
 {
  "seed_rows": 1295,
- "attempted": 420,
- "matched_papers": 378,
- "persons": 1140,
- "coauthor_edges": 5170,
- "persons_ge2_papers": 396,
- "institutions_covered": 36,
+ "attempted": 1295,
+ "matched_papers": 1150,
+ "persons": 3071,
+ "coauthor_edges": 11531,
+ "advisor_edges_verified": 56,
+ "stub_persons": 23,
+ "persons_ge2_papers": 993,
+ "institutions_covered": 41,
  "top_persons": [
   {
-   "name": "Jaehyouk Choi",
-   "papers": 22
-  },
-  {
-   "name": "Salvatore Levantino",
-   "papers": 19
-  },
-  {
    "name": "Robert Bogdan Staszewski",
-   "papers": 18
+   "papers": 43
   },
   {
-   "name": "Carlo Samori",
-   "papers": 18
+   "name": "Pavan Kumar Hanumolu",
+   "papers": 32
+  },
+  {
+   "name": "Shen-Iuan Liu",
+   "papers": 30
   },
   {
    "name": "Wei Deng",
-   "papers": 16
-  },
-  {
-   "name": "Taeho Seong",
-   "papers": 14
+   "papers": 28
   },
   {
    "name": "Zhihua Wang",
-   "papers": 14
+   "papers": 28
   },
   {
-   "name": "Pui-In Mak",
-   "papers": 12
+   "name": "Jaehyouk Choi",
+   "papers": 27
   },
   {
-   "name": "Hangi Park",
-   "papers": 12
+   "name": "Salvatore Levantino",
+   "papers": 27
   },
   {
-   "name": "Baoyong Chi",
-   "papers": 11
+   "name": "Kenichi Okada",
+   "papers": 25
+  },
+  {
+   "name": "Carlo Samori",
+   "papers": 23
+  },
+  {
+   "name": "Woogeun Rhee",
+   "papers": 22
   }
  ]
 }

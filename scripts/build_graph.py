@@ -280,25 +280,51 @@ def build_graph():
     return person_list, edges, papers
 
 def load_advisor_edges(persons):
-    """已审核师承边（advisor_edges.csv），按姓名匹配入图人物；无行则为空。"""
+    """已审核师承边（advisor_edges.csv），按姓名匹配入图人物。
+    端点不在合作图内（如导师已退休、学生去工业界）时建 stub 人物节点，
+    谱系完整性优先于合作图边界；stub 标 paper_count=0、stub=True。
+    返回 (edges, stub_persons)。"""
     path = ROOT / "data/advisor_edges.csv"
     if not path.exists():
-        return []
+        return [], []
     by_name = {norm_name(p["name"]): p["id"] for p in persons}
-    out = []
+    stubs = {}
+    def resolve(name):
+        key = norm_name(name)
+        if key in by_name:
+            return by_name[key]
+        if key not in stubs:
+            sid = "stub-" + hashlib.sha1(key.encode()).hexdigest()[:10]
+            stubs[key] = {"id": sid, "name": name.strip(), "orcid": None,
+                          "institutions": [], "topics": [], "venues": {},
+                          "paper_count": 0, "first_year": None, "last_year": None,
+                          "papers": [], "degree_institution": None,
+                          "degree_year": None, "career_path": [],
+                          "industry_destination": None, "stub": True}
+            by_name[key] = sid
+        return by_name[key]
+    out, seen = [], set()
     with open(path, encoding="utf-8", newline="") as f:
         for r in csv.DictReader(f):
-            s = by_name.get(norm_name(r.get("student", "")))
-            a = by_name.get(norm_name(r.get("advisor", "")))
-            if s and a and r.get("status") == "verified":
-                out.append({"student": s, "advisor": a,
-                            "relation_type": r.get("relation_type", "phd"),
-                            "confidence": r.get("confidence", "L1_verified")})
-    return out
+            if r.get("status") != "verified":
+                continue
+            s = resolve(r.get("student", ""))
+            a = resolve(r.get("advisor", ""))
+            if s == a or (s, a) in seen:
+                continue
+            seen.add((s, a))
+            out.append({"student": s, "advisor": a,
+                        "relation_type": r.get("relation_type", "phd"),
+                        "confidence": r.get("confidence", "L1"),
+                        "evidence_url": r.get("evidence_url", "")})
+    return out, list(stubs.values())
 
 def cmd_build():
     persons, edges, papers = build_graph()
-    graph = {"persons": persons, "coauthor_edges": edges, "papers": papers}
+    advisor_edges, stubs = load_advisor_edges(persons)
+    persons = persons + stubs
+    graph = {"persons": persons, "coauthor_edges": edges, "papers": papers,
+             "advisor_edges": advisor_edges}
     (ROOT / "data/graph.json").write_text(
         json.dumps(graph, ensure_ascii=False), encoding="utf-8")
     # 站点精简数据（file:// 可直接加载，无跨域问题）
@@ -306,13 +332,15 @@ def cmd_build():
              "paper_count", "first_year", "last_year", "papers")} for p in persons],
             "edges": [{"source": e["source"], "target": e["target"], "weight": e["weight"]}
                       for e in edges],
-            "advisor_edges": load_advisor_edges(persons)}
+            "advisor_edges": advisor_edges}
     (ROOT / "site/graph-data.js").write_text(
         "window.GRAPH=" + json.dumps(slim, ensure_ascii=False) + ";", encoding="utf-8")
     cache = load_cache()
     stats = {"seed_rows": 1295, "attempted": len(cache),
              "matched_papers": len(papers), "persons": len(persons),
              "coauthor_edges": len(edges),
+             "advisor_edges_verified": len(advisor_edges),
+             "stub_persons": len(stubs),
              "persons_ge2_papers": sum(1 for p in persons if p["paper_count"] >= 2),
              "institutions_covered": len({i for p in persons for i in p["institutions"]}),
              "top_persons": [{"name": p["name"], "papers": p["paper_count"]}

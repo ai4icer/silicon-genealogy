@@ -1,7 +1,7 @@
 {
  "seed_rows": 1295,
- "attempted": 420,
- "matched": 380,
- "remaining": 875,
+ "attempted": 1295,
+ "matched": 1151,
+ "remaining": 0,
  "resume": "python3 scripts/build_graph.py fetch --limit 450"
 }
