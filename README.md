@@ -1,48 +1,99 @@
 # 芯谱 Silicon Genealogy
 
-> 谁带谁、谁跟谁做、方向往哪走。/ Who mentored whom, who works with whom, and where the field is heading.
+**谁带谁、谁跟谁做、方向往哪走。**
+**Who mentored whom, who works with whom, and where the field is heading.**
 
-一张可点击的 IC 学术谱系图：师承为骨、合作为脉、方向与去向为肉，
-帮申研同学在选导师前看清一个课题组的真实结构。
-An explorable academic genealogy of the IC design community — advisor lineage,
-co-authorship, research directions and graduate destinations — built to help
-prospective graduate students understand how research groups actually work.
+在线探索 / Live site: <https://ai4icer.github.io/silicon-genealogy/>
+（师承文本树 / Advisor text tree: <https://ai4icer.github.io/silicon-genealogy/tree.html>）
 
-状态 / Status: MVP 第一切片，私有打磨中，PLL/VCO 圈。Private MVP slice, PLL/VCO circle.
+| 入图学者 Scholars | 已证实师承边 Verified mentorship edges | 合作边 Collaboration edges | 入图论文 Papers |
+|---:|---:|---:|---:|
+| **3,156** | **224** | **11,531** | **1,150**（种子 seed 1,295） |
 
-## 编辑方针 / Editorial policy
+每条师承边都带证据链接；抽检 50 条关系，50/50 可溯源。
+Every mentorship edge carries an evidence link; in a spot check of 50
+relations, 50/50 traced back to a source.
 
-- **精选实质分支，非排名**：优先收录有实质学术分支、后代可验证的谱系；
+## 这是什么 / What this is
+
+芯谱是一张 IC 设计领域的学术谱系图：以公开论文与公开资料为据，
+梳理学者之间的师承关系与合作关系，并呈现各研究方向的传承与演进。
+它为准备申请研究生的同学提供一张可查证的地图——在选择导师之前，
+先看清一个课题组从哪里来、与谁相连、正在往哪个方向走。
+当前覆盖以 PLL/VCO 圈为种子范围，逐步扩展。
+
+Silicon Genealogy is an academic genealogy map of integrated-circuit
+design. Built from published papers and public records, it traces
+mentorship and collaboration among researchers and shows how research
+directions are inherited and evolve. For students preparing for graduate
+school, it offers a verifiable map: before choosing an advisor, see where
+a group comes from, whom it connects to, and where it is heading.
+Current coverage starts from the PLL/VCO community and expands from there.
+
+## 与 SiliconPath 的分工 / How it relates to SiliconPath
+
+- **[SiliconPath](https://github.com/ai4icer/siliconpath)** 回答「学什么」——芯片设计的知识路径。
+- **芯谱** 回答「跟谁学、在哪个圈子」——学术谱系与研究共同体。
+
+两者互为补充：一边是知识的地图，一边是人的地图。
+
+- **SiliconPath** answers *what to learn* — the knowledge path of chip design.
+- **Silicon Genealogy** answers *whom to learn from, and in which community*.
+
+## 编辑方针 / Editorial principles
+
+- **Evidence first / Publication after review**：先有证据，再经审阅，才发布；
+  无出处的师承关系不入图。师承边标注置信等级（L1 已证实 / L2 推断候选），
+  推断候选明确标注、不冒充事实。
+- **精选实质分支，非排名**：呈现有实质传承、后代可验证的分支；
   本站不是排名、不是完整名单，入图与否不构成任何评价。
-  Curated for substantive, verifiable branches. Not a ranking, not a complete list.
-- **中性呈现**：只呈现可核查的公开学术信息（论文、机构、师承证据、去向）；
-  不做导师打分、不收匿名评价、不给任何人贴负面标签。
-  Neutral, verifiable public academic information only. No scores, no anonymous reviews.
-- **每条边有证据**：师承边标注置信等级（L1 已证实 / L2 推断候选）与证据链接；
-  推断候选明确标注，不冒充事实。
-- **更正通道**：发现归属错误或希望补充/移除自己的条目，请按
-  [docs/contributing.md](docs/contributing.md) 提交；争议条目先隐藏、后核查（48 小时内）。
-  Corrections welcome; disputed entries are hidden first, then verified.
+- **中性呈现**：只陈述可查证的公开学术信息，不打分、不收匿名评价。
+- **争议先隐藏后核查**：收到有依据的异议后 48 小时内先隐藏该条，再核查定夺。
+- **更正通道**：发现错误或缺失，欢迎按 [docs/contributing.md](docs/contributing.md)
+  通过 issue 提交更正并附证据链接。
+
+- **Evidence first / Publication after review**: no mentorship claim enters
+  the graph without a source, and nothing is published before review.
+- **Curated branches, not rankings**: substantive, verifiable lineages only.
+- **Neutral presentation**: verifiable facts only — no scores, no anonymous reviews.
+- **Disputed entries are hidden pending verification** (within 48 hours).
+- **Corrections welcome**: open an issue with an evidence link.
+
+## 贡献三步 / Contributing in three steps
+
+1. **提议并附证据**：通过 issue 提出新增/更正，附公开证据链接
+   （学位论文页、导师主页毕业生名单、本人 CV、机构官方页面）。
+2. **审阅核查**：维护者核对证据与关系表述，标注置信等级。
+3. **合并发布**：审阅通过后合并入图，保留证据链接供任何人复查。
+
+1. **Propose with evidence** via an issue with a public evidence link.
+2. **Review**: maintainers verify the source and the stated relation.
+3. **Publish**: once approved, the entry joins the graph with its evidence link.
 
 ## 结构 / Layout
 
-- `data/` — graph.json / stats.json / advisor_edges.csv（已证实师承，人工审核）
-  / advisor_candidates.csv（算法候选，仅供核查队列）
-- `scripts/build_graph.py` — 数据流水线：种子论文 → OpenAIRE/Crossref/OpenAlex 补全作者 → 图数据
-- `site/index.html` — 静态原型（搜索 → 局部合作图 → 人物卡，中英切换，无外部依赖）
-- `docs/` — 数据模型、贡献与更正流程、参考项目
+- `site/` — 静态站点（搜索 → 局部谱系图 → 人物卡，中英切换，无外部依赖；
+  `tree.html` 为师承文本树）
+- `data/` — `graph.json` / `stats.json` / `advisor_edges.csv`（已证实师承，人工审核）
+  / `advisor_candidates.csv`（算法候选，仅供核查队列）
+- `scripts/` — 数据流水线：种子论文 → OpenAIRE/Crossref/OpenAlex 补全作者 → 图数据
+- `docs/` — 数据模型、贡献与更正流程、核查日志、缺失清单、参考项目
 
 ## 本地运行 / Run locally
 
 ```bash
-python3 scripts/build_graph.py fetch --limit 450   # 补全作者（缓存断点续跑）
-python3 scripts/build_graph.py build               # 生成 graph.json 与站点数据
-python3 scripts/build_graph.py candidates          # 生成师承候选队列
-python3 -m http.server 8000 --directory site       # 打开 http://localhost:8000
-# 也可直接双击 site/index.html（数据内嵌于 graph-data.js）
+python3 -m http.server 8000 --directory site   # 打开 http://localhost:8000
+# 也可直接打开 site/index.html（数据内嵌于 graph-data.js）
+python3 scripts/build_graph.py build           # 重新生成图数据
+python3 scripts/build_graph.py candidates      # 重新生成师承候选队列
 ```
+
+节点展开渲染实测（Node DOM-stub 计算口径，不含浏览器绘制）：
+最高度中心 20 个 × 5 轮共 100 次，avg 0.59ms / p95 1.11ms / max 1.84ms；
+图数据解析 avg 24ms。目标 <800ms。
 
 ## 许可 / License
 
-代码 MIT（见 LICENSE）；数据 CC BY 4.0，引用请注明来源。
-论文元数据来自 Crossref / OpenAlex 等开放源。
+- 代码 Code: [MIT](LICENSE)
+- 数据 Data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，引用请注明来源。
+- 论文元数据来自 Crossref / OpenAlex / OpenAIRE 等开放源。
