@@ -1,0 +1,367 @@
+#!/usr/bin/env python3
+"""芯谱 Silicon Genealogy 数据流水线 v1。
+
+fetch: 种子 CSV -> OpenAlex 按标题补全作者/机构（限速、缓存、断点续跑）
+build: 缓存 -> data/graph.json + data/stats.json + site/graph-data.js
+candidates: 固定末位合著启发式 -> data/advisor_candidates.csv（仅候选，非已证实）
+
+用法:
+  python3 scripts/build_graph.py fetch --limit 450
+  python3 scripts/build_graph.py build
+  python3 scripts/build_graph.py candidates
+  python3 scripts/build_graph.py all --limit 450
+"""
+import argparse, csv, hashlib, json, re, sys, time, unicodedata
+import urllib.parse, urllib.request, urllib.error
+from collections import Counter, defaultdict
+from difflib import SequenceMatcher
+from itertools import combinations
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+SEED = ROOT.parent.parent / "pll-survey/repo/data/pll_vco_unified.csv"
+CACHE = ROOT / "data/cache/metadata.jsonl"
+PROGRESS = ROOT / "data/cache/progress.json"
+API = "https://api.openalex.org/works"
+RATE_SLEEP = 0.22  # <=5 req/s
+
+def norm_title(t):
+    t = unicodedata.normalize("NFKD", t or "").lower()
+    return re.sub(r"[^a-z0-9]+", " ", t).strip()
+
+def title_key(t):
+    return hashlib.sha1(norm_title(t).encode()).hexdigest()[:16]
+
+def load_seed():
+    with open(SEED, encoding="utf-8-sig", newline="") as f:
+        rows = [r for r in csv.DictReader(f) if r.get("title", "").strip()]
+    # 近年优先：申研看活跃圈子；同年顶会优先
+    venue_rank = {"ISSCC": 0, "JSSC": 1, "VLSI": 2, "CICC": 3}
+    def bucket(r):
+        y = int(r["year"]) if r["year"].isdigit() else 0
+        return 0 if 2010 <= y <= 2025 else (1 if y < 2010 else 2)  # 2026 多未入 OpenAlex
+    rows.sort(key=lambda r: (bucket(r),
+                             -(int(r["year"]) if r["year"].isdigit() else 0),
+                             venue_rank.get(r["venue"], 9)))
+    return rows
+
+def load_cache():
+    cache = {}
+    if CACHE.exists():
+        for line in CACHE.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                rec = json.loads(line)
+                cache[rec["key"]] = rec
+    return cache
+
+def clean_title(title):
+    # 剥 ISSCC 场次号前缀（如 "12.1 A 74fs..."）与特殊负号
+    return re.sub(r"^\d+\.\d+\s+", "", title).replace("−", "-")
+
+def openalex_search(title):
+    q = urllib.parse.urlencode({
+        "search": title, "per-page": 3,
+        "select": "id,doi,title,publication_year,authorships,primary_location",
+    })
+    req = urllib.request.Request(f"{API}?{q}", headers={
+        "User-Agent": "silicon-genealogy/0.1 (open research metadata)"})
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        return json.load(resp).get("results", [])
+
+def match_work(title, results, title_of=lambda w: w.get("title")):
+    nt = norm_title(clean_title(title))
+    best, best_score = None, 0.0
+    for w in results:
+        score = SequenceMatcher(None, nt, norm_title(clean_title(title_of(w) or ""))).ratio()
+        if score > best_score:
+            best, best_score = w, score
+    return (best, round(best_score, 3)) if best_score >= 0.85 else (None, round(best_score, 3))
+
+def slim_work(w):
+    authors = []
+    for a in w.get("authorships", []):
+        au = a.get("author") or {}
+        insts = [i.get("display_name") for i in a.get("institutions", []) if i.get("display_name")]
+        if au.get("display_name"):
+            authors.append({"openalex_id": (au.get("id") or "").rsplit("/", 1)[-1],
+                            "name": au["display_name"], "orcid": au.get("orcid"),
+                            "position": a.get("author_position"), "institutions": insts})
+    return {"openalex_id": (w.get("id") or "").rsplit("/", 1)[-1],
+            "doi": w.get("doi"), "title": w.get("title"),
+            "year": w.get("publication_year"), "authors": authors}
+
+def crossref_search(title):
+    q = urllib.parse.urlencode({
+        "query.bibliographic": title, "rows": 3,
+        "select": "DOI,title,author,published,container-title"})
+    req = urllib.request.Request(f"https://api.crossref.org/works?{q}", headers={
+        "User-Agent": "silicon-genealogy/0.1 (open research metadata)"})
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        return json.load(resp)["message"].get("items", [])
+
+def slim_crossref(w):
+    authors = []
+    for i, a in enumerate(w.get("author", [])):
+        name = " ".join(x for x in [a.get("given"), a.get("family")] if x).strip()
+        if not name:
+            continue
+        orcid = (a.get("ORCID") or "").rsplit("/", 1)[-1] or None
+        authors.append({"openalex_id": ("orcid:" + orcid) if orcid else "",
+                        "name": name, "orcid": orcid,
+                        "position": "first" if i == 0 else "additional",
+                        "institutions": [x["name"] for x in a.get("affiliation", [])
+                                         if x.get("name")]})
+    year = None
+    try:
+        year = w["published"]["date-parts"][0][0]
+    except Exception:
+        pass
+    return {"openalex_id": "", "doi": "https://doi.org/" + w["DOI"] if w.get("DOI") else None,
+            "title": (w.get("title") or [""])[0], "year": year, "authors": authors}
+
+def openaire_search(title):
+    q = urllib.parse.urlencode({"title": title, "format": "json", "size": 3})
+    req = urllib.request.Request(
+        f"https://api.openaire.eu/search/publications?{q}",
+        headers={"User-Agent": "silicon-genealogy/0.1 (open research metadata)"})
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        data = json.load(resp)
+    results = (((data.get("response") or {}).get("results") or {}).get("result")) or []
+    if isinstance(results, dict):
+        results = [results]
+    out = []
+    for r in results:
+        try:
+            meta = r["metadata"]["oaf:entity"]["oaf:result"]
+        except Exception:
+            continue
+        def vals(x):
+            if x is None:
+                return []
+            return x if isinstance(x, list) else [x]
+        titles = [t.get("$", "") for t in vals(meta.get("title"))]
+        creators = sorted(vals(meta.get("creator")),
+                          key=lambda c: int(c.get("@rank", 99)))
+        dois = [p.get("$") for p in vals(meta.get("pid"))
+                if p.get("@classid") == "doi"]
+        year = str((meta.get("dateofacceptance") or {}).get("$", ""))[:4]
+        out.append({"title": titles[0] if titles else "",
+                    "doi": dois[0] if dois else None,
+                    "year": int(year) if year.isdigit() else None,
+                    "creators": [c.get("$", "") for c in creators]})
+    return out
+
+def slim_openaire(w):
+    return {"openalex_id": "",
+            "doi": "https://doi.org/" + w["doi"] if w.get("doi") else None,
+            "title": w["title"], "year": w.get("year"),
+            "authors": [{"openalex_id": "", "name": n, "orcid": None,
+                         "position": "first" if i == 0 else "additional",
+                         "institutions": []}
+                        for i, n in enumerate(w["creators"]) if n]}
+
+def cmd_fetch(limit, source="crossref"):
+    rows, cache = load_seed(), load_cache()
+    todo = [r for r in rows if title_key(r["title"]) not in cache][:limit]
+    print(f"seed={len(rows)} cached={len(cache)} todo_this_run={len(todo)}")
+    CACHE.parent.mkdir(parents=True, exist_ok=True)
+    matched = missed = failed = 0
+    def fetch_one(r):
+        time.sleep(RATE_SLEEP)
+        ct = clean_title(r["title"])
+        if source == "openalex":
+            work, score = match_work(ct, openalex_search(ct))
+            slim = slim_work(work) if work else None
+        elif source == "openaire":
+            work, score = match_work(ct, openaire_search(ct))
+            slim = slim_openaire(work) if work else None
+        else:  # crossref（并发过高会 429，续跑请降并发/加 mailto 礼貌池）
+            work, score = match_work(ct, crossref_search(ct),
+                                     lambda w: (w.get("title") or [""])[0])
+            slim = slim_crossref(work) if work else None
+        return {"key": title_key(r["title"]), "seed_title": r["title"],
+                "venue": r["venue"], "year": r["year"], "topic": r["topic"],
+                "arch_technique": r["arch_technique"], "source": source,
+                "match_score": score, "work": slim}
+    # 单请求延迟数秒，3 路并发（Crossref 5 路曾触发 429，聚合速率保持保守）
+    from concurrent.futures import ThreadPoolExecutor, as_completed
+    rate_limited = False
+    with open(CACHE, "a", encoding="utf-8") as out, \
+            ThreadPoolExecutor(max_workers=3) as ex:
+        futs = {ex.submit(fetch_one, r): r for r in todo}
+        for i, fut in enumerate(as_completed(futs), 1):
+            r = futs[fut]
+            try:
+                rec = fut.result()
+                matched += bool(rec["work"]); missed += not rec["work"]
+            except Exception as e:
+                if "429" in str(e):  # 限速硬停：不缓存、不重试，续跑时再试
+                    print(f"RATE LIMITED: {e}; cancelling remaining")
+                    rate_limited = True
+                    for f in futs:
+                        f.cancel()
+                    break
+                rec = {"key": title_key(r["title"]), "seed_title": r["title"],
+                       "venue": r["venue"], "year": r["year"], "topic": r["topic"],
+                       "arch_technique": r["arch_technique"], "source": source,
+                       "match_score": 0, "work": None, "error": str(e)[:200]}
+                failed += 1
+            out.write(json.dumps(rec, ensure_ascii=False) + "\n"); out.flush()
+            if i % 50 == 0:
+                print(f"  {i}/{len(todo)} matched={matched} missed={missed} failed={failed}",
+                      flush=True)
+    if rate_limited:
+        print("fetch stopped early due to rate limit; rerun to resume")
+    cache = load_cache()
+    total_matched = sum(1 for v in cache.values() if v.get("work"))
+    progress = {"seed_rows": len(rows), "attempted": len(cache),
+                "matched": total_matched, "remaining": len(rows) - len(cache),
+                "resume": "python3 scripts/build_graph.py fetch --limit 450"}
+    PROGRESS.write_text(json.dumps(progress, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(json.dumps(progress, ensure_ascii=False))
+
+def norm_name(n):
+    n = unicodedata.normalize("NFKD", n or "")
+    n = "".join(c for c in n if not unicodedata.combining(c)).lower()
+    return re.sub(r"[^a-z ]+", " ", n).strip()
+
+def build_graph():
+    cache = load_cache()
+    persons, papers, edge_w, edge_papers = {}, [], Counter(), defaultdict(list)
+    for rec in cache.values():
+        w = rec.get("work")
+        if not w or not w["authors"]:
+            continue
+        pid_list = []
+        for a in w["authors"]:
+            pid = a["openalex_id"] or ("name:" + norm_name(a["name"]).replace(" ", "-"))
+            p = persons.setdefault(pid, {"id": pid, "name": a["name"], "orcid": a.get("orcid"),
+                "institutions": Counter(), "topics": Counter(), "venues": Counter(),
+                "paper_count": 0, "first_year": None, "last_year": None, "papers": []})
+            p["paper_count"] += 1
+            for inst in a["institutions"]:
+                p["institutions"][inst] += 1
+            if rec.get("arch_technique"):
+                p["topics"][rec["arch_technique"]] += 1
+            if rec.get("venue"):
+                p["venues"][rec["venue"]] += 1
+            y = w.get("year") or (int(rec["year"]) if str(rec["year"]).isdigit() else None)
+            if y:
+                p["first_year"] = min(p["first_year"] or y, y)
+                p["last_year"] = max(p["last_year"] or y, y)
+            if len(p["papers"]) < 8:
+                p["papers"].append({"title": w["title"], "venue": rec.get("venue"),
+                                    "year": y, "doi": w.get("doi")})
+            pid_list.append(pid)
+        papers.append({"title": w["title"], "venue": rec.get("venue"),
+                       "year": w.get("year"), "doi": w.get("doi"),
+                       "topic": rec.get("arch_technique"), "authors": pid_list})
+        for x, y in combinations(sorted(set(pid_list)), 2):
+            edge_w[(x, y)] += 1
+            if len(edge_papers[(x, y)]) < 5:
+                edge_papers[(x, y)].append(w["title"])
+    person_list = []
+    for p in persons.values():
+        person_list.append({"id": p["id"],
+            "name": re.sub(r"\s+\d{4}$", "", p["name"]),  # 去 DBLP 式消歧后缀显示
+            "orcid": p["orcid"],
+            "institutions": [k for k, _ in p["institutions"].most_common(3)],
+            "topics": [k for k, _ in p["topics"].most_common(4)],
+            "venues": dict(p["venues"].most_common(4)),
+            "paper_count": p["paper_count"], "first_year": p["first_year"],
+            "last_year": p["last_year"], "papers": p["papers"],
+            # 以下字段由师承核查/社区贡献填充（EDA Family Tree / Caltech CHIC 借鉴），可空
+            "degree_institution": None, "degree_year": None,
+            "career_path": [], "industry_destination": None})
+    person_list.sort(key=lambda p: -p["paper_count"])
+    edges = [{"source": x, "target": y, "weight": w, "papers": edge_papers[(x, y)]}
+             for (x, y), w in edge_w.items()]
+    edges.sort(key=lambda e: -e["weight"])
+    return person_list, edges, papers
+
+def load_advisor_edges(persons):
+    """已审核师承边（advisor_edges.csv），按姓名匹配入图人物；无行则为空。"""
+    path = ROOT / "data/advisor_edges.csv"
+    if not path.exists():
+        return []
+    by_name = {norm_name(p["name"]): p["id"] for p in persons}
+    out = []
+    with open(path, encoding="utf-8", newline="") as f:
+        for r in csv.DictReader(f):
+            s = by_name.get(norm_name(r.get("student", "")))
+            a = by_name.get(norm_name(r.get("advisor", "")))
+            if s and a and r.get("status") == "verified":
+                out.append({"student": s, "advisor": a,
+                            "relation_type": r.get("relation_type", "phd"),
+                            "confidence": r.get("confidence", "L1_verified")})
+    return out
+
+def cmd_build():
+    persons, edges, papers = build_graph()
+    graph = {"persons": persons, "coauthor_edges": edges, "papers": papers}
+    (ROOT / "data/graph.json").write_text(
+        json.dumps(graph, ensure_ascii=False), encoding="utf-8")
+    # 站点精简数据（file:// 可直接加载，无跨域问题）
+    slim = {"persons": [{k: p[k] for k in ("id", "name", "institutions", "topics",
+             "paper_count", "first_year", "last_year", "papers")} for p in persons],
+            "edges": [{"source": e["source"], "target": e["target"], "weight": e["weight"]}
+                      for e in edges],
+            "advisor_edges": load_advisor_edges(persons)}
+    (ROOT / "site/graph-data.js").write_text(
+        "window.GRAPH=" + json.dumps(slim, ensure_ascii=False) + ";", encoding="utf-8")
+    cache = load_cache()
+    stats = {"seed_rows": 1295, "attempted": len(cache),
+             "matched_papers": len(papers), "persons": len(persons),
+             "coauthor_edges": len(edges),
+             "persons_ge2_papers": sum(1 for p in persons if p["paper_count"] >= 2),
+             "institutions_covered": len({i for p in persons for i in p["institutions"]}),
+             "top_persons": [{"name": p["name"], "papers": p["paper_count"]}
+                             for p in persons[:10]]}
+    (ROOT / "data/stats.json").write_text(
+        json.dumps(stats, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(json.dumps(stats, ensure_ascii=False, indent=1))
+
+def cmd_candidates():
+    """L2 候选：同一对（首作者, 末作者）合著>=2 且共享机构>=1。
+    仅 inferred_candidate，未经证据核查不得当作师承事实展示。"""
+    cache = load_cache()
+    pair = defaultdict(lambda: {"count": 0, "shared_inst": 0, "evidence": []})
+    for rec in cache.values():
+        w = rec.get("work")
+        if not w or len(w["authors"]) < 2:
+            continue
+        first, last = w["authors"][0], w["authors"][-1]
+        if first["name"] == last["name"]:
+            continue
+        d = pair[(first["name"], last["name"])]
+        d["count"] += 1
+        if set(first["institutions"]) & set(last["institutions"]):
+            d["shared_inst"] += 1
+        d["evidence"].append(w.get("doi") or w["title"])
+    rows = [{"student_candidate": s, "advisor_candidate": a,
+             "coauthored_papers": d["count"], "shared_institution_papers": d["shared_inst"],
+             "status": "inferred_candidate", "confidence": "L2_candidate",
+             "evidence": " ; ".join(d["evidence"][:5])}
+            for (s, a), d in pair.items()
+            if (d["count"] >= 2 and d["shared_inst"] >= 1) or d["count"] >= 3]
+    rows.sort(key=lambda r: -r["coauthored_papers"])
+    with open(ROOT / "data/advisor_candidates.csv", "w", newline="", encoding="utf-8") as f:
+        wr = csv.DictWriter(f, fieldnames=list(rows[0].keys()) if rows else
+            ["student_candidate", "advisor_candidate", "coauthored_papers",
+             "shared_institution_papers", "status", "confidence", "evidence"])
+        wr.writeheader(); wr.writerows(rows)
+    print(f"advisor_candidates={len(rows)} (inferred only, not verified)")
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("cmd", choices=["fetch", "build", "candidates", "all"])
+    ap.add_argument("--limit", type=int, default=450)
+    ap.add_argument("--source", choices=["crossref", "openalex", "openaire"],
+                    default="openaire")
+    args = ap.parse_args()
+    if args.cmd in ("fetch", "all"):
+        cmd_fetch(args.limit, args.source)
+    if args.cmd in ("build", "all"):
+        cmd_build()
+    if args.cmd in ("candidates", "all"):
+        cmd_candidates()

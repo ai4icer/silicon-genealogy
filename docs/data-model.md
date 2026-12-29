@@ -1,0 +1,37 @@
+# 数据模型 / Data model
+
+## Person
+| 字段 | 说明 |
+|---|---|
+| id | OpenAlex author id / `orcid:<id>` / `name:<归一化姓名>`（消歧 v1，见下） |
+| name | 显示名（英文为主，中文名后续由贡献补充） |
+| orcid | 可空 |
+| institutions | 论文署名机构 Top 3（Crossref affiliation / OpenAlex） |
+| topics | 方向标签（种子库 arch_technique）Top 4 |
+| venues | venue 计数 |
+| paper_count / first_year / last_year | 入图论文统计（仅种子圈内，非全部产出） |
+| degree_institution / degree_year | 学位机构与年份，可空，师承核查后填充 |
+| career_path | 职业路径列表，可空（如 PhD → postdoc → faculty/industry） |
+| industry_destination | 工业界去向，可空（IC 毕业即进工业界是常态，必须收） |
+| papers | 代表作（标题/venue/年份/DOI，至多 8） |
+
+## Edge
+- **合作边 coauthor**：合著自动生成，weight=合著篇数，附论文清单。图中蓝色。
+- **师承边 advisor**：人工审核后入 `data/advisor_edges.csv`。图中橙色。
+  - relation_type 枚举：`phd` / `ms` / `co-advised` / `postdoc`，显式标注不混为一谈；
+  - confidence：`L1_verified`（学位论文导师栏/致谢、导师主页毕业生名单、本人 CV）
+    / `L2_inferred`（强推断，UI 明确标推断）；
+  - evidence_url 必填，无证据不入图。
+- **候选队列** `data/advisor_candidates.csv`：固定末位合著启发式生成，
+  status=`inferred_candidate`，仅供人工核查，**不进公开图、不作事实展示**。
+
+## 消歧 v1 与已知局限
+- 优先 OpenAlex author id，其次 ORCID，否则归一化姓名（去重音、小写）。
+- 局限：同组同名两人可能合并；跨校升学同人可能拆分；Crossref 无作者 ID，
+  姓名归一化是当前主路径。敏感记录展示前必须人工核验。
+- 二期：机构轨迹 + 二度合著者重合聚类；Wikidata P184（doctoral advisor）作师承种子源。
+
+## 数据源
+种子：PLL/VCO 调研库 1,295 篇。补全：Crossref（当前默认）/ OpenAlex
+（`--source openalex`，共享 IP 预算受限时自动硬停不重试）。
+只用开放元数据与公开页面，不爬封闭数据库。

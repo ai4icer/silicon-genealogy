@@ -1,0 +1,51 @@
+{
+ "seed_rows": 1295,
+ "attempted": 420,
+ "matched_papers": 378,
+ "persons": 1140,
+ "coauthor_edges": 5170,
+ "persons_ge2_papers": 396,
+ "institutions_covered": 36,
+ "top_persons": [
+  {
+   "name": "Jaehyouk Choi",
+   "papers": 22
+  },
+  {
+   "name": "Salvatore Levantino",
+   "papers": 19
+  },
+  {
+   "name": "Robert Bogdan Staszewski",
+   "papers": 18
+  },
+  {
+   "name": "Carlo Samori",
+   "papers": 18
+  },
+  {
+   "name": "Wei Deng",
+   "papers": 16
+  },
+  {
+   "name": "Taeho Seong",
+   "papers": 14
+  },
+  {
+   "name": "Zhihua Wang",
+   "papers": 14
+  },
+  {
+   "name": "Pui-In Mak",
+   "papers": 12
+  },
+  {
+   "name": "Hangi Park",
+   "papers": 12
+  },
+  {
+   "name": "Baoyong Chi",
+   "papers": 11
+  }
+ ]
+}
