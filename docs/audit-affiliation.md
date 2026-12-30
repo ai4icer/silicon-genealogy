@@ -52,3 +52,11 @@ Kaushik Sengupta（Princeton）、Sudhakar Pamarti（UCLA）、Shen-Iuan Liu（N
 - Yu Wang 简介已写清华，但 bios 的 evidence_url 仍是旧 HKUST 页面，建议换清华主页链接。
 - 重复端点待合并审计处理：James K. Roberge / James Kerr Roberge、Robert Weigel / R. Weigel、Mark Horowitz / Mark A. Horowitz。
 - Top50 中 Lu Jie、Hiroyuki Sakai、Huihua Liu、Yi Zhong、Kazuaki Kunihiro、Chenxi Zhao、Zheng Li、Yiming Yu 无简介且本轮未核，建议下轮优先补核。
+
+## 第二轮（2026-12-30 晚，剩余未核全核完）
+
+- 范围重算：导师端点 298 ∪ 加权榜 Top50，去重 315 人（别名合并后较首轮 314 多 1）；首轮已核 70，本轮逐一检索剩余 **246 人**（6 批并行，官方页/讣闻证据，查不到确证标 unknown）。
+- 结果：确证变化 **35 人**（入 `data/affiliation_audit.csv`，累计 53 行；简介已修正 27 人、补填原空简介 8 人）、确证无变化 **195 人**、unknown **16 人**。两轮合计核查 316 人次（范围口径差 1），未核清零。
+- 变化类型：逝世 7（Brodersen 2024、Roberge 2014、Hooper 1985、Whinnery 2009、Nishi 2026、Brayton 2025、Hamilton 2024 等）、退休/荣休（洪志良、Mayaram、Johns 2025、Brewer、Fichtner 2011、Hiskens 2023、洪先龙 2007、Milstein）、跳槽/转工业界（Laskar→AttoTude、Dawson→TalkingHeads、Rhee 清华→成均馆 2025、罗讯→深圳大学 2025、陈勇 澳大→清华 2024、Avestruz→Volt Harbor、Bult→Ethernovia 2024、Koh→Boeing、黄如→东南/发改委、毛军发→广东以色列理工 2026、Carusone 双聘 Qualcomm、刘明双聘复旦 2025）、原空简介补填（Milstein、Bölcskei、Fichtner、Lu Jie、Yi Zhong、Chenxi Zhao、Sining Pan、Gudem）。
+- unknown 16 人（无近期确证，不推断）：Pushan Tang、John Charles Wright、Pietro Andreani、Ben Seng-Pan U、Yanshu Guo、Rong Luo、Seyed Morteza Alavi、Ranjit Gharpurey、Ronghong Jin、Xiaohua Tian、Yuan Xie、Atsushi Shirane、Simone Mattia Dartizio、Yiming Yu、Zeyi Wang、Zheng Li。其中 Xiaohua Tian、Yuan Xie、Atsushi Shirane、Simone Mattia Dartizio 因检索限流未核完，简介单位未见反证，建议下轮补查。
+- 口径边界：Junjun Xiao 为同校学院名纠错、Prasad S. Gudem 等为空简介补填，均计入变化并在 CSV 注明。

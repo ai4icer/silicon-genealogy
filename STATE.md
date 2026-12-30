@@ -1,3 +1,21 @@
+# STATE — 芯谱 Silicon Genealogy（2026-12-30 单位审计第二轮+论文复核续跑）
+
+## 本轮（实测）
+- 单位审计剩余全核完：范围重算 315 人（导师端点 298 ∪ 加权 Top50），
+  首轮已核 70，本轮逐一检索 246 人（6 批并行）：确证变化 35 人
+  （affiliation_audit.csv 累计 53 行，简介修正 27、补填空简介 8，
+  bio_count 1568→1576）、无变化 195、unknown 16（4 人检索限流未核完）。
+  详见 docs/audit-affiliation.md 第二轮。
+- 论文复核：清单实盘 899 篇（895 在主表、4 篇查重未入图）；
+  Crossref 顺序低频核 14 篇全一致 0 不一致，两次 429 硬停；
+  Semantic Scholar batch 替代核源亦 429 硬停。剩余待复核 881 篇，
+  详见 docs/papers-recheck-2026-12-30-round2.md。
+- 别名存疑 20 对：Ju, H 确证补全名 Hyungsik Ju 入 person_aliases
+  （564 行）；余 19 对无新证据保留存疑。重名 uncertain 2 组
+  （Hao Xu、Na Yan 各 1 篇离群）无新证据，保留披露不混计。
+- 总量不变：学者 8,567、师承边 2,944、论文 3,475、h-index 171。
+- Magpie 未用：单位/合并判断全人工核官方页，模型无新证据可提供。
+
 # STATE — 芯谱 Silicon Genealogy（2026-12-30 第四圈+h-index扩围+数据质量审计）
 
 ## 本轮（实测）
