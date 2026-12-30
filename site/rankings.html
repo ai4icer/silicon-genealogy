@@ -2,37 +2,73 @@
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>芯谱排名板块 / Silicon Genealogy Rankings</title>
+<meta name="description" content="芯谱 Silicon Genealogy 排名板块：顶会顶刊计数、venue 加权分与 h-index 多榜单，库内覆盖口径。Rankings by in-library top-venue counts, venue-weighted score and h-index.">
 <style>
-body{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;margin:0;background:#faf7f2;color:#222}
-header{padding:20px 24px 8px}h1{margin:0 0 6px;font-size:24px}
-.note{max-width:980px;line-height:1.6;color:#444;font-size:14px}
-.controls{padding:12px 24px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-button,select{font-size:14px;padding:6px 12px;border:1px solid #c9b8a3;border-radius:16px;background:#fff;cursor:pointer}
-button.on{background:#b3541e;color:#fff;border-color:#b3541e}
-table{border-collapse:collapse;margin:8px 24px 32px;background:#fff;min-width:min(1100px,94vw)}
-th,td{border-bottom:1px solid #eee;padding:7px 10px;text-align:left;font-size:14px;vertical-align:top}
-th{background:#f3ece2}.num{font-weight:700;font-size:16px}.muted{color:#777;font-size:12px}
-a{color:#8a3d12;text-decoration:none}a:hover{text-decoration:underline}
-.chip{display:inline-block;background:#f3ece2;border-radius:10px;padding:1px 7px;margin:1px;font-size:12px}
-footer{padding:0 24px 24px;color:#666;font-size:13px}
+:root{--bg:#faf8f3;--surface:#fffdf8;--ink:#1d2530;--muted:#6b7280;--line:#e5ded0;--accent:#b3541e;--blue:#2f5d8a;--chip:#f3ecdd;--shadow:0 1px 3px rgba(60,45,20,.08),0 8px 24px rgba(60,45,20,.06)}
+@media(prefers-color-scheme:dark){:root{--bg:#14171c;--surface:#1d2129;--ink:#e8e4da;--muted:#9aa3b2;--line:#333a47;--accent:#e08a4c;--blue:#7fb0dd;--chip:#2a2f3a;--shadow:none}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+header,main,footer{max-width:1120px;margin:auto;padding:0 22px}
+header{padding-top:34px}
+h1{font-family:Georgia,"Songti SC","STSong",serif;font-size:clamp(26px,5vw,40px);margin:0}
+.stats{display:flex;gap:14px;flex-wrap:wrap;margin:20px 0 4px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 18px;box-shadow:var(--shadow);min-width:128px}
+.stat b{font-size:28px;display:block;font-variant-numeric:tabular-nums}
+.stat span{color:var(--muted);font-size:13px}
+.note{line-height:1.75;color:var(--muted);font-size:14px;max-width:980px}
+.nav{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.nav a{color:var(--ink);text-decoration:none;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 14px;font-size:14px}
+.nav a.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0}
+button,select{font-size:14px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);cursor:pointer}
+button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.weights{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:16px 20px;margin:16px 0}
+.weights h2{font-size:16px;margin:0 0 10px}
+.weights table{border-collapse:collapse;width:100%;font-size:13px}
+.weights td,.weights th{border-bottom:1px dashed var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.weights .w{font-weight:800;color:var(--accent);font-size:16px;white-space:nowrap}
+.tblwrap{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);margin-bottom:28px}
+table.board{border-collapse:collapse;width:100%;min-width:820px}
+.board th,.board td{border-bottom:1px solid var(--line);padding:8px 12px;text-align:left;font-size:14px;vertical-align:top}
+.board th{background:var(--chip);font-size:13px;color:var(--muted)}
+.board tr:hover td{background:var(--chip)}
+.num{font-weight:800;font-size:17px;font-variant-numeric:tabular-nums;color:var(--accent)}
+.muted{color:var(--muted);font-size:12px}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+.chip{display:inline-block;background:var(--chip);border-radius:999px;padding:1px 8px;margin:1px;font-size:12px;color:var(--muted)}
+footer{padding-bottom:36px;color:var(--muted);font-size:13px;line-height:1.8}
+@media(max-width:640px){.stat{min-width:calc(50% - 7px)}header{padding-top:22px}}
 </style></head><body>
 <header>
 <h1 id="title">芯谱排名板块</h1>
+<div class="stats" id="stats"></div>
+<nav class="nav">
+  <a href="index.html">谱系图 / Graph</a>
+  <a href="tree.html">师承树 / Tree</a>
+  <a href="rankings.html" class="on">排名 / Rankings</a>
+</nav>
 <p class="note" id="note"></p>
 </header>
+<main>
 <div class="controls" id="boards"></div>
 <div class="controls"><label id="fieldLabel"></label><select id="field"></select>
-<button id="langBtn">EN</button><a href="index.html" id="home"></a></div>
-<table><thead><tr id="head"></tr></thead><tbody id="rows"></tbody></table>
+<button id="langBtn">EN</button></div>
+<div class="tblwrap"><table class="board"><thead><tr id="head"></tr></thead><tbody id="rows"></tbody></table></div>
+<section class="weights" id="weights"></section>
+</main>
 <footer id="foot"></footer>
 <script src="graph-data.js"></script>
 <script>
-const G=window.GRAPH||{persons:[],advisor_edges:[]};
+const G=window.GRAPH||{persons:[],advisor_edges:[],meta:{}};
+const M=G.meta||{};
 const FIELDS=["pll","analog","rf","rfic","rfid","trx","adc","power","serdes","digital","eda","device"];
 const students=new Map();
-for(const e of G.advisor_edges) students.set(e.advisor,(students.get(e.advisor)||0)+1);
-const vt=p=>p.venue_tier||{counts:{},conf:0,journal:0,total:0,first_author:0,last_author:0,recent_total:0,recent_conf:0,recent_journal:0,recent_counts:{}};
+for(const e of G.advisor_edges)students.set(e.advisor,(students.get(e.advisor)||0)+1);
+const vt=p=>p.venue_tier||{counts:{},conf:0,journal:0,total:0,first_author:0,last_author:0,recent_total:0};
+const wg=p=>p.weighted||{score:0,recent:0,first_last:0,tiers:{},venues:{}};
 const BOARDS=[
+ {k:"weighted",zh:"加权分榜",en:"Venue-weighted score",val:p=>wg(p).score},
+ {k:"wrecent",zh:"近五年加权榜（2021–2026）",en:"Weighted, recent 5y (2021–2026)",val:p=>wg(p).recent},
+ {k:"wfl",zh:"一作/末位加权榜",en:"Weighted, first/last author",val:p=>wg(p).first_last},
  {k:"total",zh:"顶会+顶刊总计数榜",en:"Top-venue total",val:p=>vt(p).total},
  {k:"conf",zh:"顶会榜",en:"Top conferences",val:p=>vt(p).conf},
  {k:"journal",zh:"顶刊榜",en:"Top journals",val:p=>vt(p).journal},
@@ -40,41 +76,63 @@ const BOARDS=[
  {k:"students",zh:"学生数榜（带证据师承边）",en:"Students (verified edges)",val:p=>students.get(p.id)||0},
  {k:"first",zh:"一作榜",en:"First-author",val:p=>vt(p).first_author},
  {k:"last",zh:"末位榜",en:"Last-author",val:p=>vt(p).last_author},
+ {k:"hindex",zh:"h-index 榜（带来源）",en:"h-index (with source)",val:p=>(p.h_index||{}).h||0},
 ];
-let lang="zh",board="total",field="all";
+const WEIGHT_ROWS=[
+ ["T1",10,"JSSC · ISSCC · Nature Electronics · IEDM · DAC"],
+ ["T2",7,"VLSI · CICC · ESSCIRC · RFIC · IMS · TCAS-I · TMTT · TCAD · TED"],
+ ["T3",5,"TCAS-II · SSCL · MWTL · EDL · TVLSI · TBioCAS · A-SSCC · ISCAS · ICCAD · DATE · JEDS"],
+ ["T4",3,"TPEL · TIE · TVT · TWC · TMC · TCSI · ASP-DAC · OJ-SSCS · Sensors"],
+ ["T5",2,"其他 IEEE Transactions/Letters · 区域 CAS 会（APCCAS/MWSCAS 等）"],
+ ["T6",1,"其他同行评议 venue"],
+];
+let lang="zh",board="weighted",field="all";
 const T={
- zh:{title:"芯谱排名板块",field:"领域筛选",home:"← 返回谱系图",all:"全部领域",
-  note:"口径：以下均为库内覆盖计数——顶会/顶刊计数只覆盖图内入图论文（种子 PLL/VCO 调研库匹配的 1,275 篇，其中顶会顶刊 1,245 篇），学生数只计已核带证据师承边。这不是全生涯发表记录，也不是学术质量排名；同名存疑者不另计。顶会：ISSCC/VLSI/IEDM/CICC/ESSCIRC/A-SSCC/RFIC/ISCAS/DAC/ICCAD/DATE/ASP-DAC；顶刊：JSSC/TCAS-I/TCAS-II/TMTT/TCAD/TED/TVLSI。每榜 Top 100，可按十二领域筛选，点击姓名跳回谱系图人物卡。",
-  head:["#","学者","计数","明细（顶会/顶刊/一作/末位/近五年/学生）","机构","领域","年份范围"],
+ zh:{title:"芯谱排名板块",field:"领域筛选",all:"全部领域",unlabeled:"未标注领域",
+  stats:[[M.persons,"入图学者"],[M.papers,"入图论文"],[M.venue_tier_papers,"顶会顶刊论文"],[M.advisor_edges,"已证实师承边"]],
+  note:`口径：以下均为库内覆盖——计数与加权分只覆盖图内入图论文（${(M.papers||0).toLocaleString()} 篇，其中顶会顶刊 ${(M.venue_tier_papers||0).toLocaleString()} 篇），学生数只计已核带证据师承边。这不是全生涯发表记录，也不是学术质量排名；同名存疑者不另计。加权分按下方公开分档表计算（T1=10 … T6=1），权重为编辑判断、可复议；专题 Transactions（TPEL/TIE/TVT/TWC 等）分值低表示与 IC 设计核心的相关性低，不表示刊物质量低，跨方向比较请优先看分领域榜。h-index 逐人标注公开来源与采集日期，各数据库口径差异大、勿裸比。领域标签只标有证据者，未标注不等于无方向。每榜 Top 100，点击姓名跳回谱系图人物卡。`,
+  head:["#","学者","数值","明细（加权/近五年加权/一末加权 · 顶会/顶刊/一作/末位/近五年/学生 · h）","机构","领域","年份"],
+  wTitle:"venue 分档权重表（依据与披露口径见仓库 docs/data-model.md）",
+  wHead:["档","分","Venue"],
   foot:"芯谱 Silicon Genealogy · 数据随构建生成 · 中性呈现，不作人品评价"},
- en:{title:"Silicon Genealogy Rankings",field:"Field",home:"← Back to genealogy",all:"All fields",
-  note:"Method: all figures are in-library coverage counts. Top-venue counts cover only papers in this graph (1,275 matched from the PLL/VCO seed survey, 1,245 of them top-venue); student counts cover only verified mentorship edges with evidence. This is not a full publication record and not a ranking of academic quality; ambiguous same-name attributions are not separately counted. Conferences: ISSCC/VLSI/IEDM/CICC/ESSCIRC/A-SSCC/RFIC/ISCAS/DAC/ICCAD/DATE/ASP-DAC. Journals: JSSC/TCAS-I/TCAS-II/TMTT/TCAD/TED/TVLSI. Top 100 per board, filterable by twelve fields; click a name to open the profile.",
-  head:["#","Scholar","Count","Detail (conf/journal/first/last/recent/students)","Institution","Fields","Years"],
+ en:{title:"Silicon Genealogy Rankings",field:"Field",all:"All fields",unlabeled:"Unlabeled",
+  stats:[[M.persons,"Scholars"],[M.papers,"Papers in library"],[M.venue_tier_papers,"Top-venue papers"],[M.advisor_edges,"Verified advisor edges"]],
+  note:`Method: all figures are in-library coverage. Counts and weighted scores cover only papers in this graph (${(M.papers||0).toLocaleString()} papers, ${(M.venue_tier_papers||0).toLocaleString()} of them top-venue); student counts cover only verified mentorship edges with evidence. This is not a full publication record and not a ranking of academic quality; ambiguous same-name attributions are not separately counted. Weighted score uses the public tier table below (T1=10 … T6=1); weights are editorial judgment, open to revision. Low weights for specialist Transactions (TPEL/TIE/TVT/TWC, etc.) reflect relevance to core IC design, not journal quality — compare within fields first. h-index values carry a public source and collection date per person; databases differ, do not compare bare numbers. Field tags are evidence-based only; unlabeled does not mean directionless. Top 100 per board; click a name to open the profile.`,
+  head:["#","Scholar","Value","Detail (weighted/recent-W/first-last-W · conf/journal/first/last/recent/students · h)","Institution","Fields","Years"],
+  wTitle:"Venue weight tiers (rationale and disclosure: docs/data-model.md)",
+  wHead:["Tier","Pts","Venues"],
   foot:"Silicon Genealogy · generated at build time · neutral presentation"}};
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-function disp(p){return (lang==="zh"&&p.name_zh)?`${p.name_zh}${p.name_zh_type==="transliteration"?"（译）":""} (${p.name})`:p.name}
+function disp(p){return(lang==="zh"&&p.name_zh)?`${p.name_zh}${p.name_zh_type==="transliteration"?"（译）":""} (${p.name})`:p.name}
 function render(){
  const t=T[lang];document.documentElement.lang=lang==="zh"?"zh-CN":"en";
  document.getElementById("title").textContent=t.title;
+ document.getElementById("stats").innerHTML=t.stats.map(([n,l])=>
+  `<div class="stat"><b>${(n||0).toLocaleString()}</b><span>${l}</span></div>`).join("");
  document.getElementById("note").textContent=t.note;
  document.getElementById("fieldLabel").textContent=t.field;
- document.getElementById("home").textContent=t.home;
  document.getElementById("foot").textContent=t.foot;
  document.getElementById("langBtn").textContent=lang==="zh"?"EN":"中文";
  document.getElementById("boards").innerHTML=BOARDS.map(b=>
   `<button data-k="${b.k}" class="${b.k===board?"on":""}">${esc(lang==="zh"?b.zh:b.en)}</button>`).join("");
  document.querySelectorAll("#boards button").forEach(x=>x.onclick=()=>{board=x.dataset.k;render()});
  const sel=document.getElementById("field");
- sel.innerHTML=`<option value="all">${t.all}</option>`+FIELDS.map(f=>`<option ${f===field?"selected":""}>${f}</option>`).join("");
- sel.value=field; sel.onchange=()=>{field=sel.value;render()};
+ sel.innerHTML=`<option value="all">${t.all}</option><option value="__none">${t.unlabeled}</option>`
+  +FIELDS.map(f=>`<option ${f===field?"selected":""}>${f}</option>`).join("");
+ sel.value=field;sel.onchange=()=>{field=sel.value;render()};
  document.getElementById("head").innerHTML=t.head.map(h=>`<th>${esc(h)}</th>`).join("");
+ document.getElementById("weights").innerHTML=`<h2>${esc(t.wTitle)}</h2><table><tr>`
+  +t.wHead.map(h=>`<th>${esc(h)}</th>`).join("")+"</tr>"
+  +WEIGHT_ROWS.map(([tier,w,vs])=>`<tr><td><b>${tier}</b></td><td class="w">${w}</td><td>${esc(vs)}</td></tr>`).join("")
+  +"</table>";
  const b=BOARDS.find(x=>x.k===board);
- const rows=G.persons.filter(p=>field==="all"||(p.fields||[]).includes(field))
+ const rows=G.persons.filter(p=>field==="all"||(field==="__none"?!(p.fields||[]).length:(p.fields||[]).includes(field)))
   .map(p=>[b.val(p),p]).filter(x=>x[0]>0)
-  .sort((a,c)=>c[0]-a[0]||c[1].paper_count-a[1].paper_count).slice(0,100);
- document.getElementById("rows").innerHTML=rows.map(([v,p],i)=>{const x=vt(p);
-  const detail=`${x.conf}/${x.journal}/${x.first_author}/${x.last_author}/${x.recent_total||0}/${students.get(p.id)||0}`
-   +Object.entries(x.counts||{}).slice(0,5).map(([k,n])=>` · ${k} ${n}`).join("");
+  .sort((a,c)=>c[0]-a[0]||wg(c[1]).score-wg(a[1]).score||c[1].paper_count-a[1].paper_count).slice(0,100);
+ document.getElementById("rows").innerHTML=rows.map(([v,p],i)=>{const x=vt(p),w=wg(p);
+  let detail=`${w.score}/${w.recent}/${w.first_last} · ${x.conf}/${x.journal}/${x.first_author}/${x.last_author}/${x.recent_total||0}/${students.get(p.id)||0}`;
+  if(p.h_index)detail+=` · h=${p.h_index.h} (${p.h_index.source_label||""}, ${p.h_index.date||""})`;
+  detail+=Object.entries(x.counts||{}).slice(0,5).map(([k,n])=>` · ${k} ${n}`).join("");
   const yrs=x.year_min?`${x.year_min}–${x.year_max}`:"";
   return `<tr><td>${i+1}</td><td><a href="index.html?person=${encodeURIComponent(p.id)}">${esc(disp(p))}</a></td>`
   +`<td class="num">${v}</td><td>${esc(detail)}</td><td>${esc((p.institutions||[])[0]||"")}</td>`

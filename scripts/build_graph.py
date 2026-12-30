@@ -225,6 +225,34 @@ def cmd_fetch(limit, source="crossref"):
 # 非全生涯发表记录；同名归属以消歧 v1 的人物节点为准，存疑不另计。
 TOP_CONF = ["ISSCC", "VLSI", "IEDM", "CICC", "ESSCIRC", "A-SSCC", "RFIC", "ISCAS", "DAC", "ICCAD", "DATE", "ASP-DAC"]
 TOP_JOURNAL = ["JSSC", "TCAS-I", "TCAS-II", "TMTT", "TCAD", "TED", "TVLSI"]
+# venue 分档权重（2026-12-30，依据与披露口径见 docs/data-model.md）：
+# 按 IC 设计圈声望而非期刊分区；专题 Transactions 低分表示与 IC 设计核心
+# 的相关性低，不表示刊物质量低。加权分 = 库内论文 Σ w(venue)。
+VENUE_TIERS = {
+    "T1": (10, ["JSSC", "ISSCC", "Nature Electronics", "IEDM", "DAC"]),
+    "T2": (7, ["VLSI", "CICC", "ESSCIRC", "RFIC", "IMS", "TCAS-I", "TMTT", "TCAD", "TED"]),
+    "T3": (5, ["TCAS-II", "SSCL", "MWTL", "EDL", "TVLSI", "TBioCAS", "A-SSCC", "ISCAS", "ICCAD", "DATE", "JEDS"]),
+    "T4": (3, ["TPEL", "TIE", "TVT", "TWC", "TMC", "TCSI", "ASP-DAC", "OJ-SSCS", "Sensors"]),
+    # T5=2 其他 IEEE Transactions/Letters、区域 CAS 会（APCCAS/MWSCAS 等）
+    # T6=1 其他同行评议 venue（兜底，每篇入库论文都有分）
+}
+VENUE_WEIGHT = {v: w for w, vs in VENUE_TIERS.values() for v in vs}
+VENUE_TIER_OF = {v: t for t, (w, vs) in VENUE_TIERS.items() for v in vs}
+# 已识别的专题 Transactions（T4 明列 + T5 兜底识别，供后续补论文入图）
+SPECIALIST_TRANS = ["TPEL", "TIE", "TVT", "TWC", "TCOM", "TSP", "TPDS", "TMC",
+                    "TCSI", "TAES", "TAP", "TGRS", "TITS", "TSG", "TII", "TMECH",
+                    "TNANO", "TUFFC", "TEMC", "TNET", "TIFS", "TKDE", "TSE"]
+def venue_weight(canon, raw=""):
+    """返回 (权重, 档)。canon 为 norm_venue 结果。"""
+    if canon in VENUE_WEIGHT:
+        return VENUE_WEIGHT[canon], VENUE_TIER_OF[canon]
+    s = f"{canon or ''} {raw or ''}".lower()
+    if (canon in SPECIALIST_TRANS or "transactions on" in s or "transactions of" in s
+            or "letters" in s or "apccas" in s or "mwscas" in s
+            or "asia-pacific conference on circuits" in s
+            or "midwest symposium on circuits" in s or "bciCTS".lower() in s):
+        return 2, "T5"
+    return 1, "T6"
 _VENUE_ALIASES = [
     (r"solid-state circuits conference|\(isscc\)|^isscc", "ISSCC"),
     (r"journal of solid-state circuits|^jssc", "JSSC"),
@@ -245,6 +273,40 @@ _VENUE_ALIASES = [
     (r"design, automation.*test in europe|^date$", "DATE"),
     (r"asia and south pacific design automation|^asp-dac", "ASP-DAC"),
     (r"very large scale integration.*\(vlsi\) systems|^tvlsi", "TVLSI"),
+    (r"nature electronics", "Nature Electronics"),
+    (r"microwave symposium|\(ims\)|^ims$", "IMS"),
+    (r"solid-state circuits letters|^sscl$", "SSCL"),
+    (r"microwave and wireless components letters|microwave and wireless technology letters|^mwcl$|^mwtl$", "MWTL"),
+    (r"electron device letters|^edl$", "EDL"),
+    (r"biomedical circuits and systems|^tbiocas$", "TBioCAS"),
+    (r"journal of the electron devices society|^jeds$", "JEDS"),
+    (r"transactions on power electronics|^tpel$", "TPEL"),
+    (r"transactions on industrial electronics|^tie$", "TIE"),
+    (r"transactions on vehicular technology|^tvt$", "TVT"),
+    (r"transactions on wireless communications|^twc$", "TWC"),
+    (r"transactions on mobile computing|^tmc$", "TMC"),
+    (r"transactions on computational social systems|^tcsi$|transactions on circuits and systems i.*regular papers", "TCSI"),
+    (r"open journal of the solid-state circuits society|^oj-sscs$", "OJ-SSCS"),
+    (r"sensors journal|^sensors$", "Sensors"),
+    (r"transactions on communications|^tcom$", "TCOM"),
+    (r"transactions on signal processing|^tsp$", "TSP"),
+    (r"transactions on parallel and distributed systems|^tpds$", "TPDS"),
+    (r"transactions on aerospace and electronic systems|^taes$", "TAES"),
+    (r"transactions on antennas and propagation|^tap$", "TAP"),
+    (r"transactions on geoscience and remote sensing|^tgrs$", "TGRS"),
+    (r"transactions on intelligent transportation systems|^tits$", "TITS"),
+    (r"transactions on smart grid|^tsg$", "TSG"),
+    (r"transactions on industrial informatics|^tii$", "TII"),
+    (r"transactions on mechatronics|^tmech$", "TMECH"),
+    (r"transactions on nanotechnology|^tnano$", "TNANO"),
+    (r"ultrasonics, ferroelectrics|^tuffc$", "TUFFC"),
+    (r"transactions on electromagnetic compatibility|^temc$", "TEMC"),
+    (r"transactions on networking|^tnet$", "TNET"),
+    (r"transactions on information forensics|^tifs$", "TIFS"),
+    (r"transactions on knowledge and data engineering|^tkde$", "TKDE"),
+    (r"transactions on software engineering|^tse$", "TSE"),
+    (r"european solid state circuits|esserc", "ESSCIRC"),
+    (r"asian solid state circuits", "A-SSCC"),
 ]
 def norm_venue(v):
     s = (v or "").strip().lower()
@@ -313,8 +375,19 @@ def build_graph():
                 "institutions": Counter(), "topics": Counter(), "venues": Counter(),
                 "venue_tier": Counter(), "venue_first": 0, "venue_last": 0,
                 "venue_years": [], "venue_recent": Counter(),
+                "w_score": 0, "w_recent": 0, "w_first_last": 0,
+                "w_tiers": Counter(), "w_venues": Counter(),
                 "paper_count": 0, "first_year": None, "last_year": None, "papers": []})
             p["paper_count"] += 1
+            _w, _tier = venue_weight(venue_canon, rec.get("venue"))
+            _y0 = w.get("year") or (int(rec["year"]) if str(rec["year"]).isdigit() else None)
+            p["w_score"] += _w
+            p["w_tiers"][_tier] += _w
+            p["w_venues"][venue_canon or "Other"] += _w
+            if _y0 and 2021 <= _y0 <= 2026:
+                p["w_recent"] += _w
+            if ai == 0 or (ai == len(w["authors"]) - 1 and len(w["authors"]) > 1):
+                p["w_first_last"] += _w
             if venue_canon in TOP_CONF or venue_canon in TOP_JOURNAL:
                 p["venue_tier"][venue_canon] += 1
                 if ai == 0:
@@ -368,10 +441,16 @@ def build_graph():
                             "recent_journal": sum(p["venue_recent"][v] for v in TOP_JOURNAL),
                             "recent_total": sum(p["venue_recent"].values())}
                            if p["venue_tier"] else None),
+            "weighted": ({"score": p["w_score"], "recent": p["w_recent"],
+                          "first_last": p["w_first_last"],
+                          "tiers": dict(sorted(p["w_tiers"].items())),
+                          "venues": dict(p["w_venues"].most_common(6))}
+                         if p["w_score"] else None),
+            "h_index": None,
             "paper_count": p["paper_count"], "first_year": p["first_year"],
             "last_year": p["last_year"], "papers": p["papers"],
             # 以下字段由师承核查/社区贡献填充（EDA Family Tree / Caltech CHIC 借鉴），可空
-            "name_zh": None, "fields": ["pll"],
+            "name_zh": None, "fields": [],  # 无证据不标 pll（2026-12-30 清理默认标签）
             "bio_zh": None, "bio_en": None, "bio_evidence_url": None,
             "degree_institution": None, "degree_year": None,
             "career_path": [], "industry_destination": None})
@@ -402,7 +481,7 @@ def load_advisor_edges(persons):
                           "paper_count": 0, "first_year": None, "last_year": None,
                           "papers": [], "name_zh": None, "fields": [],
                           "bio_zh": None, "bio_en": None, "bio_evidence_url": None,
-                          "venue_tier": None,
+                          "venue_tier": None, "weighted": None, "h_index": None,
                           "degree_institution": None,
                           "degree_year": None, "career_path": [],
                           "industry_destination": None, "stub": True}
@@ -420,6 +499,8 @@ def load_advisor_edges(persons):
             seen.add((s, a))
             out.append({"student": s, "advisor": a,
                         "relation_type": r.get("relation_type", "phd"),
+                        "degree_institution": (r.get("degree_institution") or "").strip() or None,
+                        "degree_year": int(r["degree_year"]) if (r.get("degree_year") or "").strip().isdigit() else None,
                         "confidence": r.get("confidence", "L1"),
                         "evidence_url": r.get("evidence_url", "")})
     return out, list(stubs.values())
@@ -447,8 +528,8 @@ def load_name_zh(persons):
     return n
 
 def load_field_tags(persons):
-    """领域标签（data/field_tags.csv，二期模拟/RF批次）：analog/rf，
-    与种子 PLL 圈（默认 pll）区分；一人可多标签。返回标签计数。"""
+    """领域标签（data/field_tags.csv）：一人可多标签。pll 只保留
+    field_tags/bios field_suggest 有证据者，无证据默认空标签。"""
     from collections import Counter
     path = ROOT / "data/field_tags.csv"
     if not path.exists():
@@ -493,7 +574,7 @@ def load_bios(persons):
                  "venues": {}, "paper_count": 0, "first_year": None,
                  "last_year": None, "papers": [], "name_zh": None, "fields": [],
                  "bio_zh": None, "bio_en": None, "bio_evidence_url": None,
-                 "venue_tier": None, "degree_institution": None,
+                 "venue_tier": None, "weighted": None, "h_index": None, "degree_institution": None,
                  "degree_year": None, "career_path": [],
                  "industry_destination": None, "stub": True})
     n = ev = 0
@@ -508,6 +589,30 @@ def load_bios(persons):
             ev += bool(b[2])
     return n, ev
 
+def load_hindex(persons):
+    """h-index（data/hindex.csv）：逐人公开来源数值+来源标签+采集日期，
+    各数据库口径差异大，显示时必须带来源，不裸比。按归一化姓名匹配
+    （同名重复节点同值，与 bios/name_zh 同口径）。返回 (记录数, 应用节点数)。"""
+    path = ROOT / "data/hindex.csv"
+    if not path.exists():
+        return 0, 0
+    recs = {}
+    with open(path, encoding="utf-8", newline="") as f:
+        for r in csv.DictReader(f):
+            if r.get("name") and (r.get("h") or "").strip().isdigit():
+                recs[norm_name(r["name"])] = {
+                    "h": int(r["h"]),
+                    "source_url": (r.get("source_url") or "").strip() or None,
+                    "source_label": (r.get("source_label") or "").strip() or None,
+                    "date": (r.get("date") or "").strip() or None}
+    n = 0
+    for p in persons:
+        h = recs.get(norm_name(p["name"]))
+        if h:
+            p["h_index"] = h
+            n += 1
+    return len(recs), n
+
 def cmd_build():
     persons, edges, papers = build_graph()
     advisor_edges, stubs = load_advisor_edges(persons)
@@ -515,14 +620,20 @@ def cmd_build():
     bio_count, bio_evidence_count = load_bios(persons)
     name_zh_count = load_name_zh(persons)
     load_field_tags(persons)
+    hindex_records, hindex_nodes = load_hindex(persons)
     field_counts = dict(Counter(f for p in persons for f in p.get("fields") or []))
     graph = {"persons": persons, "coauthor_edges": edges, "papers": papers,
              "advisor_edges": advisor_edges}
     (ROOT / "data/graph.json").write_text(
         json.dumps(graph, ensure_ascii=False), encoding="utf-8")
     # 站点精简数据（file:// 可直接加载，无跨域问题）
-    slim = {"persons": [{k: p.get(k) for k in ("id", "name", "name_zh", "name_zh_type", "fields", "institutions", "topics",
-             "bio_zh", "bio_en", "bio_evidence_url", "venue_tier",
+    slim = {"meta": {"papers": len(papers), "persons": len(persons),
+                     "coauthor_edges": len(edges),
+                     "advisor_edges": len(advisor_edges),
+                     "venue_tier_papers": sum(1 for r in papers if norm_venue(r.get("venue")) in TOP_CONF + TOP_JOURNAL),
+                     "hindex_records": hindex_records},
+            "persons": [{k: p.get(k) for k in ("id", "name", "name_zh", "name_zh_type", "fields", "institutions", "topics",
+             "bio_zh", "bio_en", "bio_evidence_url", "venue_tier", "weighted", "h_index",
              "paper_count", "first_year", "last_year", "papers")} for p in persons],
             "edges": [{"source": e["source"], "target": e["target"], "weight": e["weight"]}
                       for e in edges],
@@ -549,6 +660,17 @@ def cmd_build():
              "advisor_endpoint_count": len({e["advisor"] for e in advisor_edges}),
              "venue_tier_persons": sum(1 for p in persons if p.get("venue_tier")),
              "venue_tier_papers": sum(1 for r in papers if norm_venue(r.get("venue")) in TOP_CONF + TOP_JOURNAL),
+             "hindex_records": hindex_records,
+             "hindex_nodes": hindex_nodes,
+             "weighted_persons": sum(1 for p in persons if p.get("weighted")),
+             "unlabeled_persons": sum(1 for p in persons if not p.get("fields")),
+             "paper_venue_counts": dict(Counter(norm_venue(r.get("venue")) or "Other" for r in papers).most_common()),
+             "paper_year_counts": dict(sorted(Counter(str(r.get("year")) for r in papers).items())),
+             "top_weighted": [{"name": p["name"], "score": p["weighted"]["score"],
+                               "recent": p["weighted"]["recent"],
+                               "first_last": p["weighted"]["first_last"]}
+                              for p in sorted((p for p in persons if p.get("weighted")),
+                                              key=lambda p: -p["weighted"]["score"])[:15]],
              "top_persons": [{"name": p["name"], "papers": p["paper_count"]}
                              for p in persons[:10]]}
     (ROOT / "data/stats.json").write_text(

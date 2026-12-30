@@ -1,3 +1,68 @@
+# STATE — 芯谱 Silicon Genealogy（2026-12-30 第三圈合并+venue加权+h-index+美化/tree重做）
+
+## 已完成（实测数字）
+- 第三圈 pool3 A–D 共 381 篇（A97/B30/C101/D153）合并入
+  data/papers_extra.csv：DOI/归一标题查重跳过 4 篇与既有图内重复，
+  净增 377 篇（主表 1,331→1,708 行）。入图论文 2,600→2,977，
+  顶会顶刊 2,570→2,949，计数覆盖学者 5,187→5,810，学者
+  7,653→8,190，合作边 27,790→31,782，师承边不变 2,946。
+  新增 venue：JSSC 89/TCAS-I 37/ISSCC 33/ISCAS 29/VLSI 29/
+  TCAS-II 27/ESSCIRC 26/TCAD 18/RFIC 17/CICC 17/TMTT 11/DAC 11/
+  DATE 11/TVLSI 10/ICCAD 5/TED 3/A-SSCC 2/ASP-DAC 2；年份
+  2021:67/2022:67/2023:65/2024:45/2025:63/2026:70。
+  全库 venue 前列 JSSC 591/ISSCC 393/TCAS-I 243/RFIC 216/
+  ISCAS 205/CICC 199/VLSI 184/TCAS-II 172/TMTT 156/A-SSCC 155/
+  ESSCIRC 155；年份 2021:318/2022:311/2023:309/2024:297/
+  2025:374/2026:373（2021 前为种子圈存量、83 篇年份缺失）。
+- 复核状态（元数据来自 Crossref 检索 API）：pool3 逐 DOI 已核
+  一致 195/381（A 33/97、B 30/30、C 101/101、D 31/153），
+  待补 A 64 + D 122 = 186 篇；旧池补核本轮已核一致 104/104，
+  剩余待核 243 篇（B 15 + pool2-D 143 + pool2-C 85）。
+  合计待逐 DOI 复核 429 篇，Crossref 429 多次硬停未绕，
+  待限流解除补核、不一致剔除（清单 docs/papers-pool3-*.md、
+  docs/papers-pool3-recheck.md）。
+- venue 加权（6 档 T1=10 JSSC/ISSCC/Nature Electronics/IEDM/DAC；
+  T2=7 VLSI/CICC/ESSCIRC/RFIC/IMS/TCAS-I/TMTT/TCAD/TED；T3=5
+  TCAS-II/SSCL/MWTL/EDL/TVLSI/TBioCAS/A-SSCC/ISCAS/ICCAD/DATE/
+  JEDS；T4=3 TPEL/TIE/TVT/TWC/TMC/TCSI/ASP-DAC/OJ-SSCS/Sensors；
+  T5=2 其他 Trans/区域 CAS；T6=1 其他）：权重表+依据+披露口径入
+  docs/data-model.md，排名页展示权重表。build 计算每人加权分/
+  近五年加权/一作末位加权+档位与 venue 构成（覆盖 5,864 人），
+  排名页新增加权/近五年加权/一作末位加权三榜与计数榜并存，
+  人物卡显示加权分构成。加权 Top5：麦沛然 1,630、王志华 1,283、
+  马许愿 1,213、邓伟 1,006、池保勇 849（库内覆盖、非全生涯、
+  非质量排名；专题 Trans 低分=与 IC 核心相关性低、非刊物质量低）。
+  venue 识别扩至专题 Trans（TPEL/TIE/TVT/TWC/TCOM/TSP/TPDS 等
+  20+ 长名/缩写归一），供后续补论文，本轮未新增抓取。
+- h-index：25 人表入 data/hindex.csv（name/h/source_url/
+  source_label/date=2026-12-30），build 匹配 31 个节点（同名
+  重复节点同值），人物卡显示 h+来源+日期，排名新增 h-index 榜
+  （榜首 Chandrakasan 138、Rebeiz 110、Razavi 93；各库口径
+  差异大、带来源勿裸比，聚合库同名合并风险已在来源标签标注）。
+- PLL 标签清理：build 默认 fields 改为空标签，pll 仅保留
+  field_tags/bios field_suggest 有证据者，5,145→1,168 人
+  （净清理 3,977 个无证据默认标签），未标注领域 4,608 人；
+  搜索支持「未标注」、排名新增未标注筛选，无标签不等于无方向。
+- 介绍改全 IC：站点 tagline 与 README（中英）删 PLL/VCO 圈原型，
+  改为全 IC 设计（模拟/RF/ADC/电源/SerDes/数字/EDA/器件）。
+- 美化（无 CDN）：三页浅色编辑风（衬线标题/大数字卡片/配色
+  层级/图例/导航胶囊）、移动端适配、prefers-color-scheme
+  深色模式。首页默认学者从「有简介+师承边」池随机抽 +「换一位
+  学者」按钮，搜索 placeholder 人名随机（中文名优先）；大数字
+  改读构建 meta（学者/论文/合作边/师承边实数）。
+- tree 页重做为交互式师承树（读 graph-data.js）：世代分层
+  （G0–Gmax 标尺+节点世代徽章+分层连接线）、学生按毕业年份
+  时序+年份/机构/关系标注、折叠展开（子节点懒渲染、大组
+  50 位分页）、源头谱系按后代数排序 25 支/页分页、搜索定位
+  高亮（上溯链+聚焦子树）、点击姓名跳人物卡
+  （index.html?person=）、证据链接、中文名优先；含静态文本
+  「Verified advisor edges: 2946」（build_text_tree.py 刷新）。
+  docs/text-tree.md 文本树保留并随构建更新。
+- 自测：Node DOM-stub 28/28 PASS（搜索中英/未标注/pll、随机
+  学者、人物卡加权+h、两人距离、中英切换、排名加权/h/筛选、
+  tree 标尺/分页/搜索/年份时序）；本机无 headless chromium/
+  playwright，未做截图，改 DOM 检查+线上 HTTP 验证。
+
 # STATE — 芯谱 Silicon Genealogy（2026-12-30 扩论文覆盖第二圈）
 
 ## 已完成（实测数字，扩论文覆盖）

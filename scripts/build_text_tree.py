@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Generate a text-tree view (SEO/diff friendly) from verified advisor edges.
 
-Reads data/advisor_edges.csv, writes site/tree.html and docs/text-tree.md.
+Reads data/advisor_edges.csv, writes docs/text-tree.md and refreshes
+the static verified-edge count in site/tree.html (interactive tree app).
 Indentation denotes advisor->student; relation type shown when not phd.
 Only verified edges are included.
 """
@@ -111,22 +112,14 @@ def main():
     md += [t for t, _ in lines]
     (ROOT / "docs" / "text-tree.md").write_text("\n".join(md) + "\n", encoding="utf-8")
 
-    items = []
-    for text, e in lines:
-        if e is None:
-            items.append(f"<h2>{html.escape(text)}</h2>")
-        else:
-            depth = (len(text) - len(text.lstrip())) // 2
-            label = html.escape(text.strip()[2:])
-            items.append(
-                f'<div style="margin-left:{depth * 1.5}em">'
-                f'<a href="{html.escape(e["evidence_url"])}">{label}</a></div>')
-    page = ("<!DOCTYPE html><html lang=\"zh\"><head><meta charset=\"utf-8\">"
-            "<title>芯谱 Silicon Genealogy — 师承文本树</title></head><body>"
-            f"<h1>芯谱 Silicon Genealogy</h1><p>Verified advisor edges: {len(edges)}. "
-            "Indentation denotes advisor to student; links go to evidence.</p>"
-            + "\n".join(items) + "</body></html>\n")
-    (ROOT / "site" / "tree.html").write_text(page, encoding="utf-8")
+    # site/tree.html 是交互式师承树（读 graph-data.js），此处只刷新其静态边数文本
+    import re
+    tree = ROOT / "site" / "tree.html"
+    if tree.exists():
+        html_text = tree.read_text(encoding="utf-8")
+        html_text = re.sub(r"Verified advisor edges: \d+",
+                           f"Verified advisor edges: {len(edges)}", html_text, count=1)
+        tree.write_text(html_text, encoding="utf-8")
     print(f"text tree: {len(edges)} edges, {len(lines)} lines")
 
 

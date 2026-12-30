@@ -1,19 +1,19 @@
 {
  "seed_rows": 1295,
  "attempted": 1295,
- "matched_papers": 2600,
- "persons": 7653,
- "coauthor_edges": 27790,
+ "matched_papers": 2977,
+ "persons": 8190,
+ "coauthor_edges": 31782,
  "advisor_edges_verified": 2946,
- "stub_persons": 2377,
- "persons_ge2_papers": 2106,
+ "stub_persons": 2295,
+ "persons_ge2_papers": 2426,
  "institutions_covered": 232,
  "name_zh_count": 776,
  "name_zh_transliteration_count": 20,
  "field_counts": {
-  "adc": 248,
-  "analog": 1394,
-  "pll": 5145,
+  "adc": 249,
+  "analog": 1396,
+  "pll": 1168,
   "rf": 1048,
   "rfic": 596,
   "trx": 577,
@@ -25,12 +25,176 @@
   "device": 509
  },
  "name_zh_endpoint_count": 491,
- "bio_count": 1719,
- "bio_evidence_count": 1559,
+ "bio_count": 1722,
+ "bio_evidence_count": 1562,
  "bio_advisor_count": 289,
  "advisor_endpoint_count": 298,
- "venue_tier_persons": 5187,
- "venue_tier_papers": 2570,
+ "venue_tier_persons": 5810,
+ "venue_tier_papers": 2949,
+ "hindex_records": 25,
+ "hindex_nodes": 31,
+ "weighted_persons": 5864,
+ "unlabeled_persons": 4608,
+ "paper_venue_counts": {
+  "JSSC": 591,
+  "ISSCC": 393,
+  "TCAS-I": 243,
+  "RFIC": 216,
+  "ISCAS": 205,
+  "CICC": 199,
+  "VLSI": 184,
+  "TCAS-II": 172,
+  "TMTT": 156,
+  "A-SSCC": 155,
+  "ESSCIRC": 155,
+  "TVLSI": 80,
+  "TCAD": 52,
+  "DAC": 44,
+  "ASP-DAC": 32,
+  "ICCAD": 28,
+  "DATE": 28,
+  "TED": 11,
+  "IMS": 7,
+  "MWTL": 6,
+  "IEDM": 5,
+  "IEEE 17th Topical Meeting on Silicon Monolithic Integrated Circuits in RF Systems (SiRF) 2017": 2,
+  "IEEE Radio and Wireless Symposium (RWS) 2019": 1,
+  "Silicon Monolithic Integrated Circuits in RF Systems (SiRF)": 1,
+  "European Microwave Conference (EuMC)": 1,
+  "IEEE Bipolar/BiCMOS Circuits and Technology Meeting (BCTM) 2017": 1,
+  "47th European Microwave Conference (EuMC) 2017": 1,
+  "IEEE Transactions Microwave Theory Technology": 1,
+  "International Symposium on Integrated Circuits (ISIC) 2014": 1,
+  "IEEE Transactions On Circuits and Systems": 1,
+  "IEEE Bipolar/BiCMOS Circuits and Technology Meeting (BCTM) 2013": 1,
+  "IEEE Compound Semiconductor Integrated Circuit Symposium (CSICS) 2012": 1,
+  "IEEE International Conference of Electron Devices and Solid-State Circuits 2011": 1,
+  "Asia Pacific Microwave Conference (APMC)": 1,
+  "International Symposium on Low-Power Electronics and Design": 1
+ },
+ "paper_year_counts": {
+  "1992": 1,
+  "1997": 1,
+  "1998": 1,
+  "2002": 2,
+  "2003": 6,
+  "2004": 13,
+  "2005": 19,
+  "2006": 12,
+  "2007": 46,
+  "2008": 29,
+  "2009": 63,
+  "2010": 61,
+  "2011": 67,
+  "2012": 72,
+  "2013": 75,
+  "2014": 50,
+  "2015": 60,
+  "2016": 77,
+  "2017": 65,
+  "2018": 67,
+  "2019": 66,
+  "2020": 59,
+  "2021": 318,
+  "2022": 311,
+  "2023": 309,
+  "2024": 297,
+  "2025": 374,
+  "2026": 373,
+  "None": 83
+ },
+ "top_weighted": [
+  {
+   "name": "Pui-In Mak",
+   "score": 1630,
+   "recent": 1573,
+   "first_last": 728
+  },
+  {
+   "name": "Zhihua Wang",
+   "score": 1283,
+   "recent": 1116,
+   "first_last": 469
+  },
+  {
+   "name": "Rui P. Martins",
+   "score": 1213,
+   "recent": 1193,
+   "first_last": 406
+  },
+  {
+   "name": "Wei Deng",
+   "score": 1006,
+   "recent": 824,
+   "first_last": 89
+  },
+  {
+   "name": "Baoyong Chi",
+   "score": 849,
+   "recent": 801,
+   "first_last": 816
+  },
+  {
+   "name": "Kenichi Okada",
+   "score": 825,
+   "recent": 651,
+   "first_last": 591
+  },
+  {
+   "name": "Robert Bogdan Staszewski",
+   "score": 817,
+   "recent": 582,
+   "first_last": 477
+  },
+  {
+   "name": "Haikun Jia",
+   "score": 807,
+   "recent": 791,
+   "first_last": 41
+  },
+  {
+   "name": "Nan Sun",
+   "score": 710,
+   "recent": 680,
+   "first_last": 384
+  },
+  {
+   "name": "Hua Wang",
+   "score": 710,
+   "recent": 710,
+   "first_last": 698
+  },
+  {
+   "name": "Kofi A. A. Makinwa",
+   "score": 670,
+   "recent": 639,
+   "first_last": 403
+  },
+  {
+   "name": "Atsushi Shirane",
+   "score": 583,
+   "recent": 573,
+   "first_last": 78
+  },
+  {
+   "name": "Jun Yin",
+   "score": 578,
+   "recent": 521,
+   "first_last": 100
+  },
+  {
+   "name": "Pavan Kumar Hanumolu",
+   "score": 529,
+   "recent": 271,
+   "first_last": 481
+  },
+  {
+   "name": "Jaehyouk Choi",
+   "score": 470,
+   "recent": 341,
+   "first_last": 470
+  }
+ ],
  "top_persons": [
   {
    "name": "Pui-In Mak",
