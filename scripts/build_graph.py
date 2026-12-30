@@ -323,6 +323,33 @@ def norm_name(n):
     return re.sub(r"[^a-z ]+", " ", n).strip()
 
 
+def load_corresponding():
+    """data/corresponding.csv：逐 DOI 通讯作者（OpenAlex authorships.is_corresponding
+    公开元数据，source 列为 OpenAlex work URL；NR 表示 OpenAlex 无此 DOI）。
+    返回 {doi: (corr_openalex_ids set, corr_norm_names set)}，仅含已匹配行。"""
+    path = ROOT / "data/corresponding.csv"
+    out = {}
+    if not path.exists():
+        return out
+    with open(path, encoding="utf-8", newline="") as f:
+        for r in csv.DictReader(f):
+            if (r.get("source") or "").startswith("NR"):
+                continue
+            ids = {x.strip() for x in (r.get("corr_openalex_ids") or "").split(";") if x.strip()}
+            names = {norm_name(x) for x in (r.get("corr_names") or "").split(";") if x.strip()}
+            out[(r.get("doi") or "").strip().lower()] = (ids, names)
+    return out
+
+# 作者角色系数（2026-12-30 定版，乘在 venue 权重上；多角色取最高不叠加）：
+# 通讯 1.0 / 一作 1.0 / 共同一作 0.8 / 共同通讯 0.8 / 第二作者 0.5 / 其他 0.3。
+# 共同一作/共同通讯标记公开元数据普遍缺失，不编造，按普通一作/通讯计（口径披露）。
+def role_coef(ai, is_corr):
+    if is_corr or ai == 0:
+        return 1.0
+    if ai == 1:
+        return 0.5
+    return 0.3
+
 def load_extra_papers(cache):
     """data/papers_extra.csv：种子库外补充入图论文（Scholar 线索、DOI/venue
     公开出处核实后人工录入）。按 DOI 与归一化标题与种子缓存查重，重复跳过。
@@ -362,38 +389,52 @@ def load_extra_papers(cache):
 
 def build_graph():
     cache = load_cache()
+    corr_map = load_corresponding()
     persons, papers, edge_w, edge_papers = {}, [], Counter(), defaultdict(list)
+    corr_stats = {"papers": 0, "doi_matched": 0, "with_corr_flag": 0}
     for rec in list(cache.values()) + load_extra_papers(cache):
         w = rec.get("work")
         if not w or not w["authors"]:
             continue
         pid_list = []
         venue_canon = norm_venue(rec.get("venue"))
+        _doi = (w.get("doi") or "").lower().replace("https://doi.org/", "")
+        _corr = corr_map.get(_doi)
+        corr_stats["papers"] += 1
+        if _corr is not None:
+            corr_stats["doi_matched"] += 1
+            if _corr[0] or _corr[1]:
+                corr_stats["with_corr_flag"] += 1
         for ai, a in enumerate(w["authors"]):
             pid = a["openalex_id"] or ("name:" + norm_name(a["name"]).replace(" ", "-"))
             p = persons.setdefault(pid, {"id": pid, "name": a["name"], "orcid": a.get("orcid"),
                 "institutions": Counter(), "topics": Counter(), "venues": Counter(),
-                "venue_tier": Counter(), "venue_first": 0, "venue_last": 0,
+                "venue_tier": Counter(), "venue_first": 0, "venue_corr": 0,
                 "venue_years": [], "venue_recent": Counter(),
-                "w_score": 0, "w_recent": 0, "w_first_last": 0,
+                "w_score": 0, "w_recent": 0, "w_first_corr": 0, "w_corr": 0,
                 "w_tiers": Counter(), "w_venues": Counter(),
                 "paper_count": 0, "first_year": None, "last_year": None, "papers": []})
             p["paper_count"] += 1
             _w, _tier = venue_weight(venue_canon, rec.get("venue"))
             _y0 = w.get("year") or (int(rec["year"]) if str(rec["year"]).isdigit() else None)
-            p["w_score"] += _w
-            p["w_tiers"][_tier] += _w
-            p["w_venues"][venue_canon or "Other"] += _w
+            _is_corr = bool(_corr and ((a.get("openalex_id") and a["openalex_id"] in _corr[0])
+                                       or norm_name(a["name"]) in _corr[1]))
+            _rw = _w * role_coef(ai, _is_corr)  # 角色加权分
+            p["w_score"] += _rw
+            p["w_tiers"][_tier] += _rw
+            p["w_venues"][venue_canon or "Other"] += _rw
             if _y0 and 2021 <= _y0 <= 2026:
-                p["w_recent"] += _w
-            if ai == 0 or (ai == len(w["authors"]) - 1 and len(w["authors"]) > 1):
-                p["w_first_last"] += _w
+                p["w_recent"] += _rw
+            if ai == 0 or _is_corr:
+                p["w_first_corr"] += _rw
+            if _is_corr:
+                p["w_corr"] += _rw
             if venue_canon in TOP_CONF or venue_canon in TOP_JOURNAL:
                 p["venue_tier"][venue_canon] += 1
                 if ai == 0:
                     p["venue_first"] += 1
-                if ai == len(w["authors"]) - 1 and len(w["authors"]) > 1:
-                    p["venue_last"] += 1
+                if _is_corr:
+                    p["venue_corr"] += 1
                 _y = w.get("year") or (int(rec["year"]) if str(rec["year"]).isdigit() else None)
                 if _y:
                     p["venue_years"].append(_y)
@@ -433,7 +474,7 @@ def build_graph():
                             "journal": sum(p["venue_tier"][v] for v in TOP_JOURNAL),
                             "total": sum(p["venue_tier"].values()),
                             "first_author": p["venue_first"],
-                            "last_author": p["venue_last"],
+                            "corresponding_author": p["venue_corr"],
                             "year_min": min(p["venue_years"]) if p["venue_years"] else None,
                             "year_max": max(p["venue_years"]) if p["venue_years"] else None,
                             "recent_counts": dict(p["venue_recent"].most_common()),
@@ -441,10 +482,11 @@ def build_graph():
                             "recent_journal": sum(p["venue_recent"][v] for v in TOP_JOURNAL),
                             "recent_total": sum(p["venue_recent"].values())}
                            if p["venue_tier"] else None),
-            "weighted": ({"score": p["w_score"], "recent": p["w_recent"],
-                          "first_last": p["w_first_last"],
-                          "tiers": dict(sorted(p["w_tiers"].items())),
-                          "venues": dict(p["w_venues"].most_common(6))}
+            "weighted": ({"score": round(p["w_score"], 1), "recent": round(p["w_recent"], 1),
+                          "first_corr": round(p["w_first_corr"], 1),
+                          "corr": round(p["w_corr"], 1),
+                          "tiers": {k: round(v, 1) for k, v in sorted(p["w_tiers"].items())},
+                          "venues": {k: round(v, 1) for k, v in p["w_venues"].most_common(6)}}
                          if p["w_score"] else None),
             "h_index": None,
             "paper_count": p["paper_count"], "first_year": p["first_year"],
@@ -458,7 +500,7 @@ def build_graph():
     edges = [{"source": x, "target": y, "weight": w, "papers": edge_papers[(x, y)]}
              for (x, y), w in edge_w.items()]
     edges.sort(key=lambda e: -e["weight"])
-    return person_list, edges, papers
+    return person_list, edges, papers, corr_stats
 
 def load_advisor_edges(persons):
     """已审核师承边（advisor_edges.csv），按姓名匹配入图人物。
@@ -614,7 +656,7 @@ def load_hindex(persons):
     return len(recs), n
 
 def cmd_build():
-    persons, edges, papers = build_graph()
+    persons, edges, papers, corr_stats = build_graph()
     advisor_edges, stubs = load_advisor_edges(persons)
     persons = persons + stubs
     bio_count, bio_evidence_count = load_bios(persons)
@@ -631,7 +673,10 @@ def cmd_build():
                      "coauthor_edges": len(edges),
                      "advisor_edges": len(advisor_edges),
                      "venue_tier_papers": sum(1 for r in papers if norm_venue(r.get("venue")) in TOP_CONF + TOP_JOURNAL),
-                     "hindex_records": hindex_records},
+                     "hindex_records": hindex_records,
+                     "corr_papers": corr_stats["papers"],
+                     "corr_doi_matched": corr_stats["doi_matched"],
+                     "corr_with_flag": corr_stats["with_corr_flag"]},
             "persons": [{k: p.get(k) for k in ("id", "name", "name_zh", "name_zh_type", "fields", "institutions", "topics",
              "bio_zh", "bio_en", "bio_evidence_url", "venue_tier", "weighted", "h_index",
              "paper_count", "first_year", "last_year", "papers")} for p in persons],
@@ -663,12 +708,14 @@ def cmd_build():
              "hindex_records": hindex_records,
              "hindex_nodes": hindex_nodes,
              "weighted_persons": sum(1 for p in persons if p.get("weighted")),
+             "corresponding_coverage": corr_stats,
              "unlabeled_persons": sum(1 for p in persons if not p.get("fields")),
              "paper_venue_counts": dict(Counter(norm_venue(r.get("venue")) or "Other" for r in papers).most_common()),
              "paper_year_counts": dict(sorted(Counter(str(r.get("year")) for r in papers).items())),
              "top_weighted": [{"name": p["name"], "score": p["weighted"]["score"],
                                "recent": p["weighted"]["recent"],
-                               "first_last": p["weighted"]["first_last"]}
+                               "first_corr": p["weighted"]["first_corr"],
+                               "corr": p["weighted"]["corr"]}
                               for p in sorted((p for p in persons if p.get("weighted")),
                                               key=lambda p: -p["weighted"]["score"])[:15]],
              "top_persons": [{"name": p["name"], "papers": p["paper_count"]}

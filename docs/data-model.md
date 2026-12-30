@@ -11,8 +11,8 @@
 | institutions | 论文署名机构 Top 3（Crossref affiliation / OpenAlex） |
 | fields | 领域标签：`pll`（仅 field_tags/bios 有证据者，2026-12-30 起无证据默认空标签）/ `analog` / `rf` / `adc` / `power` / `serdes`（二期批次）/ `digital` / `eda` / `device`（三期批次）/ `rfic`（射频集成电路，`rf` 的显式子集，与 `rf` 并存不更名，搜索 rf/rfic 互通）/ `rfid`（RFID/无源感知/反向散射）/ `trx`（收发机：无线/BLE/Wi-Fi/蜂窝/毫米波/有线 SerDes 收发，搜索 TRX/transceiver/收发机命中；主力产出为完整收发/接收/发射系统才标，纯 PLL/VCO/PA/LNA 单模块不标）（见 `data/field_tags.csv`），一人可多标签；判定看主力研究产出：数据转换架构归 `adc` 非 `analog`，设计芯片归 `digital`、设计工具归 `eda`，器件物理/工艺归 `device`、用器件做收发电路归 `rf`，时钟/抖动归 `pll`、完整有线链路归 `serdes` |
 | bio_zh / bio_en | 学者简介，中英各 1–2 句（机构/职位 + 研究领域 + 代表性方向），见 `data/bios.csv`；每个事实须有公开证据（大学主页/实验室页/百科/出版社），`bio_evidence_url` 为证据页；查不到公开页者仅写图内可证信息（学位机构/领域/学生数）并在 bios.csv 标注 graph-only、证据留空；不编造头衔/奖项/年份。站点人物卡与搜索结果显示简介+领域标签，文本树显示中文短版 |
-| venue_tier | 顶会顶刊库内计数（中性指标，非排名/总分）：顶会 ISSCC/VLSI/IEDM/CICC/ESSCIRC/A-SSCC/RFIC/ISCAS/DAC/ICCAD/DATE/ASP-DAC，顶刊 JSSC/TCAS-I/TCAS-II/TMTT/TCAD/TED/TVLSI；分 venue 计数+顶会/顶刊拆分+一作/末位拆分+年份范围。仅覆盖图内入图论文（种子库匹配 + `data/papers_extra.csv` 补充入图论文，后者以公开检索为线索、逐篇以 DOI/venue 公开出处核实后录入；部分批次逐 DOI 复核待补，见 STATE.md），非全生涯发表记录；同名归属以消歧 v1 节点为准，存疑不另计 |
-| weighted | venue 加权分（见下「venue 分档权重」）：`score`=库内论文 Σw(venue)、`recent`=2021–2026 子集 Σw、`first_last`=一作或末位论文 Σw（单作者计一次）、`tiers`=各档得分构成、`venues`=得分 Top 6 venue。库内覆盖口径、非全生涯、非质量排名 |
+| venue_tier | 顶会顶刊库内计数（中性指标，非排名/总分）：顶会 ISSCC/VLSI/IEDM/CICC/ESSCIRC/A-SSCC/RFIC/ISCAS/DAC/ICCAD/DATE/ASP-DAC，顶刊 JSSC/TCAS-I/TCAS-II/TMTT/TCAD/TED/TVLSI；分 venue 计数+顶会/顶刊拆分+一作/通讯拆分+年份范围（通讯作者取 OpenAlex `authorships.is_corresponding` 公开标记，逐 DOI 存 `data/corresponding.csv` 并带 OpenAlex work 来源；无标记不拿末位冒充，通讯计数为下限）。仅覆盖图内入图论文（种子库匹配 + `data/papers_extra.csv` 补充入图论文，后者以公开检索为线索、逐篇以 DOI/venue 公开出处核实后录入；部分批次逐 DOI 复核待补，见 STATE.md），非全生涯发表记录；同名归属以消歧 v1 节点为准，存疑不另计 |
+| weighted | 角色加权分（见下「venue 分档权重」与「作者角色系数」）：`score`=库内论文 Σw(venue)×角色系数、`recent`=2021–2026 子集、`first_corr`=一作或通讯论文的角色加权和、`corr`=通讯论文角色加权和、`tiers`=各档得分构成、`venues`=得分 Top 6 venue。库内覆盖口径、非全生涯、非质量排名 |
 | h_index | `{h, source_url, source_label, date}`，见 `data/hindex.csv`（2026-12-30 定版 27 人）；逐人公开来源（Google Scholar 派生源/本人 CV/官方 bio 优先，其次 Bohrium/OpenAlex/exaly 等聚合库），各数据库口径差异大，显示必须带来源标签与日期、勿裸比；聚合库可能含同名合并，来源标签中标注 |
 | topics | 方向标签（种子库 arch_technique）Top 4 |
 | venues | venue 计数 |
@@ -45,8 +45,28 @@
 
 ## venue 分档权重（2026-12-30）
 
-加权分 = Σ w(venue)，对库内每篇入图论文按档赋分求和；另列近五年
-（2021–2026）加权与一作/末位加权，与计数榜并存、读者自选。
+角色加权分 = Σ w(venue) × 作者角色系数，对库内每篇入图论文按档赋分、
+按作者角色折算求和；另列近五年（2021–2026）加权、一作/通讯加权与
+通讯加权，与一作榜/通讯榜计数榜并存、读者自选。
+
+## 作者角色系数（2026-12-30 定版）
+
+乘在 venue 权重上，同一人多角色（如一作兼通讯）取最高系数、不叠加：
+
+| 角色 | 系数 |
+|---|---|
+| 通讯作者 | 1.0 |
+| 一作 | 1.0 |
+| 共同一作 | 0.8 |
+| 共同通讯 | 0.8 |
+| 第二作者 | 0.5 |
+| 其他作者 | 0.3 |
+
+共同一作/共同通讯标记在 Crossref/OpenAlex 等公开元数据中普遍缺失，
+不编造：无标记时按普通一作/通讯计，系数表保留 0.8 档待数据源补齐。
+通讯作者取 OpenAlex `is_corresponding`（`data/corresponding.csv` 逐 DOI
+带来源，NR=OpenAlex 无此 DOI）；无通讯标记的论文角色系数按作者顺序计
+（一作 1.0/第二 0.5/其他 0.3），不以末位作者冒充通讯。
 
 | 档 | 分 | Venue |
 |---|---|---|
@@ -84,9 +104,9 @@ TEMC/TNET/TIFS/TKDE/TSE 等，长名与缩写均可归一），供后续补
 论文入图；未明列的 Transactions/Letters 落 T5、其余落 T6。
 
 ## 排名板块口径（site/rankings.html）
-多榜单而非单一总分：加权分、近五年加权、一作/末位加权、顶会+
+多榜单而非单一总分：角色加权分、近五年加权、一作/通讯加权、通讯加权、顶会+
 顶刊总计数、顶会、顶刊、近五年活跃（2021–2026）、学生数（带
-证据师承边计数）、一作、末位、h-index（带来源）；每榜 Top 100，
+证据师承边计数）、一作、通讯、h-index（带来源）；每榜 Top 100，
 可按十二领域（pll/analog/rf/rfic/rfid/trx/adc/power/serdes/
 digital/eda/device）或「未标注领域」筛选。全部为库内覆盖
 （图内入图论文 + 已核师承边 + 带来源 h-index），非全生涯发表

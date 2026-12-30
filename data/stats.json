@@ -34,6 +34,11 @@
  "hindex_records": 27,
  "hindex_nodes": 33,
  "weighted_persons": 5864,
+ "corresponding_coverage": {
+  "papers": 2977,
+  "doi_matched": 0,
+  "with_corr_flag": 0
+ },
  "unlabeled_persons": 4608,
  "paper_venue_counts": {
   "JSSC": 591,
@@ -106,93 +111,108 @@
  "top_weighted": [
   {
    "name": "Pui-In Mak",
-   "score": 1630,
-   "recent": 1573,
-   "first_last": 728
-  },
-  {
-   "name": "Zhihua Wang",
-   "score": 1283,
-   "recent": 1116,
-   "first_last": 469
-  },
-  {
-   "name": "Rui P. Martins",
-   "score": 1213,
-   "recent": 1193,
-   "first_last": 406
+   "score": 508.8,
+   "recent": 489.7,
+   "first_corr": 0,
+   "corr": 0
   },
   {
    "name": "Wei Deng",
-   "score": 1006,
-   "recent": 824,
-   "first_last": 89
+   "score": 457.1,
+   "recent": 358.3,
+   "first_corr": 89.0,
+   "corr": 0
   },
   {
-   "name": "Baoyong Chi",
-   "score": 849,
-   "recent": 801,
-   "first_last": 816
+   "name": "Zhihua Wang",
+   "score": 384.9,
+   "recent": 334.8,
+   "first_corr": 0,
+   "corr": 0
   },
   {
-   "name": "Kenichi Okada",
-   "score": 825,
-   "recent": 651,
-   "first_last": 591
-  },
-  {
-   "name": "Robert Bogdan Staszewski",
-   "score": 817,
-   "recent": 582,
-   "first_last": 477
+   "name": "Rui P. Martins",
+   "score": 369.9,
+   "recent": 363.9,
+   "first_corr": 0,
+   "corr": 0
   },
   {
    "name": "Haikun Jia",
-   "score": 807,
-   "recent": 791,
-   "first_last": 41
+   "score": 320.0,
+   "recent": 314.5,
+   "first_corr": 31.0,
+   "corr": 0
+  },
+  {
+   "name": "Robert Bogdan Staszewski",
+   "score": 285.7,
+   "recent": 190.4,
+   "first_corr": 20.0,
+   "corr": 0
+  },
+  {
+   "name": "Baoyong Chi",
+   "score": 255.9,
+   "recent": 240.3,
+   "first_corr": 0,
+   "corr": 0
+  },
+  {
+   "name": "Kenichi Okada",
+   "score": 247.5,
+   "recent": 195.3,
+   "first_corr": 0,
+   "corr": 0
   },
   {
    "name": "Hua Wang",
-   "score": 710,
-   "recent": 710,
-   "first_last": 698
-  },
-  {
-   "name": "Nan Sun",
-   "score": 704,
-   "recent": 674,
-   "first_last": 384
-  },
-  {
-   "name": "Kofi A. A. Makinwa",
-   "score": 670,
-   "recent": 639,
-   "first_last": 403
-  },
-  {
-   "name": "Atsushi Shirane",
-   "score": 583,
-   "recent": 573,
-   "first_last": 78
+   "score": 231.6,
+   "recent": 231.6,
+   "first_corr": 0,
+   "corr": 0
   },
   {
    "name": "Jun Yin",
-   "score": 578,
-   "recent": 521,
-   "first_last": 100
+   "score": 230.8,
+   "recent": 183.8,
+   "first_corr": 56.0,
+   "corr": 0
+  },
+  {
+   "name": "Nan Sun",
+   "score": 221.8,
+   "recent": 212.8,
+   "first_corr": 0,
+   "corr": 0
+  },
+  {
+   "name": "Kofi A. A. Makinwa",
+   "score": 220.2,
+   "recent": 209.5,
+   "first_corr": 0,
+   "corr": 0
+  },
+  {
+   "name": "Wenhua Chen",
+   "score": 182.9,
+   "recent": 182.9,
+   "first_corr": 7.0,
+   "corr": 0
+  },
+  {
+   "name": "Atsushi Shirane",
+   "score": 176.9,
+   "recent": 173.9,
+   "first_corr": 0,
+   "corr": 0
   },
   {
    "name": "Pavan Kumar Hanumolu",
-   "score": 529,
-   "recent": 271,
-   "first_last": 481
-  },
-  {
-   "name": "Jaehyouk Choi",
-   "score": 470,
-   "recent": 341,
-   "first_last": 470
+   "score": 169.8,
+   "recent": 81.3,
+   "first_corr": 7.0,
+   "corr": 0
   }
  ],
  "top_persons": [

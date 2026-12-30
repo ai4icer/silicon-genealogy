@@ -63,19 +63,20 @@ const M=G.meta||{};
 const FIELDS=["pll","analog","rf","rfic","rfid","trx","adc","power","serdes","digital","eda","device"];
 const students=new Map();
 for(const e of G.advisor_edges)students.set(e.advisor,(students.get(e.advisor)||0)+1);
-const vt=p=>p.venue_tier||{counts:{},conf:0,journal:0,total:0,first_author:0,last_author:0,recent_total:0};
-const wg=p=>p.weighted||{score:0,recent:0,first_last:0,tiers:{},venues:{}};
+const vt=p=>p.venue_tier||{counts:{},conf:0,journal:0,total:0,first_author:0,corresponding_author:0,recent_total:0};
+const wg=p=>p.weighted||{score:0,recent:0,first_corr:0,corr:0,tiers:{},venues:{}};
 const BOARDS=[
- {k:"weighted",zh:"加权分榜",en:"Venue-weighted score",val:p=>wg(p).score},
+ {k:"weighted",zh:"角色加权分榜",en:"Role-weighted score",val:p=>wg(p).score},
  {k:"wrecent",zh:"近五年加权榜（2021–2026）",en:"Weighted, recent 5y (2021–2026)",val:p=>wg(p).recent},
- {k:"wfl",zh:"一作/末位加权榜",en:"Weighted, first/last author",val:p=>wg(p).first_last},
+ {k:"wfc",zh:"一作/通讯加权榜",en:"Weighted, first/corresponding",val:p=>wg(p).first_corr},
+ {k:"wcorr",zh:"通讯加权榜",en:"Weighted, corresponding",val:p=>wg(p).corr},
  {k:"total",zh:"顶会+顶刊总计数榜",en:"Top-venue total",val:p=>vt(p).total},
  {k:"conf",zh:"顶会榜",en:"Top conferences",val:p=>vt(p).conf},
  {k:"journal",zh:"顶刊榜",en:"Top journals",val:p=>vt(p).journal},
  {k:"recent",zh:"近五年活跃榜（2021–2026）",en:"Recent 5 years (2021–2026)",val:p=>vt(p).recent_total||0},
  {k:"students",zh:"学生数榜（带证据师承边）",en:"Students (verified edges)",val:p=>students.get(p.id)||0},
  {k:"first",zh:"一作榜",en:"First-author",val:p=>vt(p).first_author},
- {k:"last",zh:"末位榜",en:"Last-author",val:p=>vt(p).last_author},
+ {k:"corr",zh:"通讯榜",en:"Corresponding-author",val:p=>vt(p).corresponding_author},
  {k:"hindex",zh:"h-index 榜（带来源）",en:"h-index (with source)",val:p=>(p.h_index||{}).h||0},
 ];
 const WEIGHT_ROWS=[
@@ -90,15 +91,15 @@ let lang="zh",board="weighted",field="all";
 const T={
  zh:{title:"芯谱排名板块",field:"领域筛选",all:"全部领域",unlabeled:"未标注领域",
   stats:[[M.persons,"入图学者"],[M.papers,"入图论文"],[M.venue_tier_papers,"顶会顶刊论文"],[M.advisor_edges,"已证实师承边"]],
-  note:`口径：以下均为库内覆盖——计数与加权分只覆盖图内入图论文（${(M.papers||0).toLocaleString()} 篇，其中顶会顶刊 ${(M.venue_tier_papers||0).toLocaleString()} 篇），学生数只计已核带证据师承边。这不是全生涯发表记录，也不是学术质量排名；同名存疑者不另计。加权分按下方公开分档表计算（T1=10 … T6=1），权重为编辑判断、可复议；专题 Transactions（TPEL/TIE/TVT/TWC 等）分值低表示与 IC 设计核心的相关性低，不表示刊物质量低，跨方向比较请优先看分领域榜。h-index 逐人标注公开来源与采集日期，各数据库口径差异大、勿裸比。领域标签只标有证据者，未标注不等于无方向。每榜 Top 100，点击姓名跳回谱系图人物卡。`,
-  head:["#","学者","数值","明细（加权/近五年加权/一末加权 · 顶会/顶刊/一作/末位/近五年/学生 · h）","机构","领域","年份"],
+  note:`口径：以下均为库内覆盖——计数与加权分只覆盖图内入图论文（${(M.papers||0).toLocaleString()} 篇，其中顶会顶刊 ${(M.venue_tier_papers||0).toLocaleString()} 篇），学生数只计已核带证据师承边。这不是全生涯发表记录，也不是学术质量排名；同名存疑者不另计。加权分按下方公开分档表计算（T1=10 … T6=1），权重为编辑判断、可复议；专题 Transactions（TPEL/TIE/TVT/TWC 等）分值低表示与 IC 设计核心的相关性低，不表示刊物质量低，跨方向比较请优先看分领域榜。h-index 逐人标注公开来源与采集日期，各数据库口径差异大、勿裸比。领域标签只标有证据者，未标注不等于无方向。角色系数（乘在 venue 权重上，多角色取最高不叠加）：通讯 1.0、一作 1.0、共同一作 0.8、共同通讯 0.8、第二作者 0.5、其他作者 0.3；共同一作/共同通讯标记在公开元数据中普遍缺失，未编造，按普通一作/通讯计。通讯作者来自 OpenAlex is_corresponding 公开标记：入图论文中 DOI 匹配 OpenAlex ${(M.corr_doi_matched||0).toLocaleString()} 篇、其中带通讯标记 ${(M.corr_with_flag||0).toLocaleString()} 篇（覆盖率 ${M.corr_papers?Math.round(1000*(M.corr_with_flag||0)/M.corr_papers)/10:0}%），无标记论文不拿末位冒充通讯、角色系数按作者顺序计，通讯榜因此为下限。每榜 Top 100，点击姓名跳回谱系图人物卡。`,
+  head:["#","学者","数值","明细（角色加权/近五年加权/一作通讯加权 · 顶会/顶刊/一作/通讯/近五年/学生 · h）","机构","领域","年份"],
   wTitle:"venue 分档权重表（依据与披露口径见仓库 docs/data-model.md）",
   wHead:["档","分","Venue"],
   foot:"芯谱 Silicon Genealogy · 数据随构建生成 · 中性呈现，不作人品评价"},
  en:{title:"Silicon Genealogy Rankings",field:"Field",all:"All fields",unlabeled:"Unlabeled",
   stats:[[M.persons,"Scholars"],[M.papers,"Papers in library"],[M.venue_tier_papers,"Top-venue papers"],[M.advisor_edges,"Verified advisor edges"]],
-  note:`Method: all figures are in-library coverage. Counts and weighted scores cover only papers in this graph (${(M.papers||0).toLocaleString()} papers, ${(M.venue_tier_papers||0).toLocaleString()} of them top-venue); student counts cover only verified mentorship edges with evidence. This is not a full publication record and not a ranking of academic quality; ambiguous same-name attributions are not separately counted. Weighted score uses the public tier table below (T1=10 … T6=1); weights are editorial judgment, open to revision. Low weights for specialist Transactions (TPEL/TIE/TVT/TWC, etc.) reflect relevance to core IC design, not journal quality — compare within fields first. h-index values carry a public source and collection date per person; databases differ, do not compare bare numbers. Field tags are evidence-based only; unlabeled does not mean directionless. Top 100 per board; click a name to open the profile.`,
-  head:["#","Scholar","Value","Detail (weighted/recent-W/first-last-W · conf/journal/first/last/recent/students · h)","Institution","Fields","Years"],
+  note:`Method: all figures are in-library coverage. Counts and weighted scores cover only papers in this graph (${(M.papers||0).toLocaleString()} papers, ${(M.venue_tier_papers||0).toLocaleString()} of them top-venue); student counts cover only verified mentorship edges with evidence. This is not a full publication record and not a ranking of academic quality; ambiguous same-name attributions are not separately counted. Weighted score uses the public tier table below (T1=10 … T6=1); weights are editorial judgment, open to revision. Low weights for specialist Transactions (TPEL/TIE/TVT/TWC, etc.) reflect relevance to core IC design, not journal quality — compare within fields first. h-index values carry a public source and collection date per person; databases differ, do not compare bare numbers. Field tags are evidence-based only; unlabeled does not mean directionless. Role coefficients (multiply venue weight; highest role only, no stacking): corresponding 1.0, first 1.0, co-first 0.8, co-corresponding 0.8, second 0.5, other 0.3. Co-first/co-corresponding flags are largely absent from public metadata and are not fabricated; such authors count as ordinary first/corresponding. Corresponding authors come from OpenAlex is_corresponding: ${(M.corr_doi_matched||0).toLocaleString()} in-library papers matched by DOI, ${(M.corr_with_flag||0).toLocaleString()} with a corresponding flag (${M.corr_papers?Math.round(1000*(M.corr_with_flag||0)/M.corr_papers)/10:0}% coverage). Papers without a flag never use last author as a proxy; their role coefficient follows author order, so the corresponding board is a lower bound. Top 100 per board; click a name to open the profile.`,
+  head:["#","Scholar","Value","Detail (role-W/recent-W/first-corr-W · conf/journal/first/corr/recent/students · h)","Institution","Fields","Years"],
   wTitle:"Venue weight tiers (rationale and disclosure: docs/data-model.md)",
   wHead:["Tier","Pts","Venues"],
   foot:"Silicon Genealogy · generated at build time · neutral presentation"}};
@@ -124,13 +125,16 @@ function render(){
  document.getElementById("weights").innerHTML=`<h2>${esc(t.wTitle)}</h2><table><tr>`
   +t.wHead.map(h=>`<th>${esc(h)}</th>`).join("")+"</tr>"
   +WEIGHT_ROWS.map(([tier,w,vs])=>`<tr><td><b>${tier}</b></td><td class="w">${w}</td><td>${esc(vs)}</td></tr>`).join("")
+  +"</table><h2 style=\"margin-top:16px\">"+esc(lang==="zh"?"作者角色系数（乘在 venue 权重上，多角色取最高）":"Author role coefficients (× venue weight, highest role only)")+"</h2><table>"
+  +[["通讯作者 / Corresponding",1.0],["一作 / First",1.0],["共同一作 / Co-first",0.8],["共同通讯 / Co-corresponding",0.8],["第二作者 / Second",0.5],["其他作者 / Other",0.3]]
+    .map(([r,c])=>`<tr><td>${esc(r)}</td><td class="w">${c}</td></tr>`).join("")
   +"</table>";
  const b=BOARDS.find(x=>x.k===board);
  const rows=G.persons.filter(p=>field==="all"||(field==="__none"?!(p.fields||[]).length:(p.fields||[]).includes(field)))
   .map(p=>[b.val(p),p]).filter(x=>x[0]>0)
   .sort((a,c)=>c[0]-a[0]||wg(c[1]).score-wg(a[1]).score||c[1].paper_count-a[1].paper_count).slice(0,100);
  document.getElementById("rows").innerHTML=rows.map(([v,p],i)=>{const x=vt(p),w=wg(p);
-  let detail=`${w.score}/${w.recent}/${w.first_last} · ${x.conf}/${x.journal}/${x.first_author}/${x.last_author}/${x.recent_total||0}/${students.get(p.id)||0}`;
+  let detail=`${w.score}/${w.recent}/${w.first_corr} · ${x.conf}/${x.journal}/${x.first_author}/${x.corresponding_author}/${x.recent_total||0}/${students.get(p.id)||0}`;
   if(p.h_index)detail+=` · h=${p.h_index.h} (${p.h_index.source_label||""}, ${p.h_index.date||""})`;
   detail+=Object.entries(x.counts||{}).slice(0,5).map(([k,n])=>` · ${k} ${n}`).join("");
   const yrs=x.year_min?`${x.year_min}–${x.year_max}`:"";
