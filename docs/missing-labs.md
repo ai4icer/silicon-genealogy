@@ -46,4 +46,6 @@
 - Razavi 余 14 人、Galton 余 6 人：ProQuest 学位论文元数据/faculty bio。
 - MIT/Stanford/Georgia Tech：无整表 advisor 源，单点措辞未入。
 - Suneui Park（毕业年待确认）、Taeho Seong、Wei Deng（T2R2 导师记录待定位）。
-- 15 篇未匹配论文（再试回收 0）+ 658 篇 affiliation 未检查：限速解除后续跑。
+- 15 篇未匹配论文（再试回收 0）+ 98 篇 affiliation 未检查：限速解除后续跑。
+- 第六切片 88 条 L2 候选全核：证实 10 / 证伪 8 / 无法证实 47 / already_verified 23，新增边 17（详见 advisor-verification-slice6-batchA/B.md）；候选重算 91 条待下一轮。
+- 中文名：优先名单 220 条核查，填上 78 人（证据见 data/name_zh.csv），其余留空原因见 name-zh-slice6-batchA/B.md；名单外与留空者待后续批次。

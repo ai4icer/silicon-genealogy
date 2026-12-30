@@ -1,4 +1,4 @@
-# STATE — 芯谱 Silicon Genealogy（2026-12-30 第五切片）
+# STATE — 芯谱 Silicon Genealogy（2026-12-30 第六切片）
 
 已公开：https://github.com/ai4icer/silicon-genealogy ，
 站点 https://ai4icer.github.io/silicon-genealogy/ 。
@@ -9,10 +9,14 @@
 - 论文补全：种子 1,295 篇全部尝试，匹配 1,280 篇，入图论文 1,275 篇
   （第四切片 Crossref 顺序回收未匹配 125/140，剩余 15 未匹配，
   另 5 篇匹配但作者列表为空未入图）。
-- 入图学者 3,600 人（≥2 篇者 1,110 人，含师承 stub 节点 324 人），
-  合作边 12,560 条，机构覆盖 184 个（Crossref affiliation 回填；
-  第五切片续跑检查 35 篇后 429 硬停、填入 2 篇，剩余 658 篇未检查）。
-- 师承边已证实 **470 条**（第五切片净增 147：Berkeley 五导师
+- 入图学者 3,601 人（≥2 篇者 1,110 人，含师承 stub 节点 325 人），
+  合作边 12,560 条，机构覆盖 216 个（Crossref affiliation 回填；
+  第六切片续跑检查 560 篇后 429 硬停、填入 23 篇，剩余 98 篇未检查）。
+- 中文名 name_zh：优先名单 220 条核查填上 78 人（证据 data/name_zh.csv，
+  应用到 90 个人物节点、其中师承端点 45 人），中文界面优先显示、支持中文搜索；
+  留空者无确证公开证据，不按拼音猜汉字。
+- 师承边已证实 **487 条**（第六切片 88 候选全核净增 17；
+  第五切片净增 147：Berkeley 五导师
   Alon/Nikolic/Muller/Boser/Nguyen 年份页整表 113、Michigan ECE
   Alumni in Academia 34；另修正存量 4 条 relation_type phd→co-advised；
   详见 docs/advisor-verification-slice5.md 与 docs/missing-labs.md）。
@@ -38,26 +42,27 @@
 ## 数据源限速记录
 - OpenAlex：仍 429（共享日预算耗尽，单探针确认后停源；
   第五切片探针 Retry-After 约 04:21 UTC 重置）。
-- Crossref：顺序 1 req/s 可用；第五切片 missed 再试 15 篇回收 0，
-  affiliation 续跑检查 35 篇后 429 硬停（affil_checked 累计 559，
-  剩余 658 篇未检查），续跑 scripts/crossref_backfill.py affiliations。
-- 模型网关：第五切片线索整理 1 次 240s 超时无产出，未重试；
-  师承边全部人工打开公开页面核实。
+- Crossref：顺序 1 req/s 可用；第六切片 affiliation 续跑检查 560 篇后
+  429 硬停（affil_checked 累计 1,119，剩余 98 篇未检查），
+  续跑 scripts/crossref_backfill.py affiliations。
+- 模型网关：第六切片线索整理 1 次成功（仅作线索，未作证据）；
+  师承边与中文名全部人工打开公开页面核实。
 
 ## 与验收指标差距
 | 指标 | 目标 | 现状 |
 |---|---|---|
-| 入图学者 | ≥300 | 3,600 ✅ |
-| 师承边（带证据） | ≥180 | 470 ✅ |
+| 入图学者 | ≥300 | 3,601 ✅ |
+| 师承边（带证据） | ≥180 | 487 ✅ |
 | 师承抽检准确率 | ≥96%（50 条） | 关系 50/50；weak 9 条已补锚 |
 | 节点展开 | <800ms | ✅ avg 0.59ms / p95 1.11ms / max 1.84ms（Node DOM-stub 计算口径，100 次；数据解析 avg 24ms） |
 
 ## 下一步
 1. 师承扩边：Berkeley 其余导师同源整表、Michigan 非电路方向条目；
    Razavi 余 14 人、Galton 余 6 人待 ProQuest/faculty bio；
-   Kaiyuan Yang 待 Chair 页复核；88 条 L2 候选逐条核。
-2. 剩余 15 篇未匹配（Crossref 相似度均 <0.85）+ 658 篇 affiliation
-   未检查：限速解除后续跑（OpenAlex 04:21 UTC 后可再探）。
-3. 消歧 v2（机构轨迹+二度合著）。
-4. 二期生产法：按实验室/学院批次、缺失清单、交叉核查公开修正计数；
+   Kaiyuan Yang 待 Chair 页复核；候选重算 91 条待下一轮核。
+2. 中文名扩覆盖：优先名单外（目标池 632 条）与留空 142 条待后续批次。
+3. 剩余 15 篇未匹配（Crossref 相似度均 <0.85）+ 98 篇 affiliation
+   未检查：限速解除后续跑。
+4. 消歧 v2（机构轨迹+二度合著）。
+5. 二期生产法：按实验室/学院批次、缺失清单、交叉核查公开修正计数；
    两人距离/共同祖先、公开 API。

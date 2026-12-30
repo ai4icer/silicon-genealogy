@@ -1,15 +1,15 @@
 # 芯谱 Silicon Genealogy — 师承文本树
 
-已证实师承边 470 条（每条证据见 data/advisor_edges.csv）。
+已证实师承边 487 条（每条证据见 data/advisor_edges.csv）。
 缩进表示导师→学生；非 phd 关系显式标注。
 
 Akira Matsuzawa
-  - Zule Xu (Tokyo Institute of Technology 2015) [co-advised]
+  - 徐祖楽 (Zule Xu) (Tokyo Institute of Technology 2015) [co-advised]
   - Teerachot Siriburanon (Tokyo Institute of Technology 2016) [co-advised]
-    - Yizhe Hu (University College Dublin 2019) [co-advised]
+    - 胡诣哲 (Yizhe Hu) (University College Dublin 2019) [co-advised]
   - Dongsheng Yang (Tokyo Institute of Technology 2017) [co-advised]
 Amir Mortazawi
-  - Jia-Shiang Fu (University of Michigan 2009)
+  - 傅家相 (Jia-Shiang Fu) (University of Michigan 2009)
   - Xinen Zhu (University of Michigan 2009)
   - Fatemeh Akbar (University of Michigan 2018)
 Andrea Leonardo Lacaita
@@ -26,7 +26,7 @@ Baoyong Chi
   - Taikun Ma (Tsinghua University 2022)
   - Pingda Guan (Tsinghua University 2023)
   - Qixiu Wu (Tsinghua University 2024)
-  - Xiangrong Huang (Tsinghua University 2024)
+  - 黄向荣 (Xiangrong Huang) (Tsinghua University 2024)
   - Yaqian Sun (Tsinghua University 2025)
 Bernhard Boser
   - Joseph A. Heanue (University of California, Berkeley 1996)
@@ -101,7 +101,7 @@ Bruce A. Wooley
     - Seyedeh Sedigheh Hashemi (University of California, Los Angeles 2013)
     - Sy-Chyuan Hwu (University of California, Los Angeles 2013)
     - Abishek Manian (University of California, Los Angeles 2016)
-    - Long Kong (University of California, Los Angeles 2016)
+    - 孔龙 (Long Kong) (University of California, Los Angeles 2016)
     - Yikun Chang (University of California, Los Angeles 2018)
     - Atharav (University of California, Los Angeles 2020)
     - Seyed Mehrdad Babamir (University of California, Los Angeles 2020)
@@ -116,21 +116,21 @@ Bruce A. Wooley
     - Makar Chand Snai (University of California, Los Angeles 2024)
     - Sean Chia-Shiuan Wang (University of California, Los Angeles 2025)
     - Bibhudatta Sahoo (University of California, Los Angeles)
-    - Jri Lee (University of California, Los Angeles)
+    - 李致毅 (Jri Lee) (University of California, Los Angeles)
     - Mohamed Aboudina (University of California, Los Angeles)
     - Sameh Ibrahim (University of California, Los Angeles)
     - Shiuh-hua Wood Chiang (University of California, Los Angeles)
-    - Tai-Cheng Lee (University of California, Los Angeles)
+    - 李泰成 (Tai-Cheng Lee) (University of California, Los Angeles)
 C. Patrick Yue
-  - Yan Lu (Hong Kong University of Science and Technology 2013)
-  - Quan Pan (Hong Kong University of Science and Technology 2014)
-  - Haikun Jia (Hong Kong University of Science and Technology 2016)
+  - 路延 (Yan Lu) (Hong Kong University of Science and Technology 2013)
+  - 潘权 (Quan Pan) (Hong Kong University of Science and Technology 2014)
+  - 贾海昆 (Haikun Jia) (Hong Kong University of Science and Technology 2016)
   - Yipeng Wang (Hong Kong University of Science and Technology 2016)
   - Duona Luo (Hong Kong University of Science and Technology 2018)
   - Guang Zhu (Hong Kong University of Science and Technology 2018)
   - Khawaja Qasim Maqbool (Hong Kong University of Science and Technology 2018)
-  - Xianbo Li (Hong Kong University of Science and Technology 2018)
-  - Xiangyu Meng (Hong Kong University of Science and Technology 2018)
+  - 李显博 (Xianbo Li) (Hong Kong University of Science and Technology 2018)
+  - 孟祥雨 (Xiangyu Meng) (Hong Kong University of Science and Technology 2018)
   - Milad Kalantarimahmoodabadi (Hong Kong University of Science and Technology 2019)
   - Babar Hussain (Hong Kong University of Science and Technology 2021)
   - Li Wang (Hong Kong University of Science and Technology 2021)
@@ -142,7 +142,7 @@ Carlo Samori
   - Michele Rocco (Politecnico di Milano 2026)
 Clark Nguyen
   - Jing Wang (University of Michigan 2006)
-  - Sheng Shian Li (University of Michigan 2007)
+  - 李昇憲 (Sheng Shian Li) (University of Michigan 2007)
   - Li-Wen Hung (University of California, Berkeley 2011)
   - Mehmet Akgul (University of California, Berkeley 2014)
   - Yang Lin (University of California, Berkeley 2014)
@@ -211,24 +211,24 @@ Gabriel Rebeiz
   - N. Scott Barker (University of Michigan 1999)
   - Kamran Entesari (University of Michigan 2006)
 Howard Cam Luong
-  - Chunbing Guo (Hong Kong University of Science and Technology 2001)
+  - 郭春炳 (Chunbing Guo) (Hong Kong University of Science and Technology 2001)
   - Sin Luen Cheung (Hong Kong University of Science and Technology 2002)
   - Dan Wang (Hong Kong University of Science and Technology 2005)
   - Lai Kan Leung (Hong Kong University of Science and Technology 2006)
   - Hui Zheng (Hong Kong University of Science and Technology 2007)
   - Shuzuo Lou (Hong Kong University of Science and Technology 2007)
-  - Wenting Wang (Hong Kong University of Science and Technology 2007)
+  - 王文婷 (Wenting Wang) (Hong Kong University of Science and Technology 2007)
   - Sujiang Rong (Hong Kong University of Science and Technology 2010)
-  - Liang Wu (Hong Kong University of Science and Technology 2012)
+  - 吴亮 (Liang Wu) (Hong Kong University of Science and Technology 2012)
   - Wing Lun Ng (Hong Kong University of Science and Technology 2012)
-  - Jun Yin (Hong Kong University of Science and Technology 2013)
-    - Xingqiang Peng (University of Macau 2018) [co-advised]
-  - Shiyuan Zheng (Hong Kong University of Science and Technology 2013)
+  - 殷俊 (Jun Yin) (Hong Kong University of Science and Technology 2013)
+    - 彭兴强 (Xingqiang Peng) (University of Macau 2018) [co-advised]
+  - 鄭士源 (Shiyuan Zheng) (Hong Kong University of Science and Technology 2013)
   - Yue Chao (Hong Kong University of Science and Technology 2015)
   - Alvin Siu-chi Li (Hong Kong University of Science and Technology 2017)
-  - Zhiqiang Huang (Hong Kong University of Science and Technology 2017)
+  - 黄智强 (Zhiqiang Huang) (Hong Kong University of Science and Technology 2017)
   - Bingwei Jiang (Hong Kong University of Science and Technology 2020)
-  - Xiaolong Liu (Hong Kong University of Science and Technology 2020)
+  - 刘小龙 (Xiaolong Liu) (Hong Kong University of Science and Technology 2020)
   - Yang Gao (Hong Kong University of Science and Technology 2023)
 Ian Galton
   - Ashok Swaminathan (University of California, San Diego 2006)
@@ -245,6 +245,7 @@ Ian Galton
   - Eslam Helal (University of California, San Diego 2022)
   - Amr Ibrahim Farag Eissa (University of California, San Diego 2024)
   - Andrew Bourhis (University of California, San Diego) [co-advised]
+  - Colin Weltin-Wu (University of California, San Diego) [postdoc]
 Ioannis Kymissis
   - Kshitij Yadav (Columbia University 2012) [co-advised]
 James Kerr Roberge
@@ -263,7 +264,10 @@ James Kerr Roberge
       - Edward A. Keehr (California Institute of Technology 2011)
       - Kaushik Sengupta (California Institute of Technology 2013)
       - Behrooz Abiri (California Institute of Technology 2018)
+Jan Craninckx
+  - Pratap Tumkur Renukaswamy (Vrije Universiteit Brussel 2023) [co-advised]
 Jan M. Rabaey
+  - Nam-Seog Kim (University of California, Berkeley 2016)
   - Christopher Sutardja (University of California, Berkeley 2017)
   - Wen Li (University of California, Berkeley 2017)
   - Ali Moin (University of California, Berkeley 2019) [co-advised]
@@ -287,18 +291,22 @@ John Long
 Kazuya Masu
   - Sho Ikeda (Tokyo Institute of Technology 2017)
 Kenichi Okada
-  - Zule Xu (Tokyo Institute of Technology 2015) [co-advised]
+  - 徐祖楽 (Zule Xu) (Tokyo Institute of Technology 2015) [co-advised]
   - Teerachot Siriburanon (Tokyo Institute of Technology 2016) [co-advised]
-    - Yizhe Hu (University College Dublin 2019) [co-advised]
+    - 胡诣哲 (Yizhe Hu) (University College Dublin 2019) [co-advised]
   - Dongsheng Yang (Tokyo Institute of Technology 2017) [co-advised]
   - Bangan Liu (Tokyo Institute of Technology 2019)
+  - Junjun Qiu (Tokyo Institute of Technology 2022)
+Kwang-Jin Koh
+  - Dongseok Shin (Virginia Polytechnic Institute and State University 2017)
 Man-Kay Law
-  - Ka-Meng Lei (University of Macau 2016) [co-advised]
+  - 李家明 (Ka-Meng Lei) (University of Macau 2016) [co-advised]
 Manos M. Tentzeris
   - Jaehyouk Choi (Georgia Institute of Technology 2010)
     - Yongsun Lee (Ulsan National Institute of Science and Technology 2020)
     - Juyeop Kim (Korea Advanced Institute of Science and Technology 2023)
-Mau-Chung Frank Chang
+    - Suneui Park (Korea Advanced Institute of Science and Technology)
+张懋中 (Mau-Chung Frank Chang)
   - Hao Wu (University of California, Los Angeles 2014)
   - Yen-Cheng Kuan (University of California, Los Angeles 2014)
   - Boyu Hu (University of California, Los Angeles 2016)
@@ -310,16 +318,18 @@ Michael P. Flynn
   - Lu Jie (University of Michigan 2021)
   - Taewook Kang (University of Michigan 2021)
   - Christine Weston (University of Michigan 2024) [co-advised]
-Mike Shuo-Wei Chen
+陳碩偉 (Mike Shuo-Wei Chen)
   - Cheng-Ru Ho (University of Southern California 2017)
   - Shiyu Su (University of Southern California 2019)
   - Rezwan A. Rasul (University of Southern California 2024)
 Mina Rais-Zadeh
   - Azadeh Ansari (University of Michigan 2016)
 Mona Jarrahi
-  - Shang-Hua Yang (University of Michigan 2016)
+  - 楊尚樺 (Shang-Hua Yang) (University of Michigan 2016)
 Noboru Ishihara
   - Sho Ikeda (Tokyo Institute of Technology 2017) [co-advised]
+Patrick P. Mercier
+  - Dhon-Gue Lee (University of California, San Diego 2019)
 Paul R. Gray
   - Thomas B. Cho (University of California, Berkeley 1995)
   - Jacques C. Rudell (University of California, Berkeley 2000)
@@ -368,7 +378,10 @@ Peter R. Kinget
 Piet Wambacq
   - Sehoon Park (Vrije Universiteit Brussel 2022) [co-advised]
   - Zhiwei Zong (Vrije Universiteit Brussel 2022)
+  - Pratap Tumkur Renukaswamy (Vrije Universiteit Brussel 2023) [co-advised]
   - Anirudh Praveen Kankuppe Raghavendra Swamy (Vrije Universiteit Brussel 2024)
+Ramesh Harjani
+  - Sachin Kalia (University of Minnesota 2015)
 Richard Brown
   - Matthew R. Guthaus (University of Michigan 2006) [co-advised]
 Rikky Muller
@@ -389,12 +402,12 @@ Robert Bogdan Staszewski
   - Masoud Babaie (Delft University of Technology 2016)
     - Bishnu Prasad Patra (Delft University of Technology 2021) [co-advised]
     - Yue Chen (Delft University of Technology 2022) [co-advised]
-    - Jiang Gong (Delft University of Technology 2023) [co-advised]
+    - 龚江 (Jiang Gong) (Delft University of Technology 2023) [co-advised]
     - Zhong Gao (Delft University of Technology 2023) [co-advised]
     - L.A. Enthoven (Delft University of Technology 2026) [co-advised]
   - Mina Shahmohammadi (Delft University of Technology 2016)
   - Augusto Ronchini Ximenes (Delft University of Technology 2019) [co-advised]
-  - Yizhe Hu (University College Dublin 2019)
+  - 胡诣哲 (Yizhe Hu) (University College Dublin 2019)
   - Zhirui Zong (Delft University of Technology 2019)
   - Yue Chen (Delft University of Technology 2022)
   - Zhong Gao (Delft University of Technology 2023) [co-advised]
@@ -409,7 +422,7 @@ Robert G. Meyer
   - Ali M. Niknejad (University of California, Berkeley 2000)
     - Mounir Bohsali (University of California, Berkeley 2008)
     - Shinwon Kang (University of California, Berkeley 2014)
-    - Jun-Chau Chien (University of California, Berkeley 2015)
+    - 簡俊超 (Jun-Chau Chien) (University of California, Berkeley 2015)
     - Lucas Calderin (University of California, Berkeley 2017)
     - Andrew Townley (University of California, Berkeley 2018)
     - NaiChung Kuo (University of California, Berkeley 2018)
@@ -435,64 +448,67 @@ Robert G. Meyer
   - Sang Won Son (University of California, Berkeley 2002)
 Robert W. Brodersen
   - Anantha P. Chandrakasan (University of California, Berkeley 1994)
+    - Jaehong Jung (Massachusetts Institute of Technology) [co-advised]
   - Ada S. Y. Poon (University of California, Berkeley 2004)
   - Danijela Cabric (University of California, Berkeley 2007)
 Ronald Dreslinski
   - Morteza Fayazi (University of Michigan 2024) [co-advised]
 Rui P. Martins
-  - Kam-Weng Tam (University of Macau 2000) [co-advised]
+  - 譚錦榮 (Kam-Weng Tam) (University of Macau 2000) [co-advised]
   - Cheong Ngai (University of Macau 2001)
   - Ben Seng-Pan U (University of Macau 2002)
-    - Pui-In Mak (University of Macau 2006) [co-advised]
-      - Fujian Lin (University of Macau 2014) [co-advised]
+    - 麦沛然 (Pui-In Mak) (University of Macau 2006) [co-advised]
+      - 林福堅 (Fujian Lin) (University of Macau 2014) [co-advised]
       - Ka-Fai Un (University of Macau 2014) [co-advised]
         - Feifei Chen (University of Macau 2022) [co-advised]
-      - Zhicheng Lin (University of Macau 2014) [co-advised]
-      - Zushu Yan (University of Macau 2014) [co-advised]
-      - Ka-Meng Lei (University of Macau 2016) [co-advised]
+      - 林志成 (Zhicheng Lin) (University of Macau 2014) [co-advised]
+      - 嚴祖樹 (Zushu Yan) (University of Macau 2014) [co-advised]
+      - 李家明 (Ka-Meng Lei) (University of Macau 2016) [co-advised]
       - Chak Fong Cheang (University of Macau 2018) [co-advised]
       - Gengzhen Qi (University of Macau 2018) [co-advised]
-      - Weihan Yu (University of Macau 2018) [co-advised]
-      - Xingqiang Peng (University of Macau 2018) [co-advised]
+      - 于維翰 (Weihan Yu) (University of Macau 2018) [co-advised]
+      - 彭兴强 (Xingqiang Peng) (University of Macau 2018) [co-advised]
       - Xiaoteng Zhao (University of Macau 2021) [co-advised]
-      - Zunsong Yang (University of Macau 2021) [co-advised]
+      - 杨尊松 (Zunsong Yang) (University of Macau 2021) [co-advised]
       - Feifei Chen (University of Macau 2022)
   - Vai Mang I (University of Macau 2002) [co-advised]
-  - Pui-In Mak (University of Macau 2006)
-    - Fujian Lin (University of Macau 2014) [co-advised]
+  - 麦沛然 (Pui-In Mak) (University of Macau 2006)
+    - 林福堅 (Fujian Lin) (University of Macau 2014) [co-advised]
     - Ka-Fai Un (University of Macau 2014) [co-advised]
       - Feifei Chen (University of Macau 2022) [co-advised]
-    - Zhicheng Lin (University of Macau 2014) [co-advised]
-    - Zushu Yan (University of Macau 2014) [co-advised]
-    - Ka-Meng Lei (University of Macau 2016) [co-advised]
+    - 林志成 (Zhicheng Lin) (University of Macau 2014) [co-advised]
+    - 嚴祖樹 (Zushu Yan) (University of Macau 2014) [co-advised]
+    - 李家明 (Ka-Meng Lei) (University of Macau 2016) [co-advised]
     - Chak Fong Cheang (University of Macau 2018) [co-advised]
     - Gengzhen Qi (University of Macau 2018) [co-advised]
-    - Weihan Yu (University of Macau 2018) [co-advised]
-    - Xingqiang Peng (University of Macau 2018) [co-advised]
+    - 于維翰 (Weihan Yu) (University of Macau 2018) [co-advised]
+    - 彭兴强 (Xingqiang Peng) (University of Macau 2018) [co-advised]
     - Xiaoteng Zhao (University of Macau 2021) [co-advised]
-    - Zunsong Yang (University of Macau 2021) [co-advised]
+    - 杨尊松 (Zunsong Yang) (University of Macau 2021) [co-advised]
     - Feifei Chen (University of Macau 2022)
   - Sai-Weng Sin (University of Macau 2008)
   - Sio-Weng Ting (University of Macau 2008) [co-advised]
   - Wai-Wa Choi (University of Macau 2008)
-  - He-Gong Wei (University of Macau 2011) [co-advised]
-  - Yan Zhu (University of Macau 2011) [co-advised]
+  - 魏和功 (He-Gong Wei) (University of Macau 2011) [co-advised]
+  - 诸嫣 (Yan Zhu) (University of Macau 2011) [co-advised]
   - U-Fat Chio (University of Macau 2012) [co-advised]
-  - Fujian Lin (University of Macau 2014) [co-advised]
+  - 林福堅 (Fujian Lin) (University of Macau 2014) [co-advised]
   - Ka-Fai Un (University of Macau 2014) [co-advised]
     - Feifei Chen (University of Macau 2022) [co-advised]
-  - Zhicheng Lin (University of Macau 2014) [co-advised]
-  - Zushu Yan (University of Macau 2014) [co-advised]
+  - 林志成 (Zhicheng Lin) (University of Macau 2014) [co-advised]
+  - 嚴祖樹 (Zushu Yan) (University of Macau 2014) [co-advised]
   - Jie Gao (University of Macau 2015)
   - Tawfiq Amin (University of Macau 2015)
   - Yaohua Zhao (University of Macau 2015)
   - Chio-In Ieong (University of Macau 2016) [co-advised]
-  - Ka-Meng Lei (University of Macau 2016) [co-advised]
+  - 李家明 (Ka-Meng Lei) (University of Macau 2016) [co-advised]
   - Chak Fong Cheang (University of Macau 2018) [co-advised]
   - Gengzhen Qi (University of Macau 2018) [co-advised]
-  - Weihan Yu (University of Macau 2018) [co-advised]
-  - Zhiyuan Chen (University of Macau 2018)
-  - Yang Jiang (University of Macau 2019)
+  - 于維翰 (Weihan Yu) (University of Macau 2018) [co-advised]
+  - 陳之原 (Zhiyuan Chen) (University of Macau 2018)
+  - 江洋 (Yang Jiang) (University of Macau 2019)
+韩若楠 (Ruonan Han)
+  - Jaehong Jung (Massachusetts Institute of Technology) [co-advised]
 Salvatore Levantino
   - Dmytro Cherniak (Politecnico di Milano 2019)
   - Luigi Grimaldi (Politecnico di Milano 2019)
@@ -509,9 +525,11 @@ Salvatore Levantino
   - Simone Zaffin (Politecnico di Milano 2026)
 Shadi Dayeh
   - Andrew Bourhis (University of California, San Diego) [co-advised]
-Shen-Iuan Liu
+劉深淵 (Shen-Iuan Liu)
   - I-Ting Lee (National Taiwan University 2013)
-Tsung-Hsien Lin
+Stefan Heinen
+  - Ye Zhang (RWTH Aachen University 2016)
+林宗賢 (Tsung-Hsien Lin)
   - Chun-Yu Lin (National Taiwan University 2022)
 Vladimir Stojanovic
   - Sen Lin (University of California, Berkeley 2017)
@@ -534,12 +552,20 @@ Vladimir Stojanovic
   - Rozhan Rabbani (University of California, Berkeley 2024)
   - Antroy Roy Chowdhury (University of California, Berkeley 2025)
   - Yi-Hsuan Shih (University of California, Berkeley 2025) [co-advised]
+Woogeun Rhee
+  - Yuanfeng Sun (Tsinghua University 2011) [co-advised]
+  - Liqun Feng (Tsinghua University 2025)
 Xiaofan Jiang
   - Daniel De Godoy (Columbia University 2019) [co-advised]
-Yong Chen
+Yannis P. Tsividis
+  - Colin Weltin-Wu (Columbia University)
+陈勇 (Yong Chen)
   - Xiaoteng Zhao (University of Macau 2021)
-  - Zunsong Yang (University of Macau 2021)
+  - 杨尊松 (Zunsong Yang) (University of Macau 2021)
   - Chaowei Yang (University of Macau 2024)
   - Kai Cheng (University of Macau 2024)
-Zhihua Wang
+王政 (Zheng Wang)
+  - Xinlin Geng (University of Electronic Science and Technology of China)
+  - 叶宗霖 (Zonglin Ye) (University of Electronic Science and Technology of China)
+王志华 (Zhihua Wang)
   - Fei Chen (Tsinghua University 2014)

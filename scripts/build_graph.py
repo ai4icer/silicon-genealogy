@@ -271,6 +271,7 @@ def build_graph():
             "paper_count": p["paper_count"], "first_year": p["first_year"],
             "last_year": p["last_year"], "papers": p["papers"],
             # 以下字段由师承核查/社区贡献填充（EDA Family Tree / Caltech CHIC 借鉴），可空
+            "name_zh": None,
             "degree_institution": None, "degree_year": None,
             "career_path": [], "industry_destination": None})
     person_list.sort(key=lambda p: -p["paper_count"])
@@ -298,7 +299,7 @@ def load_advisor_edges(persons):
             stubs[key] = {"id": sid, "name": name.strip(), "orcid": None,
                           "institutions": [], "topics": [], "venues": {},
                           "paper_count": 0, "first_year": None, "last_year": None,
-                          "papers": [], "degree_institution": None,
+                          "papers": [], "name_zh": None, "degree_institution": None,
                           "degree_year": None, "career_path": [],
                           "industry_destination": None, "stub": True}
             by_name[key] = sid
@@ -319,22 +320,44 @@ def load_advisor_edges(persons):
                         "evidence_url": r.get("evidence_url", "")})
     return out, list(stubs.values())
 
+
+def load_name_zh(persons):
+    """中文名（data/name_zh.csv）：每条带公开证据URL，核对拼音+机构/方向后填。
+    按归一化英文名匹配；查不到证据者 name_zh 保持 None，绝不按拼音猜汉字。"""
+    path = ROOT / "data/name_zh.csv"
+    if not path.exists():
+        return 0
+    zh = {}
+    with open(path, encoding="utf-8", newline="") as f:
+        for r in csv.DictReader(f):
+            if r.get("name") and r.get("name_zh") and r.get("evidence_url"):
+                zh[norm_name(r["name"])] = r["name_zh"].strip()
+    n = 0
+    for p in persons:
+        z = zh.get(norm_name(p["name"]))
+        if z:
+            p["name_zh"] = z
+            n += 1
+    return n
+
 def cmd_build():
     persons, edges, papers = build_graph()
     advisor_edges, stubs = load_advisor_edges(persons)
     persons = persons + stubs
+    name_zh_count = load_name_zh(persons)
     graph = {"persons": persons, "coauthor_edges": edges, "papers": papers,
              "advisor_edges": advisor_edges}
     (ROOT / "data/graph.json").write_text(
         json.dumps(graph, ensure_ascii=False), encoding="utf-8")
     # 站点精简数据（file:// 可直接加载，无跨域问题）
-    slim = {"persons": [{k: p[k] for k in ("id", "name", "institutions", "topics",
+    slim = {"persons": [{k: p.get(k) for k in ("id", "name", "name_zh", "institutions", "topics",
              "paper_count", "first_year", "last_year", "papers")} for p in persons],
             "edges": [{"source": e["source"], "target": e["target"], "weight": e["weight"]}
                       for e in edges],
             "advisor_edges": advisor_edges}
     (ROOT / "site/graph-data.js").write_text(
         "window.GRAPH=" + json.dumps(slim, ensure_ascii=False) + ";", encoding="utf-8")
+    endpoint_ids = {e["student"] for e in advisor_edges} | {e["advisor"] for e in advisor_edges}
     cache = load_cache()
     stats = {"seed_rows": 1295, "attempted": len(cache),
              "matched_papers": len(papers), "persons": len(persons),
@@ -343,6 +366,8 @@ def cmd_build():
              "stub_persons": len(stubs),
              "persons_ge2_papers": sum(1 for p in persons if p["paper_count"] >= 2),
              "institutions_covered": len({i for p in persons for i in p["institutions"]}),
+             "name_zh_count": name_zh_count,
+             "name_zh_endpoint_count": sum(1 for p in persons if p.get("name_zh") and p["id"] in endpoint_ids),
              "top_persons": [{"name": p["name"], "papers": p["paper_count"]}
                              for p in persons[:10]]}
     (ROOT / "data/stats.json").write_text(

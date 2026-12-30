@@ -19,7 +19,24 @@ def load_edges():
         return [r for r in csv.DictReader(f) if r.get("status") == "verified"]
 
 
-def build_lines(edges):
+def load_name_zh():
+    path = ROOT / "data" / "name_zh.csv"
+    zh = {}
+    if path.exists():
+        with open(path, newline="", encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                if r.get("name") and r.get("name_zh"):
+                    zh[r["name"].strip()] = r["name_zh"].strip()
+    return zh
+
+
+def disp(name, zh):
+    z = zh.get(name)
+    return f"{z} ({name})" if z else name
+
+
+def build_lines(edges, zh=None):
+    zh = zh or {}
     children = defaultdict(list)
     students = set()
     for e in edges:
@@ -35,19 +52,19 @@ def build_lines(edges):
             rel = "" if e["relation_type"] == "phd" else f" [{e['relation_type']}]"
             year = f" {e['degree_year']}" if e.get("degree_year") else ""
             inst = f" ({e['degree_institution']}{year})" if e.get("degree_institution") else ""
-            lines.append(("  " * depth + f"- {e['student']}{inst}{rel}", e))
+            lines.append(("  " * depth + f"- {disp(e['student'], zh)}{inst}{rel}", e))
             if e["student"] not in seen:
                 walk(e["student"], depth + 1, seen | {e["student"]})
 
     for r in roots:
-        lines.append((r, None))
+        lines.append((disp(r, zh), None))
         walk(r, 1, {r})
     return lines
 
 
 def main():
     edges = load_edges()
-    lines = build_lines(edges)
+    lines = build_lines(edges, load_name_zh())
     md = ["# 芯谱 Silicon Genealogy — 师承文本树", "",
           f"已证实师承边 {len(edges)} 条（每条证据见 data/advisor_edges.csv）。",
           "缩进表示导师→学生；非 phd 关系显式标注。", ""]

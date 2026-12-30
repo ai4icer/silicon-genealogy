@@ -4,7 +4,8 @@
 | 字段 | 说明 |
 |---|---|
 | id | OpenAlex author id / `orcid:<id>` / `name:<归一化姓名>`（消歧 v1，见下） |
-| name | 显示名（英文为主，中文名后续由贡献补充） |
+| name | 英文显示名 |
+| name_zh | 中文名，可空；仅在有公开证据（大学中文主页/机构中文页/中文署名等，见 `data/name_zh.csv` 的 evidence_url）且拼音与机构/方向核对一致时填写，绝不按拼音猜汉字；中文界面优先显示中文名（英文括注），搜索支持中文名 |
 | orcid | 可空 |
 | institutions | 论文署名机构 Top 3（Crossref affiliation / OpenAlex） |
 | topics | 方向标签（种子库 arch_technique）Top 4 |
