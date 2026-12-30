@@ -1,3 +1,32 @@
+# STATE — 芯谱 Silicon Genealogy（2026-12-30 Scholar 批次）
+
+## 已完成（实测数字，Scholar 批次）
+- 师承边 +57（2,889→2,946），学者 5,832→5,974，简介记录
+  1,622→1,642（应用节点 1,699→1,719），中文名记录 753→761
+  （应用节点 765→775），标签 trx 577/rfic 596/rfid 50。
+  入图论文 1,275→1,338（新增 data/papers_extra.csv 63 篇顶会顶刊，
+  Crossref 逐 DOI 核实；build_graph.py 新增 papers_extra 支持，
+  按 DOI/标题与种子缓存查重），顶会顶刊论文 1,245→1,308，
+  覆盖学者 3,217→3,328，合作边 12,560→13,210。
+- 批次 A 缺口组 55 边（Verhelst 15/Gielen 12/Heydari 9/Han 7/
+  Krishnaswamy 4/何卫锋 3/Markovic 3/董元旦 2，简介 19/中文名 8）；
+  B 补论文 63 篇（JSSC 18/ISSCC 17/CICC 8/VLSI 8/A-SSCC 5 等，
+  2025 年 29 篇；缺失池余约 477 篇可续补）；
+  C 遗留 2 边（Tingting Shi→闵昊+闫娜共同指导明文；闵昊余 13
+  候选/邓伟学生/刘深渊暂缓 17 人仍无明文）。
+  Zheng Wang 简介/中文名/标签迁至 Zheng Wang (UESTC) 节点
+  （与 Georgia Tech Zheng Wang 消歧）。
+- 人物卡新增 Google 学术检索跳转链接（author:"姓名" OR 中文名，
+  公开检索 URL，不抓取 Scholar 数据）。
+- 排名变化：总计数 Staszewski 43→50、王志华 32→46、Hanumolu
+  35→42、刘深渊 34→40；近五年 Staszewski/Levantino 并列 24；
+  学生数榜首仍刘深渊 165。口径仍库内覆盖、非全生涯、非质量排名。
+- Scholar 使用：A 线索检索 12 次、B 定向检索 10 次、C 直查 0 次
+  （作者页无索引命中改普通搜索 17 次）；全程无验证码/429、
+  未批量抓取、未绕过；Scholar 只作线索，事实回公开页/DOI 核实。
+  日志 docs/scholar-batchA-C.md。模型网关 main 组线索 1 次成功
+  （Windows 直连 group-2，6,457 token、81.9 秒，仅作线索）。
+
 # STATE — 芯谱 Silicon Genealogy（2026-12-30 扩批2：刘深渊硕士整表+哈工大威海）
 
 ## 已完成（实测数字，扩批2）

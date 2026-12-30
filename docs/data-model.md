@@ -11,7 +11,7 @@
 | institutions | 论文署名机构 Top 3（Crossref affiliation / OpenAlex） |
 | fields | 领域标签：`pll`（种子圈默认）/ `analog` / `rf` / `adc` / `power` / `serdes`（二期批次）/ `digital` / `eda` / `device`（三期批次）/ `rfic`（射频集成电路，`rf` 的显式子集，与 `rf` 并存不更名，搜索 rf/rfic 互通）/ `rfid`（RFID/无源感知/反向散射）/ `trx`（收发机：无线/BLE/Wi-Fi/蜂窝/毫米波/有线 SerDes 收发，搜索 TRX/transceiver/收发机命中；主力产出为完整收发/接收/发射系统才标，纯 PLL/VCO/PA/LNA 单模块不标）（见 `data/field_tags.csv`），一人可多标签；判定看主力研究产出：数据转换架构归 `adc` 非 `analog`，设计芯片归 `digital`、设计工具归 `eda`，器件物理/工艺归 `device`、用器件做收发电路归 `rf`，时钟/抖动归 `pll`、完整有线链路归 `serdes` |
 | bio_zh / bio_en | 学者简介，中英各 1–2 句（机构/职位 + 研究领域 + 代表性方向），见 `data/bios.csv`；每个事实须有公开证据（大学主页/实验室页/百科/出版社），`bio_evidence_url` 为证据页；查不到公开页者仅写图内可证信息（学位机构/领域/学生数）并在 bios.csv 标注 graph-only、证据留空；不编造头衔/奖项/年份。站点人物卡与搜索结果显示简介+领域标签，文本树显示中文短版 |
-| venue_tier | 顶会顶刊库内计数（中性指标，非排名/总分）：顶会 ISSCC/VLSI/IEDM/CICC/ESSCIRC/A-SSCC/RFIC/ISCAS/DAC/ICCAD/DATE/ASP-DAC，顶刊 JSSC/TCAS-I/TCAS-II/TMTT/TCAD/TED/TVLSI；分 venue 计数+顶会/顶刊拆分+一作/末位拆分+年份范围。仅覆盖图内入图论文（种子库匹配的 1,275 篇），非全生涯发表记录；同名归属以消歧 v1 节点为准，存疑不另计 |
+| venue_tier | 顶会顶刊库内计数（中性指标，非排名/总分）：顶会 ISSCC/VLSI/IEDM/CICC/ESSCIRC/A-SSCC/RFIC/ISCAS/DAC/ICCAD/DATE/ASP-DAC，顶刊 JSSC/TCAS-I/TCAS-II/TMTT/TCAD/TED/TVLSI；分 venue 计数+顶会/顶刊拆分+一作/末位拆分+年份范围。仅覆盖图内入图论文（种子库匹配 1,275 篇 + `data/papers_extra.csv` 补充入图论文，后者以 Google Scholar 等检索为线索、逐篇以 DOI/venue 公开出处核实后录入），非全生涯发表记录；同名归属以消歧 v1 节点为准，存疑不另计 |
 | topics | 方向标签（种子库 arch_technique）Top 4 |
 | venues | venue 计数 |
 | paper_count / first_year / last_year | 入图论文统计（仅种子圈内，非全部产出） |

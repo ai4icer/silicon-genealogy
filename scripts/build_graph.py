@@ -260,10 +260,48 @@ def norm_name(n):
     n = "".join(c for c in n if not unicodedata.combining(c)).lower()
     return re.sub(r"[^a-z ]+", " ", n).strip()
 
+
+def load_extra_papers(cache):
+    """data/papers_extra.csv：种子库外补充入图论文（Scholar 线索、DOI/venue
+    公开出处核实后人工录入）。按 DOI 与归一化标题与种子缓存查重，重复跳过。
+    列：title,venue,year,doi,authors(分号分隔,论文顺序),evidence_url,topic"""
+    path = ROOT / "data/papers_extra.csv"
+    if not path.exists():
+        return []
+    seen_doi, seen_title = set(), set()
+    for rec in cache.values():
+        w = rec.get("work") or {}
+        if w.get("doi"):
+            seen_doi.add(w["doi"].lower().replace("https://doi.org/", ""))
+        if w.get("title"):
+            seen_title.add(norm_title(clean_title(w["title"])))
+    out = []
+    with open(path, encoding="utf-8-sig", newline="") as f:
+        for r in csv.DictReader(f):
+            title = (r.get("title") or "").strip()
+            doi = (r.get("doi") or "").strip().lower().replace("https://doi.org/", "")
+            authors = [a.strip() for a in (r.get("authors") or "").split(";") if a.strip()]
+            if not title or not authors:
+                continue
+            if (doi and doi in seen_doi) or norm_title(clean_title(title)) in seen_title:
+                continue
+            seen_doi.add(doi); seen_title.add(norm_title(clean_title(title)))
+            year = int(r["year"]) if (r.get("year") or "").strip().isdigit() else None
+            out.append({"venue": (r.get("venue") or "").strip(), "year": str(year or ""),
+                        "arch_technique": (r.get("topic") or "").strip(),
+                        "work": {"openalex_id": "",
+                                 "doi": ("https://doi.org/" + doi) if doi else None,
+                                 "title": title, "year": year,
+                                 "authors": [{"openalex_id": "", "name": a, "orcid": None,
+                                              "position": "first" if i == 0 else "additional",
+                                              "institutions": []}
+                                             for i, a in enumerate(authors)]}})
+    return out
+
 def build_graph():
     cache = load_cache()
     persons, papers, edge_w, edge_papers = {}, [], Counter(), defaultdict(list)
-    for rec in cache.values():
+    for rec in list(cache.values()) + load_extra_papers(cache):
         w = rec.get("work")
         if not w or not w["authors"]:
             continue

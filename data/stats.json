@@ -1,76 +1,76 @@
 {
  "seed_rows": 1295,
  "attempted": 1295,
- "matched_papers": 1275,
- "persons": 5832,
- "coauthor_edges": 12560,
- "advisor_edges_verified": 2889,
- "stub_persons": 2525,
- "persons_ge2_papers": 1110,
+ "matched_papers": 1338,
+ "persons": 5974,
+ "coauthor_edges": 13210,
+ "advisor_edges_verified": 2946,
+ "stub_persons": 2555,
+ "persons_ge2_papers": 1157,
  "institutions_covered": 232,
- "name_zh_count": 765,
+ "name_zh_count": 775,
  "name_zh_transliteration_count": 20,
  "field_counts": {
-  "pll": 3233,
-  "rf": 1034,
-  "rfic": 582,
-  "trx": 573,
-  "analog": 1377,
-  "power": 229,
-  "serdes": 262,
-  "adc": 246,
+  "pll": 3336,
+  "rf": 1048,
+  "rfic": 596,
+  "trx": 577,
+  "analog": 1394,
   "rfid": 50,
+  "power": 229,
+  "serdes": 263,
+  "adc": 248,
   "device": 509,
-  "eda": 403,
-  "digital": 457
+  "eda": 408,
+  "digital": 478
  },
- "name_zh_endpoint_count": 483,
- "bio_count": 1699,
- "bio_evidence_count": 1539,
- "bio_advisor_count": 284,
- "advisor_endpoint_count": 290,
- "venue_tier_persons": 3217,
- "venue_tier_papers": 1245,
+ "name_zh_endpoint_count": 491,
+ "bio_count": 1719,
+ "bio_evidence_count": 1559,
+ "bio_advisor_count": 289,
+ "advisor_endpoint_count": 298,
+ "venue_tier_persons": 3328,
+ "venue_tier_papers": 1308,
  "top_persons": [
   {
    "name": "Robert Bogdan Staszewski",
-   "papers": 44
-  },
-  {
-   "name": "Pavan Kumar Hanumolu",
-   "papers": 35
-  },
-  {
-   "name": "Shen-Iuan Liu",
-   "papers": 34
+   "papers": 51
   },
   {
    "name": "Zhihua Wang",
-   "papers": 33
+   "papers": 47
+  },
+  {
+   "name": "Pavan Kumar Hanumolu",
+   "papers": 42
+  },
+  {
+   "name": "Shen-Iuan Liu",
+   "papers": 40
   },
   {
    "name": "Wei Deng",
-   "papers": 32
+   "papers": 38
   },
   {
    "name": "Jaehyouk Choi",
-   "papers": 32
-  },
-  {
-   "name": "Salvatore Levantino",
-   "papers": 28
-  },
-  {
-   "name": "Kenichi Okada",
-   "papers": 27
+   "papers": 38
   },
   {
    "name": "Woogeun Rhee",
-   "papers": 26
+   "papers": 35
+  },
+  {
+   "name": "Kenichi Okada",
+   "papers": 34
+  },
+  {
+   "name": "Salvatore Levantino",
+   "papers": 34
   },
   {
    "name": "Carlo Samori",
-   "papers": 23
+   "papers": 29
   }
  ]
 }
