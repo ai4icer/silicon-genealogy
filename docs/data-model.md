@@ -8,7 +8,7 @@
 | name_zh | 中文名，可空；仅在有公开证据（大学中文主页/机构中文页/中文署名等，见 `data/name_zh.csv` 的 evidence_url）且拼音与机构/方向核对一致时填写，绝不按拼音猜汉字；中文界面优先显示中文名（英文括注），搜索支持中文名 |
 | orcid | 可空 |
 | institutions | 论文署名机构 Top 3（Crossref affiliation / OpenAlex） |
-| fields | 领域标签：`pll`（种子圈默认）/ `analog` / `rf`（二期批次，见 `data/field_tags.csv`），一人可多标签 |
+| fields | 领域标签：`pll`（种子圈默认）/ `analog` / `rf` / `adc` / `power` / `serdes`（二期批次，见 `data/field_tags.csv`），一人可多标签 |
 | topics | 方向标签（种子库 arch_technique）Top 4 |
 | venues | venue 计数 |
 | paper_count / first_year / last_year | 入图论文统计（仅种子圈内，非全部产出） |

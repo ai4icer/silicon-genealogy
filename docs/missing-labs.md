@@ -1,4 +1,4 @@
-# 缺失清单 — 实验室批次核查状态（二期第一批，2026-12-30）
+# 缺失清单 — 实验室批次核查状态（二期第二批，2026-12-30）
 
 生产法：按实验室/学院批次整表核，记录已查/未查/无公开名单与每批修正数。
 
@@ -58,3 +58,11 @@
 | B MIT + Columbia Tsividis | 103 | Tsividis alumni 30、Chandrakasan 27、Lee 21、Sodini 13、Perrott 5 等；Kinget 已有 27 边新增 0；Sodini/Lee 本人导师未核实 |
 | C Georgia Tech/UCSD/UT Dallas/Caltech | 56 | Hajimiri 补 10、Galton 余 6 清零、Rebeiz 13、Asbeck 5、Larson 4、GT 12、UTD 6；Laskar/Tentzeris/Rebeiz 毕业生远多于本批待补 |
 | D 中国六校 | 32 | 清华 7/复旦 9/电子科大 9/西电 4/东南 1/上交 2，中文名 +25；东南/上交名单源薄弱待定向补 |
+
+## 二期第二批（ADC+电源+SerDes，+311 边，796→1,107）
+| 批次 | 入边 | 备注 |
+|---|---|---|
+| A ADC 专线 | 70 | Nan Sun 15、澳大 Chan/Zhu 18、Oregon State Temes/Moon/Mayaram 12、TU Delft Makinwa 11/Serdijn 7、Flynn 补 3、UCLA 2、Wambacq 补 2；复旦/西电无带导师字段整表，Makinwa 线 3 页 429 未核 |
+| B 电源管理 | 130 | Berkeley Sanders 30/Pilawa-Podgurski 17、UT Dallas Hoi Lee 16、Michigan 9、VT CPES 51（Fred Lee 一脉 22/Boroyevich 21/Qiang Li 8）、GT 2、浙大 2、电子科大 1、东南 2；西电电源组无公开名单，VT 限速未核 3 条 |
+| C SerDes/高速接口 | 67 | Toronto Carusone ISL 34+本人导师 1、Sheikholeslami 8、Frank Chang 补 3、Hanumolu 7、Mike Chen 8、复旦任俊彦 5、Berkeley 补 1；GT/Michigan/清华无 SerDes 整表 |
+| D 上批遗留 | 44 | Wooley 早期 5、Laskar 4、Tentzeris 27+co-advisor 3、Rebeiz 补 2、Sodini/Lee 本人导师 3（均→Hodges，Sodini 另 Oldham 共导）；Wooley 15 人/Laskar 约 32 人/Tentzeris 10 人/Rebeiz 约 11 人缺原文页待补 |

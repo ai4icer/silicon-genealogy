@@ -1,4 +1,4 @@
-# STATE — 芯谱 Silicon Genealogy（2026-12-30 二期第一批）
+# STATE — 芯谱 Silicon Genealogy（2026-12-30 二期第二批）
 
 已公开：https://github.com/ai4icer/silicon-genealogy ，
 站点 https://ai4icer.github.io/silicon-genealogy/ 。
@@ -6,6 +6,23 @@
 全历史隐私复扫 0 命中后才推送。
 
 ## 已完成（实测数字）
+- 二期第二批（ADC 专线+电源/SerDes，2026-12-30）：新增师承边 311 条
+  （796→1,107），学者 3,883→4,158（stub 607→882），中文名证据
+  366→385 条、应用节点 382→401、师承端点中文名 102→127。
+  批次：A ADC 70（UT Austin Nan Sun 15、澳大 Chan/Zhu 18、Oregon State
+  Temes/Moon/Mayaram 12、TU Delft Makinwa 11/Serdijn 7、Michigan Flynn 补 3、
+  UCLA 2、VUB Wambacq 补 2）；B 电源 130（Berkeley Sanders 30/
+  Pilawa-Podgurski 17、UT Dallas Hoi Lee 16、Michigan 9、VT CPES
+  Fred Lee 一脉 22/Boroyevich 21/Qiang Li 8、GT 2、浙大 2、电子科大 1、
+  东南 2）；C SerDes 67（Toronto Carusone ISL 34+本人导师 Johns 1、
+  Sheikholeslami 8、UCLA Frank Chang 补 3、UIUC Hanumolu 7、USC Mike Chen 8、
+  复旦任俊彦 5、Berkeley 补 1）；D 遗留 44（Wooley 早期 5、GT Laskar 4/
+  Tentzeris 27+co-advisor 3、Rebeiz 补 2、Sodini/Lee 本人导师 3：
+  Lee→Hodges、Sodini→Hodges+Oldham，Berkeley EECS 记录原文）。
+  领域标签新增 adc/power/serdes：pll 3,276、analog 226、rf 163、
+  adc 73、power 137、serdes 79。中文名 +19。
+  核查日志 docs/advisor-verification-phase2b-batchA-D.md；
+  协调者抽查 Sodini 学位记录与 Toronto ISL People 整表原文一致。
 - 二期第一批（模拟/RF 全域，2026-12-30）：新增师承边 304 条
   （492→796），学者 3,601→3,883（新增 stub 282），中文名证据
   339→366 条、应用节点 355→382、师承端点中文名 58→102。
@@ -22,7 +39,7 @@
 - 论文补全：种子 1,295 篇全部尝试，匹配 1,280 篇，入图论文 1,275 篇
   （第四切片 Crossref 顺序回收未匹配 125/140，剩余 15 未匹配，
   另 5 篇匹配但作者列表为空未入图）。
-- 入图学者 3,883 人（≥2 篇者 1,110 人，含师承 stub 节点 607 人），
+- 入图学者 4,158 人（≥2 篇者 1,110 人，含师承 stub 节点 882 人），
   合作边 12,560 条，机构覆盖 232 个（Crossref affiliation 回填；
   第七切片续跑 98 篇全部检查完毕、填入 29 篇/208 作者槽位，
   affiliation 未检查清零；OpenAlex 探针仍 429，约 14:04 UTC 重置）。
@@ -39,7 +56,7 @@
   排除韩国机构者，共 759 条（原估计约 650 条），端点/高产优先分 7 批。
   第八切片留空主因：未找到可确证公开证据 425、非中文名 110、
   同名无法区分 66、仅缩写 3。
-- 师承边已证实 **796 条**（二期第一批 +304；此前 492 条）（第七切片 91 候选全核净增 5：证实 1 / 证伪 10 /
+- 师承边已证实 **1,107 条**（二期第二批 +311；二期第一批 +304；此前 492 条）（第七切片 91 候选全核净增 5：证实 1 / 证伪 10 /
   无法证实 47 / already_verified 33，详见 docs/advisor-verification-slice7.md；
   第六切片 88 候选全核净增 17；
   第五切片净增 147：Berkeley 五导师
@@ -76,8 +93,8 @@
 ## 与验收指标差距
 | 指标 | 目标 | 现状 |
 |---|---|---|
-| 入图学者 | ≥300 | 3,883 ✅ |
-| 师承边（带证据） | ≥180 | 796 ✅ |
+| 入图学者 | ≥300 | 4,158 ✅ |
+| 师承边（带证据） | ≥180 | 1,107 ✅ |
 | 师承抽检准确率 | ≥96%（50 条） | 关系 50/50；weak 9 条已补锚 |
 | 节点展开 | <800ms | ✅ avg 0.59ms / p95 1.11ms / max 1.84ms（Node DOM-stub 计算口径，100 次；数据解析 avg 24ms） |
 
@@ -91,6 +108,7 @@
 3. 剩余 15 篇未匹配（Crossref 相似度均 <0.85）；affiliation 已清零，
    OpenAlex 重置后可再回填机构轨迹。
 4. 消歧 v2（机构轨迹+二度合著）。
-5. 二期第二批建议：Wooley 早期学生学位库全量、Laskar/Tentzeris/Rebeiz
-   毕业生补全、东南/上交/复旦定向名单、ADC 专线（Walden/Frank 等）、
-   电源/SerDes 批次；两人距离/共同祖先、公开 API。
+5. 二期第三批建议：Wooley Academic Tree 15 人/Laskar 约 32 人/
+   Tentzeris CV 10 人/Rebeiz 新闻 alumni 约 11 人待原文页；Makinwa 线
+   429 未核 3 页；VT CPES 限速未核 3 条；东南/上交定向名单；
+   数字/EDA/器件批次；两人距离/共同祖先、公开 API。
