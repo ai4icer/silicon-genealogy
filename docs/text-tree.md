@@ -305,7 +305,7 @@ Kenichi Okada
   - Junjun Qiu (Tokyo Institute of Technology 2022)
 Kwang-Jin Koh
   - Dongseok Shin (Virginia Polytechnic Institute and State University 2017)
-Man-Kay Law
+羅文基 (Man-Kay Law)
   - 李家明 (Ka-Meng Lei) (University of Macau 2016) [co-advised]
 Manos M. Tentzeris
   - Jaehyouk Choi (Georgia Institute of Technology 2010)
@@ -415,7 +415,7 @@ Robert Bogdan Staszewski
   - Mina Shahmohammadi (Delft University of Technology 2016)
   - Augusto Ronchini Ximenes (Delft University of Technology 2019) [co-advised]
   - 胡诣哲 (Yizhe Hu) (University College Dublin 2019)
-  - Zhirui Zong (Delft University of Technology 2019)
+  - 宗志锐 (Zhirui Zong) (Delft University of Technology 2019)
   - Yue Chen (Delft University of Technology 2022)
   - Zhong Gao (Delft University of Technology 2023) [co-advised]
 Robert G. Meyer
@@ -474,10 +474,10 @@ Rui P. Martins
       - 嚴祖樹 (Zushu Yan) (University of Macau 2014) [co-advised]
       - 李家明 (Ka-Meng Lei) (University of Macau 2016) [co-advised]
       - Chak Fong Cheang (University of Macau 2018) [co-advised]
-      - Gengzhen Qi (University of Macau 2018) [co-advised]
+      - 亓庚湞 (Gengzhen Qi) (University of Macau 2018) [co-advised]
       - 于維翰 (Weihan Yu) (University of Macau 2018) [co-advised]
       - 彭兴强 (Xingqiang Peng) (University of Macau 2018) [co-advised]
-      - Xiaoteng Zhao (University of Macau 2021) [co-advised]
+      - 赵潇腾 (Xiaoteng Zhao) (University of Macau 2021) [co-advised]
       - 杨尊松 (Zunsong Yang) (University of Macau 2021) [co-advised]
       - Feifei Chen (University of Macau 2022)
   - Vai Mang I (University of Macau 2002) [co-advised]
@@ -489,15 +489,15 @@ Rui P. Martins
     - 嚴祖樹 (Zushu Yan) (University of Macau 2014) [co-advised]
     - 李家明 (Ka-Meng Lei) (University of Macau 2016) [co-advised]
     - Chak Fong Cheang (University of Macau 2018) [co-advised]
-    - Gengzhen Qi (University of Macau 2018) [co-advised]
+    - 亓庚湞 (Gengzhen Qi) (University of Macau 2018) [co-advised]
     - 于維翰 (Weihan Yu) (University of Macau 2018) [co-advised]
     - 彭兴强 (Xingqiang Peng) (University of Macau 2018) [co-advised]
-    - Xiaoteng Zhao (University of Macau 2021) [co-advised]
+    - 赵潇腾 (Xiaoteng Zhao) (University of Macau 2021) [co-advised]
     - 杨尊松 (Zunsong Yang) (University of Macau 2021) [co-advised]
     - Feifei Chen (University of Macau 2022)
-  - Sai-Weng Sin (University of Macau 2008)
+  - 冼世榮 (Sai-Weng Sin) (University of Macau 2008)
   - Sio-Weng Ting (University of Macau 2008) [co-advised]
-  - Wai-Wa Choi (University of Macau 2008)
+  - 蔡偉華 (Wai-Wa Choi) (University of Macau 2008)
   - 魏和功 (He-Gong Wei) (University of Macau 2011) [co-advised]
   - 诸嫣 (Yan Zhu) (University of Macau 2011) [co-advised]
   - U-Fat Chio (University of Macau 2012) [co-advised]
@@ -512,7 +512,7 @@ Rui P. Martins
   - Chio-In Ieong (University of Macau 2016) [co-advised]
   - 李家明 (Ka-Meng Lei) (University of Macau 2016) [co-advised]
   - Chak Fong Cheang (University of Macau 2018) [co-advised]
-  - Gengzhen Qi (University of Macau 2018) [co-advised]
+  - 亓庚湞 (Gengzhen Qi) (University of Macau 2018) [co-advised]
   - 于維翰 (Weihan Yu) (University of Macau 2018) [co-advised]
   - 陳之原 (Zhiyuan Chen) (University of Macau 2018)
   - 江洋 (Yang Jiang) (University of Macau 2019)
@@ -569,12 +569,12 @@ Xiaofan Jiang
 Yannis P. Tsividis
   - Colin Weltin-Wu (Columbia University)
 陈勇 (Yong Chen)
-  - Xiaoteng Zhao (University of Macau 2021)
+  - 赵潇腾 (Xiaoteng Zhao) (University of Macau 2021)
   - 杨尊松 (Zunsong Yang) (University of Macau 2021)
   - Chaowei Yang (University of Macau 2024)
   - Kai Cheng (University of Macau 2024)
 王政 (Zheng Wang)
-  - Xinlin Geng (University of Electronic Science and Technology of China)
+  - 耿新林 (Xinlin Geng) (University of Electronic Science and Technology of China)
   - 叶宗霖 (Zonglin Ye) (University of Electronic Science and Technology of China)
 王志华 (Zhihua Wang)
   - Fei Chen (Tsinghua University 2014)

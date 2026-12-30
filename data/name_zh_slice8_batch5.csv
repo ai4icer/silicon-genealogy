@@ -1,0 +1,18 @@
+name,name_zh,evidence_url,evidence_note
+Longxing Shi,时龙兴,https://www.saiip.cn/upload/file/202110/e367dfe2-130e-4349-8b88-3ee454dbbdf0.pdf,"ICCAD 2021会议双语议程同一条目中文作“时龙兴，东南大学首席教授”，英文作“Longxing Shi, Chief Professor of Southeast University”；样例ADPLL论文为东南大学国家ASIC系统工程技术研究中心团队（Xin Chen、Jun Yang），机构一致"
+Luhong Mao,毛陆虹,https://iopscience.iop.org/issue/1674-4926/36/7,Journal of Semiconductors第36卷第7期目录中英对照署名“Luhong Mao (毛陆虹)”；其为天津大学电气与信息工程学院团队，样例U-Band PLL共同作者Zipeng Chen、Zhihua Wang、Yibo Liu，方向一致
+M. C. Frank Chang,張懋中,https://english.president.gov.tw/NEWS/4194,台湾总统府英文新闻页作“Professor M. C. Frank Chang (張懋中) of the Electrical Engineering Department”并指UCLA电机系教授、中央研究院院士；样例为UCLA团队V-band VCO，机构与方向一致
+Ming-Han Chou,周明翰,http://tdr.lib.ntu.edu.tw/jspui/handle/123456789/15484,台大博硕士论文典藏作者“Ming-Han Chou 周明翰”，指导教授劉深淵(Shen-Iuan Liu)，论文为第一型锁相回路频宽校正与次谐波注入锁定；样例论文共同作者Shen-Iuan Liu、主题IL-type-I PLL一致
+Mingyu Li,李明玉,https://faculty.cqu.edu.cn/MingyuLi/zh_CN/skxx/309172/list/index.htm,重庆大学教师主页标题“重庆大学 李明玉”，个人信息作“教师英文名称：Mingyu Li”，单位微电子与通信工程学院；样例论文为该院Fang Tang、Xichuan Zhou、Zhi Lin团队，机构一致
+Mo Huang,黃沫,https://e-bulletin.um.edu.mo/notice/533258/,澳门大学官方电子公告同一新闻中文作“澳門大學微電子研究院副教授黃沫”，英文作“Associate Professor Mo Huang in the Institute of Microelectronics (IME) at the University of Macau”，共同作者含Rui Martins；样例论文为澳大Yan Lu、Rui P. Martins团队，机构与团队一致
+Muh-Dey Wei,魏牧得,http://ndltd.ncl.edu.tw/handle/36503118275796572877,"台湾博硕士论文系统著录“Wei, Muhdey / 魏牧得”博士论文《Low Power and High Efficiency CMOS RFICs for Multistandard Transceivers》（国立中正大学电机工程研究所），主题含current-reuse VCO；样例论文为其后RWTH Aachen Stefan Heinen团队current-reuse VCO频率合成器，方向一致，Muhdey为Muh-Dey拼写变体"
+Nan Qi,祁楠,https://people.ucas.ac.cn/~qinan?language=en,中国科学院大学教师主页标题“祁楠-中国科学院大学”，论文列表以N. Qi署名且共同作者含Nanjian Wu、Liyuan Liu；样例论文共同作者Zhao Zhang、Nanjian Wu、Liyuan Liu为中科院半导体所团队，团队一致
+Patrick Yin Chiang,姜培,https://eecs.pku.edu.cn/info/1050/2163.htm,北京大学信息科学技术学院名家讲坛页特邀报告人作“姜培（Patrick Yin Chiang）”，简介为复旦大学千人青年教授、Oregon State University终身教授；样例FBAR-based CPPLL论文共同作者Kangmin Hu、Julie R. Hu、Brian Otis，方向一致
+Ping-Hsuan Hsieh,謝秉璇,https://www.ee.nthu.edu.tw/phsieh/About_Me.html,国立清华大学电机系教师主页作“Ping-Hsuan Hsieh (謝秉璇)”，Ph.D. UCLA、研究方向clocking and synchronization systems；样例论文为UCLA Chih-Kong Ken Yang团队digital PLL非线性鉴相器，导师团队与方向一致
+Po-Chun Huang,黃柏鈞,https://tdr.lib.ntu.edu.tw/handle/123456789/58713?locale=en,台大论文典藏作者“Po-Chun Huang 黃柏鈞”，指导教授李泰成(Tai-Cheng Lee)，论文为次取样PLL无除法器分数频率合成器；样例论文共同作者Wei-Sung Chang、Tai-Cheng Lee，导师与主题一致
+Po-Shuan Weng,翁博軒,http://tdr.lib.ntu.edu.tw/jspui/handle/123456789/18186?locale=en,台大论文典藏作者“Po-Shuan Weng 翁博軒”，指导教授呂良鴻(Liang-Hung Lu)；样例论文共同作者Szu-Yao Hung、Liang-Hung Lu，导师一致
+Rongjin Xu,徐荣金,https://iopscience.iop.org/article/10.1088/1674-4926/37/5/055003/pdf,Journal of Semiconductors论文中英对照署名“Rongjin Xu (徐荣金)”，机构复旦大学专用集成电路与系统国家重点实验室；样例注入锁定钟乘器论文为复旦团队（Liangjian Lyu、Dawei Ye、C.-J. Richard Shi），机构一致
+Shih-Mei Lin,林詩梅,http://ndltd.ncl.edu.tw/handle/56035144191444572790,台湾博硕士论文系统著录“Shih-Mei Lin / 林詩梅”硕士论文《Fast-Response Buck Converters with Current-Mode and Fixed-Frequency Hysteretic Control》（国立成功大学电机工程学系）；样例论文为成大Kai-Yu Hu、Chien-Hung Tsai团队PLL-based buck converter，机构与方向一致
+Shun-Chi Chang,張舜棋,https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id=%22107NTU05428080%22.&searchmode=basic,台湾博硕士论文知识加值系统研究生“張舜棋”、外文名Shun-Chi Chang，指导教授劉深淵/Shen-Iuan Liu，论文英文题名与样例CDR论文一致；导师与主题一致
+Sining Pan,潘思宁,https://www.sic.tsinghua.edu.cn/info/1060/2394.htm,清华大学集成电路学院新闻作“清华大学集成电路学院潘思宁副教授”，其英文主页为Sining Pan、Tenure-track Associate Professor、方向CMOS references；样例论文为TU Delft Kofi A. A. Makinwa团队频率锁定环，其博士出自TU Delft，团队与方向一致
+Tai-Shun Chang,章泰順,https://tdr.lib.ntu.edu.tw/handle/123456789/27486,台大论文典藏作者“Tai-Shun Chang 章泰順”，指导教授林宗賢(Tsung-Hsien Lin)，论文《應用於鎖相迴路內電流幫浦之不匹配電流校正技術》；样例论文共同作者Wei-Hao Chiu、Tsung-Hsien Lin、主题电荷泵失配校准一致

@@ -10,10 +10,10 @@
 |---:|---:|---:|---:|
 | **3,601** | **492** | **12,560** | **1,275**（种子 seed 1,295） |
 
-每条师承边都带证据链接；抽检 50 条关系，50/50 可溯源。中文名仅在有公开证据时填写（当前 195 条证据记录，中文界面优先显示、支持中文搜索）。
+每条师承边都带证据链接；抽检 50 条关系，50/50 可溯源。中文名仅在有公开证据时填写（当前 339 条证据记录，中文界面优先显示、支持中文搜索）。
 Every mentorship edge carries an evidence link; in a spot check of 50
 relations, 50/50 traced back to a source. Chinese names are shown only
-where a public source verifies them (195 evidence records so far).
+where a public source verifies them (339 evidence records so far).
 
 ## 这是什么 / What this is
 
