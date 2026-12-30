@@ -1,4 +1,4 @@
-# 缺失清单 — 实验室批次核查状态（三期第二批，2026-12-30）
+# 缺失清单 — 实验室批次核查状态（三期第三批，2026-12-30）
 
 生产法：按实验室/学院批次整表核，记录已查/未查/无公开名单与每批修正数。
 
@@ -82,3 +82,11 @@
 | B 器件定向 | 118 | Pop 40、Palacios 25、Klimeck 28、Ye 19、Lundstrom 3、清华任天令 2/吴华强 1；钱鹤、中科院微电子查无可入边（学位论文库导师字段待补） |
 | C 遗留余者 | 13 | Laskar 线 6、Tentzeris 4、Rebeiz 3；Wooley 0、Kaiyuan Yang 仍无 Chair 原文 |
 | D 通行译名 | 12 条 | 核查 89 人，图内留空 66（无通行译法/仅 AI 百科音译不收）；name_zh_type=native/transliteration，译名标「译」 |
+
+## 三期第三批（定向补全，+82 边，2,103→2,185）
+| 批次 | 入边 | 备注 |
+|---|---|---|
+| A Rutenbar CMU + Wong余者 | 45 | Rutenbar CMU 期整表 32、Wong 13；Wong 约27人仅线索无一手措辞、Gang Xu 争议隐藏 |
+| B Ken Yang/GT数字/Palacios/Klimeck | 30 | Ken Yang 3、Mukhopadhyay 8、Yalamanchili 10、Palacios 补3、Klimeck 补6（仍缺约9） |
+| C 遗留余者 | 7 | Kinget→Steyaert 1、中科院微电子刘明 2、Rebeiz 3、Tentzeris 1；钱鹤/Wooley/Laskar/Kaiyuan Yang 0 |
+| D 通行译名补查 | 5 条 | 核查45填5、留空40、未核查21 |

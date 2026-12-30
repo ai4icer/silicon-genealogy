@@ -1,4 +1,4 @@
-# STATE — 芯谱 Silicon Genealogy（2026-12-30 三期第二批）
+# STATE — 芯谱 Silicon Genealogy（2026-12-30 三期第三批）
 
 已公开：https://github.com/ai4icer/silicon-genealogy ，
 站点 https://ai4icer.github.io/silicon-genealogy/ 。
@@ -6,6 +6,23 @@
 全历史隐私复扫 0 命中后才推送。
 
 ## 已完成（实测数字）
+- 三期第三批（Rutenbar CMU+Wong余者等定向补全，2026-12-30）：新增师承边 82 条
+  （2,103→2,185），学者 5,114→5,195（stub 1,838→1,919），中文名证据
+  471→482 条（本名 +6 至 465；译名 +5 至 17；应用节点 488→499，
+  师承端点中文名 211→223）。
+  批次：A Rutenbar CMU 期 32 + Martin D.F. Wong 13 = 45（Wong 约27人仅
+  MGP/合著线索无一手措辞未入、Gang Xu 争议隐藏）；B Ken Yang 3 +
+  GT Mukhopadhyay 8/Yalamanchili 10 + Palacios 补 3 + Klimeck 补 6 = 30；
+  C Kinget 本人导师边 1（→Michiel Steyaert，KU Leuven 1996，Sansen 仅
+  jury 非导师）+ 中科院微电子刘明 2 + Rebeiz 3 + Tentzeris 1 = 7
+  （钱鹤 0、Wooley 0、Laskar 0、Kaiyuan Yang 仍无 Chair 原文 0）；
+  D 译名补查 45 人填上 5（Johns 约翰斯、Makinwa 科菲·马金瓦、
+  Dally 威廉 J. 达利、Steyaert 米歇尔·斯泰亚特、Lundstrom 伦德斯特姆），
+  留空 40、未核查 21。
+  核查日志 docs/advisor-verification-phase3c-batchA-C.md 与
+  docs/name-zh-transliteration-phase3c-batchD.md；协调者抽查 Rutenbar
+  组页整表原文一致。模型网关线索整理 1 次 504 未路由（token 0），
+  师承边与中文名全部人工打开公开页面核实。
 - 三期第二批（定向名单补全+距离功能+译名，2026-12-30）：新增师承边 205 条
   （1,898→2,103），学者 4,912→5,114（stub 1,636→1,838），中文名证据
   451→471 条（本名 +8 至 459；新增通行译名 12 条，name_zh_type 区分
@@ -133,8 +150,8 @@
 ## 与验收指标差距
 | 指标 | 目标 | 现状 |
 |---|---|---|
-| 入图学者 | ≥300 | 5,114 ✅ |
-| 师承边（带证据） | ≥180 | 2,103 ✅ |
+| 入图学者 | ≥300 | 5,195 ✅ |
+| 师承边（带证据） | ≥180 | 2,185 ✅ |
 | 师承抽检准确率 | ≥96%（50 条） | 关系 50/50；weak 9 条已补锚 |
 | 节点展开 | <800ms | ✅ avg 0.59ms / p95 1.11ms / max 1.84ms（Node DOM-stub 计算口径，100 次；数据解析 avg 24ms） |
 
@@ -148,9 +165,8 @@
 3. 剩余 15 篇未匹配（Crossref 相似度均 <0.85）；affiliation 已清零，
    OpenAlex 重置后可再回填机构轨迹。
 4. 消歧 v2（机构轨迹+二度合著）。
-5. 三期第二批已完成（定向补全+距离功能+译名）。后续：UCLA Ken Yang、
-   GT 数字组其余、复旦曾璇组/东南数字 EDA（查无证据待新源）、
-   Rutenbar CMU 期约 30 人、Martin Wong 余约 50 人、Palacios/Klimeck
-   覆盖缺口、钱鹤/中科院微电子（学位论文库导师字段）、Wooley/Laskar/
-   Tentzeris/Rebeiz 余者、Kaiyuan Yang Chair 页、Kinget 本人导师边、
-   译名留空 66 人待中文出版物证据；公开 API、申研匹配、协作模式画像。
+5. 三期第三批已完成（Rutenbar CMU/Wong余者/Ken Yang/GT数字/Palacios/
+   Klimeck/Kinget导师边/译名补查）。后续：Wong 线约27人待一手措辞、
+   Ken Yang/Mukhopadhyay/Yalamanchili 已核子集待整表、Klimeck 缺约9人、
+   钱鹤/中科院微电子其余导师、Wooley/Laskar 余者、Kaiyuan Yang Chair 页、
+   译名留空40+未核查21待中文出版物证据；公开 API、申研匹配、协作模式画像。

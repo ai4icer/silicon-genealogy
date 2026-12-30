@@ -1,6 +1,6 @@
 # 芯谱 Silicon Genealogy — 师承文本树
 
-已证实师承边 2103 条（每条证据见 data/advisor_edges.csv）。
+已证实师承边 2185 条（每条证据见 data/advisor_edges.csv）。
 缩进表示导师→学生；非 phd 关系显式标注。
 
 Akira Matsuzawa
@@ -277,6 +277,10 @@ Chi Hang Chan
   - Yuefeng Cao (University of Macau 2025) [co-advised]
   - Buhui Rui (University of Macau 2026) [co-advised]
   - Xianghui Pan (University of Macau 2026) [co-advised]
+楊志剛 (Chih-Kong Ken Yang)
+  - Mozhgan Mansuri (University of California, Los Angeles 2003)
+  - Tamer A. Mohammed Ali (University of California, Los Angeles 2012)
+  - Mahmoud M Rashad Ibrahim Elhebeary (University of California, Los Angeles 2021)
 Chris Mi
   - Fei Lu (University of Michigan 2017) [co-advised]
 Chris Verhoeven
@@ -397,7 +401,7 @@ David A. Hodges
     - Sungwon Chung (Massachusetts Institute of Technology)
     - Sushmit Goswami (Massachusetts Institute of Technology)
     - Xi Yang (Massachusetts Institute of Technology)
-David A. Johns
+约翰斯（译） (David A. Johns)
   - Anthony Chan Carusone (University of Toronto 2002)
     - Kentaro Yamamoto (University of Toronto 2012)
     - Shayan Shahramian (University of Toronto 2016)
@@ -775,9 +779,12 @@ Gabriel Rebeiz
   - Hyunchul Chung (University of California, San Diego 2018)
   - Kerim Kibaroglu (University of California, San Diego 2018)
   - Yang Yang (University of California, San Diego 2018)
+  - Gökhan Gültepe (University of California, San Diego 2021)
+  - Kevin Kai Wei Low (University of California, San Diego 2021)
   - Zhe Zhang (University of California, San Diego 2021)
   - Oguz Kazan (University of California, San Diego 2022)
   - Amr Ahmed (University of California, San Diego 2023)
+  - Zhaoxin Hu (University of California, San Diego 2023)
   - Sultan Awad Ali Alqarni (University of California, San Diego 2024)
 Gary S. May
   - Rana J. Pratap (Georgia Institute of Technology 2005) [co-advised]
@@ -808,12 +815,18 @@ Gerhard Klimeck
   - Fan Chen (Purdue University 2017)
   - Junzhe Geng (Purdue University 2017)
   - Kai Miao (Purdue University 2017)
+  - Pengyu Long (Purdue University 2017)
   - 汪玉 (Yu Wang) (Purdue University 2017)
     - 单羿 (Yi Shan) (Tsinghua University 2014)
     - 夏立雪 (Lixue Xia) (Tsinghua University 2018) [co-advised]
     - 戴国浩 (Guohao Dai) (Tsinghua University 2019)
     - 宁雪妃 (Xuefei Ning) (Tsinghua University 2021) [co-advised]
   - Yu-Ling Hsueh (Purdue University 2017)
+  - Daniel Felipe Mejia Padilla (Purdue University 2018) [co-advised]
+  - Daniel Valencia (Purdue University 2018)
+  - Harshad Sahasrabudhe (Purdue University 2018) [co-advised]
+  - Rifat Ferdous (Purdue University 2018)
+  - Tarek A. Ameen Beshari (Purdue University 2018)
 文光俊 (Guangjun Wen)
   - 刘佳欣 (Jiaxin Liu) (University of Electronic Science and Technology of China 2018)
 H.-S. Philip Wong
@@ -1492,7 +1505,7 @@ Kenneth O
 Klaas Bult
   - Md Shakil Akter (Delft University of Technology 2021) [co-advised]
   - Rohan Sehgal (Delft University of Technology 2021) [co-advised]
-Kofi A. A. Makinwa
+科菲·马金瓦（译） (Kofi A. A. Makinwa)
   - J. F. Witte (Delft University of Technology 2008)
   - Rong Wu (Delft University of Technology 2011)
   - Muhammed Bolatkale (Delft University of Technology 2013) [co-advised]
@@ -1547,6 +1560,7 @@ Manos M. Tentzeris
   - Amin Rida (Georgia Institute of Technology 2011)
   - Stephen T. Kim (Georgia Institute of Technology 2011)
   - Sungho Beck (Georgia Institute of Technology 2011)
+  - Terence Wu (Georgia Institute of Technology 2011)
   - Hyun-Woong Kim (Georgia Institute of Technology 2012)
   - Trang Thuy Thai (Georgia Institute of Technology 2013) [co-advised]
   - Vasileios Lakafosis (Georgia Institute of Technology 2013)
@@ -1629,15 +1643,23 @@ Mark Horowitz
   - Ankita Nayak (Stanford University 2023)
   - Daniel Stanley (Stanford University 2023)
   - Qiaoyi Liu (Stanford University 2023)
-Mark Lundstrom
+伦德斯特姆（译） (Mark Lundstrom)
   - Zhibin Ren (Purdue University 2001)
   - Sayed Hasan (Purdue University 2006) [co-advised]
   - Neophytos Neophytou (Purdue University 2008) [co-advised]
   - Shuaib Salamat (Purdue University 2011) [co-advised]
   - Changwook Jeong (Purdue University 2012) [co-advised]
   - Jan Kaiser (Purdue University 2022) [co-advised]
-Martin D.F. Wong
+黃定發 (Martin D.F. Wong)
+  - 張耀文 (Yao-Wen Chang) (University of Texas at Austin 1996)
+  - Youxin Gao (University of Texas at Austin 2000)
+  - 陳宏明 (Hung-Ming Chen) (University of Texas at Austin 2003)
+  - Hua Xiang (University of Illinois at Urbana-Champaign 2004)
+  - Muhammet Mustafa Ozdal (University of Illinois at Urbana-Champaign 2005)
   - Lei Cheng (University of Illinois at Urbana-Champaign 2007) [co-advised]
+  - Liang Deng (University of Illinois at Urbana-Champaign 2007)
+  - Yu Zhong (University of Illinois at Urbana-Champaign 2008)
+  - Hui Kong (University of Illinois at Urbana-Champaign 2010)
   - Yan Tan (University of Illinois at Urbana-Champaign 2010)
   - Lijuan Luo (University of Illinois at Urbana-Champaign 2011)
   - Hongbo Zhang (University of Illinois at Urbana-Champaign 2012)
@@ -1647,9 +1669,14 @@ Martin D.F. Wong
   - Pei-Ci Wu (University of Illinois at Urbana-Champaign 2015)
   - Zigang Xiao (University of Illinois at Urbana-Champaign 2015)
   - Sven Choden Konigsmark (University of Illinois at Urbana-Champaign 2017) [co-advised]
+  - Tsung-Wei Huang (University of Illinois at Urbana-Champaign 2017)
   - Daifeng Guo (University of Illinois at Urbana-Champaign 2019)
+  - Chun-Xun Lin (University of Illinois at Urbana-Champaign 2020)
+  - Chih-Shin Wang (University of Illinois at Urbana-Champaign 2023) [ms]
   - Guannan Guo (University of Illinois at Urbana-Champaign 2023) [co-advised]
   - Tin-Yin Lai (University of Illinois at Urbana-Champaign 2023)
+  - Chen Bai (The Chinese University of Hong Kong 2024) [co-advised]
+  - Ruiqi Tian (University of Texas at Austin)
 Maryam Saeedifard
   - Zexian Zeng (Georgia Institute of Technology 2026)
 张懋中 (Mau-Chung Frank Chang)
@@ -1674,6 +1701,35 @@ Michael P. Flynn
   - Lu Jie (University of Michigan 2021)
   - Taewook Kang (University of Michigan 2021)
   - Christine Weston (University of Michigan 2024) [co-advised]
+米歇尔·斯泰亚特（译） (Michiel Steyaert)
+  - Peter R. Kinget (Katholieke Universiteit Leuven 1996)
+    - Shouri Chatterjee (Columbia University 2005)
+    - Babak Soltanian (Columbia University 2006)
+    - Anuranjan Jha (Columbia University 2008)
+    - Frank Zhang (Columbia University 2008)
+    - Ajay Balankutty (Columbia University 2010)
+    - Junhua Shen (Columbia University 2010)
+    - Yiping Feng (Columbia University 2010)
+    - Kshitij Yadav (Columbia University 2012) [co-advised]
+    - Shih-An Yu (Columbia University 2012)
+    - Baradwaj Vigraham (Columbia University 2014)
+    - Jayanth Kuppambatti (Columbia University 2014)
+    - Karthik Tripurari (Columbia University 2014)
+    - Chun-Wei Hsu (Columbia University 2015)
+    - Rabia Tugce Yazicigil (Columbia University 2016) [co-advised]
+    - Jianxun Zhu (Columbia University 2017)
+    - Yang Xu (Columbia University 2017)
+    - Gautam Gangasani (Columbia University 2018)
+    - Daniel De Godoy (Columbia University 2019) [co-advised]
+    - Sarthak Kalani (Columbia University 2019)
+    - Tanbir Haque (Columbia University 2019) [co-advised]
+    - Vivek Mangal (Columbia University 2019)
+    - Chengrui Le (Columbia University 2020)
+    - Shravan Nagam (Columbia University 2020)
+    - Guoxiang Han (Columbia University 2021)
+    - Teng Yang (Columbia University 2021) [co-advised]
+    - Yudong Zhang (Columbia University 2021)
+    - Zhaowen Wang (Columbia University 2022)
 陳碩偉 (Mike Shuo-Wei Chen)
   - Cheng-Ru Ho (University of Southern California 2017)
   - Jaewon Nam (University of Southern California 2019)
@@ -1688,6 +1744,9 @@ Michael P. Flynn
   - Tzu-Fan Wu (University of Southern California)
 Mina Rais-Zadeh
   - Azadeh Ansari (University of Michigan 2016)
+刘明 (Ming Liu)
+  - 王明 (Ming Wang) (Institute of Microelectronics of the Chinese Academy of Sciences 2015)
+  - 张续猛 (Xumeng Zhang) (Institute of Microelectronics of the Chinese Academy of Sciences 2020)
 陈敏杰 (Minjie Chen)
   - 陈烨楠 (Yenan Chen) (Princeton University) [postdoc]
 Mitchell D. Trott
@@ -1789,34 +1848,6 @@ Peter Asbeck
   - Paul J. Draxler (University of California, San Diego 2013)
   - Varish Diddi (University of California, San Diego 2017)
   - Bagher Rabet (University of California, San Diego 2019)
-Peter R. Kinget
-  - Shouri Chatterjee (Columbia University 2005)
-  - Babak Soltanian (Columbia University 2006)
-  - Anuranjan Jha (Columbia University 2008)
-  - Frank Zhang (Columbia University 2008)
-  - Ajay Balankutty (Columbia University 2010)
-  - Junhua Shen (Columbia University 2010)
-  - Yiping Feng (Columbia University 2010)
-  - Kshitij Yadav (Columbia University 2012) [co-advised]
-  - Shih-An Yu (Columbia University 2012)
-  - Baradwaj Vigraham (Columbia University 2014)
-  - Jayanth Kuppambatti (Columbia University 2014)
-  - Karthik Tripurari (Columbia University 2014)
-  - Chun-Wei Hsu (Columbia University 2015)
-  - Rabia Tugce Yazicigil (Columbia University 2016) [co-advised]
-  - Jianxun Zhu (Columbia University 2017)
-  - Yang Xu (Columbia University 2017)
-  - Gautam Gangasani (Columbia University 2018)
-  - Daniel De Godoy (Columbia University 2019) [co-advised]
-  - Sarthak Kalani (Columbia University 2019)
-  - Tanbir Haque (Columbia University 2019) [co-advised]
-  - Vivek Mangal (Columbia University 2019)
-  - Chengrui Le (Columbia University 2020)
-  - Shravan Nagam (Columbia University 2020)
-  - Guoxiang Han (Columbia University 2021)
-  - Teng Yang (Columbia University 2021) [co-advised]
-  - Yudong Zhang (Columbia University 2021)
-  - Zhaowen Wang (Columbia University 2022)
 菲利普 E. 艾伦（译） (Phillip E. Allen)
   - Nuttapong Srirattana (Georgia Institute of Technology 2005) [co-advised]
 Piet Wambacq
@@ -1832,8 +1863,6 @@ Ping K. Ko
   - 李天望 (Tianwang Li) (Fudan University 1998) [co-advised]
 黄芊芊 (Qianqian Huang)
   - 王凯枫 (Kaifeng Wang) (Peking University)
-Ramesh Harjani
-  - Sachin Kalia (University of Minnesota 2015)
 Rashaunda Henderson
   - Farhat Abbas (University of Texas at Dallas 2024)
   - Oscar Medina (University of Texas at Dallas 2024)
@@ -1859,7 +1888,40 @@ Rikky Muller
   - Aviral Pandey (University of California, Berkeley 2025)
   - Biqi Rebekah Zhao (University of California, Berkeley 2025) [co-advised]
 Rob Rutenbar
+  - Dorothy Setliff (Carnegie Mellon University 1989)
+  - Erik Carlson (Carnegie Mellon University 1989)
+  - Ramesh Harjani (Carnegie Mellon University 1989)
+    - Sachin Kalia (University of Minnesota 2015)
+  - Saul Kravitz (Carnegie Mellon University 1989) [co-advised]
+  - David Garrod (Carnegie Mellon University 1991)
+  - John Cohn (Carnegie Mellon University 1991)
+  - Rajeev Jayaraman (Carnegie Mellon University 1991)
+  - Balsha Robert Stanisic (Carnegie Mellon University 1993)
+  - Emil Ochotta (Carnegie Mellon University 1994)
+  - Sudip Nag (Carnegie Mellon University 1995)
+  - Sujoy Mitra (Carnegie Mellon University 1995)
+  - Bulent Basaran (Carnegie Mellon University 1997)
+  - Gary Ellis (Carnegie Mellon University 1997)
+  - Mehmet Aktuna (Carnegie Mellon University 1999)
+  - Pascal Meier (Carnegie Mellon University 1999)
+  - Rony Kay (Carnegie Mellon University 1999)
+  - Michael Krasnicki (Carnegie Mellon University 2000)
+  - Rodney Phelps (Carnegie Mellon University 2001)
+  - Prakash Krishnan (Carnegie Mellon University 2003)
+  - Hongzhou Liu (Carnegie Mellon University 2004)
+  - Hui Xu (Carnegie Mellon University 2004)
+  - Claire Fang (Carnegie Mellon University 2005)
+  - James D. Ma (Carnegie Mellon University 2006)
+  - Saurabh Tiwary (Carnegie Mellon University 2006)
+  - Zhong Xiu (Carnegie Mellon University 2006)
+  - Edward C. Lin (Carnegie Mellon University 2007)
+  - Amith Singhee (Carnegie Mellon University 2008)
+  - Kai Yu (Carnegie Mellon University 2009)
+  - Patrick Bourke (Carnegie Mellon University 2011)
+  - Jeffrey Johnston (Carnegie Mellon University 2012)
+  - 张汪洋 (Wangyang Zhang) (Carnegie Mellon University 2012) [co-advised]
   - Abner Guzmán-Rivera (University of Illinois at Urbana-Champaign 2014)
+  - Daniel McFarlin (Carnegie Mellon University 2015) [co-advised]
   - Jungwook Choi (University of Illinois at Urbana-Champaign 2015)
   - Glenn Ko (University of Illinois at Urbana-Champaign 2017)
   - Tianqi Gao (University of Illinois at Urbana-Champaign 2020)
@@ -2058,6 +2120,15 @@ Ronald Dreslinski
   - 步枫 (Feng Bu) (Xidian University)
 韩若楠 (Ruonan Han)
   - Jaehong Jung (Massachusetts Institute of Technology) [co-advised]
+Saibal Mukhopadhyay
+  - Francesco Barale (Georgia Institute of Technology 2010)
+  - Borislav P. Alexandrov (Georgia Institute of Technology 2015)
+  - Denny Lie (Georgia Institute of Technology 2015)
+  - Mohammad Faisal Amir (Georgia Institute of Technology 2018)
+  - Arvind Singh (Georgia Institute of Technology 2019)
+  - Yun Long (Georgia Institute of Technology 2019)
+  - Hemant Kumawat (Georgia Institute of Technology 2025)
+  - Minki Cho (Georgia Institute of Technology)
 Salvatore Levantino
   - Dmytro Cherniak (Politecnico di Milano 2019)
   - Luigi Grimaldi (Politecnico di Milano 2019)
@@ -2110,6 +2181,17 @@ Stefan Heinen
   - Ye Zhang (RWTH Aachen University 2016)
 Stoyan Nihtianov
   - Hui Jiang (Delft University of Technology 2019) [co-advised]
+Sudhakar Yalamanchili
+  - Gregory Diamos (Georgia Institute of Technology 2011)
+  - Jeffrey Young (Georgia Institute of Technology 2013)
+  - Haicheng Wu (Georgia Institute of Technology 2015)
+  - Indrani Paul (Georgia Institute of Technology 2015)
+  - William J. Song (Georgia Institute of Technology 2015)
+  - Eric Anger (Georgia Institute of Technology 2016)
+  - Syed Minhaj Hassan (Georgia Institute of Technology 2016)
+  - Suk Chan Kang (Georgia Institute of Technology 2019)
+  - Bahar Asgari (Georgia Institute of Technology 2021) [co-advised]
+  - Blaise-Pascal Tine (Georgia Institute of Technology 2024) [co-advised]
 Terri Fiez
   - Hossein Mirzaie (Oregon State University 2018) [co-advised]
   - Hamidreza Maghami (Oregon State University 2019) [co-advised]
@@ -2134,13 +2216,16 @@ Tomás Palacios
   - Xu Zhang (Massachusetts Institute of Technology 2017) [co-advised]
   - Yuhao Zhang (Massachusetts Institute of Technology 2017)
   - Charles Edward Mackin (Massachusetts Institute of Technology 2018)
+  - Daniel Piedra (Massachusetts Institute of Technology 2018)
   - Ahmad Zubair (Massachusetts Institute of Technology 2019)
   - Yuxuan Lin (Massachusetts Institute of Technology 2020)
   - Nadim Chowdhury (Massachusetts Institute of Technology 2022)
   - Elaine McVay (Massachusetts Institute of Technology 2023)
   - Mantian Xue (Massachusetts Institute of Technology 2023)
   - Mengyang Yuan (Massachusetts Institute of Technology 2023)
+  - Pao-Chuan Shih (Massachusetts Institute of Technology 2023)
   - Qingyun Xie (Massachusetts Institute of Technology 2024)
+  - Yiyue Luo (Massachusetts Institute of Technology 2024) [co-advised]
   - Jiadi Zhu (Massachusetts Institute of Technology 2025)
   - John Niroula (Massachusetts Institute of Technology 2025)
   - Joshua Perozek (Massachusetts Institute of Technology 2025)
@@ -2234,7 +2319,7 @@ William G. Oldham
     - Eric Winokur (Massachusetts Institute of Technology)
     - Joohyun Seo (Massachusetts Institute of Technology) [co-advised]
     - Sabino Pietrangelo (Massachusetts Institute of Technology) [co-advised]
-William J. Dally
+威廉 J. 达利（译） (William J. Dally)
   - Brucek Khailany (Stanford University 2003)
   - Andrew Chang (Stanford University 2004)
   - Ujval Kapasi (Stanford University 2004)
