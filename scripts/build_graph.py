@@ -444,7 +444,7 @@ def load_bios(persons):
             p["bio_zh"], p["bio_en"], p["bio_evidence_url"] = b[:3]
             if b[3]:
                 # 简介批次按证据页核定的领域标签为权威集（可移除种子默认 pll 等误标）
-                p["fields"] = sorted(set(b[3]) | (set(p.get("fields") or []) & {"rfic", "rfid"}))
+                p["fields"] = sorted(set(b[3]) | (set(p.get("fields") or []) & {"rfic", "rfid", "trx"}))
             n += 1
             ev += bool(b[2])
     return n, ev

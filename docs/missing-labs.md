@@ -98,3 +98,11 @@
 | I 国内+UCSD/GT余者 | 46 | 清华陈文华 10、西电 5、电子科大 13、复旦闵昊 1、UCSD 6、GT Laskar 6/Hua Wang 4/Tentzeris 1；清华杨帆/张志军/李越未定位、复旦 RFICAE 往届页打开失败（2026-12-30 闵昊组深挖补 6 边，闫娜本人导师/周锋等仍查无措辞，见 docs/bios-ge2b-batch.md）、东南无带导师列整表、Laskar/Rebeiz 余者缺原文 |
 | J rf→rfic/rfid 补标 | 标签 | rfic 68 人、rfid 3 人（Hao Min 推断剔除）；uncertain 151 不补 |
 | 简介扩围 A–G | 简介 281 | ≥4 篇段全覆盖，≥2 篇覆盖 385/1,110；剩余 725 人（3篇198/2篇527）待续 |
+
+## TRX 批次（+268 边，2,305→2,573）
+| 批次 | 入边 | 备注 |
+|---|---|---|
+| A 美国 TRX | 120 | Buckwalter 39、Michigan Wentzloff 26/Afshari 19、Purdue Sen 10、Pamarti 7、Kenneth O 7、Frank Chang 4、Hall/Apsel 各 3 等；Hall/Apsel/Flynn/Hanumolu/Rebeiz 无整表逐条核，Flynn 2 条转载证据暂缓，Edgar Garay/Sanghoon Lee 争议隐藏 |
+| B 欧洲 TRX | 105 | Reynaert/Steyaert 22、Pavia 33、Twente 16、UCD Zhu 10（组级归属、note 明写）、TU Delft 9、ETH 5、Lund 2；Steyaert 64 名毕业生、ETH IDEAS/GEMS、Mattisson/Samori 余者查无整表 |
+| C 中国/亚洲 TRX | 38（合并 37） | 池保勇硕 6、陈文华硕 10、港科大 6、Okada 博 13、东南李智群 2；Zhao Zhang→Yue 为第三切片争议边、合并时再次剔除（争议即隐藏）；邓伟/康凯/吴韵秋/刘深渊/Choi 余者查无整表，Okada Yi Zhang 同名待消歧 |
+| D 现有补标+有线 TRX | 7（合并 6） | 现有学者 trx 补标 217 人；Carusone 2/Sheikholeslami 3/任俊彦 1，Mostafa Ayesh PhD 未核实只留批次 A 的 MS 边；Toronto Ming Yang、复旦周军同名暂缓 |

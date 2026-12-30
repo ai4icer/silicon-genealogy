@@ -8,17 +8,16 @@
 
 | 入图学者 Scholars | 已证实师承边 Verified mentorship edges | 合作边 Collaboration edges | 入图论文 Papers |
 |---:|---:|---:|---:|
-| **5,317** | **2,305** | **12,560** | **1,275**（种子 seed 1,295） |
+| **5,537** | **2,573** | **12,560** | **1,275**（种子 seed 1,295） |
 
-每条师承边都带证据链接；抽检 50 条关系，50/50 可溯源。中文名仅在有公开证据时填写（当前 530 条证据记录：本名 513 + 知名学者通行译名 17，译名标「译」与本名区分；中文界面优先显示、支持中文搜索）。1,280 条中英简介（导师端点全量 + ≥2 篇学者全量，≥2 篇覆盖 1,110/1,110），领域标签含 rfid/rfic（42/493 人，搜索 rf/rfic/RFID 互通）；人物卡带顶会顶刊库内计数（分 venue+一作/末位，非全生涯记录、非排名）。站点另有两人距离/共同祖先查询（师承图 BFS）。
+每条师承边都带证据链接；抽检 50 条关系，50/50 可溯源。中文名仅在有公开证据时填写（当前 554 条证据记录（含知名学者通行译名 18，译名标「译」与本名区分；中文界面优先显示、支持中文搜索）。1,349 条中英简介（导师端点全量 + ≥2 篇学者全量，≥2 篇覆盖 1,110/1,110），领域标签含 rfid/rfic/trx（44/548/534 人，搜索 rf/rfic/RFID/TRX/transceiver/收发机互通）；人物卡带顶会顶刊库内计数（分 venue+一作/末位，非全生涯记录、非排名）。站点另有两人距离/共同祖先查询（师承图 BFS）。
 Every mentorship edge carries an evidence link; in a spot check of 50
 relations, 50/50 traced back to a source. Chinese names are shown only
-where a public source verifies them (530 evidence records: 513 native names
-plus 17 established transliterations of well-known scholars, marked 译).
-1,280 bilingual bios (all advisor endpoints plus every scholar with
+where a public source verifies them (554 evidence records, including 18 established transliterations of well-known scholars, marked 译).
+1,349 bilingual bios (all advisor endpoints plus every scholar with
 >=2 in-library papers, 1,110/1,110 covered);
-field tags include rfid/rfic (42/493 people; rf/rfic/RFID search
-aliases). Profile cards show top-venue counts within this library
+field tags include rfid/rfic/trx (44/548/534 people;
+rf/rfic/RFID/TRX/transceiver search aliases). Profile cards show top-venue counts within this library
 (per-venue, first/last-author split; not a full publication record,
 not a ranking). The site also offers advisor-graph distance /
 common-ancestor queries.
@@ -29,7 +28,7 @@ common-ancestor queries.
 梳理学者之间的师承关系与合作关系，并呈现各研究方向的传承与演进。
 它为准备申请研究生的同学提供一张可查证的地图——在选择导师之前，
 先看清一个课题组从哪里来、与谁相连、正在往哪个方向走。
-当前覆盖以 PLL/VCO 圈为种子范围，二期已扩至模拟/RF 全域（Berkeley Gray/Meyer、Stanford Murmann/Wooley、MIT、Columbia Tsividis、Georgia Tech/UCSD/UT Dallas/Caltech、中国六校等批次），第二批续扩 ADC 专线、电源管理与 SerDes/高速接口（UT Austin、TU Delft、Oregon State、Virginia Tech CPES、Berkeley Sanders、Toronto ISL 等），人物带 pll/analog/rf/adc/power/serdes 领域标签。三期第一批再扩数字/VLSI、EDA 与器件/工艺（Berkeley Wawrzynek/Asanović/Brayton/Sangiovanni-Vincentelli/Hu、Stanford Dally/Wong、UCLA Cong、UT Austin Pan、Georgia Tech Lim/Cressler、清华 NICS/喻文健组、北大器件组等），新增 digital/eda/device 标签。三期第二批定向补全 Horowitz/Olukotun、UIUC EDA（Deming Chen/Martin Wong/Rutenbar）、器件（Pop/Palacios/Klimeck/Ye/Lundstrom、清华器件组）与 Laskar/Tentzeris/Rebeiz 余者。三期第三批续补 Rutenbar CMU 期、Martin Wong 余者、UCLA Ken Yang、Georgia Tech 数字组、Palacios/Klimeck 缺口与 Kinget 本人导师边（Steyaert）。
+当前覆盖以 PLL/VCO 圈为种子范围，二期已扩至模拟/RF 全域（Berkeley Gray/Meyer、Stanford Murmann/Wooley、MIT、Columbia Tsividis、Georgia Tech/UCSD/UT Dallas/Caltech、中国六校等批次），第二批续扩 ADC 专线、电源管理与 SerDes/高速接口（UT Austin、TU Delft、Oregon State、Virginia Tech CPES、Berkeley Sanders、Toronto ISL 等），人物带 pll/analog/rf/adc/power/serdes 领域标签。三期第一批再扩数字/VLSI、EDA 与器件/工艺（Berkeley Wawrzynek/Asanović/Brayton/Sangiovanni-Vincentelli/Hu、Stanford Dally/Wong、UCLA Cong、UT Austin Pan、Georgia Tech Lim/Cressler、清华 NICS/喻文健组、北大器件组等），新增 digital/eda/device 标签。三期第二批定向补全 Horowitz/Olukotun、UIUC EDA（Deming Chen/Martin Wong/Rutenbar）、器件（Pop/Palacios/Klimeck/Ye/Lundstrom、清华器件组）与 Laskar/Tentzeris/Rebeiz 余者。三期第三批续补 Rutenbar CMU 期、Martin Wong 余者、UCLA Ken Yang、Georgia Tech 数字组、Palacios/Klimeck 缺口与 Kinget 本人导师边（Steyaert）。TRX 批次新增收发机领域标签与近五年顶会顶刊活跃组（Michigan WICS、UCSD/UCSB Buckwalter、KU Leuven Reynaert、TU Delft、Twente、Pavia、清华池保勇/陈文华、港科大、东工大 Okada 等），师承边 +268。
 
 Silicon Genealogy is an academic genealogy map of integrated-circuit
 design. Built from published papers and public records, it traces

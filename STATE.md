@@ -1,4 +1,4 @@
-# STATE — 芯谱 Silicon Genealogy（2026-12-30 简介扩围续批+闵昊组RFID）
+# STATE — 芯谱 Silicon Genealogy（2026-12-30 TRX 方向扩充批次）
 
 已公开：https://github.com/ai4icer/silicon-genealogy ，
 站点 https://ai4icer.github.io/silicon-genealogy/ 。
@@ -6,6 +6,20 @@
 全历史隐私复扫 0 命中后才推送。
 
 ## 已完成（实测数字）
+- TRX 方向扩充批次（2026-12-30，Hill 要求优先近几年活跃、顶刊顶会都有）：
+  新增 `trx` 标签（收发机，搜索 TRX/transceiver/收发机命中）534 人
+  （现有学者补标 217 + 新组端点等）；师承边 +268（2,305→2,573），
+  学者 5,317→5,537，简介 +69 条（记录 1,349、应用节点 1,419），
+  中文名 +24 条（记录 554）。批次：A 美国 120（Buckwalter 39、
+  Michigan Wentzloff 26/Afshari 19、Sen 10、Pamarti 7、Kenneth O 7 等）；
+  B 欧洲 105（Pavia 33、Reynaert/Steyaert 22、Twente 16、UCD Zhu 10、
+  TU Delft 9 等）；C 中国/亚洲合并 37（池保勇硕 6、陈文华硕 10、
+  港科大 6、Okada 博 13、李智群 2；Zhao Zhang→Yue 争议边再次剔除）；
+  D 有线 TRX 合并 6（Carusone/Sheikholeslami/任俊彦；Mostafa Ayesh
+  PhD 未核实只留 MS 边）。日志 docs/trx-batchA-D.md。
+  模型网关 main 组线索整理 1 次 504 未路由（held 42s、token 0），
+  未重试；边/简介/中文名全部人工打开公开页核实，协调者抽查
+  HKUST ICDC alumni 整表原文一致。
 - 简介扩围续批+闵昊组 RFID 深挖（2026-12-30）：≥2 篇剩余 725 人
   （3 篇 198、2 篇 527）十二批全量核查，新增简介 725 条（带证据 598、
   graph-only 127），≥2 篇覆盖 385→1,110/1,110（100%，带证据 957、

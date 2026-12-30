@@ -283,7 +283,7 @@ function drawResults(q){
   const el=document.getElementById("results");
   q=(q||"").trim(); if(q.length<2){el.innerHTML="";return;}
   const lq=q.toLowerCase();
-  const alias={rf:["rf","rfic"],rfic:["rfic","rf"],rfid:["rfid"]};
+  const alias={rf:["rf","rfic"],rfic:["rfic","rf"],rfid:["rfid"],trx:["trx"],transceiver:["trx"],"收发机":["trx"],"收发":["trx"]};
   const fq=alias[lq]||[lq];
   const isFieldOrVenue=G.persons.some(p=>(p.fields||[]).some(f=>fq.includes(f)))||["isscc","jssc","vlsic","cicc","esscirc","a-sscc","rfic","iscas","dac","iccad","date","asp-dac","iedm","tcas-i","tcas-ii","tmtt","tcad","ted","tvlsi"].includes(lq);
   const hits=G.persons.filter(p=>p.name.toLowerCase().includes(lq)
