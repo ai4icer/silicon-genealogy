@@ -29,6 +29,10 @@
   .collab:hover{color:var(--accent)} .paper{font-size:13px;padding:5px 0;border-bottom:1px dashed var(--line)}
   .paper span{color:var(--muted)} footer{max-width:1180px;margin:auto;padding:0 24px 36px;color:var(--muted);font-size:13px}
   .node{cursor:pointer} .node text{font-size:11px;fill:var(--ink)} .node:hover circle{stroke:var(--accent);stroke-width:2}
+  #dist{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-top:16px}
+  #dist h2{font-size:17px;margin:0 0 10px} #dist .bar{margin:0}
+  #distResult{margin-top:12px;font-size:14px;line-height:1.9}
+  #distResult .path b{color:var(--accent)} #distResult .muted{color:var(--muted)}
 </style>
 </head>
 <body>
@@ -46,6 +50,15 @@
     </div>
     <svg id="graph" viewBox="0 0 760 560" role="img"></svg>
     <div class="legend" id="legend"></div>
+    <div id="dist">
+      <h2 id="distTitle"></h2>
+      <div class="bar">
+        <input id="distA" list="names" autocomplete="off">
+        <input id="distB" list="names" autocomplete="off">
+        <button id="distBtn"></button>
+      </div>
+      <div id="distResult"></div>
+    </div>
   </section>
   <aside id="card"></aside>
 </main>
@@ -60,6 +73,10 @@ const I18N = {
       legCollab:"学术协作（同圈高频合著）",
       papersIn:"入图论文", years:"活跃年份", inst:"机构", topics:"方向", top:"Top 合作者",
       rep:"代表作", together:"篇合著",
+      distTitle:"两人距离 / 共同祖先（师承图）", distA:"学者 A，如 Shanthi Pavan", distB:"学者 B，如 David J. Allstot",
+      distBtn:"查询", distSteps:n=>`师承距离 ${n} 步`, distSame:"同一人", distNone:"师承图中暂无路径相连",
+      distNotFound:"未找到该学者，请从下拉建议中选择", distAncestor:"共同祖先", distGen:(a,b)=>`A 上溯 ${a} 代 · B 上溯 ${b} 代`,
+      distNoAncestor:"无共同祖先记录",
       foot:"精选实质分支，非排名、非完整名单；中性呈现可核查的公开学术信息。师承边经证据审核后入图，更正通道见仓库 docs/contributing.md。数据：Crossref / OpenAlex 开放元数据，CC BY 4.0。"},
   en:{tag:"Who mentored whom, who works with whom — an IC academic genealogy (PLL/VCO prototype)",
       search:"Search a scholar, e.g. Razavi / Hung", persons:"Scholars", papers:"Papers in scope",
@@ -68,6 +85,10 @@ const I18N = {
       legCollab:"Intellectual collaboration (frequent co-authors)",
       papersIn:"Papers in scope", years:"Active years", inst:"Institutions", topics:"Directions",
       top:"Top collaborators", rep:"Selected papers", together:"joint papers",
+      distTitle:"Distance / common ancestors (advisor graph)", distA:"Scholar A, e.g. Shanthi Pavan", distB:"Scholar B, e.g. David J. Allstot",
+      distBtn:"Query", distSteps:n=>`Advisor-graph distance: ${n} step(s)`, distSame:"Same person", distNone:"No path in the advisor graph yet",
+      distNotFound:"Scholar not found; pick from the suggestions", distAncestor:"Common ancestors", distGen:(a,b)=>`A up ${a} gen · B up ${b} gen`,
+      distNoAncestor:"No common ancestor on record",
       foot:"Curated for substantive branches; not a ranking, not a complete list. Neutral, verifiable public academic information only. Advisor edges are added after evidence review; see docs/contributing.md for corrections. Data: Crossref / OpenAlex, CC BY 4.0."}
 };
 let lang = "zh";
@@ -87,10 +108,84 @@ for (const e of (G.advisor_edges||[])){
   advAdj.get(e.student).push({id:e.advisor,rel:e.relation_type});
   advAdj.get(e.advisor).push({id:e.student,rel:e.relation_type});
 }
+const advOf = new Map(), stuOf = new Map();
+for (const e of (G.advisor_edges||[])){
+  if(!advOf.has(e.student)) advOf.set(e.student,[]);
+  if(!stuOf.has(e.advisor)) stuOf.set(e.advisor,[]);
+  advOf.get(e.student).push(e.advisor);
+  stuOf.get(e.advisor).push(e.student);
+}
 let center = (G.persons.find(p=>p.paper_count>=3) || G.persons[0] || {}).id;
+let distPair = null;
+
+function resolveName(q){
+  q=(q||"").trim(); if(!q) return null;
+  const lq=q.toLowerCase();
+  const toks=lq.split(/[^a-z0-9]+/).filter(x=>x.length>1);
+  return G.persons.find(p=>p.name.toLowerCase()===lq||(p.name_zh&&p.name_zh===q))
+      || G.persons.find(p=>p.name.toLowerCase().includes(lq)||(p.name_zh&&p.name_zh.includes(q)))
+      || (toks.length>1 ? G.persons.find(p=>toks.every(x=>p.name.toLowerCase().includes(x))) : null) || null;
+}
+function bfsPath(a,b){
+  if(a===b) return [a];
+  const prev=new Map([[a,null]]), queue=[a];
+  while(queue.length){
+    const cur=queue.shift();
+    for(const nb of (advAdj.get(cur)||[]).map(x=>x.id)){
+      if(prev.has(nb)) continue;
+      prev.set(nb,cur);
+      if(nb===b){const path=[b]; let c=b; while(prev.get(c)){c=prev.get(c); path.unshift(c);} return path;}
+      queue.push(nb);
+    }
+  }
+  return null;
+}
+function ancestors(id){
+  const dist=new Map([[id,0]]), queue=[id];
+  while(queue.length){
+    const cur=queue.shift();
+    for(const adv of (advOf.get(cur)||[])){
+      if(dist.has(adv)) continue;
+      dist.set(adv,dist.get(cur)+1); queue.push(adv);
+    }
+  }
+  return dist;
+}
+function drawDist(){
+  const t=I18N[lang], el=document.getElementById("distResult");
+  document.getElementById("distTitle").textContent=t.distTitle;
+  document.getElementById("distA").placeholder=t.distA;
+  document.getElementById("distB").placeholder=t.distB;
+  document.getElementById("distBtn").textContent=t.distBtn;
+  if(!distPair){el.innerHTML="";return;}
+  const [pa,pb]=distPair;
+  if(!pa||!pb){el.innerHTML=`<span class="muted">${t.distNotFound}</span>`;return;}
+  if(pa.id===pb.id){el.innerHTML=t.distSame;return;}
+  const path=bfsPath(pa.id,pb.id);
+  let html="";
+  if(!path){html+=`<div>${t.distNone}</div>`;}
+  else{
+    const steps=path.map((id,i)=>{
+      const name=esc(disp(byId.get(id))||id);
+      if(i===0) return `<b>${name}</b>`;
+      const prevId=path[i-1];
+      const arrow=(advOf.get(id)||[]).includes(prevId)?"→":((advOf.get(prevId)||[]).includes(id)?"←":"—");
+      return ` ${arrow} <b>${name}</b>`;
+    }).join("");
+    html+=`<div>${t.distSteps(path.length-1)}</div><div class="path">${steps}</div>`;
+  }
+  const ancA=ancestors(pa.id), ancB=ancestors(pb.id);
+  const common=[...ancA.keys()].filter(id=>id!==pa.id&&id!==pb.id&&ancB.has(id))
+    .map(id=>({id,a:ancA.get(id),b:ancB.get(id)}))
+    .sort((x,y)=>(x.a+x.b)-(y.a+y.b)).slice(0,5);
+  html+=`<div>${t.distAncestor}: `+(common.length
+    ? common.map(c=>`<b>${esc(disp(byId.get(c.id))||c.id)}</b> <span class="muted">(${t.distGen(c.a,c.b)})</span>`).join(" · ")
+    : `<span class="muted">${t.distNoAncestor}</span>`)+`</div>`;
+  el.innerHTML=html;
+}
 
 function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
-function disp(p){return (lang==="zh"&&p&&p.name_zh)?`${p.name_zh} (${p.name})`:(p?p.name:"")}
+function disp(p){return (lang==="zh"&&p&&p.name_zh)?`${p.name_zh}${p.name_zh_type==="transliteration"?"（译）":""} (${p.name})`:(p?p.name:"")}
 function collaborators(id){return (adj.get(id)||[]).slice().sort((a,b)=>b.w-a.w)}
 
 function render(){
@@ -108,7 +203,7 @@ function render(){
      <span><i class="sw" style="background:#2f5d8a"></i>${t.legCoauthor}</span>
      <span><i class="sw" style="background:#7a9e7e"></i>${t.legCollab}</span>`;
   document.getElementById("foot").textContent = t.foot;
-  drawGraph(); drawCard();
+  drawGraph(); drawCard(); drawDist();
 }
 
 function drawGraph(){
@@ -177,6 +272,11 @@ document.getElementById("search").addEventListener("change",e=>{
   const hit=G.persons.find(p=>p.name.toLowerCase()===q||(p.name_zh&&p.name_zh===e.target.value.trim()))
         || G.persons.find(p=>p.name.toLowerCase().includes(q)||(p.name_zh&&p.name_zh.includes(e.target.value.trim())));
   if(hit){center=hit.id; e.target.value=hit.name; render();} else {e.target.value="";}
+});
+document.getElementById("distBtn").addEventListener("click",()=>{
+  distPair=[resolveName(document.getElementById("distA").value),
+            resolveName(document.getElementById("distB").value)];
+  drawDist();
 });
 document.getElementById("langBtn").addEventListener("click",()=>{
   lang = lang==="zh" ? "en" : "zh"; document.documentElement.lang = lang==="zh"?"zh-CN":"en"; render();

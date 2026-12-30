@@ -26,7 +26,10 @@ def load_name_zh():
         with open(path, newline="", encoding="utf-8") as f:
             for r in csv.DictReader(f):
                 if r.get("name") and r.get("name_zh"):
-                    zh[r["name"].strip()] = r["name_zh"].strip()
+                    z = r["name_zh"].strip()
+                    if (r.get("name_zh_type") or "").strip() == "transliteration":
+                        z += "（译）"
+                    zh[r["name"].strip()] = z
     return zh
 
 

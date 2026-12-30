@@ -1,4 +1,4 @@
-# STATE — 芯谱 Silicon Genealogy（2026-12-30 三期第一批）
+# STATE — 芯谱 Silicon Genealogy（2026-12-30 三期第二批）
 
 已公开：https://github.com/ai4icer/silicon-genealogy ，
 站点 https://ai4icer.github.io/silicon-genealogy/ 。
@@ -6,6 +6,28 @@
 全历史隐私复扫 0 命中后才推送。
 
 ## 已完成（实测数字）
+- 三期第二批（定向名单补全+距离功能+译名，2026-12-30）：新增师承边 205 条
+  （1,898→2,103），学者 4,912→5,114（stub 1,636→1,838），中文名证据
+  451→471 条（本名 +8 至 459；新增通行译名 12 条，name_zh_type 区分
+  native/transliteration，站点与文本树标「译」；应用节点 467→488，
+  师承端点中文名 194→211）。
+  批次：A 数字/EDA 定向 74（Horowitz 27、Olukotun 7、Deming Chen 20、
+  Martin D.F. Wong 13、Rutenbar UIUC 期 6、复旦徐鸿涛 1；东南数字/EDA
+  查无证据 0）；B 器件定向 118（Pop 40、Palacios 25、Klimeck 28、Ye 19、
+  Lundstrom 3、清华任天令 2/吴华强 1；钱鹤、中科院微电子查无可入边）；
+  C 遗留余者 13（Laskar 线 6、Tentzeris 4、Rebeiz 3、Wooley 0、
+  Kaiyuan Yang 仍无 Chair 原文 0）；D 译名 12（核查 89 人，图内留空 66，
+  通行译名须中文出版物/教材译本证据，绝不自创音译；Tsividis 通行译名
+  为希维迪斯非齐维迪斯）。
+  功能：站点新增两人距离/共同祖先查询（纯前端 BFS，中英双语，方向箭头
+  标注导师→学生）；自测 Gray→Tsividis→Shanthi Pavan 距离 2 步、
+  Pavan 与 Allstot 共同祖先 Gray（上溯 2/1 代）；Kinget 本人导师边仍缺
+  （KU Leuven 1996，未找到明确 advisor 原文），故 Kinget 与 Gray 一脉
+  暂无路径——任务示例链 Gray→Tsividis→Kinget 在数据中不存在（Kinget
+  非 Tsividis 学生），已按真实链验证并记录。
+  核查日志 docs/advisor-verification-phase3b-batchA-C.md 与
+  docs/name-zh-transliteration-phase3b-batchD.md；协调者抽查 PopLab
+  Past Members 整表与 Horowitz 组页原文一致。
 - 三期第一批（数字/EDA/器件，2026-12-30）：新增师承边 791 条
   （1,107→1,898），学者 4,158→4,912（stub 882→1,636），中文名证据
   385→451 条、应用节点 401→467、师承端点中文名 127→194。
@@ -111,8 +133,8 @@
 ## 与验收指标差距
 | 指标 | 目标 | 现状 |
 |---|---|---|
-| 入图学者 | ≥300 | 4,912 ✅ |
-| 师承边（带证据） | ≥180 | 1,898 ✅ |
+| 入图学者 | ≥300 | 5,114 ✅ |
+| 师承边（带证据） | ≥180 | 2,103 ✅ |
 | 师承抽检准确率 | ≥96%（50 条） | 关系 50/50；weak 9 条已补锚 |
 | 节点展开 | <800ms | ✅ avg 0.59ms / p95 1.11ms / max 1.84ms（Node DOM-stub 计算口径，100 次；数据解析 avg 24ms） |
 
@@ -126,9 +148,9 @@
 3. 剩余 15 篇未匹配（Crossref 相似度均 <0.85）；affiliation 已清零，
    OpenAlex 重置后可再回填机构轨迹。
 4. 消歧 v2（机构轨迹+二度合著）。
-5. 三期第二批建议：Stanford Horowitz/Olukotun、UCLA Ken Yang、GT 数字组
-   其余、复旦/东南数字与 EDA 组（无整表待定向名单）；UIUC EDA
-   （Deming Chen/Martin Wong/Rutenbar 无整表）、复旦曾璇组；
-   Stanford Pop/Palacios、Purdue Lundstrom/Klimeck/Ye、清华器件组
-   （任天令/吴华强/钱鹤）、中科院微电子；Wooley/Laskar/Tentzeris/
-   Rebeiz 余者与 Kaiyuan Yang Chair 页；两人距离/共同祖先、公开 API。
+5. 三期第二批已完成（定向补全+距离功能+译名）。后续：UCLA Ken Yang、
+   GT 数字组其余、复旦曾璇组/东南数字 EDA（查无证据待新源）、
+   Rutenbar CMU 期约 30 人、Martin Wong 余约 50 人、Palacios/Klimeck
+   覆盖缺口、钱鹤/中科院微电子（学位论文库导师字段）、Wooley/Laskar/
+   Tentzeris/Rebeiz 余者、Kaiyuan Yang Chair 页、Kinget 本人导师边、
+   译名留空 66 人待中文出版物证据；公开 API、申研匹配、协作模式画像。

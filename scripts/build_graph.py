@@ -331,12 +331,14 @@ def load_name_zh(persons):
     with open(path, encoding="utf-8", newline="") as f:
         for r in csv.DictReader(f):
             if r.get("name") and r.get("name_zh") and r.get("evidence_url"):
-                zh[norm_name(r["name"])] = r["name_zh"].strip()
+                # name_zh_type: native=本名（默认）/ transliteration=通行译名
+                zh[norm_name(r["name"])] = (r["name_zh"].strip(),
+                    (r.get("name_zh_type") or "native").strip() or "native")
     n = 0
     for p in persons:
         z = zh.get(norm_name(p["name"]))
         if z:
-            p["name_zh"] = z
+            p["name_zh"], p["name_zh_type"] = z
             n += 1
     return n
 
@@ -369,7 +371,7 @@ def cmd_build():
     (ROOT / "data/graph.json").write_text(
         json.dumps(graph, ensure_ascii=False), encoding="utf-8")
     # 站点精简数据（file:// 可直接加载，无跨域问题）
-    slim = {"persons": [{k: p.get(k) for k in ("id", "name", "name_zh", "fields", "institutions", "topics",
+    slim = {"persons": [{k: p.get(k) for k in ("id", "name", "name_zh", "name_zh_type", "fields", "institutions", "topics",
              "paper_count", "first_year", "last_year", "papers")} for p in persons],
             "edges": [{"source": e["source"], "target": e["target"], "weight": e["weight"]}
                       for e in edges],
@@ -386,6 +388,7 @@ def cmd_build():
              "persons_ge2_papers": sum(1 for p in persons if p["paper_count"] >= 2),
              "institutions_covered": len({i for p in persons for i in p["institutions"]}),
              "name_zh_count": name_zh_count,
+             "name_zh_transliteration_count": sum(1 for p in persons if p.get("name_zh_type") == "transliteration"),
              "field_counts": field_counts,
              "name_zh_endpoint_count": sum(1 for p in persons if p.get("name_zh") and p["id"] in endpoint_ids),
              "top_persons": [{"name": p["name"], "papers": p["paper_count"]}

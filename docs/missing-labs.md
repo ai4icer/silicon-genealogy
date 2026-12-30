@@ -1,4 +1,4 @@
-# 缺失清单 — 实验室批次核查状态（三期第一批，2026-12-30）
+# 缺失清单 — 实验室批次核查状态（三期第二批，2026-12-30）
 
 生产法：按实验室/学院批次整表核，记录已查/未查/无公开名单与每批修正数。
 
@@ -74,3 +74,11 @@
 | B EDA | 285 | Sangiovanni-Vincentelli 85、Cong 补 25、UT Austin Pan 72、Kahng 35、Markov 12、清华喻文健 31/王泽毅 11；UIUC EDA 无整表、复旦曾璇组非学位措辞未入；EDA Family Tree 仅作线索、边回原始页 |
 | C 器件/工艺 | 274 | Berkeley Hu 75、Stanford Wong 72、MIT del Alamo 19、Purdue Alam 21、GT Cressler 66/Khan 7、北大器件组 5；Nishi/Saraswat/Antoniadis 仅单例，Pop/Palacios/Lundstrom/Klimeck/Ye 延期，清华/中科院器件组无整表 |
 | D 二期遗留 | 37 | Makinwa 5（429 三页全核到）、VT CPES 3（全核到）、Wooley 2/Laskar 5/Tentzeris 7/Rebeiz 7、东南/上交 8；Kaiyuan Yang 仍无 Chair 原文，Wooley/Laskar/Tentzeris/Rebeiz 余者待原文页 |
+
+## 三期第二批（定向名单补全+译名，+205 边，1,898→2,103）
+| 批次 | 入边 | 备注 |
+|---|---|---|
+| A 数字/EDA 定向 | 74 | Horowitz 27、Olukotun 7、Deming Chen 20、Martin Wong 13、Rutenbar UIUC 期 6、复旦 1；东南数字/EDA 查无证据；Rutenbar CMU 期约 30 人、Wong 余约 50 人待后续 |
+| B 器件定向 | 118 | Pop 40、Palacios 25、Klimeck 28、Ye 19、Lundstrom 3、清华任天令 2/吴华强 1；钱鹤、中科院微电子查无可入边（学位论文库导师字段待补） |
+| C 遗留余者 | 13 | Laskar 线 6、Tentzeris 4、Rebeiz 3；Wooley 0、Kaiyuan Yang 仍无 Chair 原文 |
+| D 通行译名 | 12 条 | 核查 89 人，图内留空 66（无通行译法/仅 AI 百科音译不收）；name_zh_type=native/transliteration，译名标「译」 |
