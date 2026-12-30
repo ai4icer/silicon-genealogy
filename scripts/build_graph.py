@@ -271,7 +271,7 @@ def build_graph():
             "paper_count": p["paper_count"], "first_year": p["first_year"],
             "last_year": p["last_year"], "papers": p["papers"],
             # 以下字段由师承核查/社区贡献填充（EDA Family Tree / Caltech CHIC 借鉴），可空
-            "name_zh": None,
+            "name_zh": None, "fields": ["pll"],
             "degree_institution": None, "degree_year": None,
             "career_path": [], "industry_destination": None})
     person_list.sort(key=lambda p: -p["paper_count"])
@@ -299,7 +299,7 @@ def load_advisor_edges(persons):
             stubs[key] = {"id": sid, "name": name.strip(), "orcid": None,
                           "institutions": [], "topics": [], "venues": {},
                           "paper_count": 0, "first_year": None, "last_year": None,
-                          "papers": [], "name_zh": None, "degree_institution": None,
+                          "papers": [], "name_zh": None, "fields": [], "degree_institution": None,
                           "degree_year": None, "career_path": [],
                           "industry_destination": None, "stub": True}
             by_name[key] = sid
@@ -340,17 +340,36 @@ def load_name_zh(persons):
             n += 1
     return n
 
+def load_field_tags(persons):
+    """领域标签（data/field_tags.csv，二期模拟/RF批次）：analog/rf，
+    与种子 PLL 圈（默认 pll）区分；一人可多标签。返回标签计数。"""
+    from collections import Counter
+    path = ROOT / "data/field_tags.csv"
+    if not path.exists():
+        return {}
+    tags = {}
+    with open(path, encoding="utf-8", newline="") as f:
+        for r in csv.DictReader(f):
+            if r.get("name") and r.get("field"):
+                tags.setdefault(norm_name(r["name"]), set()).add(r["field"].strip())
+    for p in persons:
+        t = tags.get(norm_name(p["name"]))
+        if t:
+            p["fields"] = sorted(set(p.get("fields") or []) | t)
+    return dict(Counter(f for p in persons for f in p.get("fields") or []))
+
 def cmd_build():
     persons, edges, papers = build_graph()
     advisor_edges, stubs = load_advisor_edges(persons)
     persons = persons + stubs
     name_zh_count = load_name_zh(persons)
+    field_counts = load_field_tags(persons)
     graph = {"persons": persons, "coauthor_edges": edges, "papers": papers,
              "advisor_edges": advisor_edges}
     (ROOT / "data/graph.json").write_text(
         json.dumps(graph, ensure_ascii=False), encoding="utf-8")
     # 站点精简数据（file:// 可直接加载，无跨域问题）
-    slim = {"persons": [{k: p.get(k) for k in ("id", "name", "name_zh", "institutions", "topics",
+    slim = {"persons": [{k: p.get(k) for k in ("id", "name", "name_zh", "fields", "institutions", "topics",
              "paper_count", "first_year", "last_year", "papers")} for p in persons],
             "edges": [{"source": e["source"], "target": e["target"], "weight": e["weight"]}
                       for e in edges],
@@ -367,6 +386,7 @@ def cmd_build():
              "persons_ge2_papers": sum(1 for p in persons if p["paper_count"] >= 2),
              "institutions_covered": len({i for p in persons for i in p["institutions"]}),
              "name_zh_count": name_zh_count,
+             "field_counts": field_counts,
              "name_zh_endpoint_count": sum(1 for p in persons if p.get("name_zh") and p["id"] in endpoint_ids),
              "top_persons": [{"name": p["name"], "papers": p["paper_count"]}
                              for p in persons[:10]]}

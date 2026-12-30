@@ -8,12 +8,12 @@
 
 | 入图学者 Scholars | 已证实师承边 Verified mentorship edges | 合作边 Collaboration edges | 入图论文 Papers |
 |---:|---:|---:|---:|
-| **3,601** | **492** | **12,560** | **1,275**（种子 seed 1,295） |
+| **3,883** | **796** | **12,560** | **1,275**（种子 seed 1,295） |
 
-每条师承边都带证据链接；抽检 50 条关系，50/50 可溯源。中文名仅在有公开证据时填写（当前 339 条证据记录，中文界面优先显示、支持中文搜索）。
+每条师承边都带证据链接；抽检 50 条关系，50/50 可溯源。中文名仅在有公开证据时填写（当前 366 条证据记录，中文界面优先显示、支持中文搜索）。
 Every mentorship edge carries an evidence link; in a spot check of 50
 relations, 50/50 traced back to a source. Chinese names are shown only
-where a public source verifies them (339 evidence records so far).
+where a public source verifies them (366 evidence records so far).
 
 ## 这是什么 / What this is
 
@@ -21,7 +21,7 @@ where a public source verifies them (339 evidence records so far).
 梳理学者之间的师承关系与合作关系，并呈现各研究方向的传承与演进。
 它为准备申请研究生的同学提供一张可查证的地图——在选择导师之前，
 先看清一个课题组从哪里来、与谁相连、正在往哪个方向走。
-当前覆盖以 PLL/VCO 圈为种子范围，逐步扩展。
+当前覆盖以 PLL/VCO 圈为种子范围，二期已扩至模拟/RF 全域（Berkeley Gray/Meyer、Stanford Murmann/Wooley、MIT、Columbia Tsividis、Georgia Tech/UCSD/UT Dallas/Caltech、中国六校等批次），人物带 pll/analog/rf 领域标签。
 
 Silicon Genealogy is an academic genealogy map of integrated-circuit
 design. Built from published papers and public records, it traces
@@ -29,7 +29,7 @@ mentorship and collaboration among researchers and shows how research
 directions are inherited and evolve. For students preparing for graduate
 school, it offers a verifiable map: before choosing an advisor, see where
 a group comes from, whom it connects to, and where it is heading.
-Current coverage starts from the PLL/VCO community and expands from there.
+Coverage starts from the PLL/VCO community and now extends into analog/RF (Berkeley Gray/Meyer, Stanford Murmann/Wooley, MIT, Columbia Tsividis, Georgia Tech/UCSD/UT Dallas/Caltech, and six Chinese universities), with pll/analog/rf field tags per person.
 
 ## 与 SiliconPath 的分工 / How it relates to SiliconPath
 

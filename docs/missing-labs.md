@@ -1,4 +1,4 @@
-# 缺失清单 — 实验室批次核查状态（第五切片，2026-12-30）
+# 缺失清单 — 实验室批次核查状态（二期第一批，2026-12-30）
 
 生产法：按实验室/学院批次整表核，记录已查/未查/无公开名单与每批修正数。
 
@@ -50,3 +50,11 @@
 - 第六切片 88 条 L2 候选全核：证实 10 / 证伪 8 / 无法证实 47 / already_verified 23，新增边 17（详见 advisor-verification-slice6-batchA/B.md）。
 - 第七切片 91 条候选全核：证实 1 / 证伪 10 / 无法证实 47 / already_verified 33，新增边 5（详见 advisor-verification-slice7.md）；候选重算 92 条，与已核重叠大、新增量递减。
 - 中文名：第六切片优先名单 220 条填上 78 人；第七切片目标池 412 条填上 117 人、留空 295 条（证据见 data/name_zh.csv，逐条见 name-zh-slice7-batch1-4.md）；池外约 650 条与留空者待后续批次。
+
+## 二期第一批（模拟/RF 全域，+304 边，492→796）
+| 批次 | 入边 | 备注 |
+|---|---|---|
+| A Berkeley Gray/Meyer + Stanford Murmann/Wooley | 113 | Gray 整表 40、Meyer 18、Murmann alumni 46、Wooley 逐条 6、本人导师 3；Wooley 早期学生无整表待学位库全量 |
+| B MIT + Columbia Tsividis | 103 | Tsividis alumni 30、Chandrakasan 27、Lee 21、Sodini 13、Perrott 5 等；Kinget 已有 27 边新增 0；Sodini/Lee 本人导师未核实 |
+| C Georgia Tech/UCSD/UT Dallas/Caltech | 56 | Hajimiri 补 10、Galton 余 6 清零、Rebeiz 13、Asbeck 5、Larson 4、GT 12、UTD 6；Laskar/Tentzeris/Rebeiz 毕业生远多于本批待补 |
+| D 中国六校 | 32 | 清华 7/复旦 9/电子科大 9/西电 4/东南 1/上交 2，中文名 +25；东南/上交名单源薄弱待定向补 |

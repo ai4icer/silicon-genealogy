@@ -1,4 +1,4 @@
-# STATE — 芯谱 Silicon Genealogy（2026-12-30 第八切片）
+# STATE — 芯谱 Silicon Genealogy（2026-12-30 二期第一批）
 
 已公开：https://github.com/ai4icer/silicon-genealogy ，
 站点 https://ai4icer.github.io/silicon-genealogy/ 。
@@ -6,10 +6,23 @@
 全历史隐私复扫 0 命中后才推送。
 
 ## 已完成（实测数字）
+- 二期第一批（模拟/RF 全域，2026-12-30）：新增师承边 304 条
+  （492→796），学者 3,601→3,883（新增 stub 282），中文名证据
+  339→366 条、应用节点 355→382、师承端点中文名 58→102。
+  批次：A Berkeley Gray 40/Meyer 18 + Stanford Murmann 46/Wooley 6
+  + 本人导师 3 = 113；B MIT（Chandrakasan 27/Lee 21/Sodini 13/
+  Perrott 5 等）+ Columbia Tsividis 30 = 103；C Caltech Hajimiri
+  补 10/UCSD Galton 余 6 清零+Rebeiz 13/Asbeck 5/Larson 4/
+  Georgia Tech 12/UT Dallas 6 = 56；D 中国六校（清华 7/复旦 9/
+  电子科大 9/西电 4/东南 1/上交 2）= 32，中文名 +25。
+  领域标签 fields（pll 默认/analog/rf，data/field_tags.csv）：
+  analog 212 人、rf 128 人、pll 3,276 人，站点人物卡显示。
+  核查日志 docs/advisor-verification-phase2-batchA-D.md；
+  协调者抽查 Gray/Murmann 整表原文一致。
 - 论文补全：种子 1,295 篇全部尝试，匹配 1,280 篇，入图论文 1,275 篇
   （第四切片 Crossref 顺序回收未匹配 125/140，剩余 15 未匹配，
   另 5 篇匹配但作者列表为空未入图）。
-- 入图学者 3,601 人（≥2 篇者 1,110 人，含师承 stub 节点 325 人），
+- 入图学者 3,883 人（≥2 篇者 1,110 人，含师承 stub 节点 607 人），
   合作边 12,560 条，机构覆盖 232 个（Crossref affiliation 回填；
   第七切片续跑 98 篇全部检查完毕、填入 29 篇/208 作者槽位，
   affiliation 未检查清零；OpenAlex 探针仍 429，约 14:04 UTC 重置）。
@@ -26,7 +39,7 @@
   排除韩国机构者，共 759 条（原估计约 650 条），端点/高产优先分 7 批。
   第八切片留空主因：未找到可确证公开证据 425、非中文名 110、
   同名无法区分 66、仅缩写 3。
-- 师承边已证实 **492 条**（第七切片 91 候选全核净增 5：证实 1 / 证伪 10 /
+- 师承边已证实 **796 条**（二期第一批 +304；此前 492 条）（第七切片 91 候选全核净增 5：证实 1 / 证伪 10 /
   无法证实 47 / already_verified 33，详见 docs/advisor-verification-slice7.md；
   第六切片 88 候选全核净增 17；
   第五切片净增 147：Berkeley 五导师
@@ -63,8 +76,8 @@
 ## 与验收指标差距
 | 指标 | 目标 | 现状 |
 |---|---|---|
-| 入图学者 | ≥300 | 3,601 ✅ |
-| 师承边（带证据） | ≥180 | 492 ✅ |
+| 入图学者 | ≥300 | 3,883 ✅ |
+| 师承边（带证据） | ≥180 | 796 ✅ |
 | 师承抽检准确率 | ≥96%（50 条） | 关系 50/50；weak 9 条已补锚 |
 | 节点展开 | <800ms | ✅ avg 0.59ms / p95 1.11ms / max 1.84ms（Node DOM-stub 计算口径，100 次；数据解析 avg 24ms） |
 
@@ -78,5 +91,6 @@
 3. 剩余 15 篇未匹配（Crossref 相似度均 <0.85）；affiliation 已清零，
    OpenAlex 重置后可再回填机构轨迹。
 4. 消歧 v2（机构轨迹+二度合著）。
-5. 二期生产法：按实验室/学院批次、缺失清单、交叉核查公开修正计数；
-   两人距离/共同祖先、公开 API。
+5. 二期第二批建议：Wooley 早期学生学位库全量、Laskar/Tentzeris/Rebeiz
+   毕业生补全、东南/上交/复旦定向名单、ADC 专线（Walden/Frank 等）、
+   电源/SerDes 批次；两人距离/共同祖先、公开 API。
