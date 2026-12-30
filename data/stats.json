@@ -2,22 +2,25 @@
  "seed_rows": 1295,
  "attempted": 1295,
  "matched_papers": 1275,
- "persons": 4158,
+ "persons": 4912,
  "coauthor_edges": 12560,
- "advisor_edges_verified": 1107,
- "stub_persons": 882,
+ "advisor_edges_verified": 1898,
+ "stub_persons": 1636,
  "persons_ge2_papers": 1110,
  "institutions_covered": 232,
- "name_zh_count": 401,
+ "name_zh_count": 467,
  "field_counts": {
   "pll": 3276,
   "serdes": 79,
-  "rf": 163,
+  "rf": 186,
   "adc": 73,
-  "analog": 226,
-  "power": 137
+  "analog": 233,
+  "eda": 262,
+  "digital": 201,
+  "device": 282,
+  "power": 142
  },
- "name_zh_endpoint_count": 127,
+ "name_zh_endpoint_count": 194,
  "top_persons": [
   {
    "name": "Robert Bogdan Staszewski",

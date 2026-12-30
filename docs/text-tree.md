@@ -1,6 +1,6 @@
 # 芯谱 Silicon Genealogy — 师承文本树
 
-已证实师承边 1107 条（每条证据见 data/advisor_edges.csv）。
+已证实师承边 1898 条（每条证据见 data/advisor_edges.csv）。
 缩进表示导师→学生；非 phd 关系显式标注。
 
 Akira Matsuzawa
@@ -11,6 +11,93 @@ Akira Matsuzawa
 Al-Thaddeus Avestruz
   - Xiaofan Cui (University of Michigan 2022)
   - Xin Zan (University of Michigan 2022)
+Alberto L. Sangiovanni-Vincentelli
+  - Ekachai Lelarasmee (University of California, Berkeley 1982)
+  - V. Visvanathan (University of California, Berkeley 1982)
+  - William T. Nye (University of California, Berkeley 1983)
+  - Giovanni De Micheli (University of California, Berkeley 1984)
+  - Jacob K. White (University of California, Berkeley 1985)
+  - Howard F.-H. Ko (University of California, Berkeley 1986)
+  - Ruey-Sing Wei (University of California, Berkeley 1986)
+  - Carl M. Sechen (University of California, Berkeley 1987)
+  - Hyungchul Shin (University of California, Berkeley 1987)
+  - David C. Riley (University of California, Berkeley 1988)
+  - Giorgio Casinovi (University of California, Berkeley 1988)
+  - Hormoz Yaghutiel (University of California, Berkeley 1988)
+  - Jyuo-Min Shyu (University of California, Berkeley 1988)
+  - Albert R. R. Wang (University of California, Berkeley 1989)
+  - Fabio I. Romeo (University of California, Berkeley 1989)
+  - Hi-Keung Ma (University of California, Berkeley 1989)
+  - Kenneth S. Kundert (University of California, Berkeley 1989)
+  - Richard L. Rudell (University of California, Berkeley 1989)
+  - Tammy T.-C. Huang (University of California, Berkeley 1989)
+  - Andrea Casotto (University of California, Berkeley 1991)
+  - Gregory B. Sorkin (University of California, Berkeley 1991)
+  - Kanwar J. Singh (University of California, Berkeley 1992)
+  - Linda S. Milor (University of California, Berkeley 1992)
+  - Luciano Lavagno (University of California, Berkeley 1992)
+  - Umakanta Choudhury (University of California, Berkeley 1992)
+  - Edward W. Y. Liu (University of California, Berkeley 1993)
+  - John M. Beardslee (University of California, Berkeley 1993)
+  - Narendra V. Shenoy (University of California, Berkeley 1993)
+  - Rajeev Murgai (University of California, Berkeley 1993)
+  - Arlindo M. Limede de Oliveira (University of California, Berkeley 1994)
+  - Eric R. Tomacruz (University of California, Berkeley 1994)
+  - Felice Balarin (University of California, Berkeley 1994)
+  - Henry C. Chang (University of California, Berkeley 1994)
+  - Edoardo Charbon (University of California, Berkeley 1995)
+    - Yongjia Li (Delft University of Technology 2015) [co-advised]
+  - Tiziano Villa (University of California, Berkeley 1995)
+  - Eric J. Felt (University of California, Berkeley 1996)
+  - Henry S.-W. Sheng (University of California, Berkeley 1996)
+  - Jagesh V. Sanghavi (University of California, Berkeley 1996)
+  - Thomas R. Shiple (University of California, Berkeley 1996)
+  - Alper Demir (University of California, Berkeley 1997)
+  - Desmond A. Kirkpatrick (University of California, Berkeley 1997)
+  - Amit Narayan (University of California, Berkeley 1998)
+  - Amit Mehrotra (University of California, Berkeley 1999)
+  - Iason Vassiliou (University of California, Berkeley 1999)
+  - Bassam Tabbara (University of California, Berkeley 2000)
+  - Harry C. C. Hsieh (University of California, Berkeley 2000)
+  - Mireille E. Broucke (University of California, Berkeley 2000)
+  - Wilsin Gosti (University of California, Berkeley 2000)
+  - Ken D. Yamaguchi (University of California, Berkeley 2001)
+  - Marco Sgroi (University of California, Berkeley 2002)
+  - Luca Daniel (University of California, Berkeley 2003)
+  - Claudio Pinello (University of California, Berkeley 2004)
+  - Luca Carloni (University of California, Berkeley 2004)
+  - Roberto Passerone (University of California, Berkeley 2004)
+  - Farinaz Koushanfar (University of California, Berkeley 2005)
+  - Fernando De Bernardinis (University of California, Berkeley 2005)
+  - Rong Chen (University of California, Berkeley 2005)
+  - Cong Liu (University of California, Berkeley 2006)
+  - Abhijit Davare (University of California, Berkeley 2007)
+  - Alvise Bonivento (University of California, Berkeley 2007)
+  - Douglas Michael Densmore (University of California, Berkeley 2007)
+  - Guang Yang (University of California, Berkeley 2007)
+  - Alessandro Pinto (University of California, Berkeley 2008)
+  - Arkadeb Ghosal (University of California, Berkeley 2008) [co-advised]
+  - Guoqiang Wang (University of California, Berkeley 2008)
+  - Haibo Zeng (University of California, Berkeley 2008)
+  - Qi Zhu (University of California, Berkeley 2008)
+  - Trevor Conrad Meyerowitz (University of California, Berkeley 2008)
+  - Yanmei Li (University of California, Berkeley 2008) [co-advised]
+  - Wei Zheng (University of California, Berkeley 2009)
+  - Mark Lee McKelvin Jr (University of California, Berkeley 2011)
+  - Xuening Sun (University of California, Berkeley 2011)
+  - Yang Yang (University of California, Berkeley 2012)
+  - Alberto Puggelli (University of California, Berkeley 2014) [co-advised]
+  - Chung-Wei Lin (University of California, Berkeley 2015)
+  - Liangpeng Guo (University of California, Berkeley 2015)
+  - Pierluigi Nuzzo (University of California, Berkeley 2015)
+  - Antonio Iannopollo (University of California, Berkeley 2018)
+  - Shromona Ghosh (University of California, Berkeley 2019)
+  - Baihong Jin (University of California, Berkeley 2020)
+  - Inigo Incer (University of California, Berkeley 2022)
+  - Xiangyu Yue (University of California, Berkeley 2022)
+  - Edward Kim (University of California, Berkeley 2023)
+  - Sheng-Jung Yu (University of California, Berkeley 2025)
+  - Tung-Wei Lin (University of California, Berkeley 2026)
 Alexandra von Meier
   - Kyle Brady (University of California, Berkeley 2020) [co-advised]
   - Jaimie Swartz (University of California, Berkeley 2022) [co-advised]
@@ -35,14 +122,77 @@ Andrea Leonardo Lacaita
   - Francesco Buccoleri (Politecnico di Milano 2024)
   - Giacomo Castoro (Politecnico di Milano 2025)
   - Michele Rossoni (Politecnico di Milano 2026)
+Andrew B. Kahng
+  - Igor L. Markov (University of California, Los Angeles 2001)
+    - Stephen M. Plaza (University of Michigan 2008) [co-advised]
+    - Arathi Ramani (University of Michigan)
+    - David Papa (University of Michigan)
+    - Dongjin Lee (University of Michigan)
+    - George Viamontes (University of Michigan)
+    - Hector J. Garcia (University of Michigan)
+    - Jarrod Roy (University of Michigan)
+    - Jin Hu (University of Michigan)
+    - Kai-hui Chang (University of Michigan)
+    - Myung-Chul Kim (University of Michigan)
+    - Saurabh Adya (University of Michigan)
+    - Smita Krishnaswamy (University of Michigan)
+  - Bangqi Xu (University of California, Los Angeles / San Diego)
+  - Bao Liu (University of California, Los Angeles / San Diego)
+  - Charles J. Alpert (University of California, Los Angeles / San Diego)
+  - Chul-Hong Park (University of California, Los Angeles / San Diego)
+  - Chung-Wen Albert Tsao (University of California, Los Angeles / San Diego)
+  - Dennis Jen-Hsin Huang (University of California, Los Angeles / San Diego)
+  - Gabriel Robins (University of California, Los Angeles / San Diego)
+  - Hyein Lee (University of California, Los Angeles / San Diego)
+  - Jiajia Li (University of California, Los Angeles / San Diego)
+  - Kambiz Samadi (University of California, Los Angeles / San Diego)
+  - Kei Masuko (University of California, Los Angeles / San Diego)
+  - Kenneth D. Boese (University of California, Los Angeles / San Diego)
+  - Kwangok Jeong (University of California, Los Angeles / San Diego)
+  - Kwangsoo Han (University of California, Los Angeles / San Diego)
+  - Lars Hagen (University of California, Los Angeles / San Diego)
+  - Lutong Wang (University of California, Los Angeles / San Diego)
+  - Mingyu Woo (University of California, Los Angeles / San Diego)
+  - Minsoo Kim (University of California, Los Angeles / San Diego)
+  - Puneet Gupta (University of California, Los Angeles / San Diego)
+  - Puneet Sharma (University of California, Los Angeles / San Diego)
+  - Qinke Wang (University of California, Los Angeles / San Diego)
+  - Rasit Topaloglu (University of California, Los Angeles / San Diego)
+  - Seokhyeong Kang (University of California, Los Angeles / San Diego)
+  - Sherief Reda (University of California, Los Angeles / San Diego)
+  - Siddhartha Nath (University of California, Los Angeles / San Diego)
+  - Stefanus Mantik (University of California, Los Angeles / San Diego)
+  - Sudhakar Muddu (University of California, Los Angeles / San Diego)
+  - Swamy Muddu (University of California, Los Angeles / San Diego)
+  - Tuck-Boon Chan (University of California, Los Angeles / San Diego)
+  - Vaishnav Srinivas (University of California, Los Angeles / San Diego)
+  - Wei-Ting (Jonas) Chan (University of California, Los Angeles / San Diego)
+  - Xu Xu (University of California, Los Angeles / San Diego)
+  - Yu Chen (University of California, Los Angeles / San Diego)
+  - Zhiang Wang (University of California, Los Angeles / San Diego)
 Asad M. Madni
-  - Yan Zhang (University of California, Los Angeles 2020) [co-advised]
+  - 张妍 (Yan Zhang) (University of California, Los Angeles 2020) [co-advised]
+Asif I. Khan
+  - Anthony Gaskell (Georgia Institute of Technology 2020) [ms]
+  - Sarah Lynch (Georgia Institute of Technology 2022)
+  - 王政 (Zheng Wang) (Georgia Institute of Technology 2022)
+    - 耿新林 (Xinlin Geng) (University of Electronic Science and Technology of China)
+    - 丁煜寒 (Yuhan Ding) (University of Electronic Science and Technology of China)
+    - 叶宗霖 (Zonglin Ye) (University of Electronic Science and Technology of China)
+  - Nujhat Tasneem (Georgia Institute of Technology 2023)
+  - Chinsung Park (Georgia Institute of Technology 2024)
+  - Nashrah Afroze (Georgia Institute of Technology 2026)
+  - Dipjyoti Das (Georgia Institute of Technology) [postdoc]
+Azad Naeemi
+  - Da Eun Shim (Georgia Institute of Technology 2023) [co-advised]
 池保勇 (Baoyong Chi)
   - Taikun Ma (Tsinghua University 2022)
   - Pingda Guan (Tsinghua University 2023)
   - Qixiu Wu (Tsinghua University 2024)
   - 黄向荣 (Xiangrong Huang) (Tsinghua University 2024)
   - Yaqian Sun (Tsinghua University 2025)
+夏彬 (Bin Xia)
+  - 张妍 (Yan Zhang) (Shanghai Jiao Tong University 2025) [co-advised]
 张波 (Bo Zhang)
   - 钱慧珍 (Huizhen Jenny Qian) (University of Electronic Science and Technology of China) [co-advised]
   - 陈万军 (Wanjun Chen) (University of Electronic Science and Technology of China)
@@ -94,6 +244,8 @@ Borivoje Nikolic
   - Sunjin Choi (University of California, Berkeley 2026) [co-advised]
 Bram Nauta
   - 高翔 (Xiang Gao) (University of Twente 2010)
+C. P. Wong
+  - Lara J. Martin (Georgia Institute of Technology 2008) [co-advised]
 俞捷 (C. Patrick Yue)
   - 路延 (Yan Lu) (Hong Kong University of Science and Technology 2013)
   - 潘权 (Quan Pan) (Hong Kong University of Science and Technology 2014)
@@ -113,6 +265,8 @@ Bram Nauta
 Carlo Samori
   - Giovanni Marucci (Politecnico di Milano 2015)
   - Michele Rocco (Politecnico di Milano 2026)
+余超 (Chao Yu)
+  - 陆倩云 (Qianyun Lu) (Southeast University) [ms]
 Chi Hang Chan
   - 张红帅 (Hongshuai Zhang) (University of Macau 2023)
   - Kai Xing (University of Macau 2023)
@@ -165,6 +319,8 @@ Daryl Egbert Hooper
     - Christopher D. Hull (University of California, Berkeley 1992)
     - Cynthia D. Keys (University of California, Berkeley 1994)
     - Ranjit Gharpurey (University of California, Berkeley 1995)
+      - Ki Yong Kim (The University of Texas at Austin 2022) [co-advised]
+      - Venkata Suresh Rayudu (The University of Texas at Austin 2023) [co-advised]
     - Keng L. Fong (University of California, Berkeley 1997)
     - Ali M. Niknejad (University of California, Berkeley 2000)
       - Mounir Bohsali (University of California, Berkeley 2008)
@@ -296,6 +452,8 @@ Dennis Sylvester
   - Mingoo Seok (University of Michigan 2011)
     - Teng Yang (Columbia University 2021) [co-advised]
   - Dongsuk Jeon (University of Michigan 2014)
+Dimitri Antoniadis
+  - Lisa Su (Massachusetts Institute of Technology) [co-advised]
 Donald O. Pederson
   - Bruce A. Wooley (University of California, Berkeley 1970)
     - Bernhard Boser (Stanford University 1988)
@@ -348,7 +506,7 @@ Donald O. Pederson
         - Vlad Kesler (Stanford University 2022) [co-advised]
         - Gift Nyikayaramba (Stanford University 2023)
         - Massimo Giordano (Stanford University 2023)
-        - Qianyun Lu (Stanford University 2023)
+        - 陆倩云 (Qianyun Lu) (Stanford University 2023)
       - Xuesong Jiang (University of California, Berkeley 2003)
       - Vladimir P. Petkov (University of California, Berkeley 2004)
       - Baris Cagdaser (University of California, Berkeley 2005)
@@ -394,6 +552,7 @@ Donald O. Pederson
       - 李泰成 (Tai-Cheng Lee) (University of California, Los Angeles)
     - Louis Albert Williams III (Stanford University 1993)
     - Adrian Karl Ong (Stanford University 1999)
+    - Bharadwaj S. Amrutur (Stanford University 1999) [co-advised]
     - Joseph Michael Ingino Jr. (Stanford University 1999)
     - Katayoun Falakshahi (Stanford University 1999)
     - Min Xu (Stanford University 2001)
@@ -482,8 +641,6 @@ Douglas J. Hamilton
     - Meghdad Hajimorad (University of California, Berkeley 2011) [co-advised]
 Duncan Callaway
   - Ciaran Roberts (University of California, Berkeley 2023) [co-advised]
-Edoardo Charbon
-  - Yongjia Li (Delft University of Technology 2015) [co-advised]
 Elad Alon
   - Chintan Thakkar (University of California, Berkeley 2012)
   - Lingkai Kong (University of California, Berkeley 2012)
@@ -519,6 +676,7 @@ Euisik Yoon
   - Yu-Chih Chen (University of Michigan 2014)
   - Sung-Yun Park (University of Michigan 2016)
 Fabio Sebastiano
+  - Ugur Sonmez (Delft University of Technology 2020) [co-advised]
   - L.A. Enthoven (Delft University of Technology 2026) [co-advised]
 李泽元 (Fred C. Lee)
   - Richard Zhang (Virginia Tech 1998)
@@ -529,8 +687,10 @@ Fabio Sebastiano
   - 酈强 (Qiang Li) (Virginia Tech 2011)
     - Xuebing Chen (Virginia Tech 2014) [ms]
     - Yadong Lyu (Virginia Tech 2017) [co-advised]
+    - Bin Li (Virginia Polytechnic Institute and State University 2018)
     - Mohamed H. Ahmed (Virginia Tech 2019) [co-advised]
     - Owen Jong (Virginia Tech 2019) [ms]
+    - Junjie Feng (Virginia Polytechnic Institute and State University 2020)
     - Virginia Li (Virginia Tech 2021)
     - Ahmed Nabih (Virginia Tech 2023)
     - Feiyang Zhu (Virginia Tech 2023)
@@ -561,6 +721,7 @@ Fabio Sebastiano
     - Hemant Bishnoi (Virginia Tech 2013)
     - Zheng Chen (Virginia Tech 2013)
     - Marko Jaksic (Virginia Tech 2014)
+    - Xuning Zhang (Virginia Polytechnic Institute and State University 2014)
     - Sungjae Ohn (Virginia Tech 2019) [co-advised]
     - Keyao Sun (Virginia Tech 2021) [co-advised]
     - Yue Xu (Virginia Tech 2021)
@@ -575,8 +736,15 @@ Gabor Temes
   - Emanuel Caceres (Oregon State University 2018) [ms]
   - Pedram Payandehnia (Oregon State University 2018)
 Gabriel Rebeiz
+  - Curtis Ling (University of Michigan 1993)
+  - George V. Eleftheriades (University of Michigan 1993)
+  - Walid Ali-Ahmad (University of Michigan 1993)
+  - Chen-Yu Chi (University of Michigan 1995)
   - Sanjay Raman (University of Michigan 1998)
   - N. Scott Barker (University of Michigan 1999)
+  - Jeremy Muldavin (University of Michigan 2001)
+  - Guan-Leng Tan (University of Michigan 2002)
+  - Jad Rizk (University of Michigan 2003)
   - Kamran Entesari (University of Michigan 2006)
   - Jason W. May (University of California, San Diego 2009)
   - Tiku Yu (University of California, San Diego 2009)
@@ -593,8 +761,83 @@ Gabriel Rebeiz
   - Oguz Kazan (University of California, San Diego 2022)
   - Amr Ahmed (University of California, San Diego 2023)
   - Sultan Awad Ali Alqarni (University of California, San Diego 2024)
+Gary S. May
+  - Rana J. Pratap (Georgia Institute of Technology 2005) [co-advised]
 文光俊 (Guangjun Wen)
   - 刘佳欣 (Jiaxin Liu) (University of Electronic Science and Technology of China 2018)
+H.-S. Philip Wong
+  - Tejas Krishnamohan (Stanford University 2006) [co-advised]
+  - Jie Deng (Stanford University 2007)
+  - Gael F. Close (Stanford University 2008)
+  - Yuan Zhang (Stanford University 2008)
+  - Deji Akinwande (Stanford University 2009)
+  - Albert Lin (Stanford University 2010)
+  - Lan Wei (Stanford University 2010)
+  - Li-Wen Chang (Stanford University 2010)
+  - Saeroonter Oh (Stanford University 2010)
+  - SangBum Kim (Stanford University 2010)
+  - Arash Hazeghi (Stanford University 2011)
+  - Byoungil Lee (Stanford University 2011)
+  - Cara Beasley (Stanford University 2011)
+  - Jenny Hu (Stanford University 2011)
+  - Marissa Caldwell (Stanford University 2011)
+  - Jiale Liang (Stanford University 2012)
+  - Soogine Chong (Stanford University 2012)
+  - Xiangyu Chen (Stanford University 2012)
+  - Jason Parker (Stanford University 2013)
+  - Shimeng Yu (Stanford University 2013)
+  - Yi Wu (Stanford University 2013)
+  - Yun Chen (Stanford University 2013)
+  - Hong-Yu Chen (Stanford University 2014)
+  - Luckshita Liyanage (Stanford University 2014)
+  - Rakesh Jeyasingh (Stanford University 2014)
+  - Chiyui Ahn (Stanford University 2015)
+  - He Yi (Stanford University 2015)
+  - Kokab Baghbani Parizi (Stanford University 2015)
+  - Chi-Shuen Lee (Stanford University 2017)
+  - Scott Fong (Stanford University 2017)
+  - Sukru Burc Eryilmaz (Stanford University 2017)
+  - Joon Sohn (Stanford University 2018)
+  - Ling Li (Stanford University 2018)
+  - Chris Neumann (Stanford University 2019) [co-advised]
+  - Gregory Pitner (Stanford University 2019)
+  - Kye Okabe (Stanford University 2019)
+  - Mimi Yang (Stanford University 2019)
+  - Xiaolin Hu (Stanford University 2019)
+  - Ziwen Wang (Stanford University 2019)
+  - Ching-Hua Wang (Stanford University 2020)
+  - Rebecca Park (Stanford University 2020)
+  - Zizhen Jiang (Stanford University 2020)
+  - Alvin Universe Tang (Stanford University 2021)
+  - Haitong Li (Stanford University 2022) [co-advised]
+  - Maryann Tung (Stanford University 2022)
+  - Shengjun Qin (Stanford University 2022)
+  - Weier Wan (Stanford University 2022) [co-advised]
+  - Xin Zheng (Stanford University 2022)
+  - Zhouchangwan Yu (Stanford University 2022)
+  - Carlo Gilardi (Stanford University 2023)
+  - Qing Lin (Stanford University 2023)
+  - Wei-Chen Harry Chen (Stanford University 2025)
+  - Xiangjin Wu (Stanford University 2025) [co-advised]
+  - Shuhan Liu (Stanford University 2026)
+  - Daesung Lee (Stanford University) [postdoc]
+  - Duygu Kuzum (Stanford University) [postdoc]
+  - Gilad Zeevi (Stanford University) [postdoc]
+  - Jean Anne Currivan-Incorvia (Stanford University) [postdoc]
+  - Jesse Engel (Stanford University) [postdoc]
+  - Ji Cao (Stanford University) [postdoc]
+  - Jihun Rho (Stanford University) [postdoc]
+  - Jimin Kwon (Stanford University) [postdoc]
+  - Karl-Magnus Persson (Stanford University) [postdoc]
+  - Kerem Akarvardar (Stanford University) [postdoc]
+  - Raisul Islam (Stanford University) [postdoc]
+  - Rui Yang (Stanford University) [postdoc]
+  - Seunghyun Lee (Stanford University) [postdoc]
+  - Shengman Li (Stanford University) [postdoc]
+  - Stella Tang (Stanford University) [postdoc]
+  - Xiaoqing Xu (Stanford University) [postdoc]
+  - Ximeng Guan (Stanford University) [postdoc]
+  - Xinyu Bao (Stanford University) [postdoc]
 闵昊 (Hao Min)
   - 卢磊 (Lei Lu) (Fudan University) [co-advised]
 Hoi Lee
@@ -633,6 +876,13 @@ Howard Cam Luong
   - Bingwei Jiang (Hong Kong University of Science and Technology 2020)
   - 刘小龙 (Xiaolong Liu) (Hong Kong University of Science and Technology 2020)
   - Yang Gao (Hong Kong University of Science and Technology 2023)
+杨华中 (Huazhong Yang)
+  - 汪玉 (Yu Wang) (Tsinghua University 2007) [co-advised]
+    - 单羿 (Yi Shan) (Tsinghua University 2014)
+    - 夏立雪 (Lixue Xia) (Tsinghua University 2018) [co-advised]
+    - 戴国浩 (Guohao Dai) (Tsinghua University 2019)
+    - 宁雪妃 (Xuefei Ning) (Tsinghua University 2021) [co-advised]
+  - 宁雪妃 (Xuefei Ning) (Tsinghua University 2021) [co-advised]
 Ian Galton
   - Henrik Jensen (University of California, San Diego 1997)
   - Eric Fogleman (University of California, San Diego 2000)
@@ -697,6 +947,7 @@ James Kerr Roberge
 Jan Craninckx
   - Pratap Tumkur Renukaswamy (Vrije Universiteit Brussel 2023) [co-advised]
 Jan M. Rabaey
+  - Yanmei Li (University of California, Berkeley 2008) [co-advised]
   - Nam-Seog Kim (University of California, Berkeley 2016)
   - Christopher Sutardja (University of California, Berkeley 2017)
   - Wen Li (University of California, Berkeley 2017)
@@ -708,6 +959,193 @@ Jan M. Rabaey
   - Matthew Anderson (University of California, Berkeley 2022)
   - Sohum Datta (University of California, Berkeley 2022)
   - Youbin Kim (University of California, Berkeley 2024)
+丛京生 (Jason Cong)
+  - Eugene Ding (University of California, Los Angeles 1995)
+  - Cheng-Kok Koh (University of California, Los Angeles 1998)
+  - Patrick Madden (University of California, Los Angeles 1998)
+  - Chang Wu (University of California, Los Angeles 1999)
+  - Lei He (University of California, Los Angeles 1999)
+  - Yeanyow Hwang (University of California, Los Angeles 1999)
+  - David Z. Pan (University of California, Los Angeles 2000)
+    - Andy Havlir (The University of Texas at Austin 2005) [ms]
+    - Jun Liu (The University of Texas at Austin 2005) [ms]
+    - Haoxing Ren (The University of Texas at Austin 2006)
+    - Anand Ramalingam (The University of Texas at Austin 2007)
+    - Gang Xu (The University of Texas at Austin 2007)
+    - Tao Luo (The University of Texas at Austin 2007)
+    - Anand Rajaram (The University of Texas at Austin 2008)
+    - Emiliano Lozano (The University of Texas at Austin 2008) [ms]
+    - Katrina Lu (The University of Texas at Austin 2008) [ms]
+    - Minsik Cho (The University of Texas at Austin 2008)
+    - Varsha Dadlani (The University of Texas at Austin 2008) [ms]
+    - Anurag Kumar (The University of Texas at Austin 2009) [ms]
+    - Peng Yu (The University of Texas at Austin 2009)
+    - Sean Xiaokang Shi (The University of Texas at Austin 2009)
+    - Tony Quan (The University of Texas at Austin 2009) [ms]
+    - Ashutosh Chakraborty (The University of Texas at Austin 2010)
+    - Kun Yuan (The University of Texas at Austin 2010)
+    - Duo Ding (The University of Texas at Austin 2011)
+    - Jae-seok Yang (The University of Texas at Austin 2011)
+    - Wooyoung Jang (The University of Texas at Austin 2011)
+    - Yongchan (James) Ban (The University of Texas at Austin 2011)
+    - Boyang Zhang (The University of Texas at Austin 2012) [ms]
+    - Wen (Rein) Zhang (The University of Texas at Austin 2012) [ms]
+    - Jagmohan Singh (The University of Texas at Austin 2013) [ms]
+    - Samuel Ward (The University of Texas at Austin 2013)
+    - Yang Li (The University of Texas at Austin 2013) [ms]
+    - Bei Yu (The University of Texas at Austin 2014)
+    - Jhih-Rong (Jerrica) Gao (The University of Texas at Austin 2014)
+    - Jiwoo Pak (The University of Texas at Austin 2014)
+    - Yilin Zhang (The University of Texas at Austin 2014)
+    - Subhendu Roy (The University of Texas at Austin 2015)
+    - Xiaoqing Xu (The University of Texas at Austin 2017)
+    - Derong Liu (The University of Texas at Austin 2018)
+    - Jiaojiao Ou (The University of Texas at Austin 2018)
+    - Meng Li (The University of Texas at Austin 2018)
+    - Yibo Lin (The University of Texas at Austin 2018)
+    - Biying Xu (The University of Texas at Austin 2019)
+    - Joydeep Mitra (The University of Texas at Austin 2019)
+    - Shounak Dhar (The University of Texas at Austin 2019)
+    - Wuxi Li (The University of Texas at Austin 2019)
+    - Mohamed Baker Alawieh (The University of Texas at Austin 2020)
+    - Wei Ye (The University of Texas at Austin 2020)
+    - Zheng Zhao (The University of Texas at Austin 2020) [co-advised]
+    - Zhoufeng Ying (The University of Texas at Austin 2020) [co-advised]
+    - Miguel Francisco Gandara (The University of Texas at Austin 2021) [co-advised]
+    - Sungjin Hong (The University of Texas at Austin 2021) [co-advised]
+    - Yunfei Sun (The University of Texas at Austin 2021) [ms]
+    - Keren Zhu (The University of Texas at Austin 2022)
+    - Ki Yong Kim (The University of Texas at Austin 2022) [co-advised]
+    - Mingjie Liu (The University of Texas at Austin 2022)
+    - 施为 (Wei Shi) (The University of Texas at Austin 2022) [co-advised]
+    - Ahmet F. Budak (The University of Texas at Austin 2023)
+    - Chenghao Feng (The University of Texas at Austin 2023) [co-advised]
+    - Hao Chen (The University of Texas at Austin 2023)
+    - Jiaqi Gu (The University of Texas at Austin 2023) [co-advised]
+    - Venkata Suresh Rayudu (The University of Texas at Austin 2023) [co-advised]
+    - Zixuan Jiang (The University of Texas at Austin 2023)
+    - Rachel S. Rajarathnam (The University of Texas at Austin 2024)
+    - Hyunsu Chae (The University of Texas at Austin 2025)
+    - Yu-Kang Lin (The University of Texas at Austin 2025) [ms]
+    - Chen-Hao Hsu (The University of Texas at Austin 2026)
+    - Hanqing Zhu (The University of Texas at Austin 2026) [co-advised]
+    - Shupeng Ning (The University of Texas at Austin 2026) [co-advised]
+    - Arman Roohi (The University of Texas at Austin) [postdoc]
+    - Kiwoon Kim (The University of Texas at Austin) [ms]
+    - Shaolan Li (The University of Texas at Austin) [postdoc]
+    - Shuhan Zhang (The University of Texas at Austin) [postdoc]
+    - Suhail Ahmed (The University of Texas at Austin) [ms]
+    - Supriyo Maji (The University of Texas at Austin) [postdoc]
+    - Xiaohan Gao (The University of Texas at Austin) [postdoc]
+    - 唐希源 (Xiyuan Tang) (The University of Texas at Austin) [postdoc]
+    - You Li (The University of Texas at Austin) [postdoc]
+  - Songjie Xu (University of California, Los Angeles 2000)
+  - Sung Kyu Lim (University of California, Los Angeles 2000)
+    - Mongkol Ekpanyapong (Georgia Institute of Technology 2005)
+    - Ramprasad Ravichandran (Georgia Institute of Technology 2005) [ms]
+    - Jacob Minz (Georgia Institute of Technology 2006)
+    - Faik Baskaya (Georgia Institute of Technology 2009)
+    - Hemant Sane (Georgia Institute of Technology 2010) [ms]
+    - Michael Healy (Georgia Institute of Technology 2010)
+    - Dae Hyun Kim (Georgia Institute of Technology 2012)
+    - Krit Athikulwongse (Georgia Institute of Technology 2012)
+    - 赵鑫 (Xin Zhao) (Georgia Institute of Technology 2012)
+    - Young Joon Lee (Georgia Institute of Technology 2013)
+    - Mohit Pathak (Georgia Institute of Technology 2014) [ms]
+    - Moongon Jung (Georgia Institute of Technology 2014)
+    - Neela Lohith (Georgia Institute of Technology 2014) [ms]
+    - Shreepad Panth (Georgia Institute of Technology 2015)
+    - Taigon Song (Georgia Institute of Technology 2015)
+    - Yarui Peng (Georgia Institute of Technology 2016)
+    - Sandeep Samal (Georgia Institute of Technology 2017)
+    - Bon Woong Ku (Georgia Institute of Technology 2018)
+    - Kyungwook Chang (Georgia Institute of Technology 2018)
+    - Rakesh Perumal (Georgia Institute of Technology 2018) [ms]
+    - Anthony Agnesina (Georgia Institute of Technology 2022)
+    - Jinwoo Kim (Georgia Institute of Technology 2022)
+    - Sai Pentapati (Georgia Institute of Technology 2022)
+    - Da Eun Shim (Georgia Institute of Technology 2023) [co-advised]
+    - Gauthaman Murali (Georgia Institute of Technology 2023)
+    - Lingjun Zhu (Georgia Institute of Technology 2023)
+    - Nesara Bethur (Georgia Institute of Technology 2023) [ms]
+    - Sandra Shaji (Georgia Institute of Technology 2023) [ms]
+    - Yi-Chen Lu (Georgia Institute of Technology 2023)
+    - Aditya Iyer (Georgia Institute of Technology 2024) [ms]
+    - Pruek Vanna-iampikul (Georgia Institute of Technology 2024)
+    - Daniel Limbrick (Georgia Institute of Technology) [postdoc]
+    - Heechun Park (Georgia Institute of Technology) [postdoc]
+    - Junjong Lee (Georgia Institute of Technology) [postdoc]
+    - Junsik Yoon (Georgia Institute of Technology) [postdoc]
+  - Jie Fang (University of California, Los Angeles 2001)
+  - Chin-Chih Chang (University of California, Los Angeles 2002)
+  - Tianming Kong (University of California, Los Angeles 2002)
+  - Xin Yuan (University of California, Los Angeles 2003)
+  - Deming Chen (University of California, Los Angeles 2005)
+  - Michael Gang Chen (University of California, Los Angeles 2005)
+  - Michail Romesis (University of California, Los Angeles 2005)
+  - Guoling Han (University of California, Los Angeles 2006)
+  - Kenton Sze (University of California, Los Angeles 2006)
+  - Min Xie (University of California, Los Angeles 2006)
+  - 张妍 (Yan Zhang) (University of California, Los Angeles 2006)
+  - Yiping Fan (University of California, Los Angeles 2006)
+  - Yizhou Lin (University of California, Los Angeles 2006)
+  - Zhiru Zhang (University of California, Los Angeles 2006)
+  - Wei Jiang (University of California, Los Angeles 2009)
+  - Kirill Minkovich (University of California, Los Angeles 2010)
+  - Guojie Luo (University of California, Los Angeles 2011)
+  - Bin Liu (University of California, Los Angeles 2012)
+  - Chunyue Liu (University of California, Los Angeles 2012)
+  - Yi Zou (University of California, Los Angeles 2012)
+  - Karthik Gururaj (University of California, Los Angeles 2013)
+  - Hui Huang (University of California, Los Angeles 2014)
+  - Mo Xu (University of California, Los Angeles 2014) [ms]
+  - Sen Li (University of California, Los Angeles 2014) [ms]
+  - Bingjun Xiao (University of California, Los Angeles 2015)
+  - Di Wu (University of California, Los Angeles 2017)
+  - Muhuan Huang (University of California, Los Angeles 2017)
+  - Peng Wei (University of California, Los Angeles 2018)
+  - (Cody) Hao Yu (University of California, Los Angeles 2019)
+  - Peipei Zhou (University of California, Los Angeles 2019)
+  - Young-kyu Choi (University of California, Los Angeles 2019)
+  - Zhenyuan Ruan (University of California, Los Angeles 2019) [ms]
+  - Jie Wang (University of California, Los Angeles 2021)
+  - Yuze Chi (University of California, Los Angeles 2021)
+  - Licheng Guo (University of California, Los Angeles 2022)
+  - Weikang Qiao (University of California, Los Angeles 2022) [co-advised]
+  - Atefeh Sohrabizadeh (University of California, Los Angeles 2024)
+  - Jason Lau (University of California, Los Angeles 2024)
+  - Kelly Tsota (University of California, Los Angeles) [postdoc]
+  - Linghao Song (University of California, Los Angeles) [postdoc]
+  - Michael Lo (University of California, Los Angeles)
+  - Neha Prakriya (University of California, Los Angeles)
+  - Stéphane Pouget (University of California, Los Angeles)
+  - Suhail Basalama (University of California, Los Angeles)
+  - Wan-Hsuan Lin (University of California, Los Angeles)
+  - Yu-Ting Chen (University of California, Los Angeles)
+  - Zhe Chen (University of California, Los Angeles) [postdoc]
+  - Zhenman Fang (University of California, Los Angeles) [postdoc]
+Jayathi Murthy
+  - Satish K. Singh (Purdue University 2007) [co-advised]
+Jesús A. del Alamo
+  - Roxann Broughton-Blanchard (Massachusetts Institute of Technology 2000)
+  - James Fiorenza (Massachusetts Institute of Technology 2002)
+  - Jorg Scholvin (Massachusetts Institute of Technology 2006)
+  - Joyce Wu (Massachusetts Institute of Technology 2006)
+  - Anita Villanueva (Massachusetts Institute of Technology 2007)
+  - Niamh Waldron (Massachusetts Institute of Technology 2007)
+  - Jungwoo Joh (Massachusetts Institute of Technology 2009)
+  - Sefa Demirtas (Massachusetts Institute of Technology 2009) [ms]
+  - Usha Gogineni (Massachusetts Institute of Technology 2010)
+  - Ling Xia (Massachusetts Institute of Technology 2011)
+  - Donghyun Jin (Massachusetts Institute of Technology 2014)
+  - Jianqiang Lin (Massachusetts Institute of Technology 2015)
+  - Alex Guo (Massachusetts Institute of Technology 2016)
+  - Shireen Warnock (Massachusetts Institute of Technology 2017)
+  - Yufei Wu (Massachusetts Institute of Technology 2017)
+  - Yanjie Shao (Massachusetts Institute of Technology 2023)
+  - Chia-Yu Chen (Massachusetts Institute of Technology) [postdoc]
+  - Dae-Hyun Kim (Massachusetts Institute of Technology) [postdoc]
+  - Tae Woo Kim (Massachusetts Institute of Technology) [postdoc]
 吴建辉 (Jianhui Wu)
   - 陈超 (Chao Chen) (Southeast University)
 周健军 (Jianjun Zhou)
@@ -716,8 +1154,12 @@ Jan M. Rabaey
 徐佳伟 (Jiawei Xu)
   - 潘钦竞 (Qinjing Pan) (Fudan University) [co-advised]
   - 瞿天翔 (Tianxiang Qu) (Fudan University)
+Jim Plummer
+  - Tejas Krishnamohan (Stanford University 2006) [co-advised]
 Jin Liu
   - Chen Chen (University of Texas at Dallas 2022) [co-advised]
+康晋锋 (Jinfeng Kang)
+  - 杨昊璋 (Haozhang Yang) (Peking University)
 Joel L. Dawson
   - Jose L. Bohorquez (Massachusetts Institute of Technology 2010) [co-advised]
   - Tania Khanna (Massachusetts Institute of Technology 2012)
@@ -726,6 +1168,73 @@ Johanna Mathieu
 John Charles Wright
   - Rabia Tugce Yazicigil (Columbia University 2016) [co-advised]
   - Tanbir Haque (Columbia University 2019) [co-advised]
+John D. Cressler
+  - Alvin Joseph (Auburn University 1996)
+  - David Richey (Auburn University 1996)
+  - Bill Ansley (Auburn University 1998)
+  - Suraj Mathew (Auburn University 1999)
+  - David Sheridan (Auburn University 2000)
+  - Ying Li (Georgia Institute of Technology 2004)
+  - Zhenrong Jin (Georgia Institute of Technology 2004)
+  - Zhiyun Luo (Georgia Institute of Technology 2004)
+  - QingQing Liang (Georgia Institute of Technology 2005)
+  - Amit Bavisi (Georgia Institute of Technology 2006) [co-advised]
+  - Enhai Zhao (Georgia Institute of Technology 2006)
+  - Jon Comeau (Georgia Institute of Technology 2006)
+  - Lance Kuo (Georgia Institute of Technology 2006)
+  - Tianbing Chen (Georgia Institute of Technology 2006)
+  - Bhaskar Banerjee (Georgia Institute of Technology 2007) [co-advised]
+  - Chendong Zhu (Georgia Institute of Technology 2007)
+  - Ramkumar Krithivasan (Georgia Institute of Technology 2007)
+  - Yuan Lu (Georgia Institute of Technology 2007)
+  - Xiangtao Li (Georgia Institute of Technology 2008)
+  - Akil Sutton (Georgia Institute of Technology 2009)
+  - Aravind Appasamy (Georgia Institute of Technology 2009)
+  - Curtis Grens (Georgia Institute of Technology 2009)
+  - Joel Andrews (Georgia Institute of Technology 2009)
+  - Laleh Najafizadeh (Georgia Institute of Technology 2009)
+  - Marco Bellini (Georgia Institute of Technology 2009)
+  - Jiahui Yuan (Georgia Institute of Technology 2010)
+  - Tom Cheng (Georgia Institute of Technology 2010)
+  - Tushar Thrivikraman (Georgia Institute of Technology 2010)
+  - Anuj Madan (Georgia Institute of Technology 2011)
+  - John Poh (Georgia Institute of Technology 2011)
+  - Steve Horst (Georgia Institute of Technology 2011)
+  - Kurt Moen (Georgia Institute of Technology 2012)
+  - Rajan Arora (Georgia Institute of Technology 2012)
+  - Sachin Seth (Georgia Institute of Technology 2012)
+  - Stan Phillips (Georgia Institute of Technology 2012)
+  - Prabir Saha (Georgia Institute of Technology 2013)
+  - Ryan Diestelhorst (Georgia Institute of Technology 2013)
+  - Subu Shankar (Georgia Institute of Technology 2013)
+  - Duane Howard (Georgia Institute of Technology 2014)
+  - Farzad Inanlou (Georgia Institute of Technology 2014)
+  - Troy England (Georgia Institute of Technology 2014)
+  - Adilson Cardoso (Georgia Institute of Technology 2015)
+  - Partha Chakraborty (Georgia Institute of Technology 2015)
+  - Rob Schmid (Georgia Institute of Technology 2015)
+  - Seungwoo Jung (Georgia Institute of Technology 2015)
+  - Ickhyun Song (Georgia Institute of Technology 2016)
+  - Michael Oakley (Georgia Institute of Technology 2016)
+  - Nelson Lourenco (Georgia Institute of Technology 2016)
+  - Saeed Zeinolabedinzadeh (Georgia Institute of Technology 2017)
+  - Anup Omprakash (Georgia Institute of Technology 2018)
+  - Brian Wier (Georgia Institute of Technology 2018)
+  - Inchan Ju (Georgia Institute of Technology 2018)
+  - Uppili Raghunathan (Georgia Institute of Technology 2018)
+  - Zach Fleetwood (Georgia Institute of Technology 2018)
+  - Adrian Ildefonso (Georgia Institute of Technology 2020)
+  - Yunyi Gong (Georgia Institute of Technology 2020)
+  - Cliff Cheon (Georgia Institute of Technology 2021)
+  - Milad Frounchi (Georgia Institute of Technology 2021)
+  - Victor Ying (Georgia Institute of Technology 2021)
+  - George Tzintzarov (Georgia Institute of Technology 2022)
+  - Patrick Goley (Georgia Institute of Technology 2022)
+  - Sunil Rao (Georgia Institute of Technology 2022)
+  - Arya Moradinia (Georgia Institute of Technology 2023)
+  - Jeff Teng (Georgia Institute of Technology 2023)
+  - Mike Lee (Georgia Institute of Technology 2023)
+  - Sanghoon Lee (Georgia Institute of Technology 2023)
 John Long
   - S.T. Lim (Delft University of Technology 2010)
   - Jawad Hussain Qureshi (Delft University of Technology 2012)
@@ -734,17 +1243,146 @@ John Long
   - Chutham Sawigun (Delft University of Technology 2014) [co-advised]
   - Emil Totev (Delft University of Technology 2021) [co-advised]
 John Papapolymerou
+  - Dane Thompson (Georgia Institute of Technology 2006) [co-advised]
   - Symeon Nikolaou (Georgia Institute of Technology 2007) [co-advised]
   - Bo Pan (Georgia Institute of Technology 2008) [co-advised]
+John R. Whinnery
+  - 胡正明 (Chenming Hu) (University of California, Berkeley 1973)
+    - Clifford I. Drowley (University of California, Berkeley 1982)
+    - Min-hwa Chi (University of California, Berkeley 1982)
+    - Mong-Song Liang (University of California, Berkeley 1984)
+    - Simon M.-K. Tam (University of California, Berkeley 1984)
+    - Bing J. Sheu (University of California, Berkeley 1985)
+    - Kyle W. Terrill (University of California, Berkeley 1985)
+    - Di-Son Kuo (University of California, Berkeley 1986)
+    - Ih-Chin Chen (University of California, Berkeley 1986)
+    - Stephen E. Holland (University of California, Berkeley 1986)
+    - Albert T.-T. Wu (University of California, Berkeley 1987)
+    - Jeong Y. Choi (University of California, Berkeley 1987)
+    - Tung-Yi P. Chan (University of California, Berkeley 1987)
+    - Jack C.-Y. Lee (University of California, Berkeley 1988)
+    - Tong-Chern Ong (University of California, Berkeley 1988)
+    - Hans P. Zappe (University of California, Berkeley 1989)
+    - David Giandomenico (University of California, Berkeley 1990)
+    - James D. Burnett (University of California, Berkeley 1990)
+    - James E. Chung (University of California, Berkeley 1990)
+    - James E. Moon (University of California, Berkeley 1990)
+    - Peter George (University of California, Berkeley 1990)
+    - Yupin K. Fong (University of California, Berkeley 1990)
+    - Reza Moazzami (University of California, Berkeley 1991)
+    - Elyse Rosenbaum (University of California, Berkeley 1992)
+    - Jian Chen (University of California, Berkeley 1992)
+    - Hyungcheol Shin (University of California, Berkeley 1993)
+    - Khandker N. Quader (University of California, Berkeley 1993)
+    - Eric R. Minami (University of California, Berkeley 1994)
+    - Fariborz Assaderaghi (University of California, Berkeley 1994)
+    - Klaus F. Schuegraf (University of California, Berkeley 1994)
+    - Jiang Tao (University of California, Berkeley 1995)
+    - Chih-chieh King (University of California, Berkeley 1996)
+    - Hsing-Jen C. Wann (University of California, Berkeley 1996)
+    - Robert H. Tu (University of California, Berkeley 1996)
+    - Bin Yu (University of California, Berkeley 1997)
+    - Dennis Sinitsky (University of California, Berkeley 1997)
+    - Bruce W. McGaughy (University of California, Berkeley 1998)
+    - Donggun Park (University of California, Berkeley 1998)
+    - James C.-T. Chen (University of California, Berkeley 1998)
+    - Jone F. Chen (University of California, Berkeley 1998)
+    - Kai Chen (University of California, Berkeley 1998)
+    - S. Sundar Kumar Iyer (University of California, Berkeley 1998)
+    - Dennis M. Sylvester (University of California, Berkeley 1999)
+    - Kaustav Banerjee (University of California, Berkeley 1999)
+    - Wen-Chin Lee (University of California, Berkeley 1999)
+    - Ya-Chin King (University of California, Berkeley 1999)
+    - Michael E. Orshansky (University of California, Berkeley 2001)
+    - Nick Lindert (University of California, Berkeley 2001)
+    - Stephen H. S. Tang (University of California, Berkeley 2001)
+    - Xiaodong Jin (University of California, Berkeley 2001)
+    - Yang Kyu Choi (University of California, Berkeley 2001)
+    - Charles C. Kuo (University of California, Berkeley 2002)
+    - Igor Polishchuk (University of California, Berkeley 2002)
+    - Kanyu Cao (University of California, Berkeley 2002)
+    - Kevin J. Yang (University of California, Berkeley 2002)
+    - Pin Su (University of California, Berkeley 2002)
+    - Qiang Lu (University of California, Berkeley 2002)
+    - Yee-Chia Yeo (University of California, Berkeley 2002)
+    - Yu Cao (University of California, Berkeley 2002)
+    - Leland Chang (University of California, Berkeley 2003)
+    - Daewon Ha (University of California, Berkeley 2004)
+    - Chung-Hsun Lin (University of California, Berkeley 2007)
+    - Anupama Bowonder (University of California, Berkeley 2010)
+    - Pratik Ashvin Patel (University of California, Berkeley 2010)
+    - Darsen Lu (University of California, Berkeley 2011)
+    - Jemin Park (University of California, Berkeley 2011)
+    - Kanghoon Jeon (University of California, Berkeley 2012)
+    - Sriramkumar Venugopalan (University of California, Berkeley 2013)
+    - Chun Wing Yeung (University of California, Berkeley 2014)
+    - Juan Duarte (University of California, Berkeley 2018)
+    - Yen-Kai Lin (University of California, Berkeley 2019)
+    - Ming-Yen Kao (University of California, Berkeley 2022)
+    - Chien-Ting Tung (University of California, Berkeley 2025)
+John Wawrzynek
+  - Paul C. de Dood (University of California, Berkeley 1992)
+  - Thorsten H. von Eicken (University of California, Berkeley 1993) [co-advised]
+  - Gino T. Cheng (University of California, Berkeley 1994) [co-advised]
+  - Krste Asanović (University of California, Berkeley 1998)
+    - Zhangxi Tan (University of California, Berkeley 2013) [co-advised]
+    - Sarah Bird (University of California, Berkeley 2014) [co-advised]
+    - Brian Zimmer (University of California, Berkeley 2015) [co-advised]
+    - Andrew Waterman (University of California, Berkeley 2016) [co-advised]
+    - Henry Cook (University of California, Berkeley 2016) [co-advised]
+    - Scott Beamer (University of California, Berkeley 2016) [co-advised]
+    - Yunsup Lee (University of California, Berkeley 2016)
+    - Ben Keller (University of California, Berkeley 2017) [co-advised]
+    - Martin Maas (University of California, Berkeley 2017) [co-advised]
+    - Adam Izraelevitz (University of California, Berkeley 2019) [co-advised]
+    - Donggyu Kim (University of California, Berkeley 2019) [co-advised]
+    - Eric Love (University of California, Berkeley 2019)
+    - Ameer Haj Ali (University of California, Berkeley 2020) [co-advised]
+    - Albert Magyar (University of California, Berkeley 2021) [co-advised]
+    - Alon Amid (University of California, Berkeley 2021) [co-advised]
+    - Colin Schmidt (University of California, Berkeley 2021)
+    - David Biancolin (University of California, Berkeley 2021) [co-advised]
+    - Keertana Settaluri (University of California, Berkeley 2021) [co-advised]
+    - Dayeol Lee (University of California, Berkeley 2022)
+    - Hasan Genc (University of California, Berkeley 2024)
+    - Sagar Karandikar (University of California, Berkeley 2024)
+    - Abraham Gonzalez (University of California, Berkeley 2025) [co-advised]
+    - Jerry Zhao (University of California, Berkeley 2025) [co-advised]
+  - John R. Hauser (University of California, Berkeley 2000)
+  - Stylianos Perissakis (University of California, Berkeley 2000)
+  - Timothy J. Callahan (University of California, Berkeley 2002)
+  - Nicholas C. Weaver (University of California, Berkeley 2003)
+  - Randy R.-F. Huang (University of California, Berkeley 2004)
+  - Eylon Caspi (University of California, Berkeley 2005)
+  - Joseph C. Yeh (University of California, Berkeley 2005)
+  - Yury Markovskiy (University of California, Berkeley 2009)
+  - Marghoob Mohiyuddin (University of California, Berkeley 2012)
+  - Terry Esther Filiba (University of California, Berkeley 2013) [co-advised]
+  - Adam Megacz Joseph (University of California, Berkeley 2014)
+  - Shaoyi Cheng (University of California, Berkeley 2016)
+  - Simon Scott (University of California, Berkeley 2017)
+  - James Martin (University of California, Berkeley 2019)
+  - Qijing Huang (University of California, Berkeley 2021)
+  - Christopher Yarp (University of California, Berkeley 2022)
+  - Joshua Adkins (University of California, Berkeley 2022) [co-advised]
+  - Tan Nguyen (University of California, Berkeley 2023)
+  - Yukio Miyasaka (University of California, Berkeley 2025)
+  - Arya Reais-Parsi (University of California, Berkeley 2026)
+  - Josh Kang (University of California, Berkeley 2026)
 Joy Laskar
   - Joshua Bergman (Georgia Institute of Technology 2004)
   - Sangwoong Yoon (Georgia Institute of Technology 2004)
+  - Nuttapong Srirattana (Georgia Institute of Technology 2005) [co-advised]
+  - Rana J. Pratap (Georgia Institute of Technology 2005) [co-advised]
   - Young Sik Hur (Georgia Institute of Technology 2005)
   - Anand Raghavan (Georgia Institute of Technology 2007)
   - JinSung Park (Georgia Institute of Technology 2007)
   - Minsik Ahn (Georgia Institute of Technology 2007)
   - Sunitha Venkataraman (Georgia Institute of Technology 2007)
   - Jongmin Park (Georgia Institute of Technology 2009)
+  - Padmanava Sen (Georgia Institute of Technology)
+毛军发 (Junfa Mao)
+  - 张妍 (Yan Zhang) (Shanghai Jiao Tong University 2025) [co-advised]
 任俊彦 (Junyan Ren)
   - 陈诚 (Cheng Chen) (Fudan University 2005)
   - 陆雯青 (Wenqing Lu) (Fudan University 2011) [co-advised]
@@ -756,6 +1394,8 @@ Joy Laskar
 Kartikeya Mayaram
   - Hossein Mirzaie (Oregon State University 2018) [co-advised]
   - Hamidreza Maghami (Oregon State University 2019) [co-advised]
+Kaushik Roy
+  - Kun Hyuk Kang (Purdue University 2007) [co-advised]
 Kazuya Masu
   - Sho Ikeda (Tokyo Institute of Technology 2017)
 Kenichi Okada
@@ -778,9 +1418,14 @@ Kofi A. A. Makinwa
   - Muhammed Bolatkale (Delft University of Technology 2013) [co-advised]
   - Qinwen Fan (Delft University of Technology 2013)
   - Caspar van Vroonhoven (Delft University of Technology 2015)
+  - Hui Jiang (Delft University of Technology 2019) [co-advised]
   - Long Xu (Delft University of Technology 2020)
+  - Ugur Sonmez (Delft University of Technology 2020) [co-advised]
   - Md Shakil Akter (Delft University of Technology 2021) [co-advised]
   - Rohan Sehgal (Delft University of Technology 2021) [co-advised]
+  - Bahman Yousefzadeh (Delft University of Technology 2024)
+Krishna C. Saraswat
+  - Tejas Krishnamohan (Stanford University 2006)
 Kwang-Jin Koh
   - Dongseok Shin (Virginia Polytechnic Institute and State University 2017)
 Lawrence E. Larson
@@ -788,16 +1433,21 @@ Lawrence E. Larson
   - Alex Grichener (University of California, San Diego 2011) [co-advised]
   - Myoungbo Kwak (University of California, San Diego 2011)
   - Alireza Kheirkhahi (University of California, San Diego 2013)
+Luca Roselli
+  - Valeria Palazzari (University of Perugia 2003) [co-advised]
 Lucien Breems
   - Muhammed Bolatkale (Delft University of Technology 2013) [co-advised]
 羅文基 (Man-Kay Law)
   - 李家明 (Ka-Meng Lei) (University of Macau 2016) [co-advised]
 Manos M. Tentzeris
+  - Valeria Palazzari (University of Perugia 2003) [co-advised]
   - Nathan Adam Bushyager (Georgia Institute of Technology 2005)
+  - Dane Thompson (Georgia Institute of Technology 2006) [co-advised]
   - Gerald DeJean (Georgia Institute of Technology 2007)
     - Trang Thuy Thai (Georgia Institute of Technology 2013) [co-advised]
   - Symeon Nikolaou (Georgia Institute of Technology 2007) [co-advised]
   - Bo Pan (Georgia Institute of Technology 2008) [co-advised]
+  - Lara J. Martin (Georgia Institute of Technology 2008) [co-advised]
   - Li Yang (Georgia Institute of Technology 2009)
   - Jaehyouk Choi (Georgia Institute of Technology 2010)
     - Yongsun Lee (Ulsan National Institute of Science and Technology 2020)
@@ -824,12 +1474,21 @@ Manos M. Tentzeris
   - Soyeon Jeong (Georgia Institute of Technology 2020)
   - Tong-Hong Lin (Georgia Institute of Technology 2020)
   - Aline Eid (Georgia Institute of Technology 2021)
+  - Eui Min Jung (Georgia Institute of Technology 2021)
   - Xuanke He (Georgia Institute of Technology 2021)
   - Ajibayo Adeyeye (Georgia Institute of Technology 2022)
   - Ali Alreshaid (Georgia Institute of Technology 2022)
   - Yepu Cui (Georgia Institute of Technology 2022)
   - Charles Lynch (Georgia Institute of Technology 2023)
   - Kexin Hu (Georgia Institute of Technology 2024)
+Mark A. Horowitz
+  - Bharadwaj S. Amrutur (Stanford University 1999) [co-advised]
+Mark Horowitz
+  - 韩松 (Song Han) (Stanford University 2017) [co-advised]
+Mark Lundstrom
+  - Sayed Hasan (Purdue University 2006) [co-advised]
+  - Shuaib Salamat (Purdue University 2011) [co-advised]
+  - Changwook Jeong (Purdue University 2012) [co-advised]
 Maryam Saeedifard
   - Zexian Zeng (Georgia Institute of Technology 2026)
 张懋中 (Mau-Chung Frank Chang)
@@ -841,7 +1500,8 @@ Maryam Saeedifard
   - Zuow-Zun Chen (University of California, Los Angeles 2017)
   - Chien-Heng Wong (University of California, Los Angeles 2018)
   - Jieqiong Du (University of California, Los Angeles 2020)
-  - Yan Zhang (University of California, Los Angeles 2020) [co-advised]
+  - 张妍 (Yan Zhang) (University of California, Los Angeles 2020) [co-advised]
+  - Weikang Qiao (University of California, Los Angeles 2022) [co-advised]
 Maysam Ghovanloo
   - Hyung-Min Lee (Georgia Institute of Technology 2014)
   - Seung Bae Lee (Georgia Institute of Technology 2014)
@@ -878,6 +1538,28 @@ Mitchell D. Trott
     - Matthew Jeremiah Park (Massachusetts Institute of Technology 2009)
 Mona Jarrahi
   - 楊尚樺 (Shang-Hua Yang) (University of Michigan 2016)
+Muhammad Ashraful Alam
+  - Kainlu Low (Purdue University 2006) [ms]
+  - Sayed Hasan (Purdue University 2006)
+  - Haldun Kufluoglu (Purdue University 2007)
+  - Kun Hyuk Kang (Purdue University 2007)
+  - Nauman Butt (Purdue University 2007)
+  - Satish K. Singh (Purdue University 2007)
+  - Ninad Pimparkar (Purdue University 2008)
+  - Pradeep R. Nair (Purdue University 2008)
+  - Dhanoop Varghese (Purdue University 2009)
+  - Dhanya Varghese (Purdue University 2009) [ms]
+  - Ahmad E. Islam (Purdue University 2010)
+  - Jiaqi Yang (Purdue University 2011)
+  - Shuaib Salamat (Purdue University 2011)
+  - Changwook Jeong (Purdue University 2012)
+  - Jonghyun Go (Purdue University 2012)
+  - Muhammad Masuduzzaman (Purdue University 2012)
+  - Biswajit Ray (Purdue University 2013)
+  - Ruiyi Chen (Purdue University 2013)
+  - Sourabh Dongaonkar (Purdue University 2013)
+  - Ankit Jain (Purdue University 2014)
+  - Sambit Palit (Purdue University 2014)
 闫娜 (Na Yan)
   - 顾俊杰 (Junjie Gu) (Fudan University)
 孙楠 (Nan Sun)
@@ -952,19 +1634,33 @@ Peter R. Kinget
   - Teng Yang (Columbia University 2021) [co-advised]
   - Yudong Zhang (Columbia University 2021)
   - Zhaowen Wang (Columbia University 2022)
+Phillip E. Allen
+  - Nuttapong Srirattana (Georgia Institute of Technology 2005) [co-advised]
 Piet Wambacq
   - Julien Ryckaert (Vrije Universiteit Brussel 2007) [co-advised]
   - Sehoon Park (Vrije Universiteit Brussel 2022) [co-advised]
   - Zhiwei Zong (Vrije Universiteit Brussel 2022)
   - Pratap Tumkur Renukaswamy (Vrije Universiteit Brussel 2023) [co-advised]
   - Anirudh Praveen Kankuppe Raghavendra Swamy (Vrije Universiteit Brussel 2024)
+Ping K. Ko
+  - Albert T.-T. Wu (University of California, Berkeley 1987) [co-advised]
+  - James E. Moon (University of California, Berkeley 1990) [co-advised]
 唐璞山 (Pushan Tang)
   - 李天望 (Tianwang Li) (Fudan University 1998) [co-advised]
+黄芊芊 (Qianqian Huang)
+  - 王凯枫 (Kaifeng Wang) (Peking University)
 Ramesh Harjani
   - Sachin Kalia (University of Minnesota 2015)
 Rashaunda Henderson
   - Farhat Abbas (University of Texas at Dallas 2024)
   - Oscar Medina (University of Texas at Dallas 2024)
+Ray Chen
+  - Zheng Zhao (The University of Texas at Austin 2020) [co-advised]
+  - Zhoufeng Ying (The University of Texas at Austin 2020) [co-advised]
+  - Chenghao Feng (The University of Texas at Austin 2023) [co-advised]
+  - Jiaqi Gu (The University of Texas at Austin 2023) [co-advised]
+  - Hanqing Zhu (The University of Texas at Austin 2026) [co-advised]
+  - Shupeng Ning (The University of Texas at Austin 2026) [co-advised]
 Reza Lotfi
   - Yao Liu (Delft University of Technology 2017) [co-advised]
 Richard Brown
@@ -996,6 +1692,48 @@ Robert Bogdan Staszewski
   - 宗志锐 (Zhirui Zong) (Delft University of Technology 2019)
   - Yue Chen (Delft University of Technology 2022)
   - Zhong Gao (Delft University of Technology 2023) [co-advised]
+Robert K. Brayton
+  - Mehdi B. Kermani (University of California, Berkeley 1969)
+  - Patrick C. McGeer (University of California, Berkeley 1989)
+  - Herve J. Touati (University of California, Berkeley 1990)
+  - Sharad Malik (University of California, Berkeley 1990)
+  - Alexander Saldanha (University of California, Berkeley 1991)
+  - Antony P.-C. Ng (University of California, Berkeley 1992)
+  - Cho W. Moon (University of California, Berkeley 1992)
+  - Hamid Savoj (University of California, Berkeley 1992)
+  - William R. Bush (University of California, Berkeley 1992)
+  - Ellen M. Sentovich (University of California, Berkeley 1993)
+  - William K.-C. Lam (University of California, Berkeley 1993)
+  - Paul R. Stephan (University of California, Berkeley 1994)
+  - Yosinori Watanabe (University of California, Berkeley 1994)
+  - Timothy Y.-K. Kam (University of California, Berkeley 1995)
+  - Adnan Aziz (University of California, Berkeley 1996)
+  - Gitanjali M. Swamy (University of California, Berkeley 1996)
+  - Huey-yih Wang (University of California, Berkeley 1996)
+  - Ramin Hojati (University of California, Berkeley 1996)
+  - Vigyan Singhal (University of California, Berkeley 1996)
+  - Rajeev K. Ranjan (University of California, Berkeley 1997)
+  - Serdar Tasiran (University of California, Berkeley 1998)
+  - Sriram C. Krishnan (University of California, Berkeley 1998)
+  - Szu-Tsung Cheng (University of California, Berkeley 1998)
+  - Yuji Kukimoto (University of California, Berkeley 1998)
+  - Sunil P. Khatri (University of California, Berkeley 1999)
+  - Adrian J. Isles (University of California, Berkeley 2000)
+  - Mukul Ranjan Prasad (University of California, Berkeley 2001)
+  - Subarnarekha Sinha (University of California, Berkeley 2002)
+  - Fan Mo (University of California, Berkeley 2003)
+  - Yunjian Jiang (University of California, Berkeley 2003)
+  - Jie-Hong Roland Jiang (University of California, Berkeley 2004)
+  - Yinghua Li (University of California, Berkeley 2005)
+  - Philip Chong (University of California, Berkeley 2006)
+  - Satrajit Chatterjee (University of California, Berkeley 2007)
+  - Aaron P. Hurst (University of California, Berkeley 2008)
+  - Shauki Elassaad (University of California, Berkeley 2008)
+  - Mike Case (University of California, Berkeley 2009)
+  - Sayak Ray (University of California, Berkeley 2013)
+  - Jiang Long (University of California, Berkeley 2017)
+  - Yen-Sheng Ho (University of California, Berkeley 2017)
+  - Yu-Yun Dai (University of California, Berkeley 2017)
 Robert Pilawa-Podgurski
   - Pourya Assem (University of California, Berkeley 2020)
   - Wen Chuen Liu (University of California, Berkeley 2020)
@@ -1056,6 +1794,13 @@ Rolando Burgos
   - Keyao Sun (Virginia Tech 2021) [co-advised]
 Ronald Dreslinski
   - Morteza Fayazi (University of Michigan 2024) [co-advised]
+罗嵘 (Rong Luo)
+  - 夏立雪 (Lixue Xia) (Tsinghua University 2018) [co-advised]
+金荣洪 (Ronghong Jin)
+  - 丁子恒 (Ziheng Ding) (Shanghai Jiao Tong University 2021)
+黄如 (Ru Huang)
+  - 蔡溥阳 (Puyang Cai) (Peking University 2024)
+  - 符芷源 (Zhiyuan Fu) (Peking University 2024)
 Rui P. Martins
   - 譚錦榮 (Kam-Weng Tam) (University of Macau 2000) [co-advised]
   - 張毅 (Cheong Ngai) (University of Macau 2001)
@@ -1169,13 +1914,17 @@ Shadi Dayeh
   - Andrew Bourhis (University of California, San Diego) [co-advised]
 劉深淵 (Shen-Iuan Liu)
   - I-Ting Lee (National Taiwan University 2013)
-刘斯扬 (Siyang Liu)
-  - 李胜 (Sheng Li) (Southeast University) [co-advised]
+陆生礼 (Shengli Lu)
+  - 祝靖 (Jing Zhu) (Southeast University)
 Stefan Heinen
   - Ye Zhang (RWTH Aachen University 2016)
+Stoyan Nihtianov
+  - Hui Jiang (Delft University of Technology 2019) [co-advised]
 Terri Fiez
   - Hossein Mirzaie (Oregon State University 2018) [co-advised]
   - Hamidreza Maghami (Oregon State University 2019) [co-advised]
+Thomas A. Henzinger
+  - Arkadeb Ghosal (University of California, Berkeley 2008) [co-advised]
 林宗賢 (Tsung-Hsien Lin)
   - Chun-Yu Lin (National Taiwan University 2022)
 Un-Ku Moon
@@ -1184,6 +1933,8 @@ Un-Ku Moon
   - Allen Waters (Oregon State University 2015)
   - Praveen Kumar Venkatachala (Oregon State University 2019)
   - Hang Hu (Oregon State University 2022)
+Valeria M. Bertacco
+  - Stephen M. Plaza (University of Michigan 2008) [co-advised]
 Vladimir Stojanovic
   - Byungsub Kim (Massachusetts Institute of Technology 2010)
   - Sanquan Song (Massachusetts Institute of Technology 2011)
@@ -1210,6 +1961,40 @@ Vladimir Stojanovic
   - Yi-Hsuan Shih (University of California, Berkeley 2025) [co-advised]
 孙伟锋 (Weifeng Sun)
   - 李胜 (Sheng Li) (Southeast University) [co-advised]
+  - 刘斯扬 (Siyang Liu) (Southeast University)
+    - 李胜 (Sheng Li) (Southeast University) [co-advised]
+喻文健 (Wenjian Yu)
+  - 李漓 (Li Li) (Tsinghua University 2004) [co-advised]
+  - 尹航 (Hang Yin) (Tsinghua University 2005) [co-advised]
+  - 刘红 (Hong Liu) (Tsinghua University 2005) [co-advised]
+  - 魏洪川 (Hongchuan Wei) (Tsinghua University 2005) [co-advised]
+  - 严昌浩 (Changhao Yan) (Tsinghua University 2006) [co-advised]
+  - 张雷 (Lei Zhang) (Tsinghua University 2006) [co-advised]
+  - 张梦生 (Mengsheng Zhang) (Tsinghua University 2006) [co-advised]
+  - 王习仁 (Xiren Wang) (Tsinghua University 2006) [co-advised]
+  - 巩方 (Fang Gong) (Tsinghua University 2008) [co-advised]
+  - 郑蓝舟 (Lanzhou Zheng) (Tsinghua University 2008) [co-advised]
+  - 张汪洋 (Wangyang Zhang) (Tsinghua University 2008) [co-advised]
+  - 曾姗 (Shan Zeng) (Tsinghua University 2009) [co-advised]
+  - 胡超 (Chao Hu) (Tsinghua University 2010) [ms]
+  - 程康 (Kang Cheng) (Tsinghua University 2012) [ms]
+  - 汤启明 (Qiming Tang) (Tsinghua University 2012) [ms]
+  - 翟匡亚 (Kuangya Zhai) (Tsinghua University 2013) [ms]
+  - 张超 (Chao Zhang) (Tsinghua University 2015) [ms]
+  - 徐哲钊 (Zhezhao Xu) (Tsinghua University 2017) [ms]
+  - 梁文杰 (Wenjie Liang) (Tsinghua University 2021) [ms]
+  - 杨明 (Ming Yang) (Tsinghua University 2022)
+  - 宋明烨 (Mingye Song) (Tsinghua University 2022)
+  - 李凌劼 (Lingjie Li) (Tsinghua University 2023)
+  - 冯栩 (Xu Feng) (Tsinghua University 2023)
+  - 杨定澄 (Dingcheng Yang) (Tsinghua University 2024)
+  - 谢雨洋 (Yuyang Xie) (Tsinghua University 2024)
+  - 李浩源 (Haoyuan Li) (Tsinghua University 2025) [ms]
+  - 高真懿 (Zhenyi Gao) (Tsinghua University 2025) [ms]
+  - 刘志强 (Zhiqiang Liu) (Tsinghua University 2025)
+  - 罗艾栋 (Aidong Luo) (Tsinghua University 2026) [ms]
+  - 程佳文 (Jiawen Cheng) (Tsinghua University 2026)
+  - 申山 (Shan Shen) (Tsinghua University) [postdoc]
 William G. Oldham
   - 蘇東來 (Charles G. Sodini) (University of California, Berkeley 1982) [co-advised]
     - Michael H. Perrott (Massachusetts Institute of Technology 1997) [co-advised]
@@ -1230,6 +2015,37 @@ William G. Oldham
     - Eric Winokur (Massachusetts Institute of Technology)
     - Joohyun Seo (Massachusetts Institute of Technology) [co-advised]
     - Sabino Pietrangelo (Massachusetts Institute of Technology) [co-advised]
+William J. Dally
+  - Brucek Khailany (Stanford University 2003)
+  - Andrew Chang (Stanford University 2004)
+  - Ujval Kapasi (Stanford University 2004)
+  - Arjun Singh (Stanford University 2005)
+  - Brian Towles (Stanford University 2005)
+  - Kelly Shaw (Stanford University 2005)
+  - Nuwan Jayasena (Stanford University 2005)
+  - Sarah Harris (Stanford University 2005)
+  - Mattan Erez (Stanford University 2006)
+  - Patrick Chiang (Stanford University 2006)
+  - Amit Gupta (Stanford University 2007)
+  - Jung-Ho Ahn (Stanford University 2007)
+  - Tim Knight (Stanford University 2007)
+  - Abhishek Das (Stanford University 2008)
+  - David Black-Schaffer (Stanford University 2008)
+  - John Kim (Stanford University 2008)
+  - Manman Ren (Stanford University 2008)
+  - James Balfour (Stanford University 2009)
+  - Jiyoung Park (Stanford University 2009)
+  - Jongsoo Park (Stanford University 2011)
+  - Curt Harting (Stanford University 2012)
+  - Daniel Becker (Stanford University 2012)
+  - George Michelogiannakis (Stanford University 2012)
+  - James Chen (Stanford University 2012)
+  - Nan Jiang (Stanford University 2013)
+  - Milad Mohammadi (Stanford University 2015)
+  - Nic McDonald (Stanford University 2016)
+  - Subhasis Das (Stanford University 2016)
+  - 韩松 (Song Han) (Stanford University 2017) [co-advised]
+  - Yatish Turakhia (Stanford University 2019)
 Woogeun Rhee
   - 喻学艺 (Xueyi Yu) (Tsinghua University 2009) [co-advised]
   - Yuanfeng Sun (Tsinghua University 2011) [co-advised]
@@ -1241,35 +2057,59 @@ Wouter Serdijn
   - Yongjia Li (Delft University of Technology 2015) [co-advised]
   - Yao Liu (Delft University of Technology 2017) [co-advised]
   - Emil Totev (Delft University of Technology 2021) [co-advised]
+洪先龙 (Xianlong Hong)
+  - 曾姗 (Shan Zeng) (Tsinghua University 2009) [co-advised]
 Xiaofan Jiang
   - Daniel De Godoy (Columbia University 2019) [co-advised]
 周晓方 (Xiaofang Zhou)
   - 陆雯青 (Wenqing Lu) (Fudan University 2011) [co-advised]
+田晓华 (Xiaohua Tian)
+  - 朱丰源 (Fengyuan Zhu) (Shanghai Jiao Tong University 2025)
 罗讯 (Xun Luo)
   - 杨秉正 (Bingzheng Yang) (University of Electronic Science and Technology of China)
   - 钱慧珍 (Huizhen Jenny Qian) (University of Electronic Science and Technology of China) [co-advised]
   - 舒一洋 (Yiyang Shu) (University of Electronic Science and Technology of China)
   - 邓至贤 (Zhixian Deng) (University of Electronic Science and Technology of China)
+蔡一茂 (Yimao Cai)
+  - 单林波 (Linbo Shan) (Peking University)
 陈勇 (Yong Chen)
   - 赵潇腾 (Xiaoteng Zhao) (University of Macau 2021)
   - 杨尊松 (Zunsong Yang) (University of Macau 2021)
   - Chaowei Yang (University of Macau 2024)
   - Kai Cheng (University of Macau 2024)
+Yoshio Nishi
+  - Tejas Krishnamohan (Stanford University 2006) [co-advised]
+谢源 (Yuan Xie)
+  - 汪玉 (Yu Wang) (Tsinghua University 2007) [co-advised]
+    - 单羿 (Yi Shan) (Tsinghua University 2014)
+    - 夏立雪 (Lixue Xia) (Tsinghua University 2018) [co-advised]
+    - 戴国浩 (Guohao Dai) (Tsinghua University 2019)
+    - 宁雪妃 (Xuefei Ning) (Tsinghua University 2021) [co-advised]
 李宇根 (Yugen Li)
   - 喻学艺 (Xueyi Yu) (Tsinghua University 2009) [co-advised]
   - 汪博闻 (Bowen Wang) (Tsinghua University 2024)
 Yves Rolain
   - Julien Ryckaert (Vrije Universiteit Brussel 2007)
+王泽毅 (Zeyi Wang)
+  - 李漓 (Li Li) (Tsinghua University 2004) [co-advised]
+  - 尹航 (Hang Yin) (Tsinghua University 2005) [co-advised]
+  - 刘红 (Hong Liu) (Tsinghua University 2005) [co-advised]
+  - 魏洪川 (Hongchuan Wei) (Tsinghua University 2005) [co-advised]
+  - 严昌浩 (Changhao Yan) (Tsinghua University 2006) [co-advised]
+  - 张雷 (Lei Zhang) (Tsinghua University 2006) [co-advised]
+  - 张梦生 (Mengsheng Zhang) (Tsinghua University 2006) [co-advised]
+  - 王习仁 (Xiren Wang) (Tsinghua University 2006) [co-advised]
+  - 巩方 (Fang Gong) (Tsinghua University 2008) [co-advised]
+  - 郑蓝舟 (Lanzhou Zheng) (Tsinghua University 2008) [co-advised]
+  - 张汪洋 (Wangyang Zhang) (Tsinghua University 2008) [co-advised]
+郝张成 (Zhangcheng Hao)
+  - 范奎奎 (Kuikui Fan) (Southeast University)
 朱樟明 (Zhangming Zhu)
   - 王凌 (Ling Wang) (Xidian University)
   - 吴强 (Qiang Wu) (Xidian University)
   - 赵鑫 (Xin Zhao) (Xidian University)
 唐长文 (Zhangwen Tang)
   - 卢磊 (Lei Lu) (Fudan University) [co-advised]
-王政 (Zheng Wang)
-  - 耿新林 (Xinlin Geng) (University of Electronic Science and Technology of China)
-  - 丁煜寒 (Yuhan Ding) (University of Electronic Science and Technology of China)
-  - 叶宗霖 (Zonglin Ye) (University of Electronic Science and Technology of China)
 王志华 (Zhihua Wang)
   - 喻学艺 (Xueyi Yu) (Tsinghua University 2009) [co-advised]
   - Fei Chen (Tsinghua University 2014)

@@ -8,12 +8,12 @@
 
 | 入图学者 Scholars | 已证实师承边 Verified mentorship edges | 合作边 Collaboration edges | 入图论文 Papers |
 |---:|---:|---:|---:|
-| **4,158** | **1,107** | **12,560** | **1,275**（种子 seed 1,295） |
+| **4,912** | **1,898** | **12,560** | **1,275**（种子 seed 1,295） |
 
-每条师承边都带证据链接；抽检 50 条关系，50/50 可溯源。中文名仅在有公开证据时填写（当前 385 条证据记录，中文界面优先显示、支持中文搜索）。
+每条师承边都带证据链接；抽检 50 条关系，50/50 可溯源。中文名仅在有公开证据时填写（当前 451 条证据记录，中文界面优先显示、支持中文搜索）。
 Every mentorship edge carries an evidence link; in a spot check of 50
 relations, 50/50 traced back to a source. Chinese names are shown only
-where a public source verifies them (385 evidence records so far).
+where a public source verifies them (451 evidence records so far).
 
 ## 这是什么 / What this is
 
@@ -21,7 +21,7 @@ where a public source verifies them (385 evidence records so far).
 梳理学者之间的师承关系与合作关系，并呈现各研究方向的传承与演进。
 它为准备申请研究生的同学提供一张可查证的地图——在选择导师之前，
 先看清一个课题组从哪里来、与谁相连、正在往哪个方向走。
-当前覆盖以 PLL/VCO 圈为种子范围，二期已扩至模拟/RF 全域（Berkeley Gray/Meyer、Stanford Murmann/Wooley、MIT、Columbia Tsividis、Georgia Tech/UCSD/UT Dallas/Caltech、中国六校等批次），第二批续扩 ADC 专线、电源管理与 SerDes/高速接口（UT Austin、TU Delft、Oregon State、Virginia Tech CPES、Berkeley Sanders、Toronto ISL 等），人物带 pll/analog/rf/adc/power/serdes 领域标签。
+当前覆盖以 PLL/VCO 圈为种子范围，二期已扩至模拟/RF 全域（Berkeley Gray/Meyer、Stanford Murmann/Wooley、MIT、Columbia Tsividis、Georgia Tech/UCSD/UT Dallas/Caltech、中国六校等批次），第二批续扩 ADC 专线、电源管理与 SerDes/高速接口（UT Austin、TU Delft、Oregon State、Virginia Tech CPES、Berkeley Sanders、Toronto ISL 等），人物带 pll/analog/rf/adc/power/serdes 领域标签。三期第一批再扩数字/VLSI、EDA 与器件/工艺（Berkeley Wawrzynek/Asanović/Brayton/Sangiovanni-Vincentelli/Hu、Stanford Dally/Wong、UCLA Cong、UT Austin Pan、Georgia Tech Lim/Cressler、清华 NICS/喻文健组、北大器件组等），新增 digital/eda/device 标签。
 
 Silicon Genealogy is an academic genealogy map of integrated-circuit
 design. Built from published papers and public records, it traces

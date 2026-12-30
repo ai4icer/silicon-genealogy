@@ -1,4 +1,4 @@
-# 缺失清单 — 实验室批次核查状态（二期第二批，2026-12-30）
+# 缺失清单 — 实验室批次核查状态（三期第一批，2026-12-30）
 
 生产法：按实验室/学院批次整表核，记录已查/未查/无公开名单与每批修正数。
 
@@ -66,3 +66,11 @@
 | B 电源管理 | 130 | Berkeley Sanders 30/Pilawa-Podgurski 17、UT Dallas Hoi Lee 16、Michigan 9、VT CPES 51（Fred Lee 一脉 22/Boroyevich 21/Qiang Li 8）、GT 2、浙大 2、电子科大 1、东南 2；西电电源组无公开名单，VT 限速未核 3 条 |
 | C SerDes/高速接口 | 67 | Toronto Carusone ISL 34+本人导师 1、Sheikholeslami 8、Frank Chang 补 3、Hanumolu 7、Mike Chen 8、复旦任俊彦 5、Berkeley 补 1；GT/Michigan/清华无 SerDes 整表 |
 | D 上批遗留 | 44 | Wooley 早期 5、Laskar 4、Tentzeris 27+co-advisor 3、Rebeiz 补 2、Sodini/Lee 本人导师 3（均→Hodges，Sodini 另 Oldham 共导）；Wooley 15 人/Laskar 约 32 人/Tentzeris 10 人/Rebeiz 约 11 人缺原文页待补 |
+
+## 三期第一批（数字/EDA/器件，+791 边，1,107→1,898）
+| 批次 | 入边 | 备注 |
+|---|---|---|
+| A 数字/VLSI | 195 | Berkeley Wawrzynek 25/Asanović 23/Brayton 41、Stanford Dally 30、UCLA Cong 32、GT Lim 35、清华 NICS 8；Horowitz/Olukotun/Ken Yang/GT 其余数字组无整表，复旦/东南数字组无带导师字段整表，Berkeley Katz 方向外未入 |
+| B EDA | 285 | Sangiovanni-Vincentelli 85、Cong 补 25、UT Austin Pan 72、Kahng 35、Markov 12、清华喻文健 31/王泽毅 11；UIUC EDA 无整表、复旦曾璇组非学位措辞未入；EDA Family Tree 仅作线索、边回原始页 |
+| C 器件/工艺 | 274 | Berkeley Hu 75、Stanford Wong 72、MIT del Alamo 19、Purdue Alam 21、GT Cressler 66/Khan 7、北大器件组 5；Nishi/Saraswat/Antoniadis 仅单例，Pop/Palacios/Lundstrom/Klimeck/Ye 延期，清华/中科院器件组无整表 |
+| D 二期遗留 | 37 | Makinwa 5（429 三页全核到）、VT CPES 3（全核到）、Wooley 2/Laskar 5/Tentzeris 7/Rebeiz 7、东南/上交 8；Kaiyuan Yang 仍无 Chair 原文，Wooley/Laskar/Tentzeris/Rebeiz 余者待原文页 |

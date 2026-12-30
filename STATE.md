@@ -1,4 +1,4 @@
-# STATE — 芯谱 Silicon Genealogy（2026-12-30 二期第二批）
+# STATE — 芯谱 Silicon Genealogy（2026-12-30 三期第一批）
 
 已公开：https://github.com/ai4icer/silicon-genealogy ，
 站点 https://ai4icer.github.io/silicon-genealogy/ 。
@@ -6,6 +6,24 @@
 全历史隐私复扫 0 命中后才推送。
 
 ## 已完成（实测数字）
+- 三期第一批（数字/EDA/器件，2026-12-30）：新增师承边 791 条
+  （1,107→1,898），学者 4,158→4,912（stub 882→1,636），中文名证据
+  385→451 条、应用节点 401→467、师承端点中文名 127→194。
+  批次：A 数字/VLSI 195（Berkeley Wawrzynek 25/Asanović 23/Brayton 41、
+  Stanford Dally 30/Horowitz 共导 1、UCLA Cong 32、GT Lim 35、清华 NICS 8）；
+  B EDA 285（Berkeley Sangiovanni-Vincentelli 85+共导 2、UCLA Cong 补 25+1、
+  UT Austin Pan 72+共导 8、Kahng 35、Michigan Markov 12+1、清华喻文健 31/
+  王泽毅 11/洪先龙 1、GT Naeemi 共导 1；Brayton/Cong/Lim 整表已在 A 批，
+  本批查重后只补未覆盖）；C 器件/工艺 274（Berkeley Hu 75、Stanford Wong 72
+  +Saraswat/Nishi/Plummer 单例 3、MIT del Alamo 19/Antoniadis 单例 1、
+  Purdue Alam 21+共导 5、GT Cressler 66/Khan 7、北大器件组 5）；
+  D 二期遗留 37（Makinwa 5、VT CPES 3、Wooley 2/Laskar 5/Tentzeris 7/
+  Rebeiz 7、东南/上交 8、Kaiyuan Yang 仍无 Chair 原文 0）。
+  领域标签新增 digital 201/eda 262/device 282 人（pll 3,276、analog 233、
+  rf 186、adc 73、power 142、serdes 79）。中文名 +66。
+  核查日志 docs/advisor-verification-phase3-batchA-D.md；
+  协调者抽查 Sangiovanni-Vincentelli 整表与 Stanford Wong alumni 页原文一致。
+  同名提示：Khan 组 Zheng Wang（2022）≠ 电子科技大学 Zheng Wang，消歧 v2 处理。
 - 二期第二批（ADC 专线+电源/SerDes，2026-12-30）：新增师承边 311 条
   （796→1,107），学者 3,883→4,158（stub 607→882），中文名证据
   366→385 条、应用节点 382→401、师承端点中文名 102→127。
@@ -39,7 +57,7 @@
 - 论文补全：种子 1,295 篇全部尝试，匹配 1,280 篇，入图论文 1,275 篇
   （第四切片 Crossref 顺序回收未匹配 125/140，剩余 15 未匹配，
   另 5 篇匹配但作者列表为空未入图）。
-- 入图学者 4,158 人（≥2 篇者 1,110 人，含师承 stub 节点 882 人），
+- 入图学者 4,912 人（≥2 篇者 1,110 人，含师承 stub 节点 1,636 人），
   合作边 12,560 条，机构覆盖 232 个（Crossref affiliation 回填；
   第七切片续跑 98 篇全部检查完毕、填入 29 篇/208 作者槽位，
   affiliation 未检查清零；OpenAlex 探针仍 429，约 14:04 UTC 重置）。
@@ -56,7 +74,7 @@
   排除韩国机构者，共 759 条（原估计约 650 条），端点/高产优先分 7 批。
   第八切片留空主因：未找到可确证公开证据 425、非中文名 110、
   同名无法区分 66、仅缩写 3。
-- 师承边已证实 **1,107 条**（二期第二批 +311；二期第一批 +304；此前 492 条）（第七切片 91 候选全核净增 5：证实 1 / 证伪 10 /
+- 师承边已证实 **1,898 条**（三期第一批 +791；二期第二批 +311；二期第一批 +304；此前 492 条）（第七切片 91 候选全核净增 5：证实 1 / 证伪 10 /
   无法证实 47 / already_verified 33，详见 docs/advisor-verification-slice7.md；
   第六切片 88 候选全核净增 17；
   第五切片净增 147：Berkeley 五导师
@@ -93,8 +111,8 @@
 ## 与验收指标差距
 | 指标 | 目标 | 现状 |
 |---|---|---|
-| 入图学者 | ≥300 | 4,158 ✅ |
-| 师承边（带证据） | ≥180 | 1,107 ✅ |
+| 入图学者 | ≥300 | 4,912 ✅ |
+| 师承边（带证据） | ≥180 | 1,898 ✅ |
 | 师承抽检准确率 | ≥96%（50 条） | 关系 50/50；weak 9 条已补锚 |
 | 节点展开 | <800ms | ✅ avg 0.59ms / p95 1.11ms / max 1.84ms（Node DOM-stub 计算口径，100 次；数据解析 avg 24ms） |
 
@@ -108,7 +126,9 @@
 3. 剩余 15 篇未匹配（Crossref 相似度均 <0.85）；affiliation 已清零，
    OpenAlex 重置后可再回填机构轨迹。
 4. 消歧 v2（机构轨迹+二度合著）。
-5. 二期第三批建议：Wooley Academic Tree 15 人/Laskar 约 32 人/
-   Tentzeris CV 10 人/Rebeiz 新闻 alumni 约 11 人待原文页；Makinwa 线
-   429 未核 3 页；VT CPES 限速未核 3 条；东南/上交定向名单；
-   数字/EDA/器件批次；两人距离/共同祖先、公开 API。
+5. 三期第二批建议：Stanford Horowitz/Olukotun、UCLA Ken Yang、GT 数字组
+   其余、复旦/东南数字与 EDA 组（无整表待定向名单）；UIUC EDA
+   （Deming Chen/Martin Wong/Rutenbar 无整表）、复旦曾璇组；
+   Stanford Pop/Palacios、Purdue Lundstrom/Klimeck/Ye、清华器件组
+   （任天令/吴华强/钱鹤）、中科院微电子；Wooley/Laskar/Tentzeris/
+   Rebeiz 余者与 Kaiyuan Yang Chair 页；两人距离/共同祖先、公开 API。
