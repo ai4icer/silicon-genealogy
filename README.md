@@ -8,16 +8,16 @@
 
 | 入图学者 Scholars | 已证实师承边 Verified mentorship edges | 合作边 Collaboration edges | 入图论文 Papers |
 |---:|---:|---:|---:|
-| **5,312** | **2,299** | **12,560** | **1,275**（种子 seed 1,295） |
+| **5,317** | **2,305** | **12,560** | **1,275**（种子 seed 1,295） |
 
-每条师承边都带证据链接；抽检 50 条关系，50/50 可溯源。中文名仅在有公开证据时填写（当前 514 条证据记录：本名 497 + 知名学者通行译名 17，译名标「译」与本名区分；中文界面优先显示、支持中文搜索）。545 条中英简介（导师端点 240 全量 + ≥2 篇学者高频段扩围，≥2 篇覆盖 385/1,110），领域标签含 rfid/rfic（33/168 人，搜索 rf/rfic/RFID 互通）；人物卡带顶会顶刊库内计数（分 venue+一作/末位，非全生涯记录、非排名）。站点另有两人距离/共同祖先查询（师承图 BFS）。
+每条师承边都带证据链接；抽检 50 条关系，50/50 可溯源。中文名仅在有公开证据时填写（当前 530 条证据记录：本名 513 + 知名学者通行译名 17，译名标「译」与本名区分；中文界面优先显示、支持中文搜索）。1,280 条中英简介（导师端点全量 + ≥2 篇学者全量，≥2 篇覆盖 1,110/1,110），领域标签含 rfid/rfic（42/493 人，搜索 rf/rfic/RFID 互通）；人物卡带顶会顶刊库内计数（分 venue+一作/末位，非全生涯记录、非排名）。站点另有两人距离/共同祖先查询（师承图 BFS）。
 Every mentorship edge carries an evidence link; in a spot check of 50
 relations, 50/50 traced back to a source. Chinese names are shown only
-where a public source verifies them (514 evidence records: 497 native names
+where a public source verifies them (530 evidence records: 513 native names
 plus 17 established transliterations of well-known scholars, marked 译).
-545 bilingual bios (all 240 advisor endpoints plus the high-frequency
-segment of scholars with >=2 in-library papers, 385/1,110 covered);
-field tags include rfid/rfic (33/168 people; rf/rfic/RFID search
+1,280 bilingual bios (all advisor endpoints plus every scholar with
+>=2 in-library papers, 1,110/1,110 covered);
+field tags include rfid/rfic (42/493 people; rf/rfic/RFID search
 aliases). Profile cards show top-venue counts within this library
 (per-venue, first/last-author split; not a full publication record,
 not a ranking). The site also offers advisor-graph distance /

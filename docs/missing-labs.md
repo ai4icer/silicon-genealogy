@@ -95,6 +95,6 @@
 | 批次 | 入边 | 备注 |
 |---|---|---|
 | H RFID/RFIC 整表 | 68 | GT Durgin 26（2019后毕业生未确证）、Stanford Arbabian 31、Princeton Sengupta 11；UW Joshua Smith 无 alumni 整表、MIT 无确证整表组、Sengupta 组 Saeidi 争议边隐藏 |
-| I 国内+UCSD/GT余者 | 46 | 清华陈文华 10、西电 5、电子科大 13、复旦闵昊 1、UCSD 6、GT Laskar 6/Hua Wang 4/Tentzeris 1；清华杨帆/张志军/李越未定位、复旦 RFICAE 往届页打开失败、东南无带导师列整表、Laskar/Rebeiz 余者缺原文 |
+| I 国内+UCSD/GT余者 | 46 | 清华陈文华 10、西电 5、电子科大 13、复旦闵昊 1、UCSD 6、GT Laskar 6/Hua Wang 4/Tentzeris 1；清华杨帆/张志军/李越未定位、复旦 RFICAE 往届页打开失败（2026-12-30 闵昊组深挖补 6 边，闫娜本人导师/周锋等仍查无措辞，见 docs/bios-ge2b-batch.md）、东南无带导师列整表、Laskar/Rebeiz 余者缺原文 |
 | J rf→rfic/rfid 补标 | 标签 | rfic 68 人、rfid 3 人（Hao Min 推断剔除）；uncertain 151 不补 |
 | 简介扩围 A–G | 简介 281 | ≥4 篇段全覆盖，≥2 篇覆盖 385/1,110；剩余 725 人（3篇198/2篇527）待续 |

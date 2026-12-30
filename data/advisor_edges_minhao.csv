@@ -1,0 +1,7 @@
+student,advisor,relation_type,degree_institution,degree_year,confidence,evidence_url,evidence_note,status
+Qiang Li (Fudan),Hao Min,phd,Fudan University,,L1,https://www.laoyaoba.com/n/908826,复旦校友访谈原文「对李强而言，复旦的硕博经历让他有幸师从闵昊在RFID芯片领域纵深探索」；同文载其为上海坤锐电子副总经理（分管技术/研发）；硕博未分段、毕业年份无据留空；与港大/弗吉尼亚理工同名 Qiang Li（酈强，功率电子）为不同人，故姓名加 (Fudan) 消歧,verified
+Fenglin Yang,Hao Min,phd,Fudan University,,L1,https://www.sigchip.com/blog/7.html,夏芯微创始人访谈原文「攻读复旦大学微电子学与固体电子学专业博士学位，师从闵昊教授，专门从事射频方面的设计」；毕业年份无据留空,verified
+Jianfei Xu,Na Yan,phd,Fudan University,,L1,https://sme.fudan.edu.cn/b7/ac/c29363a309164/page.htm,复旦微电子学院2018年Lam Research论文奖学金公示原文「许建飞（导师：闫娜）」，获奖论文为24GHz FMCW信号发生器；集成芯片与系统全国重点实验室页称「实验室许建飞博士」（https://asic-skl.fudan.edu.cn/b9/09/c29503a309513/page.htm）；毕业年份无据留空,verified
+Jun Tan,Hao Min,ms,Fudan University,2006,L1,http://rfic.fudan.edu.cn/resource/thesis/jtan.pdf,复旦硕士学位论文题名页：姓名谭珺「指导教师：闵昊教授」，完成日期2006年5月12日；论文为3.3V、100MHz采样、10bit流水线ADC设计,verified
+Zhenyu Yang,Hao Min,co-advised,Fudan University,2007,L1,http://rfic.fudan.edu.cn/resource/thesis/zyyang.pdf,复旦硕士学位论文题名页：姓名杨振宇「指导教师：唐长文 闵昊」，完成日期2007年5月20日，英文页署名 Zhenyu Yang；与唐长文共同指导,verified
+Zhenyu Yang,Zhangwen Tang,co-advised,Fudan University,2007,L1,http://rfic.fudan.edu.cn/resource/thesis/zyyang.pdf,复旦硕士学位论文题名页：姓名杨振宇「指导教师：唐长文 闵昊」，完成日期2007年5月20日，英文页署名 Zhenyu Yang；与闵昊共同指导,verified
