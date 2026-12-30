@@ -1,4 +1,4 @@
-# STATE — 芯谱 Silicon Genealogy（2026-12-30 公开）
+# STATE — 芯谱 Silicon Genealogy（2026-12-30 第四切片）
 
 已公开：https://github.com/ai4icer/silicon-genealogy ，
 站点 https://ai4icer.github.io/silicon-genealogy/ 。
@@ -6,14 +6,16 @@
 全历史隐私复扫 0 命中后才推送。
 
 ## 已完成（实测数字）
-- 论文补全：种子 1,295 篇全部尝试，匹配 1,155 篇，入图论文 1,150 篇
-  （OpenAIRE 续跑 875 篇匹配 771；Crossref 顺序补充 missed 144 篇，
-  第 5 篇触发 429 按纪律停该源，回收 4 篇；剩余 140 篇未匹配）。
-- 入图学者 3,156 人（≥2 篇者 993 人，含师承 stub 节点 108 人），
-  合作边 11,531 条，机构覆盖 41 个（OpenAlex 仍 429，affiliation 回填放弃待重置）。
-- 师承边已证实 **224 条**（目标 180，超 44；第三切片实验室批次整表扩入，
-  抽检 50 条 pass 41/weak 9/fail 0，争议边 Zhao Zhang→Yue 已剔除；
-  详见 docs/advisor-verification-slice3.md 与 docs/missing-labs.md）。
+- 论文补全：种子 1,295 篇全部尝试，匹配 1,280 篇，入图论文 1,275 篇
+  （第四切片 Crossref 顺序回收未匹配 125/140，剩余 15 未匹配，
+  另 5 篇匹配但作者列表为空未入图）。
+- 入图学者 3,464 人（≥2 篇者 1,110 人，含师承 stub 节点 188 人），
+  合作边 12,560 条，机构覆盖 180 个（Crossref affiliation 回填，
+  有机构学者 21.1%、≥2 篇学者 39.1%；约 693 篇待限速解除后续跑）。
+- 师承边已证实 **323 条**（第四切片净增 99：存量实验室补完 44、
+  Berkeley 2016–2025 年份页等新批次 54、Enthoven 副导师补边 1；
+  weak 9 条已全部补锚；详见 docs/advisor-verification-slice4.md
+  与 docs/missing-labs.md）。第三切片时 224 条。
   第二切片时为 56 条：
   - L2 候选核实：23 条中证实 6 / 证伪 3 / 无法证实 14；
   - 证伪后真实边与共同指导补充 5；定向核查 23；Wikidata 线索核实 1
@@ -33,25 +35,25 @@
 - L2 候选重算：52 条 inferred_candidate（未核查不入图）。
 
 ## 数据源限速记录
-- OpenAlex：仍 429（单探针确认后放弃，不重试）。
-- Crossref：顺序请求第 5 篇 429，停源；OpenAIRE 为主力且已跑完种子。
-- 模型网关：main/research 组多次 HTTP 504（网关未路由），本切片无模型产出入边，
+- OpenAlex：仍 429（共享日预算耗尽，单探针确认后停源）。
+- Crossref：顺序 1 req/s 可用；affiliation 回填检查 524 篇后 429 硬停，
+  已查标记 affil_checked，续跑 scripts/crossref_backfill.py affiliations。
+- 模型网关：本轮 1 次 403（权益不足）token 0，未重试；
   师承边全部人工打开公开页面核实。
 
 ## 与验收指标差距
 | 指标 | 目标 | 现状 |
 |---|---|---|
-| 入图学者 | ≥300 | 3,156 ✅ |
-| 师承边（带证据） | ≥180 | 224 ✅ |
-| 师承抽检准确率 | ≥96%（50 条） | 关系 50/50；年份严格锚定 41/50 |
+| 入图学者 | ≥300 | 3,464 ✅ |
+| 师承边（带证据） | ≥180 | 323 ✅ |
+| 师承抽检准确率 | ≥96%（50 条） | 关系 50/50；weak 9 条已补锚 |
 | 节点展开 | <800ms | ✅ avg 0.59ms / p95 1.11ms / max 1.84ms（Node DOM-stub 计算口径，100 次；数据解析 avg 24ms） |
 
 ## 下一步
-1. 师承扩边：按实验室批次整表核（导师主页 alumni 页一页多条），
-   优先 Abidi/Choi/Mak/Chi/Iizuka 学生名单、Razavi alumni（需 advisor 措辞页）、
-   52 条新 L2 候选逐条核；Staszewski/Samori/Levantino/Mak/Martins/Chi/
-   Zhihua Wang/Okada/Iizuka 本人导师待找写明导师的公开页。
-2. 剩余 140 篇未匹配：Crossref/OpenAlex 限速解除后顺序补；机构 affiliation 回填。
-3. 消歧 v2（机构轨迹+二度合著）；weak 9 条年份锚定补证。
+1. 师承扩边：Berkeley 年份页 Alon/Nikolic/Muller/Boser/Nguyen 学生同源补；
+   Michigan ECE Alumni in Academia（Advisor 字段页）；Razavi 余 14 人、
+   Galton 余 6 人待 ProQuest/faculty bio；88 条 L2 候选逐条核。
+2. 剩余 15 篇未匹配 + 约 693 篇 affiliation 未检查：限速解除后续跑。
+3. 消歧 v2（机构轨迹+二度合著）。
 4. 二期生产法：按实验室/学院批次、缺失清单、交叉核查公开修正计数；
    两人距离/共同祖先、公开 API。

@@ -1,4 +1,4 @@
-# 缺失清单 — 实验室批次核查状态（第三切片，2026-12-30）
+# 缺失清单 — 实验室批次核查状态（第四切片，2026-12-30）
 
 生产法：按实验室/学院批次整表核，记录已查/未查/无公开名单与每批修正数。
 
@@ -31,7 +31,16 @@
 - Staszewski/Samori/Levantino/Mak/Martins/Chi/Zhihua Wang/Okada/Iizuka 本人导师：
   Mak→Martins 已证实，其余仍未找到写明导师的公开页。
 
+| Galton (UCSD) alumni+论文 Chair 页 | +11 | 余 6 人扫描件/年份冲突未入 |
+| Kinget 2017–2022（CV 整表） | +16 | 13 名学生+3 副导师边 |
+| Razavi (UCLA) 逐人 Chair 页 | +17 | 余 14 人无公开 Chair 页未入 |
+| Berkeley EECS 年份页 2016–2025 | 52 | Niknejad 22/Stojanovic 20/Rabaey 10 |
+| Michigan WICS | 2 | Weston co-advised |
+
 ## 未查/待后续批次
-- Galton alumni 余约 15 人、Razavi 约 24 名 PhD 余下、Kinget 2017–2022 advisee 13 人。
+- Berkeley 年份页 Alon/Nikolic/Muller/Boser/Nguyen 学生（同源可补）。
+- Michigan ECE「Alumni in Academia」Advisor 字段页（遇限流未核）。
+- Razavi 余 14 人、Galton 余 6 人：ProQuest 学位论文元数据/faculty bio。
+- MIT/Stanford/Georgia Tech：无整表 advisor 源，单点措辞未入。
 - Suneui Park（毕业年待确认）、Taeho Seong、Wei Deng（T2R2 导师记录待定位）。
-- 140 篇未匹配论文：限速解除后顺序补。
+- 15 篇未匹配论文 + 约 693 篇 affiliation 未检查：限速解除后续跑。
