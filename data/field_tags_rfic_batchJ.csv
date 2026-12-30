@@ -1,0 +1,73 @@
+name,field,basis
+Akira Matsuzawa,rfic,bio: RF CMOS集成电路设计
+Ali Hajimiri,rfic,bio: 毫米波/太赫兹硅基集成电路、CMOS功率放大器
+Ali M. Niknejad,rfic,bio: 射频/毫米波集成电路、无线通信
+Amir Mortazawi,rfic,bio: 射频/微波/毫米波电路、高效功率放大器
+Asad A. Abidi,rfic,bio: CMOS射频集成电路
+Baoyong Chi,rfic,bio: 面向通信与雷达的射频/毫米波集成电路
+Behzad Razavi,rfic,bio: 射频收发机、射频与混合信号集成电路
+Bram Nauta,rfic,bio: 模拟与射频CMOS芯片设计
+C. Patrick Yue,rfic,bio: 光无线物理层电路、毫米波通信与传感
+Carlo Samori,rfic,bio: 射频集成电路设计（重点频率合成/PLL）
+Chao Yu,rfic,bio: 高效率功率放大器设计、数字预失真、大规模MIMO阵列
+Chris Verhoeven,rfic,bio: 射频电路、自适应无线电
+David Blaauw,rfic,bio: 低功耗射频及模拟混合信号电路
+David D. Wentzloff,rfic,bio: 射频集成电路与超低功耗设计
+David J. Allstot,rfic,bio: CMOS混合信号与射频集成电路设计
+Ehsan Afshari,rfic,bio: 毫米波/太赫兹电子学及低噪声集成电路
+Eric A. M. Klumperink,rfic,bio: 模拟与射频CMOS电路、软件定义/认知无线电、波束成形
+Gabriel Rebeiz,rfic,bio: 毫米波射频集成电路、硅基相控阵
+Guangjun Wen,rfic,bio: 无线通信射频集成电路与系统
+Guangjun Wen,rfid,bio: RFID标签与读写器
+Hao Min,rfic,bio: 高能效无线收发机、物联网
+Hao Min,rfid,bio: AUTO-ID实验室研究主任、物联网（AUTO-ID推断RFID方向）
+Hongtao Xu,rfic,bio: 面向通信与传感的射频与毫米波电路及无线系统
+Howard Cam Luong,rfic,bio: 面向无线应用的射频与模拟集成电路及系统
+Hua Wang,rfic,bio: 射频与毫米波集成电路及混合系统
+Ifana Mahbub,rfic,bio: 集成生物医学与射频电路系统、无线通信
+Jacques C. Rudell,rfic,bio: 射频收发电路与系统、毫米波CMOS集成电路
+Jaehyouk Choi,rfic,bio: 模拟/混合信号与射频集成电路
+Jan Craninckx,rfic,bio: 纳米CMOS射频收发前端（imec Advanced RF）
+Jianhui Wu,rfic,bio: 射频集成电路设计
+Jianjun Zhou,rfic,bio: 射频收发前端、毫米波集成电路
+Joel L. Dawson,rfic,bio: 深亚微米CMOS射频收发架构、射频电路
+John Long,rfic,bio: 高频低功耗移动收发电路、集成无线通信系统
+Joy Laskar,rfic,bio: 集成高效率功率放大器、毫米波硅基集成电路
+Jun Yin,rfic,bio: 低功耗CMOS无线收发机、射频至毫米波频率生成
+Jun-Chau Chien,rfic,bio: 射频和毫米波高速集成电路
+Junyan Ren,rfic,bio: 射频与数模混合集成电路、毫米波/太赫兹集成电路
+Ka-Fai Un,rfic,bio: 模拟与射频电路设计
+Kai Kang,rfic,bio: 射频与毫米波集成电路设计
+Kenichi Okada,rfic,bio: 毫米波/太赫兹CMOS无线收发机、超低功耗蓝牙收发机
+Kenneth O,rfic,bio: 硅集成电路技术实现高达太赫兹频段的电路
+Kwang-Jin Koh,rfic,bio: 直至毫米波频段的集成电路、X/Q波段硅基相控阵
+Luca Roselli,rfid,bio: 高频电子系统重点关注RFID
+Masoud Babaie,rfic,bio: 面向无线通信的射频/毫米波集成电路与系统
+Mau-Chung Frank Chang,rfic,bio: 射频/混合信号通信与雷达集成电路；论文含接收机/802.15.3c收发机
+Michiel Steyaert,rfic,bio: 面向通信系统的高性能高频模拟集成电路
+Mike Shuo-Wei Chen,rfic,bio: 射频功率放大器（兼数据转换器/时钟生成）
+Patrick P. Mercier,rfic,bio: 射频电路、节能微系统
+Peter Asbeck,rfic,bio: 无线系统功率放大器先驱、高效率功率放大器
+Peter R. Kinget,rfic,bio: 纳米CMOS模拟与射频集成电路
+Piet Wambacq,rfic,bio: 面向无线应用的射频与毫米波集成电路设计
+Pui-In Mak,rfic,bio: 射频/模拟/混合信号CMOS集成电路
+Ramesh Harjani,rfic,bio: 射频/模拟无线通信电路
+Ranjit Gharpurey,rfic,bio: 通信收发电路与架构、无线系统干扰抵消
+Robert Bogdan Staszewski,rfic,bio: 纳米CMOS频率合成器/发射机/接收机电路
+Robert G. Meyer,rfic,bio: 模拟与射频集成电路、高频集成电路非线性与噪声
+Robert W. Brodersen,rfic,bio: 射频与数字无线通信、超宽带无线电
+Robert Weigel,rfic,论文: D-band transceiver front-end (SiGe)、cellular RFICs极化发射机
+Ruonan Han,rfic,bio: 微电子电路与系统、太赫兹频段（微波-红外间隙）
+Salvatore Levantino,rfic,bio: 混合信号与射频电路系统、CMOS无线终端架构
+Sudhakar Pamarti,rfic,bio: 模拟/混合信号与射频集成电路
+Teerachot Siriburanon,rfic,bio: CMOS无线收发系统
+Thomas H. Lee,rfic,bio: CMOS射频集成电路、高速射频通信系统
+Tsung-Hsien Lin,rfic,bio: 模拟/射频/混合信号集成电路、无线通信电路
+Woogeun Rhee,rfic,bio: 节能短距无线电、超宽带收发机
+Xun Luo,rfic,bio: CMOS数字调制极化相控阵发射机等射频/毫米波方向
+Yong Chen,rfic,bio: 射频/毫米波与有线通信集成电路
+Yugen Li,rfic,bio: 低功耗无线收发机（兼时钟/频率生成）
+Zhangwen Tang,rfic,bio: 面向宽带收发机与数字电视调谐器的CMOS射频电路
+Zheng Wang,rfic,bio: 新型射频/毫米波/太赫兹硅基集成电路
+Zhihua Wang,rfic,bio: CMOS射频集成电路、低功耗无线收发机
+Zhihua Wang,rfid,bio: CMOS射频集成电路包括RFID

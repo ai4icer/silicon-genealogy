@@ -220,6 +220,41 @@ def cmd_fetch(limit, source="crossref"):
     PROGRESS.write_text(json.dumps(progress, ensure_ascii=False, indent=1), encoding="utf-8")
     print(json.dumps(progress, ensure_ascii=False))
 
+# 顶会顶刊分级口径（中性计数，非排名/总分）：顶会与顶刊分列，
+# 计数仅覆盖图内入图论文（种子 PLL/VCO 调研库匹配的 1,275 篇），
+# 非全生涯发表记录；同名归属以消歧 v1 的人物节点为准，存疑不另计。
+TOP_CONF = ["ISSCC", "VLSI", "IEDM", "CICC", "ESSCIRC", "A-SSCC", "RFIC", "ISCAS", "DAC", "ICCAD", "DATE", "ASP-DAC"]
+TOP_JOURNAL = ["JSSC", "TCAS-I", "TCAS-II", "TMTT", "TCAD", "TED", "TVLSI"]
+_VENUE_ALIASES = [
+    (r"solid-state circuits conference|\(isscc\)|^isscc", "ISSCC"),
+    (r"journal of solid-state circuits|^jssc", "JSSC"),
+    (r"circuits and systems ii|^tcas-ii", "TCAS-II"),
+    (r"circuits and systems i\b|^tcas-i", "TCAS-I"),
+    (r"microwave theory and techniques|^tmtt", "TMTT"),
+    (r"radio frequency integrated circuits|^rfic", "RFIC"),
+    (r"european solid-state circuits|^esscirc", "ESSCIRC"),
+    (r"electron devices meeting|^iedm", "IEDM"),
+    (r"computer-aided design of integrated circuits|^tcad", "TCAD"),
+    (r"transactions on electron devices|^ted$", "TED"),
+    (r"design automation conference|^dac$", "DAC"),
+    (r"computer-aided design.*\(iccad\)|^iccad", "ICCAD"),
+    (r"custom integrated circuits|^cicc", "CICC"),
+    (r"vlsi circuits|^vlsi$", "VLSI"),
+    (r"asian solid-state circuits|^a-sscc", "A-SSCC"),
+    (r"circuits and systems.*\(iscas\)|^iscas", "ISCAS"),
+    (r"design, automation.*test in europe|^date$", "DATE"),
+    (r"asia and south pacific design automation|^asp-dac", "ASP-DAC"),
+    (r"very large scale integration.*\(vlsi\) systems|^tvlsi", "TVLSI"),
+]
+def norm_venue(v):
+    s = (v or "").strip().lower()
+    if not s:
+        return None
+    for pat, canon in _VENUE_ALIASES:
+        if re.search(pat, s):
+            return canon
+    return (v or "").strip()
+
 def norm_name(n):
     n = unicodedata.normalize("NFKD", n or "")
     n = "".join(c for c in n if not unicodedata.combining(c)).lower()
@@ -233,12 +268,24 @@ def build_graph():
         if not w or not w["authors"]:
             continue
         pid_list = []
-        for a in w["authors"]:
+        venue_canon = norm_venue(rec.get("venue"))
+        for ai, a in enumerate(w["authors"]):
             pid = a["openalex_id"] or ("name:" + norm_name(a["name"]).replace(" ", "-"))
             p = persons.setdefault(pid, {"id": pid, "name": a["name"], "orcid": a.get("orcid"),
                 "institutions": Counter(), "topics": Counter(), "venues": Counter(),
+                "venue_tier": Counter(), "venue_first": 0, "venue_last": 0,
+                "venue_years": [],
                 "paper_count": 0, "first_year": None, "last_year": None, "papers": []})
             p["paper_count"] += 1
+            if venue_canon in TOP_CONF or venue_canon in TOP_JOURNAL:
+                p["venue_tier"][venue_canon] += 1
+                if ai == 0:
+                    p["venue_first"] += 1
+                if ai == len(w["authors"]) - 1 and len(w["authors"]) > 1:
+                    p["venue_last"] += 1
+                _y = w.get("year") or (int(rec["year"]) if str(rec["year"]).isdigit() else None)
+                if _y:
+                    p["venue_years"].append(_y)
             for inst in a["institutions"]:
                 p["institutions"][inst] += 1
             if rec.get("arch_technique"):
@@ -268,6 +315,15 @@ def build_graph():
             "institutions": [k for k, _ in p["institutions"].most_common(3)],
             "topics": [k for k, _ in p["topics"].most_common(4)],
             "venues": dict(p["venues"].most_common(4)),
+            "venue_tier": ({"counts": dict(p["venue_tier"].most_common()),
+                            "conf": sum(p["venue_tier"][v] for v in TOP_CONF),
+                            "journal": sum(p["venue_tier"][v] for v in TOP_JOURNAL),
+                            "total": sum(p["venue_tier"].values()),
+                            "first_author": p["venue_first"],
+                            "last_author": p["venue_last"],
+                            "year_min": min(p["venue_years"]) if p["venue_years"] else None,
+                            "year_max": max(p["venue_years"]) if p["venue_years"] else None}
+                           if p["venue_tier"] else None),
             "paper_count": p["paper_count"], "first_year": p["first_year"],
             "last_year": p["last_year"], "papers": p["papers"],
             # 以下字段由师承核查/社区贡献填充（EDA Family Tree / Caltech CHIC 借鉴），可空
@@ -302,6 +358,7 @@ def load_advisor_edges(persons):
                           "paper_count": 0, "first_year": None, "last_year": None,
                           "papers": [], "name_zh": None, "fields": [],
                           "bio_zh": None, "bio_en": None, "bio_evidence_url": None,
+                          "venue_tier": None,
                           "degree_institution": None,
                           "degree_year": None, "career_path": [],
                           "industry_destination": None, "stub": True}
@@ -387,7 +444,7 @@ def load_bios(persons):
             p["bio_zh"], p["bio_en"], p["bio_evidence_url"] = b[:3]
             if b[3]:
                 # 简介批次按证据页核定的领域标签为权威集（可移除种子默认 pll 等误标）
-                p["fields"] = sorted(set(b[3]))
+                p["fields"] = sorted(set(b[3]) | (set(p.get("fields") or []) & {"rfic", "rfid"}))
             n += 1
             ev += bool(b[2])
     return n, ev
@@ -406,7 +463,7 @@ def cmd_build():
         json.dumps(graph, ensure_ascii=False), encoding="utf-8")
     # 站点精简数据（file:// 可直接加载，无跨域问题）
     slim = {"persons": [{k: p.get(k) for k in ("id", "name", "name_zh", "name_zh_type", "fields", "institutions", "topics",
-             "bio_zh", "bio_en", "bio_evidence_url",
+             "bio_zh", "bio_en", "bio_evidence_url", "venue_tier",
              "paper_count", "first_year", "last_year", "papers")} for p in persons],
             "edges": [{"source": e["source"], "target": e["target"], "weight": e["weight"]}
                       for e in edges],
@@ -431,6 +488,8 @@ def cmd_build():
              "bio_advisor_count": sum(1 for p in persons if p.get("bio_zh")
                  and p["id"] in {e["advisor"] for e in advisor_edges}),
              "advisor_endpoint_count": len({e["advisor"] for e in advisor_edges}),
+             "venue_tier_persons": sum(1 for p in persons if p.get("venue_tier")),
+             "venue_tier_papers": sum(1 for r in papers if norm_venue(r.get("venue")) in TOP_CONF + TOP_JOURNAL),
              "top_persons": [{"name": p["name"], "papers": p["paper_count"]}
                              for p in persons[:10]]}
     (ROOT / "data/stats.json").write_text(

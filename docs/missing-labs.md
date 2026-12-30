@@ -90,3 +90,11 @@
 | B Ken Yang/GT数字/Palacios/Klimeck | 30 | Ken Yang 3、Mukhopadhyay 8、Yalamanchili 10、Palacios 补3、Klimeck 补6（仍缺约9） |
 | C 遗留余者 | 7 | Kinget→Steyaert 1、中科院微电子刘明 2、Rebeiz 3、Tentzeris 1；钱鹤/Wooley/Laskar/Kaiyuan Yang 0 |
 | D 通行译名补查 | 5 条 | 核查45填5、留空40、未核查21 |
+
+## 简介扩围+RFID/RFIC 批次（+114 边，2,185→2,299）
+| 批次 | 入边 | 备注 |
+|---|---|---|
+| H RFID/RFIC 整表 | 68 | GT Durgin 26（2019后毕业生未确证）、Stanford Arbabian 31、Princeton Sengupta 11；UW Joshua Smith 无 alumni 整表、MIT 无确证整表组、Sengupta 组 Saeidi 争议边隐藏 |
+| I 国内+UCSD/GT余者 | 46 | 清华陈文华 10、西电 5、电子科大 13、复旦闵昊 1、UCSD 6、GT Laskar 6/Hua Wang 4/Tentzeris 1；清华杨帆/张志军/李越未定位、复旦 RFICAE 往届页打开失败、东南无带导师列整表、Laskar/Rebeiz 余者缺原文 |
+| J rf→rfic/rfid 补标 | 标签 | rfic 68 人、rfid 3 人（Hao Min 推断剔除）；uncertain 151 不补 |
+| 简介扩围 A–G | 简介 281 | ≥4 篇段全覆盖，≥2 篇覆盖 385/1,110；剩余 725 人（3篇198/2篇527）待续 |

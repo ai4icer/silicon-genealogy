@@ -7,6 +7,7 @@ Only verified edges are included.
 """
 import csv
 import html
+import json
 from collections import defaultdict
 from pathlib import Path
 
@@ -46,14 +47,30 @@ def load_bios():
     return bios
 
 
-def disp(name, zh, bios=None):
+def load_venue_tier():
+    """顶会顶刊库内计数短版（graph.json venue_tier；口径见 data-model）。"""
+    path = ROOT / "data" / "graph.json"
+    out = {}
+    if path.exists():
+        g = json.loads(path.read_text(encoding="utf-8"))
+        for p in g.get("persons", []):
+            vt = p.get("venue_tier")
+            if vt:
+                out[p["name"]] = f"顶会{vt['conf']}/顶刊{vt['journal']}"
+    return out
+
+
+def disp(name, zh, bios=None, venue=None):
     z = zh.get(name)
     s = f"{z} ({name})" if z else name
+    v = (venue or {}).get(name)
+    if v:
+        s += f" [{v}]"
     b = (bios or {}).get(name)
     return f"{s} — {b}" if b else s
 
 
-def build_lines(edges, zh=None, bios=None):
+def build_lines(edges, zh=None, bios=None, venue=None):
     zh = zh or {}
     bios = bios or {}
     children = defaultdict(list)
@@ -71,22 +88,23 @@ def build_lines(edges, zh=None, bios=None):
             rel = "" if e["relation_type"] == "phd" else f" [{e['relation_type']}]"
             year = f" {e['degree_year']}" if e.get("degree_year") else ""
             inst = f" ({e['degree_institution']}{year})" if e.get("degree_institution") else ""
-            lines.append(("  " * depth + f"- {disp(e['student'], zh, bios)}{inst}{rel}", e))
+            lines.append(("  " * depth + f"- {disp(e['student'], zh, bios, venue)}{inst}{rel}", e))
             if e["student"] not in seen:
                 walk(e["student"], depth + 1, seen | {e["student"]})
 
     for r in roots:
-        lines.append((disp(r, zh, bios), None))
+        lines.append((disp(r, zh, bios, venue), None))
         walk(r, 1, {r})
     return lines
 
 
 def main():
     edges = load_edges()
-    lines = build_lines(edges, load_name_zh(), load_bios())
+    lines = build_lines(edges, load_name_zh(), load_bios(), load_venue_tier())
     md = ["# 芯谱 Silicon Genealogy — 师承文本树", "",
           f"已证实师承边 {len(edges)} 条（每条证据见 data/advisor_edges.csv）。",
-          "缩进表示导师→学生；非 phd 关系显式标注。", ""]
+          "缩进表示导师→学生；非 phd 关系显式标注。",
+          "[顶会X/顶刊Y] 为本库入图论文内的顶会顶刊计数（口径见 docs/data-model.md），非全生涯发表记录。", ""]
     md += [t for t, _ in lines]
     (ROOT / "docs" / "text-tree.md").write_text("\n".join(md) + "\n", encoding="utf-8")
 

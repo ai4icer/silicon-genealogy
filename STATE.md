@@ -1,4 +1,4 @@
-# STATE — 芯谱 Silicon Genealogy（2026-12-30 学者简介批次）
+# STATE — 芯谱 Silicon Genealogy（2026-12-30 简介扩围+RFID/RFIC+顶会顶刊）
 
 已公开：https://github.com/ai4icer/silicon-genealogy ，
 站点 https://ai4icer.github.io/silicon-genealogy/ 。
@@ -6,6 +6,18 @@
 全历史隐私复扫 0 命中后才推送。
 
 ## 已完成（实测数字）
+- 简介扩围+RFID/RFIC+顶会顶刊批次（2026-12-30）：≥2 篇学者简介覆盖
+  83→385/1,110（34.7%，本批 ≥4 篇段 282 节点新增简介 281 条，
+  带证据 255、graph-only 26；剩余 725 人：3 篇 198、2 篇 527 待续）。
+  新增标签 rfid（33 人）/rfic（168 人，rf 463 人并存、搜索互通）；
+  RFID/RFIC 课题组扩边 +114（2,185→2,299，Durgin 26/Arbabian 31/
+  Sengupta 11/清华陈文华 10/电子科大 13 等），学者 5,195→5,312，
+  中文名证据 482→514 条，简介总 545 条（应用节点 607）。
+  人物卡新增顶会顶刊库内计数（顶会 12 个含 A-SSCC/ISCAS、顶刊 7 个
+  含 TVLSI；覆盖 3,217 人/1,245 篇，分 venue+一作/末位+年份，
+  非全生涯记录、非排名，口径 docs/data-model.md 与
+  docs/bios-ge2-rfid-batch.md）。模型网关 main/daily 两次 504
+  未路由（token 0），全部人工打开公开页核实。
 - 学者简介批次（导师端点全量，2026-12-30）：240 位导师端点 240/240 带
   中英简介（bio_zh/bio_en 各 1–2 句，data/bios.csv），238 条带公开证据
   URL、2 条 graph-only（John Charles Wright、Bin Xia 同名无法消歧），
@@ -160,8 +172,8 @@
 ## 与验收指标差距
 | 指标 | 目标 | 现状 |
 |---|---|---|
-| 入图学者 | ≥300 | 5,195 ✅ |
-| 师承边（带证据） | ≥180 | 2,185 ✅ |
+| 入图学者 | ≥300 | 5,312 ✅ |
+| 师承边（带证据） | ≥180 | 2,299 ✅ |
 | 师承抽检准确率 | ≥96%（50 条） | 关系 50/50；weak 9 条已补锚 |
 | 节点展开 | <800ms | ✅ avg 0.59ms / p95 1.11ms / max 1.84ms（Node DOM-stub 计算口径，100 次；数据解析 avg 24ms） |
 
