@@ -442,7 +442,22 @@ def load_bios(persons):
                     (r.get("bio_zh") or "").strip() or None,
                     (r.get("bio_en") or "").strip() or None,
                     (r.get("evidence_url") or "").strip() or None,
-                    [f.strip() for f in (r.get("field_suggest") or "").split(";") if f.strip()])
+                    [f.strip() for f in (r.get("field_suggest") or "").split(";") if f.strip()],
+                    r["name"].strip())
+    # 仅有简介、无论文/师承边入图的学者（如哈工大威海组）建 stub 节点，
+    # 否则简介与中文名在站点不可见；谱系目录完整性优先。
+    known = {norm_name(p["name"]) for p in persons}
+    for key, b in bios.items():
+        if key not in known:
+            persons.append(
+                {"id": "stub-" + hashlib.sha1(key.encode()).hexdigest()[:10],
+                 "name": b[4], "orcid": None, "institutions": [], "topics": [],
+                 "venues": {}, "paper_count": 0, "first_year": None,
+                 "last_year": None, "papers": [], "name_zh": None, "fields": [],
+                 "bio_zh": None, "bio_en": None, "bio_evidence_url": None,
+                 "venue_tier": None, "degree_institution": None,
+                 "degree_year": None, "career_path": [],
+                 "industry_destination": None, "stub": True})
     n = ev = 0
     for p in persons:
         b = bios.get(norm_name(p["name"]))
@@ -459,9 +474,9 @@ def cmd_build():
     persons, edges, papers = build_graph()
     advisor_edges, stubs = load_advisor_edges(persons)
     persons = persons + stubs
+    bio_count, bio_evidence_count = load_bios(persons)
     name_zh_count = load_name_zh(persons)
     load_field_tags(persons)
-    bio_count, bio_evidence_count = load_bios(persons)
     field_counts = dict(Counter(f for p in persons for f in p.get("fields") or []))
     graph = {"persons": persons, "coauthor_edges": edges, "papers": papers,
              "advisor_edges": advisor_edges}

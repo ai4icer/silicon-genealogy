@@ -1,6 +1,6 @@
 # 芯谱 Silicon Genealogy — 师承文本树
 
-已证实师承边 2769 条（每条证据见 data/advisor_edges.csv）。
+已证实师承边 2889 条（每条证据见 data/advisor_edges.csv）。
 缩进表示导师→学生；非 phd 关系显式标注。
 [顶会X/顶刊Y] 为本库入图论文内的顶会顶刊计数（口径见 docs/data-model.md），非全生涯发表记录。
 
@@ -1065,6 +1065,7 @@ H.-S. Philip Wong — 斯坦福大学电气工程系教授、Willard R. and Inez
   - 杨丰林 (Fenglin Yang) — 复旦大学微电子学与固体电子学博士，师从闵昊从事射频设计；历任蓝牙与射频芯片公司研发负责人，2019年创立夏芯微电子，聚焦信号链… (Fudan University)
   - 卢磊 (Lei Lu) [顶会1/顶刊0] (Fudan University) [co-advised]
   - 李强 (Qiang Li (Fudan)) — 复旦大学硕博毕业，师从闵昊从事RFID芯片研究；现任上海坤锐电子副总经理，分管技术与研发。 (Fudan University)
+  - Shujiang Ji [顶会1/顶刊1] — 复旦大学微电子学院/集成芯片与系统全国重点实验室研究者，研究亚采样锁相环，代表工作为变压器耦合双模VCO的7.9–14.3GH… (Fudan University) [co-advised]
 Helmut Bölcskei
   - Christoph Studer — 苏黎世联邦理工学院集成信息处理教授、SwissChips 主任，研究大规模 MIMO 无线通信的信号处理算法与 VLSI 实现… (ETH Zurich 2009) [co-advised]
     - Oscar Castañeda — 苏黎世联邦理工学院集成信息处理组博士后（博士导师 Christoph Studer），研究大规模 MIMO 无线通信集成电路。 (ETH Zurich)
@@ -1124,7 +1125,7 @@ Ian Galton [顶会2/顶刊9] — 加州大学圣迭戈分校电气工程教授�
   - Eric Fogleman (University of California, San Diego 2000)
   - Jared Welz (University of California, San Diego 2002)
   - Sudhakar Pamarti [顶会4/顶刊2] — Sudhakar Pamarti 是加州大学洛杉矶分校电气与计算机工程系教授，研究模拟、混合信号与射频集成电路，并以信号处理技… (University of California, San Diego 2002)
-    - Tzu-Chien Hsueh — 加州大学圣地亚哥分校电气与计算机工程副教授、集成通信电路实验室主任，研究面向数据中心与 5G/6G 无线单元的模拟/混合信号集… (University of California, Los Angeles 2010)
+    - 薛子建 (Tzu-Chien Hsueh) — 加州大学圣地亚哥分校电气与计算机工程副教授、集成通信电路实验室主任，研究面向数据中心与 5G/6G 无线单元的模拟/混合信号集… (University of California, Los Angeles 2010)
     - Abhishek Ghosh (University of California, Los Angeles 2013)
     - Nitin Nidhi (University of California, Los Angeles 2015)
     - Farid Shirinfar (University of California, Los Angeles 2016)
@@ -2014,7 +2015,12 @@ Maysam Ghovanloo — 曾任佐治亚理工学院 ECE 教授，后任 Silicon Cre
   - Seung Bae Lee (Georgia Institute of Technology 2014)
 Michael P. Flynn [顶会4/顶刊1] — 密歇根大学电气与计算机工程系 Fawwaz T. Ulaby 学院教授，研究模数转换器，包括噪声整形 SAR ADC、SAR …
   - Fatih Kocer (University of Michigan 2005)
+  - David T. Lin [顶会1/顶刊0] — 密歇根大学博士（2012），学位论文为纳米 CMOS 灵活数字密集型无线接收机，导师 Michael P. Flynn。 (University of Michigan 2012)
+  - Hyo-Gyuem Rhew — 密歇根大学博士（2012），学位论文为基于对数域的闭环神经刺激系统设计技术，Flynn 课题组成员。 (University of Michigan 2012)
+  - Li Li (Michigan) — 密歇根大学博士（2012），学位论文为全集成 CMOS 相控阵 PLL 发射机，导师 Michael P. Flynn。 (University of Michigan 2012)
   - Hyungil Chae — Michigan 2013 年博士（Flynn 组），现韩国高校教师，研究 ADC 与模拟电路。 (University of Michigan 2013)
+  - Jaehun Jeong — 密歇根大学硕士（2011）、博士（2015），Flynn 课题组成员，2015 年加入 Broadcom。 (University of Michigan 2015)
+  - Jeffrey Fredenburg — 密歇根大学电气工程学士、硕士、博士（2015），师从 Michael P. Flynn，学位论文为噪声整形 SAR ADC，后… (University of Michigan 2015)
   - Mohammad Mahdi Ghahramani [顶会1/顶刊0] — Michigan 2015 年博士（Flynn 组），研究频率综合器型发射机。 (University of Michigan 2015)
   - Nicholas Collins — Michigan 2017 年博士（导师 Michael Flynn）。 (University of Michigan 2017)
   - Yong Lim — Michigan 2017 年博士（Flynn 组），研究环形放大器流水线 ADC。 (University of Michigan 2017)
@@ -2202,6 +2208,7 @@ Muhammad Ashraful Alam — 普渡大学 Jai N. Gupta 讲席教授，研究半导
 闫娜 (Na Yan) [顶会6/顶刊3] — 复旦大学微电子学院教授、博士生导师，研究高能效射频芯片、物联网超低功耗混合信号电路与毫米波雷达；早期从事低功耗无源UHF RF…
   - 许建飞 (Jianfei Xu) — 复旦大学博士，导师闫娜，研究24GHz FMCW雷达射频前端，提出浮空屏蔽分布式金属电容阵列实现高线性度频率扫描信号源。 (Fudan University)
   - 顾俊杰 (Junjie Gu) (Fudan University)
+  - Shujiang Ji [顶会1/顶刊1] — 复旦大学微电子学院/集成芯片与系统全国重点实验室研究者，研究亚采样锁相环，代表工作为变压器耦合双模VCO的7.9–14.3GH… (Fudan University) [co-advised]
 Nan Marie Jokerst — Nan Marie Jokerst 是杜克大学电气与计算机工程系 J. A. Jones 杰出教授，研究纳米电子材料与器件、传…
   - Mikkel Andrey Thomas (Georgia Institute of Technology 2008) [co-advised]
 孙楠 (Nan Sun) [顶会1/顶刊3] — 清华大学教授（此前为得克萨斯大学奥斯汀分校副教授），研究集成电路设计、模拟与混合信号电路及数据转换器。
@@ -2668,58 +2675,171 @@ Shan X. Wang — Stanford 教授，Drew Hall 博士导师（与 Boris Murmann �
     - Corentin Pochet (University of California, San Diego 2024)
     - Tyler Hack — UCSD 2026 年博士（导师 Drew Hall），研究超低功耗自主传感系统、可穿戴生物传感与唤醒接收机。 (UC San Diego 2026)
 劉深淵 (Shen-Iuan Liu) [顶会14/顶刊20] — Shen-Iuan Liu 是国立台湾大学电机工程学系教授，指导电子电路实验室，研究 ADC、PLL/DLL 与时钟/数据恢复…
+  - 鄭為全 (Wei-Chan Jan) — 国立台湾大学硕士（1997年，导师刘深渊），学位论文研究全数字锁相回路。 (National Taiwan University 1997) [ms]
   - 陳弘易 (Hung-I Chen) — 国立台湾大学硕士（1999年，导师刘深渊），学位论文研究同轴电缆自适应均衡器。 (National Taiwan University 1999) [ms]
+  - 劉銘晃 (Ming-Huang Liu) — 国立台湾大学硕士（1999年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 1999) [ms]
   - 楊清淵 (Ching-Yuan Yang) [顶会1/顶刊3] — 曾隶属台湾中兴大学电气工程系，参与低功耗CMOS频率综合器研究；图内主题包括电荷泵PLL与全数字PLL。 (National Taiwan University 2000)
   - 張正杰 (Cheng-Chieh Chang) — 国立台湾大学博士（2001年，导师刘深渊，Electronic Circuits Lab校友）。 (National Taiwan University 2001)
+  - 邱繼崑 (Chi-Kun Chiu) — 国立台湾大学硕士（2001年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2001) [ms]
   - 鄧光鎧 (Guang-Kaai Dehng) — 国立台湾大学博士（2001年，导师刘深渊，Electronic Circuits Lab校友）。 (National Taiwan University 2001)
+  - 林志偉 (Jyh-Woei Lin) — 国立台湾大学硕士（2001年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2001) [ms]
+  - 李坤憲 (Kun-Hsien Li) — 国立台湾大学硕士（2001年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2001) [ms]
+  - 黃善君 (Shan-Chun Huang) — 国立台湾大学硕士（2001年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2001) [ms]
+  - 陳仕龍 (Shr-Lung Chen) — 国立台湾大学硕士（2001年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2001) [ms]
+  - 薛子建 (Tzu-Chien Hsueh) — 加州大学圣地亚哥分校电气与计算机工程副教授、集成通信电路实验室主任，研究面向数据中心与 5G/6G 无线单元的模拟/混合信号集… (National Taiwan University 2001) [ms]
+  - 藍祺漢 (Chi-Han Lan) — 国立台湾大学硕士（2002年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2002) [ms]
+  - 張家潤 (Chia-Jun Chang) — 国立台湾大学硕士（2002年，导师刘深渊），学位论文研究CMOS低噪声放大器。 (National Taiwan University 2002) [ms]
   - 唐志淳 (Chih-Chun Tang) — 国立台湾大学博士（2002年，导师刘深渊，Electronic Circuits Lab校友）。 (National Taiwan University 2002)
+  - 孫志豪 (Chih-Hao Sun) — 国立台湾大学硕士（2002年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2002) [ms]
+  - 劉智民 (Chin-Min Liu) — 国立台湾大学硕士（2002年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2002) [ms]
+  - 花怡慧 (I-Hui Hua) — 国立台湾大学硕士（2002年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2002) [ms]
+  - 鄭光偉 (Kuang-Wei Cheng) — 国立台湾大学硕士（2002年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2002) [ms]
+  - 劉名哲 (Mign-Zhe Liu) — 国立台湾大学硕士（2002年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2002) [ms]
+  - 余明士 (Ming-Shi Yu) — 国立台湾大学硕士（2002年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2002) [ms]
   - 郭建宏 (Chien-Hung Kuo) — 国立台湾大学博士（2003年，导师刘深渊，Electronic Circuits Lab校友）。 (National Taiwan University 2003)
+  - 劉長舜 (Chung-Shun Liu) — 国立台湾大学硕士（2003年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2003) [ms]
+  - 廖介偉 (Jieh-Wei Liao) — 国立台湾大学硕士（2003年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2003) [ms]
+  - 張玲誼 (Ling-Yi Chang) — 国立台湾大学硕士（2003年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2003) [ms]
+  - 陳尚斌 (Shang-Ping Chen) — 国立台湾大学硕士（2003年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2003) [ms]
+  - 高宗愷 (Tsung-Kai Kao) [顶会1/顶刊0] — 国立台湾大学硕士（2003年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2003) [ms]
+  - 張彥堂 (Yen-Tang Chang) — 国立台湾大学硕士（2003年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2003) [ms]
   - 吳家欣 (Chia-Hsin Wu) — 国立台湾大学博士（2004年，导师刘深渊，Electronic Circuits Lab校友）。 (National Taiwan University 2004)
+  - 郭俊儀 (Chun-Yi Kuo) — 国立台湾大学硕士（2004年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2004) [ms]
   - 張湘輝 (Hsiang-Hui Chang) [顶会1/顶刊1] — 在图内以数字密集型分数N PLL与模拟增强ADPLL自校准论文出现，研究方向包括数字频率合成。 (National Taiwan University 2004)
+  - 賈儒林 (Ju-Lin Chia) — 国立台湾大学硕士（2004年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2004) [ms]
+  - 趙冠華 (Kuan-Hua Chao) — 国立台湾大学硕士（2004年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2004) [ms]
+  - 李勝洲 (Sheng-Chou Lee) — 国立台湾大学硕士（2004年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2004) [ms]
   - 韓松融 (Sung-Rung Han) — 国立台湾大学博士（2004年，导师刘深渊），学位论文研究CMOS脉宽控制回路与锁相回路。 (National Taiwan University 2004)
+  - 陳威盛 (Wei-Sheng Chen) — 国立台湾大学硕士（2004年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2004) [ms]
   - 劉偉行 (Weihsing Liu) — 国立台湾大学博士（2004年，导师刘深渊，Electronic Circuits Lab校友）。 (National Taiwan University 2004)
+  - 陳彥文 (Yan-Wen Chen) — 国立台湾大学硕士（2004年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2004) [ms]
+  - 羅啟倫 (Chi-Lun Luo) — 国立台湾大学硕士（2005年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2005) [ms]
+  - 陳鴻鈞 (Hung-Chung Chen) — 国立台湾大学硕士（2005年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2005) [ms]
+  - 林家良 (Jia-Liang Lin) — 国立台湾大学硕士（2005年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2005) [ms]
+  - 呂紹鴻 (Sao-Hung Lu) — 国立台湾大学硕士（2005年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2005) [ms]
+  - 劉世才 (Shih-Tsai Liu) — 国立台湾大学硕士（2005年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2005) [ms]
+  - 胡思全 (Sy-Chuang Hwu) — 国立台湾大学硕士（2005年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2005) [ms]
+  - 劉賜斌 (Tysh-Bin Liu) — 国立台湾大学硕士（2005年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2005) [ms]
+  - 陳柏均 (Bo-Jiun Chen) — 国立台湾大学硕士（2006年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2006) [ms]
+  - 梁鵑伉 (Chuan-Kang Liang) — 国立台湾大学硕士（2006年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2006) [ms]
+  - 陳信樺 (Hsin-Hua Chen) — 国立台湾大学硕士（2006年，导师刘深渊），学位论文研究DVB-H接收器频率合成器。 (National Taiwan University 2006) [ms]
+  - 王宏旭 (Hung-Hsu Wang) — 国立台湾大学硕士（2006年，导师刘深渊），学位论文研究DVB-H接收器射频前端电路。 (National Taiwan University 2006) [ms]
   - 楊榮吉 (Rong-Jyi Yang) — 国立台湾大学博士（2006年，导师刘深渊，Electronic Circuits Lab校友）。 (National Taiwan University 2006)
   - 梁哲夫 (Che-Fu Liang) [顶会6/顶刊0] — 梁哲夫在台湾大学电子工程学研究所完成博士论文，研究高速CMOS时钟产生与数据恢复电路，方向涵盖锁相环、频率合成器与CDR。 (National Taiwan University 2007)
+  - 范哲瑋 (Che-Wei Fan) — 国立台湾大学硕士（2007年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2007) [ms]
+  - 陳建龍 (Chein-Lung Chen) — 国立台湾大学硕士（2007年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2007) [ms]
   - 廖之帆 (Chih-Fan Liao) — 国立台湾大学博士（2007年，导师刘深渊，Electronic Circuits Lab校友）。 (National Taiwan University 2007)
   - 李志虹 (Chihun Lee) [顶会1/顶刊0] — 国立台湾大学博士（2007年，导师刘深渊，Electronic Circuits Lab校友）。 (National Taiwan University 2007)
+  - 沈鼎璿 (Ding-Shiuan Shen) [顶会1/顶刊0] — 国立台湾大学硕士（2007年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2007) [ms]
+  - 朱虹霖 (Hong-Lin Chu) — 国立台湾大学硕士（2007年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2007) [ms]
+  - 吳家豪 (Jia-Hao Wu) [顶会1/顶刊0] — 国立台湾大学硕士（2007年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2007) [ms]
+  - 林紹弘 (Shao-Hung Lin) — 国立台湾大学硕士（2007年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2007) [ms]
   - 高少谷 (Shao-Ku Kao) — 国立台湾大学博士（2007年，导师刘深渊），学位论文研究全数字延迟锁定回路与工作周期修正电路。 (National Taiwan University 2007)
+  - 黃謙勳 (Chain-Shin Huang) — 国立台湾大学硕士（2008年，导师刘深渊），学位论文研究非晶硅薄膜晶体管显示驱动电路。 (National Taiwan University 2008) [ms]
+  - 林湛斐 (Chan-Fei Lin) — 国立台湾大学硕士（2008年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2008) [ms]
   - 陳超群 (Chao-Chyun Chen) — 国立台湾大学博士（2008年，导师刘深渊，Electronic Circuits Lab校友）。 (National Taiwan University 2008)
   - 莊基男 (Chi-Nan Chuang) — 国立台湾大学博士（2008年，导师刘深渊，Electronic Circuits Lab校友）。 (National Taiwan University 2008)
+  - 盧盈君 (Ing-June Lu) — 国立台湾大学硕士（2008年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2008) [ms]
   - 卓聯洲 (Lan-Chou Cho) [顶会1/顶刊1] — Lan-Chou Cho 曾隶属台湾新竹台积电（TSMC），研究面向蜂窝手机的Class-F全数字锁相环与57 GHz分数-N… (National Taiwan University 2008)
+  - 黃沐塵 (Mu-Chen Huang) — 国立台湾大学硕士（2008年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2008) [ms]
+  - 周士欽 (Shih-Chin Chou) — 国立台湾大学硕士（2008年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2008) [ms]
+  - 蔡家豪 (Chia-Hao Tsai) — 国立台湾大学硕士（2009年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2009) [ms]
+  - 陳易楓 (I-Fong Chen) — 国立台湾大学硕士（2009年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2009) [ms]
   - 王逸新 (I-Hsin Wang) — 国立台湾大学博士（2009年，导师刘深渊，Electronic Circuits Lab校友）。 (National Taiwan University 2009)
+  - 鄧匡復 (Kuang-Fu Teng) [顶会1/顶刊0] — 国立台湾大学硕士（2009年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2009) [ms]
+  - 林聖祐 (Sheng-You Lin) — 国立台湾大学硕士（2009年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2009) [ms]
+  - 王巧星 (Chiao-Hsing Wang) — 国立台湾大学硕士（2010年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2010) [ms]
   - 呂健豪 (Jian-Hao Lu) — 国立台湾大学博士（2010年，导师刘深渊，Electronic Circuits Lab校友）。 (National Taiwan University 2010)
   - 張鎔諭 (Jung-Yu Chang) [顶会0/顶刊1] — 国立台湾大学博士（2010年，导师刘深渊，Electronic Circuits Lab校友）。 (National Taiwan University 2010)
   - 蔡坤宏 (Kun-Hung Tsai) [顶会1/顶刊1] — 台湾大学电子工程学研究所/电气工程系研究者，研究毫米波锁相环，代表工作为使用二阶极点频率VCO的104GHz PLL。 (National Taiwan University 2010)
   - 林韋名 (Wei-Ming Lin) [顶会1/顶刊1] — 台湾大学电子工程研究所研究人员，研究低温多晶硅薄膜晶体管工艺下的锁相环与模拟电路，代表方向含自校准电荷泵PLL。 (National Taiwan University 2010)
+  - 王佑仁 (You-Jen Wang) — 国立台湾大学硕士（2010年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2010) [ms]
+  - 蔡昀達 (Yun-Ta Tsai) [顶会1/顶刊1] — Yun-Ta Tsai 与台湾大学电子电路实验室相关，研究带自愈预分频器/VCO的宽范围锁相环与漏电流回收锁相环。 (National Taiwan University 2010) [ms]
   - 洪兆慶 (Chao-Ching Hung) [顶会3/顶刊1] — 联发科技（MediaTek）锁相环相关发明人，代表方向为本振频率校准与电荷泵锁相环电路，面向无线通信芯片时钟生成。 (National Taiwan University 2011)
+  - 鄭閎彧 (Hung-Yu Cheng) — 国立台湾大学硕士（2011年，导师刘深渊），学位论文研究高速全差动流水线模数转换器。 (National Taiwan University 2011) [ms]
+  - 盧泓諭 (Hung-Yu Lu) [顶会0/顶刊1] — 国立台湾大学硕士（2011年，导师刘深渊），学位论文研究6GHz分数-N频率合成器。 (National Taiwan University 2011) [ms]
   - 黎慧玉 (Hwei-Yu Lee) — 国立台湾大学博士（2011年，导师刘深渊，Electronic Circuits Lab校友）。 (National Taiwan University 2011)
+  - 王駿儒 (Jyun-Ru Wang) — 国立台湾大学硕士（2011年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2011) [ms]
   - 陳科后 (Ke-Hou Chen) — 国立台湾大学博士（2011年，导师刘深渊，Electronic Circuits Lab校友）。 (National Taiwan University 2011)
   - 黃威仁 (Wei-Jen Huang) — 国立台湾大学博士（2011年，导师刘深渊，Electronic Circuits Lab校友）。 (National Taiwan University 2011)
+  - 黃逸傑 (Yi-Chieh Huang) [顶会3/顶刊0] — 在图内以分数 N PLL 与注入锁定 PLL 论文出现，研究方向包括非线性不敏感调制器与亚谐波注入锁定 PLL。 (National Taiwan University 2011) [ms]
+  - 顏宇明 (Yu-Ming Ying) — 国立台湾大学硕士（2011年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2011) [ms]
   - 林柏宇 (Bo-Yu Lin) [顶会0/顶刊1] — 国立台湾大学博士（2012年，导师刘深渊），学位论文研究毫米波注入锁定除频器与锁相回路。 (National Taiwan University 2012)
   - 謝長霖 (Chang-Lin Hsieh) — 国立台湾大学博士（2012年，导师刘深渊），学位论文研究高速有线通信决策反馈均衡器与时钟数据恢复电路。 (National Taiwan University 2012)
+  - 陳鵬升 (Peng-Sheng Chen) — 国立台湾大学硕士（2012年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2012) [ms]
+  - 馮品皓 (Pin-Hao Feng) — 国立台湾大学硕士（2012年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2012) [ms]
+  - 古識涵 (Shih-Han Ku) [顶会0/顶刊1] — 国立台湾大学硕士（2012年，导师刘深渊），学位论文研究全数字展频时钟发生器。 (National Taiwan University 2012) [ms]
   - 高世源 (Shih-Yuan Kao) [顶会0/顶刊1] — 国立台湾大学博士（2012年，导师刘深渊，Electronic Circuits Lab校友）。 (National Taiwan University 2012)
+  - 李宗翰 (Tsung-Han Lee) — 国立台湾大学硕士（2012年，导师刘深渊），学位论文研究4.8-6GHz全数字分数-N频率合成器。 (National Taiwan University 2012) [ms]
   - I-Ting Lee [顶会2/顶刊4] — 曾为台湾大学电子工程研究所博士生，研究频率综合器与高速无线及有线收发机，代表工作包括漏电流回收锁相环与全数字分数 N 频率合成。 (National Taiwan University 2013)
   - 廖可文 (Ko-Wen Liao) — 国立台湾大学硕士（2013年，导师刘深渊），学位论文研究快速锁定自适应均衡器与双二元收发器。 (National Taiwan University 2013) [ms]
+  - 林彥宇 (Yan-Yu Lin) — 国立台湾大学硕士（2013年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2013) [ms]
+  - 蔣季寰 (Chi-Huan Chiang) [顶会2/顶刊0] — 在图内以数字MDLL与数字bang-bang PLL论文出现，研究方向包括开关偏置与带宽校准。 (National Taiwan University 2014) [ms]
+  - 劉其昀 (Chi-Yun Liu) — 国立台湾大学硕士（2014年，导师刘深渊），学位论文研究生医微型系统压电能量收集与分子传感电路。 (National Taiwan University 2014) [ms]
   - 高健凱 (Chien-Kai Kao) — 国立台湾大学硕士（2014年，导师刘深渊），学位论文研究多通道时钟数据恢复电路。 (National Taiwan University 2014) [ms]
+  - 魏志旅 (Chih-Lu Wei) [顶会0/顶刊2] — 魏志旅与台湾大学电子电路实验室相关，研究带过采样ΔΣ TDC的数字锁相环与亚谐波注入锁定锁相环。 (National Taiwan University 2014) [co-advised]
+  - 曾凱暉 (Kai-Hui Tseng) — 国立台湾大学硕士（2014年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2014) [ms]
   - 廖崑勛 (Kun-Hsun Liao) — 国立台湾大学硕士（2014年，导师刘深渊），学位论文研究噪声滤波分数-N频率合成器。 (National Taiwan University 2014) [ms]
+  - 陳聖宗 (Sheng-Tzung Chen) — 国立台湾大学硕士（2014年，导师刘深渊），学位论文研究无分频器时钟数据恢复与倍频延迟锁定回路。 (National Taiwan University 2014) [ms]
+  - 李亞珊 (Ya-Shan Lee) — 国立台湾大学硕士（2014年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2014) [ms]
+  - 江侑軒 (Yu-Hsuan Chiang) — 国立台湾大学硕士（2014年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2014) [ms]
+  - 簡佑勛 (Yu-Hsun Chien) — 国立台湾大学硕士（2014年，导师刘深渊），学位论文研究25-Gb/s光接收器电路。 (National Taiwan University 2014) [ms]
   - 林元莆 (Yuan-Fu Lin) — 国立台湾大学硕士（2014年，导师刘深渊），学位论文研究自适应线性均衡器与决策反馈均衡器。 (National Taiwan University 2014) [ms]
+  - 葉哲維 (Che-Wei Yeh) [顶会1/顶刊1] — 台湾大学电子工程研究所研究人员，研究注入锁定分数N频率合成与数字锁相环，代表方向含次谐波注入锁定合成器与背景电源噪声抵消。 (National Taiwan University 2015) [ms]
   - 陳亮仁 (Liang-Jen Chen) — 国立台湾大学博士（2015年，导师刘深渊，Electronic Circuits Lab校友）。 (National Taiwan University 2015)
   - 管挺貴 (Ting-Kuei Kuan) [顶会4/顶刊2] — 图内记录显示其从事数字bang-bang PLL、II型PLL与采样保持电荷泵PLL等时钟生成电路研究，公开简介页未能打开核实… (National Taiwan University 2015)
+  - 陳冠宇 (Kuan-Yu Chen) — 国立台湾大学硕士（2016年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2016) [ms]
+  - 薛文杰 (Roger Hsueh) — 国立台湾大学硕士（2016年，导师刘深渊），学位论文研究温度补偿极低功耗弛张振荡器。 (National Taiwan University 2016) [ms]
+  - 蘇文建 (Wun-Jian Su) — 国立台湾大学硕士（2016年，导师刘深渊），学位论文研究5-Gb/s电压模式发送器。 (National Taiwan University 2016) [ms]
+  - 曾彥翔 (Yen-Hsiang Tseng) [顶会0/顶刊1] — 国立台湾大学硕士（2016年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2016) [ms]
+  - 杜昱璇 (Yu-Syuan Du) — 国立台湾大学硕士（2016年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2016) [ms]
+  - 田哲瑋 (Che-Wei Tien) [顶会0/顶刊1] — 国立台湾大学硕士（2017年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2017) [ms]
   - 陳先哲 (Hsien-Che Chen) — 国立台湾大学硕士（2017年，导师刘深渊），学位论文研究非同步取样抖动检测器。 (National Taiwan University 2017) [ms]
   - 羅業興 (Ye-Sing Luo) — 国立台湾大学博士（2017年，导师刘深渊，Electronic Circuits Lab校友）。 (National Taiwan University 2017)
   - 張亦安 (Yi-An Chang) — 国立台湾大学硕士（2017年，导师刘深渊），学位论文研究数字补偿低温度系数弛张振荡器。 (National Taiwan University 2017) [ms]
+  - 郭仲仁 (Chung-Jen Kuo) — 国立台湾大学硕士（2018年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2018) [ms]
+  - 曾聖豪 (Sheng-Hao Tseng) — 国立台湾大学硕士（2018年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2018) [ms]
+  - 方詠仁 (Yong-Ren Fang) — 国立台湾大学硕士（2018年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2018) [ms]
   - 謝正恩 (Cheng-En Hsieh) [顶会1/顶刊0] — 国立台湾大学博士（2019年，导师刘深渊），学位论文研究具频率漂移补偿的锁相回路。 (National Taiwan University 2019)
   - 蘇冠宇 (Guan-Yu Su) [顶会0/顶刊1] — 国立台湾大学硕士（2019年，导师刘深渊），学位论文研究时域积分器锁相回路与数字锁相回路增益优化。 (National Taiwan University 2019) [ms]
+  - 張銘家 (Ming-Chia Chang) — 国立台湾大学硕士（2019年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2019) [ms]
   - 張舜棋 (Shun-Chi Chang) [顶会0/顶刊1] — 国立台湾大学硕士（2019年，导师刘深渊），学位论文研究5-Gb/s数字时钟数据恢复电路。 (National Taiwan University 2019) [ms]
+  - 林偉良 (Wei-Liang Lin) — 国立台湾大学硕士（2019年，导师刘深渊），学位论文研究1.5-6 Gb/s时钟数据恢复电路。 (National Taiwan University 2019) [ms]
+  - 邱鈺凱 (Yu-Kai Chiu) — 国立台湾大学硕士（2019年，导师刘深渊），学位论文研究PVT背景校正倍频延迟锁定回路。 (National Taiwan University 2019) [ms]
+  - 黃承啟 (Cheng-Chi Huang) — 国立台湾大学硕士（2020年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2020) [ms]
   - 傅冠霖 (Kuan-Lin Fu) — 国立台湾大学博士（2020年，导师刘深渊），学位论文研究PAM-4光接收器前端电路。 (National Taiwan University 2020)
   - 周明翰 (Ming-Han Chou) [顶会0/顶刊1] — 国立台湾大学硕士（2020年，导师刘深渊），学位论文研究第一型锁相回路带宽校正与次谐波注入锁定。 (National Taiwan University 2020) [ms]
+  - 曾彥閔 (Yen-Min Tseng) — 国立台湾大学硕士（2020年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2020) [ms]
+  - 呂咏儒 (Yong-Ru Lu) — 国立台湾大学硕士（2020年，导师刘深渊），学位论文研究2.4-3.0GHz次采样锁相回路。 (National Taiwan University 2020) [ms]
   - 錢源承 (Yuan Cheng Qian) [顶会1/顶刊1] — 台湾大学电子工程学研究所与电机工程学系研究人员，研究低抖动次采样PLL，代表方向为带次采样DLL的次采样PLL与抗电源干扰重锁… (National Taiwan University 2020) [ms]
+  - 姚允升 (Yun-Sheng Yao) — 国立台湾大学硕士（2020年，导师刘深渊），学位论文研究鲍率时钟数据恢复电路。 (National Taiwan University 2020) [ms]
   - 任欣桐 (Hsin-Tung Jen) — 国立台湾大学博士（2021年，导师刘深渊，Electronic Circuits Lab校友）。 (National Taiwan University 2021)
+  - 張家榮 (Jia-Rong Chang) [顶会0/顶刊1] — 国立台湾大学硕士（2021年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2021) [ms]
   - 吳敏萱 (Min-Hsuan Wu) — 国立台湾大学硕士（2021年，导师刘深渊），学位论文研究自激振荡开关电容电压转换器与能量采集。 (National Taiwan University 2021) [ms]
+  - 魏世軒 (Shih-Hsuan Wei) — 国立台湾大学硕士（2021年，导师刘深渊），学位论文研究20-Gb/s自适应决策反馈均衡器。 (National Taiwan University 2021) [ms]
   - 陳尉銘 (Wei-Ming Chen) — 国立台湾大学硕士（2021年，导师刘深渊），学位论文研究波特率时钟数据恢复电路。 (National Taiwan University 2021) [ms]
+  - 趙晏榆 (Yen-Yu Chao) [顶会1/顶刊1] — 台湾大学电子工程学研究所/电气工程系研究者，研究低抖动亚采样锁相环，代表工作为带亚采样DLL的低抖动亚采样PLL。 (National Taiwan University 2021) [ms]
+  - 康智恆 (Zhi-Heng Kang) [顶会0/顶刊1] — 国立台湾大学硕士（2021年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2021) [ms]
+  - 紀宏潾 (Honglin Ji) — 国立台湾大学硕士（2022年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2022) [ms]
+  - 彭馨儀 (Hsin-Yi Peng) — 国立台湾大学硕士（2022年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2022) [ms]
+  - 詹銘軒 (Ming-Xuan Zhan) — 国立台湾大学硕士（2022年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2022) [ms]
+  - 黃文祈 (Wen-Chi Huang) — 国立台湾大学硕士（2022年，导师刘深渊），学位论文研究16-Gb/s数字时钟数据恢复电路。 (National Taiwan University 2022) [ms]
+  - 徐溢恩 (Yi-En Hsu) — 国立台湾大学硕士（2022年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2022) [ms]
+  - 彭熙凱 (Hsi-Kai Peng) — 国立台湾大学硕士（2023年，导师刘深渊），学位论文研究鲍率时钟数据恢复电路。 (National Taiwan University 2023) [ms]
+  - 周柏源 (Po-Yuan Chou) — 国立台湾大学硕士（2023年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2023) [ms]
+  - 籃翊豪 (Yi-Hao Lan) — 国立台湾大学硕士（2023年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2023) [ms]
+  - 林哲恩 (Jhe-En Lin) — 国立台湾大学硕士（2024年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2024) [ms]
+  - 邱品源 (Pin-Yuan Chiu) — 国立台湾大学硕士（2024年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2024) [ms]
+  - 顏佑圻 (Yu-Chi Yen) — 国立台湾大学硕士（2024年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2024) [ms]
+  - 黃元邦 (Yuan-Pang Huang) — 国立台湾大学硕士（2024年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2024) [ms]
+  - 翁丞甫 (Cheng-Fu Weng) — 国立台湾大学硕士（2025年，导师刘深渊），学位论文研究64/80-Gb/s PAM-4鲍率接收器。 (National Taiwan University 2025) [ms]
+  - 吳東育 (Dong-Gyu Wu) — 国立台湾大学硕士（2025年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2025) [ms]
   - 蔡曜鴻 (Yao-Hung Tsai) — 国立台湾大学博士（2025年，导师刘深渊，Electronic Circuits Lab校友）。 (National Taiwan University 2025)
+  - 邱奕璇 (Yi-Hsuan Chiu) — 国立台湾大学硕士（2025年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2025) [ms]
   - 吳昀達 (Yun-Ta Wu) — 国立台湾大学硕士（2025年，导师刘深渊），学位论文研究参考取样锁相回路。 (National Taiwan University 2025) [ms]
   - 翁子婷 (Zih-Ting Weng) — 国立台湾大学硕士（2025年，导师刘深渊），学位论文研究低温高速电流导引数模转换器。 (National Taiwan University 2025) [ms]
+  - 林冠亨 (Guan-Heng Lin) — 国立台湾大学硕士（2026年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2026) [ms]
+  - 馬世常 (Shih-Chang Ma) — 国立台湾大学硕士（2026年，导师刘深渊），台大电子电路实验室（ECL）校友；简介仅据ECL校友整表，未核现职。 (National Taiwan University 2026) [ms]
 陆生礼 (Shengli Lu) — Shengli Lu 是教授、国家专用集成电路系统工程技术研究中心副主任，研究宽电压近阈值极低功耗芯片、软硬件双编程 SoC …
   - 祝靖 (Jing Zhu) (Southeast University)
 Shreyas Sen [顶会1/顶刊0] — 普渡大学电气与计算机工程教授、SPARC 实验室主任，研究人体通信、硬件安全与低功耗无线/传感集成电路，2026 年升任正教授。
