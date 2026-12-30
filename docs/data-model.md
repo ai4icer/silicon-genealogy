@@ -13,7 +13,7 @@
 | bio_zh / bio_en | 学者简介，中英各 1–2 句（机构/职位 + 研究领域 + 代表性方向），见 `data/bios.csv`；每个事实须有公开证据（大学主页/实验室页/百科/出版社），`bio_evidence_url` 为证据页；查不到公开页者仅写图内可证信息（学位机构/领域/学生数）并在 bios.csv 标注 graph-only、证据留空；不编造头衔/奖项/年份。站点人物卡与搜索结果显示简介+领域标签，文本树显示中文短版 |
 | venue_tier | 顶会顶刊库内计数（中性指标，非排名/总分）：顶会 ISSCC/VLSI/IEDM/CICC/ESSCIRC/A-SSCC/RFIC/ISCAS/DAC/ICCAD/DATE/ASP-DAC，顶刊 JSSC/TCAS-I/TCAS-II/TMTT/TCAD/TED/TVLSI；分 venue 计数+顶会/顶刊拆分+一作/末位拆分+年份范围。仅覆盖图内入图论文（种子库匹配 + `data/papers_extra.csv` 补充入图论文，后者以公开检索为线索、逐篇以 DOI/venue 公开出处核实后录入；部分批次逐 DOI 复核待补，见 STATE.md），非全生涯发表记录；同名归属以消歧 v1 节点为准，存疑不另计 |
 | weighted | venue 加权分（见下「venue 分档权重」）：`score`=库内论文 Σw(venue)、`recent`=2021–2026 子集 Σw、`first_last`=一作或末位论文 Σw（单作者计一次）、`tiers`=各档得分构成、`venues`=得分 Top 6 venue。库内覆盖口径、非全生涯、非质量排名 |
-| h_index | `{h, source_url, source_label, date}`，见 `data/hindex.csv`（2026-12-30 首批 25 人）；逐人公开来源（Google Scholar 派生源/本人 CV/官方 bio 优先，其次 Bohrium/OpenAlex/exaly 等聚合库），各数据库口径差异大，显示必须带来源标签与日期、勿裸比；聚合库可能含同名合并，来源标签中标注 |
+| h_index | `{h, source_url, source_label, date}`，见 `data/hindex.csv`（2026-12-30 定版 27 人）；逐人公开来源（Google Scholar 派生源/本人 CV/官方 bio 优先，其次 Bohrium/OpenAlex/exaly 等聚合库），各数据库口径差异大，显示必须带来源标签与日期、勿裸比；聚合库可能含同名合并，来源标签中标注 |
 | topics | 方向标签（种子库 arch_technique）Top 4 |
 | venues | venue 计数 |
 | paper_count / first_year / last_year | 入图论文统计（仅种子圈内，非全部产出） |
@@ -50,10 +50,10 @@
 
 | 档 | 分 | Venue |
 |---|---|---|
-| T1 旗舰 | 10 | JSSC、ISSCC、Nature Electronics、IEDM、DAC |
-| T2 核心 | 7 | VLSI、CICC、ESSCIRC/ESSERC、RFIC、IMS、TCAS-I、TMTT、TCAD、TED |
+| T1 旗舰 | 10 | JSSC、ISSCC、Nature Electronics、IEDM |
+| T2 核心 | 7 | VLSI、DAC、CICC、ESSCIRC/ESSERC、RFIC、IMS、TCAS-I、TMTT、TCAD、TED |
 | T3 重要 | 5 | TCAS-II、SSCL、MWTL（原 MWCL）、EDL、TVLSI、TBioCAS、A-SSCC、ISCAS、ICCAD、DATE、JEDS |
-| T4 专题 | 3 | TPEL、TIE、TVT、TWC、TMC、TCSI、ASP-DAC、OJ-SSCS、IEEE Sensors Journal |
+| T4 专题 | 3 | TPEL、TIE、TVT、TWC、TCOM、TMC、TCSI、ASP-DAC、OJ-SSCS、IEEE Sensors Journal |
 | T5 一般 | 2 | 其他 IEEE Transactions/Letters、区域 CAS 会（APCCAS、MWSCAS 等）、BCICTS 等专题会 |
 | T6 其他 | 1 | 其他同行评议期刊/会议（兜底，每篇入库论文都有分） |
 
@@ -69,8 +69,8 @@ CICC A、ISCAS B；上海科技大学目录：DAC/IEDM/ISSCC 为 A，
 A-SSCC/CICC/ISCAS 为 B）。档间比压到约 1.4 倍（考核口径顶级:
 高水平约 5:1，芯谱是申研导航不是考核），避免单篇旗舰碾压多年
 专题积累、也避免专题方向学者被系统性埋没。TCAS-II 为 Express
-Briefs 短文，故低于 TCAS-I 一档；VLSI/CICC 在浙大口径与 ISSCC
-同为顶级，本表降一档以拉开与 ISSCC 的差距。
+Briefs 短文，故低于 TCAS-I 一档；DAC 于 2026-12-30 定版降一档（T1→T2=7），
+VLSI 保持 T2=7 不降；两者均与 ISSCC/JSSC 旗舰档拉开差距。
 
 披露口径（随榜展示）：加权分是库内覆盖口径、非全生涯统计；权重
 为编辑判断、可复议，不代表论文质量排名。专题 Transactions

@@ -31,8 +31,8 @@
  "advisor_endpoint_count": 298,
  "venue_tier_persons": 5810,
  "venue_tier_papers": 2949,
- "hindex_records": 25,
- "hindex_nodes": 31,
+ "hindex_records": 27,
+ "hindex_nodes": 33,
  "weighted_persons": 5864,
  "unlabeled_persons": 4608,
  "paper_venue_counts": {
@@ -153,16 +153,16 @@
    "first_last": 41
   },
   {
-   "name": "Nan Sun",
-   "score": 710,
-   "recent": 680,
-   "first_last": 384
-  },
-  {
    "name": "Hua Wang",
    "score": 710,
    "recent": 710,
    "first_last": 698
+  },
+  {
+   "name": "Nan Sun",
+   "score": 704,
+   "recent": 674,
+   "first_last": 384
   },
   {
    "name": "Kofi A. A. Makinwa",

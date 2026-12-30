@@ -225,14 +225,14 @@ def cmd_fetch(limit, source="crossref"):
 # 非全生涯发表记录；同名归属以消歧 v1 的人物节点为准，存疑不另计。
 TOP_CONF = ["ISSCC", "VLSI", "IEDM", "CICC", "ESSCIRC", "A-SSCC", "RFIC", "ISCAS", "DAC", "ICCAD", "DATE", "ASP-DAC"]
 TOP_JOURNAL = ["JSSC", "TCAS-I", "TCAS-II", "TMTT", "TCAD", "TED", "TVLSI"]
-# venue 分档权重（2026-12-30，依据与披露口径见 docs/data-model.md）：
+# venue 分档权重（2026-12-30 定版，DAC 于 2026-12-30 定版降至 T2、VLSI 保持 T2；依据与披露口径见 docs/data-model.md）：
 # 按 IC 设计圈声望而非期刊分区；专题 Transactions 低分表示与 IC 设计核心
 # 的相关性低，不表示刊物质量低。加权分 = 库内论文 Σ w(venue)。
 VENUE_TIERS = {
-    "T1": (10, ["JSSC", "ISSCC", "Nature Electronics", "IEDM", "DAC"]),
-    "T2": (7, ["VLSI", "CICC", "ESSCIRC", "RFIC", "IMS", "TCAS-I", "TMTT", "TCAD", "TED"]),
+    "T1": (10, ["JSSC", "ISSCC", "Nature Electronics", "IEDM"]),
+    "T2": (7, ["VLSI", "DAC", "CICC", "ESSCIRC", "RFIC", "IMS", "TCAS-I", "TMTT", "TCAD", "TED"]),
     "T3": (5, ["TCAS-II", "SSCL", "MWTL", "EDL", "TVLSI", "TBioCAS", "A-SSCC", "ISCAS", "ICCAD", "DATE", "JEDS"]),
-    "T4": (3, ["TPEL", "TIE", "TVT", "TWC", "TMC", "TCSI", "ASP-DAC", "OJ-SSCS", "Sensors"]),
+    "T4": (3, ["TPEL", "TIE", "TVT", "TWC", "TCOM", "TMC", "TCSI", "ASP-DAC", "OJ-SSCS", "Sensors"]),
     # T5=2 其他 IEEE Transactions/Letters、区域 CAS 会（APCCAS/MWSCAS 等）
     # T6=1 其他同行评议 venue（兜底，每篇入库论文都有分）
 }
