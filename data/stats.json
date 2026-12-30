@@ -29,15 +29,22 @@
  "bio_evidence_count": 1424,
  "bio_advisor_count": 294,
  "advisor_endpoint_count": 296,
- "venue_tier_persons": 6274,
+ "venue_tier_persons": 6272,
  "venue_tier_papers": 3311,
  "hindex_records": 171,
  "hindex_nodes": 171,
- "weighted_persons": 6499,
+ "weighted_persons": 6497,
  "corresponding_coverage": {
   "papers": 3475,
   "doi_matched": 0,
   "with_corr_flag": 0
+ },
+ "retraction_coverage": {
+  "checked": 3373,
+  "retracted": 1,
+  "corrected": 1,
+  "concern": 0,
+  "checked_date": "2026-12-30"
  },
  "unlabeled_persons": 5162,
  "paper_venue_counts": {

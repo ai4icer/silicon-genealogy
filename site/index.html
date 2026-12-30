@@ -291,7 +291,7 @@ function drawCard(){
     <h3>${t.top}</h3>
     ${top.map(n=>`<div class="collab" data-id="${esc(n.id)}"><span>${esc(disp(byId.get(n.id))||n.id)}</span><span>${n.w} ${t.together}</span></div>`).join("")}
     <h3>${t.rep}</h3>
-    ${(p.papers||[]).slice(0,5).map(x=>`<div class="paper">${esc(x.title)} <span>${esc(x.venue||"")} ${x.year||""}</span></div>`).join("")}`;
+    ${[...(p.papers||[]).filter(x=>x.status),...(p.papers||[]).filter(x=>!x.status)].slice(0,5).map(x=>`<div class="paper">${esc(x.title)} <span>${esc(x.venue||"")} ${x.year||""}</span>${x.status?` <a href="${esc(x.official_url||"#")}" target="_blank" rel="noopener">[${x.status==="retracted"?(lang==="zh"?"已撤稿（官方）":"Retracted (official)"):x.status==="concern"?(lang==="zh"?"官方关注声明":"Expression of concern"):(lang==="zh"?"已更正（官方）":"Corrected (official)")}${x.notice_date?" "+esc(x.notice_date):""}]</a>`:""}</div>`).join("")}`;
   document.querySelectorAll("#card .collab").forEach(el=>el.addEventListener("click",()=>{
     center=el.dataset.id; render();
   }));

@@ -340,6 +340,27 @@ def load_corresponding():
             out[(r.get("doi") or "").strip().lower()] = (ids, names)
     return out
 
+def load_retractions():
+    """data/retractions.csv：逐 DOI 官方撤稿/更正核查（Crossref updated-by，
+    含 Retraction Watch 数据与出版社声明关系；只认官方声明，不挂 PubPeer、
+    不标争议作者）。返回 ({doi: row}, stats)，row 仅含命中行。"""
+    path = ROOT / "data/retractions.csv"
+    out, stats = {}, {"checked": 0, "retracted": 0, "corrected": 0,
+                      "concern": 0, "checked_date": None}
+    if not path.exists():
+        return out, stats
+    with open(path, encoding="utf-8", newline="") as f:
+        for r in csv.DictReader(f):
+            if r.get("status") == "error":
+                continue
+            stats["checked"] += 1
+            stats["checked_date"] = max(stats["checked_date"] or "",
+                                        r.get("checked_date") or "")
+            if r.get("status") in ("retracted", "corrected", "concern"):
+                stats[r["status"]] += 1
+                out[(r.get("doi") or "").strip().lower()] = r
+    return out, stats
+
 # 作者角色系数（2026-12-30 定版，乘在 venue 权重上；多角色取最高不叠加）：
 # 通讯 1.0 / 一作 1.0 / 共同一作 0.8 / 共同通讯 0.8 / 第二作者 0.5 / 其他 0.3。
 # 共同一作/共同通讯标记公开元数据普遍缺失，不编造，按普通一作/通讯计（口径披露）。
@@ -436,6 +457,7 @@ def load_extra_papers(cache):
 def build_graph():
     cache = load_cache()
     corr_map = load_corresponding()
+    retr_map, retr_stats = load_retractions()
     persons, papers, edge_w, edge_papers = {}, [], Counter(), defaultdict(list)
     corr_stats = {"papers": 0, "doi_matched": 0, "with_corr_flag": 0}
     seen_doi = set()
@@ -453,6 +475,8 @@ def build_graph():
         _doi = (w.get("doi") or "").lower().replace("https://doi.org/", "")
         _corr = corr_map.get(_doi)
         corr_stats["papers"] += 1
+        _retr = retr_map.get(_doi)  # 官方撤稿/更正（Crossref updated-by）
+        _retracted = bool(_retr and _retr["status"] == "retracted")
         if _corr is not None:
             corr_stats["doi_matched"] += 1
             if _corr[0] or _corr[1]:
@@ -478,22 +502,23 @@ def build_graph():
                 p["name"] = _disp
             if a.get("orcid") and not p.get("orcid"):
                 p["orcid"] = a["orcid"]
-            p["paper_count"] += 1
             _w, _tier = venue_weight(venue_canon, rec.get("venue"))
             _y0 = w.get("year") or (int(rec["year"]) if str(rec["year"]).isdigit() else None)
             _is_corr = bool(_corr and ((a.get("openalex_id") and a["openalex_id"] in _corr[0])
                                        or norm_name(a["name"]) in _corr[1]))
             _rw = _w * role_coef(ai, _is_corr)  # 角色加权分
-            p["w_score"] += _rw
-            p["w_tiers"][_tier] += _rw
-            p["w_venues"][venue_canon or "Other"] += _rw
-            if _y0 and 2021 <= _y0 <= 2026:
-                p["w_recent"] += _rw
-            if ai == 0 or _is_corr:
-                p["w_first_corr"] += _rw
-            if _is_corr:
-                p["w_corr"] += _rw
-            if venue_canon in TOP_CONF or venue_canon in TOP_JOURNAL:
+            if not _retracted:  # 已撤稿（官方）：排名计数与加权分剔除
+                p["paper_count"] += 1
+                p["w_score"] += _rw
+                p["w_tiers"][_tier] += _rw
+                p["w_venues"][venue_canon or "Other"] += _rw
+                if _y0 and 2021 <= _y0 <= 2026:
+                    p["w_recent"] += _rw
+                if ai == 0 or _is_corr:
+                    p["w_first_corr"] += _rw
+                if _is_corr:
+                    p["w_corr"] += _rw
+            if not _retracted and (venue_canon in TOP_CONF or venue_canon in TOP_JOURNAL):
                 p["venue_tier"][venue_canon] += 1
                 if ai == 0:
                     p["venue_first"] += 1
@@ -514,13 +539,24 @@ def build_graph():
             if y:
                 p["first_year"] = min(p["first_year"] or y, y)
                 p["last_year"] = max(p["last_year"] or y, y)
-            if len(p["papers"]) < 8:
-                p["papers"].append({"title": w["title"], "venue": rec.get("venue"),
-                                    "year": y, "doi": w.get("doi")})
+            if len(p["papers"]) < 8 or _retr:
+                _sample = {"title": w["title"], "venue": rec.get("venue"),
+                           "year": y, "doi": w.get("doi")}
+                if _retr:
+                    _sample["status"] = _retr["status"]
+                    _sample["official_url"] = _retr.get("official_url") or None
+                    _sample["notice_date"] = _retr.get("notice_date") or None
+                if _sample not in p["papers"]:
+                    p["papers"].append(_sample)
             pid_list.append(pid)
-        papers.append({"title": w["title"], "venue": rec.get("venue"),
-                       "year": w.get("year"), "doi": w.get("doi"),
-                       "topic": rec.get("arch_technique"), "authors": pid_list})
+        _paper = {"title": w["title"], "venue": rec.get("venue"),
+                  "year": w.get("year"), "doi": w.get("doi"),
+                  "topic": rec.get("arch_technique"), "authors": pid_list}
+        if _retr:
+            _paper["status"] = _retr["status"]
+            _paper["official_url"] = _retr.get("official_url") or None
+            _paper["notice_date"] = _retr.get("notice_date") or None
+        papers.append(_paper)
         for x, y in combinations(sorted(set(pid_list)), 2):
             edge_w[(x, y)] += 1
             if len(edge_papers[(x, y)]) < 5:
@@ -564,7 +600,7 @@ def build_graph():
     edges = [{"source": x, "target": y, "weight": w, "papers": edge_papers[(x, y)]}
              for (x, y), w in edge_w.items()]
     edges.sort(key=lambda e: -e["weight"])
-    return person_list, edges, papers, corr_stats
+    return person_list, edges, papers, corr_stats, retr_stats
 
 def load_advisor_edges(persons):
     """已审核师承边（advisor_edges.csv），按姓名匹配入图人物。
@@ -725,7 +761,7 @@ def load_hindex(persons):
     return len(recs), n
 
 def cmd_build():
-    persons, edges, papers, corr_stats = build_graph()
+    persons, edges, papers, corr_stats, retr_stats = build_graph()
     advisor_edges, stubs = load_advisor_edges(persons)
     persons = persons + stubs
     bio_count, bio_evidence_count = load_bios(persons)
@@ -745,7 +781,12 @@ def cmd_build():
                      "hindex_records": hindex_records,
                      "corr_papers": corr_stats["papers"],
                      "corr_doi_matched": corr_stats["doi_matched"],
-                     "corr_with_flag": corr_stats["with_corr_flag"]},
+                     "corr_with_flag": corr_stats["with_corr_flag"],
+                     "retr_checked": retr_stats["checked"],
+                     "retr_retracted": retr_stats["retracted"],
+                     "retr_corrected": retr_stats["corrected"],
+                     "retr_concern": retr_stats["concern"],
+                     "retr_checked_date": retr_stats["checked_date"]},
             "persons": [{k: p.get(k) for k in ("id", "name", "name_zh", "name_zh_type", "fields", "institutions", "topics",
              "bio_zh", "bio_en", "bio_evidence_url", "venue_tier", "weighted", "h_index",
              "paper_count", "first_year", "last_year", "papers")} for p in persons],
@@ -778,6 +819,7 @@ def cmd_build():
              "hindex_nodes": hindex_nodes,
              "weighted_persons": sum(1 for p in persons if p.get("weighted")),
              "corresponding_coverage": corr_stats,
+             "retraction_coverage": retr_stats,
              "unlabeled_persons": sum(1 for p in persons if not p.get("fields")),
              "paper_venue_counts": dict(Counter(norm_venue(r.get("venue")) or "Other" for r in papers).most_common()),
              "paper_year_counts": dict(sorted(Counter(str(r.get("year")) for r in papers).items())),

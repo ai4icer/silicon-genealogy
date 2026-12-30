@@ -112,3 +112,17 @@ digital/eda/device）或「未标注领域」筛选。全部为库内覆盖
 （图内入图论文 + 已核师承边 + 带来源 h-index），非全生涯发表
 记录、非学术质量排名；同名存疑不另计。纯前端静态，数据随
 build_graph.py 构建生成（site/graph-data.js，含 meta 总数）。
+
+## 官方撤稿/更正核查
+
+入图论文逐 DOI 核查官方撤稿/更正：`scripts/collect_retractions.py`
+查 Crossref `works/{doi}` 的 `updated-by` 字段（含 Crossref 收录的
+Retraction Watch 数据与出版社声明关系），结果存 `data/retractions.csv`
+（doi/status/声明 DOI/类型/日期/来源/官方链接/核查日期，断点续跑）。
+只认官方声明：不使用 PubPeer 等匿名评论、不标记「争议作者」、不做
+避雷名单。处理：`retracted`（含 withdrawal/removal）从 paper_count、
+venue_tier 计数与角色加权分中剔除，论文条目保留并在人物卡显示
+「已撤稿（官方）」徽章链到声明 DOI；`corrected`（correction/erratum/
+corrigendum 等）保留计数、同样标注；`concern`（expression of concern）
+保留计数并标注官方关注声明。覆盖范围为有 DOI 的入图论文，核查日期
+与命中数随构建写入 stats 与排名页口径；新批次入图后重跑采集器即可。
