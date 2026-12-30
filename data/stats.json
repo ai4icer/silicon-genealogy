@@ -1,19 +1,19 @@
 {
  "seed_rows": 1295,
  "attempted": 1295,
- "matched_papers": 1903,
- "persons": 6569,
- "coauthor_edges": 19846,
+ "matched_papers": 2600,
+ "persons": 7653,
+ "coauthor_edges": 27790,
  "advisor_edges_verified": 2946,
- "stub_persons": 2519,
- "persons_ge2_papers": 1588,
+ "stub_persons": 2377,
+ "persons_ge2_papers": 2106,
  "institutions_covered": 232,
  "name_zh_count": 776,
  "name_zh_transliteration_count": 20,
  "field_counts": {
   "adc": 248,
   "analog": 1394,
-  "pll": 3946,
+  "pll": 5145,
   "rf": 1048,
   "rfic": 596,
   "trx": 577,
@@ -21,16 +21,16 @@
   "power": 229,
   "serdes": 263,
   "digital": 478,
-  "device": 509,
-  "eda": 408
+  "eda": 408,
+  "device": 509
  },
  "name_zh_endpoint_count": 491,
  "bio_count": 1719,
  "bio_evidence_count": 1559,
  "bio_advisor_count": 289,
  "advisor_endpoint_count": 298,
- "venue_tier_persons": 3961,
- "venue_tier_papers": 1873,
+ "venue_tier_persons": 5187,
+ "venue_tier_papers": 2570,
  "top_persons": [
   {
    "name": "Pui-In Mak",
@@ -42,7 +42,7 @@
   },
   {
    "name": "Rui P. Martins",
-   "papers": 162
+   "papers": 163
   },
   {
    "name": "Wei Deng",
@@ -50,7 +50,7 @@
   },
   {
    "name": "Baoyong Chi",
-   "papers": 118
+   "papers": 119
   },
   {
    "name": "Haikun Jia",
@@ -65,12 +65,12 @@
    "papers": 102
   },
   {
-   "name": "Atsushi Shirane",
-   "papers": 73
+   "name": "Nan Sun",
+   "papers": 88
   },
   {
-   "name": "Jun Yin",
-   "papers": 70
+   "name": "Hua Wang",
+   "papers": 83
   }
  ]
 }

@@ -1,3 +1,35 @@
+# STATE — 芯谱 Silicon Genealogy（2026-12-30 扩论文覆盖第二圈）
+
+## 已完成（实测数字，扩论文覆盖）
+- 新增 18 位学者圈（避开上批 12 人，十二领域均衡、含中国组）：
+  A Makinwa/孙楠/Pilawa-Podgurski/Carusone 156、B Chandrakasan/
+  David Z. Pan/Palacios/汪玉/Deming Chen 188、C Rebeiz/Hajimiri/
+  Reynaert/闵昊/Kinget 138、D 任俊彦/陈文华/康凯/王华 225，
+  合计 707 篇、跨批 DOI 去重 5 后入 papers_extra 702 篇
+  （build 标题查重再跳 5），入图论文 1,903→2,600，顶会顶刊
+  1,873→2,570，计数覆盖学者 3,961→5,187，学者 6,569→7,653，
+  合作边 19,846→27,790，师承边不变 2,946。
+- venue（707 篇）：JSSC 134/TMTT 89/ISSCC 78/RFIC 60/ISCAS 46/
+  TCAS-I 40/TCAD 35/CICC 34/DAC 30/ESSCIRC 27/ICCAD 23/VLSI 22/
+  TCAS-II 21/ASP-DAC 21/DATE 18/TVLSI 12/A-SSCC 8/IEDM 5/TED 4；
+  年份 2021:129/2022:116/2023:113/2024:100/2025:122/2026:127。
+- 排名均衡性：总计数前列仍麦沛然 218/王志华 180/马许愿 163，
+  本批孙楠 88、王华 83、Makinwa 73、David Z. Pan 72、陈文华 62、
+  Rebeiz 59、康凯 54 进入前列，digital/eda/device/power/serdes/
+  rfid 等原薄领域有了代表计数（Pan 72、汪玉 44、Palacios 18、
+  Chandrakasan 37、闵昊 19）；Pilawa-Podgurski 主力 TPEL/APEC
+  不在口径内仅 2 篇、Carusone 10 篇，如实反映口径边界。
+  口径仍库内覆盖、非全生涯、非质量排名，覆盖仍随批次推进。
+- 核实：A 156/156、C 138/138 逐 DOI 一致；B 69/188 + 协调者
+  Crossref DOI-filter 补核 50 篇一致（1 处仅 cm2 上标排版差）；
+  D 82/225 一致；上批 C 待补 142 篇本轮补核 57/57 一致。
+  剩余待逐 DOI 复核约 B 69 + D 143 + 上批 C 85 篇，Crossref
+  共享 IP 429 多次硬停未绕，元数据来自 Crossref 检索 API，
+  待限流解除补核、不一致剔除（清单 docs/papers-pool2-*.md）。
+- 日志 docs/papers-pool2-batchA-D.md、papers-pool2-recheckC.md。
+  Magpie main 组风险清单 1 次成功（Windows 直连 group-2，
+  7,534 token、68.8 秒，仅作线索）。
+
 # STATE — 芯谱 Silicon Genealogy（2026-12-30 补论文缺失池）
 
 ## 已完成（实测数字，补论文缺失池）

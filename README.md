@@ -8,7 +8,7 @@
 
 | 入图学者 Scholars | 已证实师承边 Verified mentorship edges | 合作边 Collaboration edges | 入图论文 Papers |
 |---:|---:|---:|---:|
-| **6,569** | **2,946** | **19,846** | **1,903**（种子 seed 1,295 + 补充 extra 629） |
+| **7,653** | **2,946** | **27,790** | **2,600**（种子 seed 1,295 + 补充 extra 1,331，查重后入图） |
 
 每条师承边都带证据链接；抽检 50 条关系，50/50 可溯源。中文名仅在有公开证据时填写（当前 761 条证据记录（含知名学者通行译名 18，译名标「译」与本名区分；中文界面优先显示、支持中文搜索）。1,642 条中英简介（导师端点全量 + ≥2 篇学者全量，≥2 篇覆盖 1,110/1,110），领域标签含 rfid/rfic/trx（50/596/577 人，搜索 rf/rfic/RFID/TRX/transceiver/收发机互通）；人物卡带顶会顶刊库内计数（分 venue+一作/末位）与 Google 学术检索跳转链接。站点另有两人距离/共同祖先查询（师承图 BFS）与[排名板块](https://ai4icer.github.io/silicon-genealogy/rankings.html)（顶会+顶刊/顶会/顶刊/近五年活跃/学生数/一作/末位多榜单，十二领域筛选；库内覆盖计数，非全生涯记录、非学术质量排名）。
 Every mentorship edge carries an evidence link; in a spot check of 50
