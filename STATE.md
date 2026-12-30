@@ -1,3 +1,34 @@
+# STATE — 芯谱 Silicon Genealogy（2026-12-30 补论文缺失池）
+
+## 已完成（实测数字，补论文缺失池）
+- 三批并行补 12 位学者 2021–2026 顶会顶刊论文：A Mak/Samori/Dartizio
+  207、B 王志华/邓伟/刘深渊 198、C Staszewski/Hanumolu/Choi/
+  Levantino/Okada/Rhee 196，跨批 DOI 去重 35 后净增 566 篇入
+  data/papers_extra.csv（build 标题查重再跳过 1，实际入图 +565）。
+  入图论文 1,338→1,903，顶会顶刊 1,308→1,873，计数覆盖学者
+  3,328→3,961，学者 5,974→6,569，合作边 13,210→19,846，
+  师承边不变 2,946。原缺失池台账 477 篇系 Crossref 相关性
+  top-1000 截断低估（Mak/Dartizio/Okada/Hanumolu 精确命中散布
+  至第 658–991 位），分页/按年/机构/container 定向补召回后实测
+  净增 565，池已补满并超台账。
+- venue：JSSC 122/TCAS-I 65/TCAS-II 63/ISSCC 50/ISCAS 49/
+  VLSI 44/A-SSCC 41/RFIC 35/CICC 34/TVLSI 23/TMTT 15/
+  ESSCIRC 13/ASP-DAC 9/TED 3；年份 2021:58/2022:76/2023:96/
+  2024:99/2025:102/2026:135。
+- 核实：A 207/207、B 198/198 逐 DOI Crossref 复核一致；
+  C 54 篇有逐 DOI 记录 + 协调者补核 31 篇（3 处标题仅
+  Fractional-N/Class-F 排版差异），余约 111 篇元数据来自
+  Crossref 检索 API、逐 DOI 复核被 Crossref/Semantic Scholar/
+  OpenAlex 共享 IP 429 阻断，待限流解除后补核（清单见
+  docs/papers-pool-batchC.md），不一致者届时剔除。
+- 排名（库内覆盖、非全生涯、非质量排名；本池只补 12 位学者
+  及其合著者，计数对该圈偏厚）：总计数麦沛然 218/王志华 180/
+  马许愿 162/邓伟 136/池保勇 117；顶会王志华 102；顶刊
+  麦沛然 136；近五年麦沛然 212；学生数榜首仍刘深渊 165。
+- 新增作者简介/中文名本批未新增（无证据不填）；日志
+  docs/papers-pool-batchA-C.md。Magpie main 组风险清单 1 次
+  成功（Windows 直连 group-2，5,496 token、72.1 秒，仅作线索）。
+
 # STATE — 芯谱 Silicon Genealogy（2026-12-30 Scholar 批次）
 
 ## 已完成（实测数字，Scholar 批次）

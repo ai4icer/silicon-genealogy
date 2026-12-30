@@ -1,76 +1,76 @@
 {
  "seed_rows": 1295,
  "attempted": 1295,
- "matched_papers": 1338,
- "persons": 5974,
- "coauthor_edges": 13210,
+ "matched_papers": 1903,
+ "persons": 6569,
+ "coauthor_edges": 19846,
  "advisor_edges_verified": 2946,
- "stub_persons": 2555,
- "persons_ge2_papers": 1157,
+ "stub_persons": 2519,
+ "persons_ge2_papers": 1588,
  "institutions_covered": 232,
- "name_zh_count": 775,
+ "name_zh_count": 776,
  "name_zh_transliteration_count": 20,
  "field_counts": {
-  "pll": 3336,
+  "adc": 248,
+  "analog": 1394,
+  "pll": 3946,
   "rf": 1048,
   "rfic": 596,
   "trx": 577,
-  "analog": 1394,
   "rfid": 50,
   "power": 229,
   "serdes": 263,
-  "adc": 248,
+  "digital": 478,
   "device": 509,
-  "eda": 408,
-  "digital": 478
+  "eda": 408
  },
  "name_zh_endpoint_count": 491,
  "bio_count": 1719,
  "bio_evidence_count": 1559,
  "bio_advisor_count": 289,
  "advisor_endpoint_count": 298,
- "venue_tier_persons": 3328,
- "venue_tier_papers": 1308,
+ "venue_tier_persons": 3961,
+ "venue_tier_papers": 1873,
  "top_persons": [
   {
-   "name": "Robert Bogdan Staszewski",
-   "papers": 51
+   "name": "Pui-In Mak",
+   "papers": 218
   },
   {
    "name": "Zhihua Wang",
-   "papers": 47
+   "papers": 181
   },
   {
-   "name": "Pavan Kumar Hanumolu",
-   "papers": 42
-  },
-  {
-   "name": "Shen-Iuan Liu",
-   "papers": 40
+   "name": "Rui P. Martins",
+   "papers": 162
   },
   {
    "name": "Wei Deng",
-   "papers": 38
+   "papers": 136
   },
   {
-   "name": "Jaehyouk Choi",
-   "papers": 38
+   "name": "Baoyong Chi",
+   "papers": 118
   },
   {
-   "name": "Woogeun Rhee",
-   "papers": 35
+   "name": "Haikun Jia",
+   "papers": 113
   },
   {
    "name": "Kenichi Okada",
-   "papers": 34
+   "papers": 104
   },
   {
-   "name": "Salvatore Levantino",
-   "papers": 34
+   "name": "Robert Bogdan Staszewski",
+   "papers": 102
   },
   {
-   "name": "Carlo Samori",
-   "papers": 29
+   "name": "Atsushi Shirane",
+   "papers": 73
+  },
+  {
+   "name": "Jun Yin",
+   "papers": 70
   }
  ]
 }
