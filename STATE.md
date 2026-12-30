@@ -1,4 +1,20 @@
-# STATE — 芯谱 Silicon Genealogy（2026-12-30 第三圈合并+venue加权+h-index+美化/tree重做）
+# STATE — 芯谱 Silicon Genealogy（2026-12-30 第四圈+h-index扩围+数据质量审计）
+
+## 本轮（实测）
+- h-index 27→171 人（A53+B56+C35，导师端点+加权榜优先，带来源/日期，
+  同名存疑不填；OpenAlex/Semantic Scholar API 429 改公开页检索）。
+- 第四圈 18 位学者补论文 A267+B244，合并查重净增 510 入主表
+  （1,708→2,218 行）；入图论文 2,977→3,475（含同 DOI 重复 12 组去重）。
+- 数据质量审计：确证别名合并 563 行/474 簇（data/person_aliases.csv
+  防回潮，学者 8,190+新合著者-合并=8,567）；师承边别名合并后
+  2,946→2,944（重复 2 组）；重名 15 组（multiple 4 拆分入
+  data/author_disambiguation.csv 34 条逐 DOI 改名、uncertain 2 标
+  uncertain 节点、single 9）；单位变化确证 18 人简介已修正
+  （核查 70/314，未核 244）。
+- 待逐 DOI 复核：旧池约 427（本轮 Crossref 429 硬停仅核 2）+
+  第四圈大部分，元数据来自 Crossref 检索 API，已披露。
+- 合作边 40,151，加权覆盖 6,500 人，h-index 应用节点 171。
+
 
 ## 已完成（实测数字）
 - 第三圈 pool3 A–D 共 381 篇（A97/B30/C101/D153）合并入

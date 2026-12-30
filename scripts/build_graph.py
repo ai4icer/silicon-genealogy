@@ -350,6 +350,37 @@ def role_coef(ai, is_corr):
         return 0.5
     return 0.3
 
+def load_aliases():
+    """data/person_aliases.csv：审计确证同一人多节点别名映射（防回潮）。
+    返回 (alias_id->(canonical_id,canonical_name), alias_norm_name->canonical_norm_name)。"""
+    path = ROOT / "data/person_aliases.csv"
+    by_id, by_name = {}, {}
+    if path.exists():
+        with open(path, encoding="utf-8", newline="") as f:
+            for r in csv.DictReader(f):
+                if r.get("confidence") == "confirmed" and r.get("alias_id"):
+                    by_id[r["alias_id"]] = (r["canonical_id"], r["canonical_name"])
+                    by_name[norm_name(r["alias_name"])] = norm_name(r["canonical_name"])
+    return by_id, by_name
+
+ALIAS_BY_ID, ALIAS_BY_NAME = load_aliases()
+
+def canon_name_key(name):
+    return ALIAS_BY_NAME.get(norm_name(name), norm_name(name))
+
+def load_disambiguation():
+    """data/author_disambiguation.csv：同名不同人逐 DOI 作者改名拆分。"""
+    path = ROOT / "data/author_disambiguation.csv"
+    out = {}
+    if path.exists():
+        with open(path, encoding="utf-8", newline="") as f:
+            for r in csv.DictReader(f):
+                out[((r.get("doi") or "").strip().lower(),
+                     norm_name(r.get("original_name")))] = r["new_name"].strip()
+    return out
+
+DISAMBIG = load_disambiguation()
+
 def load_extra_papers(cache):
     """data/papers_extra.csv：种子库外补充入图论文（Scholar 线索、DOI/venue
     公开出处核实后人工录入）。按 DOI 与归一化标题与种子缓存查重，重复跳过。
@@ -392,10 +423,16 @@ def build_graph():
     corr_map = load_corresponding()
     persons, papers, edge_w, edge_papers = {}, [], Counter(), defaultdict(list)
     corr_stats = {"papers": 0, "doi_matched": 0, "with_corr_flag": 0}
+    seen_doi = set()
     for rec in list(cache.values()) + load_extra_papers(cache):
         w = rec.get("work")
         if not w or not w["authors"]:
             continue
+        _d = (w.get("doi") or "").lower().replace("https://doi.org/", "")
+        if _d and _d in seen_doi:
+            continue  # 同 DOI 重复条目只入图一次（审计 12 组）
+        if _d:
+            seen_doi.add(_d)
         pid_list = []
         venue_canon = norm_venue(rec.get("venue"))
         _doi = (w.get("doi") or "").lower().replace("https://doi.org/", "")
@@ -406,14 +443,24 @@ def build_graph():
             if _corr[0] or _corr[1]:
                 corr_stats["with_corr_flag"] += 1
         for ai, a in enumerate(w["authors"]):
+            _new = DISAMBIG.get((_doi, norm_name(a["name"])))
+            if _new:
+                a = dict(a, name=_new, openalex_id="")
             pid = a["openalex_id"] or ("name:" + norm_name(a["name"]).replace(" ", "-"))
-            p = persons.setdefault(pid, {"id": pid, "name": a["name"], "orcid": a.get("orcid"),
+            _disp = a["name"]
+            if pid in ALIAS_BY_ID:
+                pid, _disp = ALIAS_BY_ID[pid]
+            p = persons.setdefault(pid, {"id": pid, "name": _disp, "orcid": a.get("orcid"),
                 "institutions": Counter(), "topics": Counter(), "venues": Counter(),
                 "venue_tier": Counter(), "venue_first": 0, "venue_corr": 0,
                 "venue_years": [], "venue_recent": Counter(),
                 "w_score": 0, "w_recent": 0, "w_first_corr": 0, "w_corr": 0,
                 "w_tiers": Counter(), "w_venues": Counter(),
                 "paper_count": 0, "first_year": None, "last_year": None, "papers": []})
+            if _disp != a["name"]:
+                p["name"] = _disp
+            if a.get("orcid") and not p.get("orcid"):
+                p["orcid"] = a["orcid"]
             p["paper_count"] += 1
             _w, _tier = venue_weight(venue_canon, rec.get("venue"))
             _y0 = w.get("year") or (int(rec["year"]) if str(rec["year"]).isdigit() else None)
@@ -513,7 +560,7 @@ def load_advisor_edges(persons):
     by_name = {norm_name(p["name"]): p["id"] for p in persons}
     stubs = {}
     def resolve(name):
-        key = norm_name(name)
+        key = canon_name_key(name)
         if key in by_name:
             return by_name[key]
         if key not in stubs:
@@ -559,7 +606,7 @@ def load_name_zh(persons):
         for r in csv.DictReader(f):
             if r.get("name") and r.get("name_zh") and r.get("evidence_url"):
                 # name_zh_type: native=本名（默认）/ transliteration=通行译名
-                zh[norm_name(r["name"])] = (r["name_zh"].strip(),
+                zh[canon_name_key(r["name"])] = (r["name_zh"].strip(),
                     (r.get("name_zh_type") or "native").strip() or "native")
     n = 0
     for p in persons:
@@ -580,7 +627,7 @@ def load_field_tags(persons):
     with open(path, encoding="utf-8", newline="") as f:
         for r in csv.DictReader(f):
             if r.get("name") and r.get("field"):
-                tags.setdefault(norm_name(r["name"]), set()).add(r["field"].strip())
+                tags.setdefault(canon_name_key(r["name"]), set()).add(r["field"].strip())
     for p in persons:
         t = tags.get(norm_name(p["name"]))
         if t:
@@ -599,7 +646,7 @@ def load_bios(persons):
     with open(path, encoding="utf-8", newline="") as f:
         for r in csv.DictReader(f):
             if r.get("name") and (r.get("bio_zh") or r.get("bio_en")):
-                bios[norm_name(r["name"])] = (
+                bios[canon_name_key(r["name"])] = (
                     (r.get("bio_zh") or "").strip() or None,
                     (r.get("bio_en") or "").strip() or None,
                     (r.get("evidence_url") or "").strip() or None,
@@ -642,7 +689,7 @@ def load_hindex(persons):
     with open(path, encoding="utf-8", newline="") as f:
         for r in csv.DictReader(f):
             if r.get("name") and (r.get("h") or "").strip().isdigit():
-                recs[norm_name(r["name"])] = {
+                recs[canon_name_key(r["name"])] = {
                     "h": int(r["h"]),
                     "source_url": (r.get("source_url") or "").strip() or None,
                     "source_label": (r.get("source_label") or "").strip() or None,

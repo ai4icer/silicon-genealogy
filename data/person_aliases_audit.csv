@@ -1,0 +1,584 @@
+alias,canonical,evidence,confidence
+Shehata A. [name:shehata-a],Abanob Shehata [name:abanob-shehata],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=2/canonical=10,confirmed
+"Lahiri, Abhirup [name:lahiri--abhirup]",Abhirup Lahiri [name:abhirup-lahiri],姓名归一相同+证据; 共同合著者1人(gupta nitin); 节点论文数 alias=1/canonical=1,confirmed
+"Iesurum, Agata [name:iesurum--agata]",Agata Iesurum [name:agata-iesurum],姓名归一相同+证据; 共同合著者3人(andrea bevilacqua; cherniak dmytro; giovanni steffan); 节点论文数 alias=1/canonical=3,confirmed
+Ahmad E. Islam [stub-4ce891fd20],Ahmad Islam [name:ahmad-islam],同姓同名+中间名兼容(姓氏低频); 节点论文数 alias=0/canonical=1,confirmed
+Ahmadreza Danesh [stub-2fe6820db6],Ahmad Reza Danesh [name:ahmad-reza-danesh],姓名归一相同+证据; 师承上下文吻合(Payam Heydari); 节点论文数 alias=0/canonical=7,confirmed
+A. Rofougaran [name:a--rofougaran],Ahmadreza Rofougaran [stub-ab6c26961c],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=0,confirmed
+Ahmed Abdelrahman [name:ahmed-abdelrahman],Ahmed E. AbdelRahman [name:ahmed-e--abdelrahman],同姓同名+中间名兼容+证据; 共同合著者8人(Kyu-Sang Park; Mahmoud A. Khalil; Mohamed Badr Younis); 师承上下文吻合(Pavan Kumar Hanumolu; degree_inst:University of Illinois at Urbana-Champaign); 节点论文数 alias=5/canonical=15,confirmed
+Ahmed Hegazi [name:ahmed-hegazi],Ahmed E. Hegazi [name:ahmed-e--hegazi],同姓同名+中间名兼容+证据; 共同合著者7人(Ahmed E. AbdelRahman; Mahmoud A. Khalil; Mohamed Badr Younis); 节点论文数 alias=1/canonical=1,confirmed
+A. Musa [name:a--musa],Ahmed Musa [name:ahmed-musa],缩写式+同姓同首字母唯一候选(姓氏低频); 共同合著者1人(Wei Deng); 节点论文数 alias=1/canonical=3,confirmed
+Ahmet Budak [name:ahmet-budak],Ahmet F. Budak [name:ahmet-f--budak],同姓同名+中间名兼容+证据; 共同合著者4人(David Z. Pan; Keren Zhu; Souradip Poddar); 师承上下文吻合(David Z. Pan); 节点论文数 alias=1/canonical=6,confirmed
+null Akihide Sai [name:null-akihide-sai],Akihide Sai [name:akihide-sai],姓名归一相同+证据; 共同合著者2人(itakura tetsuro; takafumi yamaji); 节点论文数 alias=1/canonical=4,confirmed
+A. Matsuzawa [name:a--matsuzawa],Akira Matsuzawa [name:akira-matsuzawa],缩写式+同姓同首字母唯一候选(姓氏低频); 共同合著者1人(Wei Deng); 节点论文数 alias=1/canonical=19,confirmed
+Dago A. [name:dago-a],Alessandro Dago [stub-c3556270dd],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=0,confirmed
+"Garghetti, Alessandro [name:garghetti--alessandro]",Alessandro Garghetti [name:alessandro-garghetti],姓名归一相同+证据; 共同合著者6人(andrea l lacaita; bertulessi luca; carlo samori); 节点论文数 alias=1/canonical=3,confirmed
+Alessio Santiccioli [orcid:0000-0002-2301-5702],Alessio Santiccioli [name:alessio-santiccioli],姓名归一相同+证据; 共同合著者7人(Dmytro Cherniak); bio证据页相同; bio文本相同; 师承上下文吻合(degree_inst:Politecnico di Milano); 节点论文数 alias=1/canonical=8; ORCID保留:0000-0002-2301-5702,confirmed
+Santiccioli A. [name:santiccioli-a],Alessio Santiccioli [name:alessio-santiccioli],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=3/canonical=8,confirmed
+A. Rylyakov [name:a--rylyakov],Alexander V. Rylyakov [name:alexander-v--rylyakov],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=9,confirmed
+"Hajimiri, Ali [name:hajimiri--ali]",Ali Hajimiri [name:ali-hajimiri],姓名归一相同+证据; 共同合著者1人(gal katziri matan); 节点论文数 alias=1/canonical=15,confirmed
+A.M. Niknejad [name:a-m--niknejad],Ali M. Niknejad [name:ali-m--niknejad],缩写式与全名首字母一致; 节点论文数 alias=1/canonical=3,confirmed
+Ali Niknejad [name:ali-niknejad],Ali M. Niknejad [name:ali-m--niknejad],"同姓同名+中间名兼容+证据; 师承上下文吻合(degree_inst:University of California, Berkeley; degree_inst:University of California, Berkeley); 节点论文数 alias=1/canonical=3",confirmed
+Alvin Siu-chi Li [stub-8d84d37af7],Alvin Li [name:alvin-li],同姓同名(名低频); 节点论文数 alias=0/canonical=2,confirmed
+Alyssa Apsel [stub-e6e653a55b],Alyssa B. Apsel [name:alyssa-b--apsel],同姓同名+中间名兼容(姓氏低频); 节点论文数 alias=0/canonical=1,confirmed
+A. Hagelauer [name:a--hagelauer],Amelie Hagelauer [name:amelie-hagelauer],缩写式+同姓同首字母唯一候选(姓氏低频); 共同合著者1人(J. Rimmelspacher); 节点论文数 alias=1/canonical=5,confirmed
+A. Nag [name:a--nag],Amlan Nag [name:amlan-nag],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=2,confirmed
+A. Elshazly [name:a--elshazly],Amr Elshazly [name:amr-elshazly],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=16,confirmed
+Amr Ibrahim Farag Eissa [stub-1d0cbe3c69],Amr I. Eissa [name:amr-i--eissa],"同姓同名+中间名兼容+证据; 师承上下文吻合(Ian Galton; degree_inst:University of California, San Diego); 节点论文数 alias=0/canonical=5",confirmed
+"Chandrakasan, Anantha P. [name:chandrakasan--anantha-p]",Anantha P. Chandrakasan [name:anantha-p--chandrakasan],姓名归一相同(长名元); 节点论文数 alias=1/canonical=37,confirmed
+Bevilacqua A. [name:bevilacqua-a],Andrea Bevilacqua [name:andrea-bevilacqua],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=5,confirmed
+"Bevilacqua, Andrea [name:bevilacqua--andrea]",Andrea Bevilacqua [name:andrea-bevilacqua],姓名归一相同+证据; 共同合著者4人(agata iesurum; cherniak dmytro; fabio padovan); 节点论文数 alias=2/canonical=5,confirmed
+Andrea Giovanni Bonfanti [name:andrea-giovanni-bonfanti],Andrea Bonfanti [name:andrea-bonfanti],同姓同名+中间名兼容+证据; 共同合著者9人(Alessia Ceroni; Andrea Leonardo Lacaita; Carlo Samori); 节点论文数 alias=1/canonical=8,confirmed
+"BONFANTI, ANDREA GIOVANNI [name:bonfanti--andrea-giovanni]",Andrea Bonfanti [name:andrea-bonfanti],同姓同名+中间名兼容+证据; 共同合著者2人(andrea lacaita leonardo; carlo samori); 节点论文数 alias=1/canonical=8,confirmed
+A. L. Lacaita [name:a--l--lacaita],Andrea L. Lacaita [name:andrea-l--lacaita],"缩写式与全名首字母一致; 机构重合:milano,politecnico; 节点论文数 alias=2/canonical=26",confirmed
+Andrea L. Lacaita [orcid:0000-0003-0315-514X],Andrea L. Lacaita [name:andrea-l--lacaita],"姓名归一相同+证据; 共同合著者15人(Dmytro Cherniak); 机构重合:bioingegneria,dipartimento,elettronica,informazione; bio证据页相同; bio文本相同; 节点论文数 alias=4/canonical=26; ORCID保留:0000-0003-0315-514X",confirmed
+Andrea Leonardo Lacaita [name:andrea-leonardo-lacaita],Andrea L. Lacaita [name:andrea-l--lacaita],"同姓同名+中间名兼容+证据; 共同合著者29人(Agata Iesurum; Alessandro Garghetti; Alessia Ceroni); 机构重合:milano,politecnico; 师承上下文吻合(degree_inst:Politecnico di Milano; degree_inst:Politecnico di Milano); 节点论文数 alias=16/canonical=26",confirmed
+Lacaita A. L. [name:lacaita-a--l],Andrea L. Lacaita [name:andrea-l--lacaita],缩写式与全名首字母一致; bio证据页相同; 节点论文数 alias=3/canonical=26,confirmed
+"Lacaita, Andrea L. [name:lacaita--andrea-l]",Andrea L. Lacaita [name:andrea-l--lacaita],姓名归一相同+证据; 共同合著者6人(alessandro garghetti; bertulessi luca; carlo samori); 节点论文数 alias=1/canonical=26,confirmed
+"LACAITA, ANDREA LEONARDO [name:lacaita--andrea-leonardo]",Andrea L. Lacaita [name:andrea-l--lacaita],同姓同名+中间名兼容+证据; 共同合著者3人(carlo samori; giovanni marzin; levantino salvatore); bio证据页相同; 节点论文数 alias=8/canonical=26,confirmed
+"MAZZANTI, ANDREA [name:mazzanti--andrea]",Andrea Mazzanti [name:andrea-mazzanti],姓名归一相同(长名元); 节点论文数 alias=1/canonical=4,confirmed
+A. Springer [name:a--springer],Andreas Springer [name:andreas-springer],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=1,confirmed
+Andrew C. Ng [stub-ab2d604f0f],Andrew Ng [name:andrew-ng],同姓同名+中间名兼容+证据; 师承上下文吻合(Pavan Kumar Hanumolu); 节点论文数 alias=0/canonical=1,confirmed
+Angelo Parisi [orcid:0000-0003-1397-9011],Angelo Parisi [name:angelo-parisi],姓名归一相同+证据; 共同合著者7人(Dmytro Cherniak); bio证据页相同; bio文本相同; 师承上下文吻合(Andrea Leonardo Lacaita; degree_inst:Politecnico di Milano); 节点论文数 alias=1/canonical=3; ORCID保留:0000-0003-1397-9011,confirmed
+Parisi A. [name:parisi-a],Angelo Parisi [name:angelo-parisi],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=2/canonical=3,confirmed
+"Kankuppe Raghavendra Swamy, Anirudh [name:kankuppe-raghavendra-swamy--anirudh]",Anirudh Praveen Kankuppe Raghavendra Swamy [stub-58ad845f3f],同姓同名+中间名兼容(姓氏低频); 节点论文数 alias=1/canonical=0,confirmed
+Arun S. Natarajan [name:arun-s--natarajan],Arun Natarajan [name:arun-natarajan],同姓同名+中间名兼容+证据; 共同合著者21人(Alberto Valdes-Garcia; Alexander V. Rylyakov; Ali Binaie); 节点论文数 alias=3/canonical=11,confirmed
+"Paidimarri, Arun [name:paidimarri--arun]",Arun Paidimarri [stub-487f5673b9],姓名归一相同(长名元); 节点论文数 alias=1/canonical=0,confirmed
+Ashbir Aviat Fadila [orcid:0000-0002-5529-8217],Ashbir Aviat Fadila [name:ashbir-aviat-fadila],姓名归一相同+证据; 共同合著者14人(Atsushi Shirane; Wenqian Wang; Yifeng Kuai); 机构重合:tokyo; bio证据页相同; bio文本相同; 师承上下文吻合(degree_inst:Institute of Science Tokyo); 节点论文数 alias=2/canonical=23; ORCID保留:0000-0002-5529-8217,confirmed
+A. Ravi [name:a--ravi],Ashoke Ravi [name:ashoke-ravi],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=2/canonical=5,confirmed
+Athanasios T. Ramkaj [name:athanasios-t--ramkaj],Athanasios Ramkaj [name:athanasios-ramkaj],同姓同名+中间名兼容+证据; 共同合著者3人(Boris Murmann; Moonhyung Jang; Pietro Caragiulo); 节点论文数 alias=1/canonical=3,confirmed
+Augusto Ronchini Ronchini Ximenes [name:augusto-ronchini-ronchini-ximenes],Augusto Ronchini Ximenes [name:augusto-ronchini-ximenes],同姓同名+中间名兼容+证据; 共同合著者1人(Robert Bogdan Staszewski); 节点论文数 alias=1/canonical=2,confirmed
+A.D. Berny [name:a-d--berny],Axel Dominique Berny [stub-9349c5fa9f],缩写式与全名首字母一致; 节点论文数 alias=1/canonical=0,confirmed
+Azita Emami-Neyestanak [stub-3dfb511717],Azita Emami [name:azita-emami],姓名归一相同(长名元); 节点论文数 alias=0/canonical=1,confirmed
+"Emami-Neyestanak, Azita [name:emami-neyestanak--azita]",Azita Emami [name:azita-emami],复合姓省略; 节点论文数 alias=1/canonical=1,confirmed
+Bangan Liu [orcid:0000-0002-3535-2407],Bangan Liu [name:bangan-liu],姓名归一相同+证据; 共同合著者14人(Atsushi Shirane; Wenqian Wang; Yifeng Kuai); 机构重合:tokyo; bio证据页相同; bio文本相同; 师承上下文吻合(degree_inst:Tokyo Institute of Technology); 节点论文数 alias=2/canonical=11; ORCID保留:0000-0002-3535-2407,confirmed
+Baoyong Chi [orcid:0000-0003-4399-4423],Baoyong Chi [name:baoyong-chi],姓名归一相同+证据; 共同合著者7人(Shiyan Sun); 机构重合:tsinghua; 中文名相同; bio证据页相同; bio文本相同; 师承上下文吻合(Yaqian Sun; degree_inst:Tsinghua University); 节点论文数 alias=2/canonical=119; ORCID保留:0000-0003-4399-4423,confirmed
+Benjamin S. Cook [stub-c5135a969f],Benjamin Cook [name:benjamin-cook],同姓同名+中间名兼容(姓氏低频); 节点论文数 alias=0/canonical=2,confirmed
+Benjamin Parker [name:benjamin-parker],Benjamin D. Parker [name:benjamin-d--parker],同姓同名+中间名兼容+证据; 共同合著者2人(Bodhisatwa Sadhu; Scott Reynolds); 节点论文数 alias=1/canonical=5,confirmed
+Benjamin Hershberg [stub-b55eca1491],Benjamin P. Hershberg [name:benjamin-p--hershberg],同姓同名+中间名兼容(姓氏低频); 节点论文数 alias=0/canonical=3,confirmed
+Benton Calhoun [name:benton-calhoun],Benton H. Calhoun [name:benton-h--calhoun],同姓同名+中间名兼容+证据; 共同合著者3人(Hun-Seok Kim; Jacob Breiholz; Xing Chen); 节点论文数 alias=1/canonical=1,confirmed
+Bert Boons [name:bert-boons],Bert Moons [stub-e620c05bca],人工/web核实; 师承上下文吻合(Marian Verhelst); 节点论文数 alias=2/canonical=0,confirmed
+"Parvais, Bertrand [name:parvais--bertrand]",Bertrand Parvais [name:bertrand-parvais],姓名归一相同+证据; 共同合著者1人(piet wambacq); 节点论文数 alias=1/canonical=2,confirmed
+B. Sadhu [name:b--sadhu],Bodhisatwa Sadhu [name:bodhisatwa-sadhu],"缩写式+合著+机构; 共同合著者1人(J.O. Plouchart); 机构重合:ibm,watson; 节点论文数 alias=1/canonical=9",confirmed
+Xia Bowen [stub-710666545e],Bowen Xia [name:bowen-xia],姓名归一相同+证据; 师承上下文吻合(Wenhua Chen); 节点论文数 alias=0/canonical=2,confirmed
+"Nauta, B. [name:nauta--b]",Bram Nauta [name:bram-nauta],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=7,confirmed
+Brian Otis [name:brian-otis],Brian P. Otis [name:brian-p--otis],同姓同名+中间名兼容+证据; 共同合著者4人(Jabeom Koo; Julie R. Hu; Keping Wang); bio证据页相同; 节点论文数 alias=2/canonical=5,confirmed
+Brian LeRoy Young [stub-65c6aefc52],Brian Young [name:brian-young],同姓同名+中间名兼容+证据; 师承上下文吻合(Pavan Kumar Hanumolu); 节点论文数 alias=0/canonical=5,confirmed
+ByeongHa Park [name:byeongha-park],Byeong-Ha Park [name:byeong-ha-park],姓名归一相同(名低频); 节点论文数 alias=1/canonical=8,confirmed
+null Byeong-Ha Park [name:null-byeong-ha-park],Byeong-Ha Park [name:byeong-ha-park],姓名归一相同+证据; 共同合著者2人(chul hwang in; kun lee seok); 节点论文数 alias=1/canonical=8,confirmed
+"Kim, B [name:kim--b]",Byungsub Kim [name:byungsub-kim],"缩写式+共同合著者; 共同合著者2人(Park, HJ; Sim, JY); 节点论文数 alias=2/canonical=3",confirmed
+"Kim, Byungsub [name:kim--byungsub]",Byungsub Kim [name:byungsub-kim],姓名归一相同(长名元); 节点论文数 alias=1/canonical=3,confirmed
+C. Patrick Yue [orcid:0000-0002-8725-8148],C. Patrick Yue [name:c--patrick-yue],"姓名归一相同+证据; 共同合著者2人(Li Wang); 机构重合:hong,kong,sar; 中文名相同; bio证据页相同; bio文本相同; 师承上下文吻合(Li Wang; degree_inst:Hong Kong University of Science and Technology); 节点论文数 alias=1/canonical=7; ORCID保留:0000-0002-8725-8148",confirmed
+Can Livanelioglu [orcid:0000-0001-7123-5761],Can Livanelioglu [name:can-livanelioglu],"姓名归一相同+证据; 共同合著者5人(Jiang Gong; Long He); 机构重合:eth,rich,x00fc; 节点论文数 alias=1/canonical=1; ORCID保留:0000-0001-7123-5761",confirmed
+C. Samori [name:c--samori],Carlo Samori [name:carlo-samori],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=39,confirmed
+Carlo Samori [orcid:0000-0002-7084-0721],Carlo Samori [name:carlo-samori],"姓名归一相同+证据; 共同合著者15人(Dmytro Cherniak); 机构重合:bioingegneria,dipartimento,elettronica,informazione; bio证据页相同; bio文本相同; 师承上下文吻合(Michele Rocco; degree_inst:Politecnico di Milano); 节点论文数 alias=2/canonical=39; ORCID保留:0000-0002-7084-0721",confirmed
+Samori C. [name:samori-c],Carlo Samori [name:carlo-samori],缩写式+bio证据页相同; bio证据页相同; 节点论文数 alias=4/canonical=39,confirmed
+"Samori, Carlo [name:samori--carlo]",Carlo Samori [name:carlo-samori],姓名归一相同+证据; 共同合著者12人(alessandro garghetti; andrea bonfanti giovanni; andrea l lacaita); bio证据页相同; 节点论文数 alias=13/canonical=39,confirmed
+C. Ornelas [name:c--ornelas],Carlos Ornelas [name:carlos-ornelas],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=2,confirmed
+Carrel de Gomez [name:carrel-de-gomez],Carrel da Gomez [name:carrel-da-gomez],人工/web核实; 共同合著者6人(Chenxin Liu; Hiroyuki Sakai; Kazuaki Kunihiro); 节点论文数 alias=1/canonical=8,confirmed
+null Changhua Cao [name:null-changhua-cao],Changhua Cao [name:changhua-cao],姓名归一相同(长名元); 节点论文数 alias=1/canonical=2,confirmed
+null Changhyun Kim [name:null-changhyun-kim],Changhyun Kim [name:changhyun-kim],姓名归一相同(长名元); 节点论文数 alias=1/canonical=1,confirmed
+Chanwoong Hwanq [name:chanwoong-hwanq],Chanwoong Hwang [name:chanwoong-hwang],拼写差1字母+强证据; 共同合著者4人(Hangi Park; Jaehyouk Choi; Munjae Chae); 节点论文数 alias=1/canonical=12,confirmed
+"Hung, Chao-Ching [name:hung--chao-ching]",Chao-Ching Hung [name:chao-ching-hung],姓名归一相同+证据; 共同合著者1人(iuan liu shen); 节点论文数 alias=1/canonical=4,confirmed
+Chawin Khongprasongiri [name:chawin-khongprasongiri],Chawin Khongprasongsiri [name:chawin-khongprasongsiri],拼写差1字母+强证据; 共同合著者4人(Patchara Sawakewang; Robert Bogdan Staszewski; Sayan Kumar); 节点论文数 alias=2/canonical=3,confirmed
+"Liang, Che-Fu [name:liang--che-fu]",Che-Fu Liang [name:che-fu-liang],姓名归一相同+证据; 共同合著者1人(iuan liu shen); 中文名相同; 节点论文数 alias=2/canonical=6,confirmed
+"Fan, Che-Wei [name:fan--che-wei]",Che-Wei Fan [stub-4f59b2eb21],姓名归一相同(姓氏低频); 节点论文数 alias=1/canonical=0,confirmed
+Cheng-Chi Huang [stub-b121411a3d],Cheng Huang [name:cheng-huang],同姓同名(名低频); 节点论文数 alias=0/canonical=1,confirmed
+Cheng Wang (UESTC) [stub-a3b96eff37],Cheng Wang [name:cheng-wang],人工/web核实; 师承上下文吻合(Ruonan Han); 节点论文数 alias=0/canonical=5,confirmed
+Cheng-Hsueh Tsai [orcid:0000-0002-3168-0892],Cheng-Hsueh Tsai [name:cheng-hsueh-tsai],姓名归一相同+证据; 共同合著者5人(craninckx jan; federico pepe; giovanni mangraviti); bio证据页相同; bio文本相同; 节点论文数 alias=1/canonical=3; ORCID保留:0000-0002-3168-0892,confirmed
+null Chewn-Pu Jou [name:null-chewn-pu-jou],Chewnpu Jou [name:chewnpu-jou],姓名归一相同+证据; 共同合著者2人(fu hsueh lung; hsieh hsieh hung); 节点论文数 alias=1/canonical=6,confirmed
+"Chuang, Chi-Nan [name:chuang--chi-nan]",Chi-Nan Chuang [stub-93f8e631f8],姓名归一相同(姓氏低频); 节点论文数 alias=1/canonical=0,confirmed
+Chih-Ming Hung [orcid:0009-0005-6613-5834],Chih-Ming Hung [name:chih-ming-hung],姓名归一相同+证据; 共同合著者7人(Jon Strange; Khurram Muhammad; Patchara Sawakewang); 节点论文数 alias=1/canonical=2; ORCID保留:0009-0005-6613-5834,confirmed
+null Chih-Ming Hung [name:null-chih-ming-hung],Chih-Ming Hung [name:chih-ming-hung],姓名归一相同(姓氏低频); 节点论文数 alias=1/canonical=2,confirmed
+Chirn Chye Boon [orcid:0000-0003-0298-6232],Chirn Chye Boon [name:chirn-chye-boon],"姓名归一相同+证据; 共同合著者1人(liang yuan); 机构重合:nanyang,technological; bio证据页相同; bio文本相同; 节点论文数 alias=1/canonical=7; ORCID保留:0000-0003-0298-6232",confirmed
+"Enz, C. [name:enz--c]",Christian C. Enz [name:christian-c--enz],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=2/canonical=2,confirmed
+C. Kromer [name:c--kromer],Christian Kromer [name:christian-kromer],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=1,confirmed
+C. Menolfi [name:c--menolfi],Christian Menolfi [name:christian-menolfi],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=1,confirmed
+C. Wicpalek [name:c--wicpalek],Christian Wicpalek [name:christian-wicpalek],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=1,confirmed
+J. Christoph Scheytt [name:j--christoph-scheytt],Christoph Scheytt [name:christoph-scheytt],中间名作首名+证据; 共同合著者2人(Frank Herzel; Sabbir A. Osmany); 节点论文数 alias=1/canonical=1,confirmed
+Christopher Lukas [name:christopher-lukas],Christopher J. Lukas [name:christopher-j--lukas],同姓同名+中间名兼容+证据; 共同合著者3人(Hun-Seok Kim; Jacob Breiholz; Xing Chen); 节点论文数 alias=1/canonical=1,confirmed
+null Chulwoo Kim [name:null-chulwoo-kim],Chulwoo Kim [name:chulwoo-kim],姓名归一相同(长名元); 节点论文数 alias=1/canonical=9,confirmed
+Chunbing Guo [orcid:0009-0003-5324-2839],Chunbing Guo [name:chunbing-guo],姓名归一相同+证据; 共同合著者4人(bogdan robert staszewski; jian mingchao; kai xu); 机构重合:guangdong; 中文名相同; 节点论文数 alias=1/canonical=1; ORCID保留:0009-0003-5324-2839,confirmed
+null Chung-Yu Wu [name:null-chung-yu-wu],Chung-Yu Wu [name:chung-yu-wu],姓名归一相同(名低频); 节点论文数 alias=1/canonical=1,confirmed
+C. Weltin Wu [name:c--weltin-wu],Colin Weltin-Wu [name:colin-weltin-wu],人工/web核实; 共同合著者1人(francesco svelto); 节点论文数 alias=2/canonical=6,confirmed
+"WELTIN-WU, COLIN [name:weltin-wu--colin]",Colin Weltin-Wu [name:colin-weltin-wu],姓名归一相同+证据; 共同合著者2人(francesco svelto; riccardo tonietto); 节点论文数 alias=1/canonical=6,confirmed
+Curtis Grens [stub-6cd9d92ea3],Curtis M. Grens [name:curtis-m--grens],同姓同名+中间名兼容(姓氏低频); 节点论文数 alias=0/canonical=1,confirmed
+Daeik Kim [name:daeik-kim],Daeik D. Kim [name:daeik-d--kim],同姓同名+中间名兼容+证据; 共同合著者6人(Choongyeun Cho; Daihyun Lim; Jean-Olivier Plouchart); 节点论文数 alias=1/canonical=2,confirmed
+D. Fagotti [name:d--fagotti],Damiano Fagotti [name:damiano-fagotti],"缩写式+同姓同首字母唯一候选(姓氏低频); 机构重合:milano,politecnico; 节点论文数 alias=1/canonical=5",confirmed
+Daniel Villamizar [stub-aa82770558],Daniel Augusto Villamizar [name:daniel-augusto-villamizar],同姓同名+中间名兼容+证据; 师承上下文吻合(Boris Murmann); 节点论文数 alias=0/canonical=1,confirmed
+Daniel De Godoy [stub-2fcbd3bdad],Daniel De Araujo [name:daniel-de-araujo],复合姓省略; 节点论文数 alias=0/canonical=2,confirmed
+D. Friedman [name:d--friedman],Daniel J. Friedman [name:daniel-j--friedman],缩写式+bio证据页相同; bio证据页相同; 节点论文数 alias=2/canonical=9,confirmed
+Daniel Friedman [name:daniel-friedman],Daniel J. Friedman [name:daniel-j--friedman],同姓同名+中间名兼容+证据; 共同合著者9人(Alberto Valdes-Garcia; Alexander V. Rylyakov; Aydin Babakhani); 节点论文数 alias=1/canonical=9,confirmed
+D. Baldi [name:d--baldi],Daniele Baldi [name:daniele-baldi],缩写式+共同合著者; 共同合著者3人(colin weltin wu; francesco svelto; riccardo tonietto); 节点论文数 alias=3/canonical=1,confirmed
+D. Lodi Rizzini [name:d--lodi-rizzini],Daniele Lodi Rizzini [name:daniele-lodi-rizzini],"缩写式+同姓同首字母唯一候选(姓氏低频); 机构重合:milano,politecnico; 节点论文数 alias=2/canonical=8",confirmed
+Daniele Lodi Rizzini [orcid:0009-0004-2949-614X],Daniele Lodi Rizzini [name:daniele-lodi-rizzini],"姓名归一相同+证据; 共同合著者10人(andrea l lacaita; buccoleri francesco; carlo samori); 机构重合:milano,politecnico; bio证据页相同; bio文本相同; 节点论文数 alias=1/canonical=8; ORCID保留:0009-0004-2949-614X",confirmed
+David Wentzloff [name:david-wentzloff],David D. Wentzloff [name:david-d--wentzloff],同姓同名+中间名兼容+证据; 共同合著者4人(Hun-Seok Kim; Jacob Breiholz; Kyumin Kwon); 机构重合:michigan; 师承上下文吻合(degree_inst:University of Michigan; degree_inst:University of Michigan); 节点论文数 alias=2/canonical=5,confirmed
+David Allstot [name:david-allstot],David J. Allstot [name:david-j--allstot],同姓同名+中间名兼容+证据; 共同合著者1人(Daibashish Gangopadhyay); 节点论文数 alias=1/canonical=4,confirmed
+David J. Munzer [name:david-j--munzer],David Munzer [name:david-munzer],同姓同名+中间名兼容+证据; 共同合著者2人(Hua Wang; Naga Sasikanth Mannem); 节点论文数 alias=2/canonical=8,confirmed
+David Joseph Munzer [name:david-joseph-munzer],David Munzer [name:david-munzer],同姓同名+中间名兼容+证据; 共同合著者2人(Edgar Felipe Garay; Hua Wang); 节点论文数 alias=2/canonical=8,confirmed
+David Murphy [orcid:0000-0002-3241-8255],David Murphy [name:david-murphy],"姓名归一相同+证据; 共同合著者5人(Arya Behzad); 机构重合:broadcom,jose,san; bio证据页相同; bio文本相同; 节点论文数 alias=1/canonical=9; ORCID保留:0000-0002-3241-8255",confirmed
+David Patrick Murphy [stub-603ccb7ae4],David Murphy [name:david-murphy],同姓同名+中间名兼容+证据; 师承上下文吻合(Mau-Chung Frank Chang); 节点论文数 alias=0/canonical=9,confirmed
+"Ruffieux, D. [name:ruffieux--d]",David Ruffieux [name:david-ruffieux],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=2/canonical=2,confirmed
+D. Stegmeir [name:d--stegmeir],David Stegmeir [name:david-stegmeir],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=1,confirmed
+David Blaauw [name:david-blaauw],David T. Blaauw [name:david-t--blaauw],同姓同名+中间名兼容+证据; 共同合著者4人(Dennis Sylvester; Ji-Hwan Seol; Kyojin Choo); 节点论文数 alias=1/canonical=3,confirmed
+"TASCA, DAVIDE [name:tasca--davide]",Davide Tasca [name:davide-tasca],"姓名归一相同+证据; 共同合著者5人(LACAITA, ANDREA LEONARDO; Levantino, Salvatore; MARZIN, GIOVANNI); 节点论文数 alias=1/canonical=2",confirmed
+Wang Dehan [stub-af05141973],Dehan Wang [name:dehan-wang],姓名归一相同+证据; 师承上下文吻合(Wenhua Chen); 节点论文数 alias=0/canonical=6,confirmed
+Deniz Yildirim [stub-aa43e17575],Deniz Umut Yildirim [name:deniz-umut-yildirim],同姓同名+中间名兼容+证据; 师承上下文吻合(Anantha P. Chandrakasan); 节点论文数 alias=0/canonical=5,confirmed
+Dennis Andrade-Miceli [name:dennis-andrade-miceli],Dennis M. Andrade Miceli [name:dennis-m--andrade-miceli],人工/web核实; 共同合著者4人(Dirk Leipold; Elena Blokhina; Imran Bashir); 节点论文数 alias=1/canonical=2,confirmed
+Dennis M. Sylvester [stub-7f15a8c188],Dennis Sylvester [name:dennis-sylvester],同姓同名+中间名兼容(姓氏低频); 节点论文数 alias=0/canonical=5,confirmed
+D. Belot [name:d--belot],Didier Belot [name:didier-belot],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=2,confirmed
+Dihang Yang [orcid:0000-0001-5067-7042],Dihang Yang [name:dihang-yang],"姓名归一相同+证据; 共同合著者5人(Arya Behzad); 机构重合:broadcom,jose,san; bio证据页相同; bio文本相同; 师承上下文吻合(Asad A. Abidi); 节点论文数 alias=1/canonical=5; ORCID保留:0000-0001-5067-7042",confirmed
+"Galayko, Dimitri [name:galayko--dimitri]",Dimitri Galayko [name:dimitri-galayko],姓名归一相同(长名元); 节点论文数 alias=1/canonical=1,confirmed
+Dingxin Xu [orcid:0000-0003-4691-2147],Dingxin Xu [name:dingxin-xu],姓名归一相同+证据; 共同合著者14人(Atsushi Shirane; Wenqian Wang; Yifeng Kuai); 机构重合:tokyo; bio证据页相同; bio文本相同; 师承上下文吻合(degree_inst:Tokyo Institute of Technology); 节点论文数 alias=2/canonical=20; ORCID保留:0000-0003-4691-2147,confirmed
+D. Leipold [name:d--leipold],Dirk Leipold [name:dirk-leipold],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=4,confirmed
+Dirk Englund [name:dirk-englund],Dirk R. Englund [name:dirk-r--englund],同姓同名+中间名兼容+证据; 共同合著者4人(Isaac B. Harris; Jinchen Wang; Ruonan Han); 节点论文数 alias=1/canonical=4,confirmed
+Cherniak D. [name:cherniak-d],Dmytro Cherniak [name:dmytro-cherniak],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=2/canonical=19,confirmed
+"Cherniak, Dmytro [name:cherniak--dmytro]",Dmytro Cherniak [name:dmytro-cherniak],姓名归一相同+证据; 共同合著者11人(agata iesurum; alessandro garghetti; andrea bevilacqua); 节点论文数 alias=3/canonical=19,confirmed
+Domine M. W. Leenaerts [name:domine-m--w--leenaerts],Domine Leenaerts [name:domine-leenaerts],同姓同名+中间名兼容(姓氏低频); 节点论文数 alias=1/canonical=3,confirmed
+Li Dongfang [stub-2b227a34d0],Dongfang Li [name:dongfang-li],姓名归一相同(长名元); 节点论文数 alias=0/canonical=4,confirmed
+Li Donghao [stub-0bbe06dd40],Donghao Li [name:donghao-li],姓名归一相同+证据; 师承上下文吻合(Wenhua Chen); 节点论文数 alias=0/canonical=1,confirmed
+Dong-Wook Kim [name:dong-wook-kim],Dongwook Kim [name:dongwook-kim],姓名归一相同(名低频); 节点论文数 alias=1/canonical=2,confirmed
+Douglas Wallace [name:douglas-wallace],Douglas E. Wallace [name:douglas-e--wallace],同姓同名+中间名兼容+证据; 共同合著者6人(Adam Klivans; Bhyrav Mutnury; Daniel De Araujo); 节点论文数 alias=1/canonical=1,confirmed
+Douglas Winterberg [name:douglas-winterberg],Douglas S. Winterberg [name:douglas-s--winterberg],同姓同名+中间名兼容+证据; 共同合著者6人(Adam Klivans; Bhyrav Mutnury; Daniel De Araujo); 节点论文数 alias=1/canonical=1,confirmed
+E.J. Chichilnisky [name:e-j--chichilnisky],E. J. Chichilnisky [name:e--j--chichilnisky],姓名归一相同+证据; 共同合著者11人(Boris Murmann; Changuk Lee; Dante G. Muratore); 节点论文数 alias=1/canonical=5,confirmed
+Edgar Garay [name:edgar-garay],Edgar Felipe Garay [name:edgar-felipe-garay],同姓同名+中间名兼容+证据; 共同合著者2人(Hua Wang; Naga Sasikanth Mannem); 节点论文数 alias=1/canonical=3,confirmed
+"Charbon-Iwasaki-Charbon, E. (author) [name:charbon-iwasaki-charbon--e---author]",Edoardo Charbon [name:edoardo-charbon],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=7,confirmed
+Edward W. Y. Liu [stub-2d48744d3f],Edward Liu [name:edward-liu],同姓同名(名低频); 节点论文数 alias=0/canonical=10,confirmed
+"Blokhina, Elena [name:blokhina--elena]",Elena Blokhina [name:elena-blokhina],姓名归一相同+证据; 共同合著者1人(eugene koskin); 节点论文数 alias=1/canonical=4,confirmed
+Elisa Sacco [orcid:0000-0002-0775-5815],Elisa Sacco [name:elisa-sacco],姓名归一相同+证据; 共同合著者2人(Georges Gielen; Johan Vergauwen); 师承上下文吻合(Georges Gielen); 节点论文数 alias=1/canonical=2; ORCID保留:0000-0002-0775-5815,confirmed
+E. Temporiti [name:e--temporiti],Enrico Temporiti [name:enrico-temporiti],缩写式+共同合著者; 共同合著者3人(colin weltin wu; francesco svelto; riccardo tonietto); 节点论文数 alias=3/canonical=1,confirmed
+Eric Klumperink [name:eric-klumperink],Eric A. M. Klumperink [name:eric-a--m--klumperink],同姓同名+中间名兼容+证据; 共同合著者4人(Bram Nauta; Gerard Socci; Mounir Bohsali); 师承上下文吻合(Xiang Gao); 节点论文数 alias=1/canonical=4,confirmed
+"Klumperink, E. [name:klumperink--e]",Eric A. M. Klumperink [name:eric-a--m--klumperink],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=4,confirmed
+Eric Wagner [orcid:0000-0001-5038-0580],Eric Wagner [name:eric-wagner],姓名归一相同(姓氏低频); 节点论文数 alias=1/canonical=1; ORCID保留:0000-0001-5038-0580,confirmed
+"Koskin, Eugene [name:koskin--eugene]",Eugene Koskin [name:eugene-koskin],姓名归一相同+证据; 共同合著者1人(blokhina elena); 节点论文数 alias=1/canonical=2,confirmed
+"Padovan, Fabio [name:padovan--fabio]",Fabio Padovan [name:fabio-padovan],姓名归一相同+证据; 共同合著者2人(andrea bevilacqua; bassi matteo); 节点论文数 alias=2/canonical=1,confirmed
+"Sebastiano, F. (author) [name:sebastiano--f---author]",Fabio Sebastiano [name:fabio-sebastiano],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=6,confirmed
+Farah Yahya [name:farah-yahya],Farah B. Yahya [name:farah-b--yahya],同姓同名+中间名兼容+证据; 共同合著者3人(Hun-Seok Kim; Jacob Breiholz; Xing Chen); 节点论文数 alias=1/canonical=1,confirmed
+F. Aryanfar [name:f--aryanfar],Farshid Aryanfar [name:farshid-aryanfar],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=2,confirmed
+Federico Pepe [orcid:0000-0002-9555-5775],Federico Pepe [name:federico-pepe],姓名归一相同+证据; 共同合著者5人(cheng hsueh tsai; craninckx jan; giovanni mangraviti); bio证据页相同; bio文本相同; 节点论文数 alias=1/canonical=2; ORCID保留:0000-0002-9555-5775,confirmed
+Huang Fei [stub-facd22be36],Fei Huang [name:fei-huang],姓名归一相同+证据; 师承上下文吻合(Wenhua Chen); 节点论文数 alias=0/canonical=4,confirmed
+Bu Feng [stub-91c157c924],Feng Bu [name:feng-bu],姓名归一相同+证据; 中文名相同; 共同导师1; 师承上下文吻合(Ruixue Ding; Ruixue Ding); 节点论文数 alias=0/canonical=7,confirmed
+Buccoleri F. [name:buccoleri-f],Francesco Buccoleri [name:francesco-buccoleri],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=3/canonical=12,confirmed
+Francesco Buccoleri [orcid:0000-0003-2986-9570],Francesco Buccoleri [name:francesco-buccoleri],"姓名归一相同+证据; 共同合著者10人(andrea l lacaita; carlo samori; castoro giacomo); 机构重合:milano,politecnico; bio证据页相同; bio文本相同; 师承上下文吻合(Andrea Leonardo Lacaita; degree_inst:Politecnico di Milano); 节点论文数 alias=1/canonical=12; ORCID保留:0000-0003-2986-9570",confirmed
+"SVELTO, FRANCESCO [name:svelto--francesco]",Francesco Svelto [name:francesco-svelto],姓名归一相同+证据; 共同合著者2人(colin weltin wu; riccardo tonietto); 节点论文数 alias=3/canonical=3,confirmed
+F. Tesolin [name:f--tesolin],Francesco Tesolin [name:francesco-tesolin],"缩写式+同姓同首字母唯一候选(姓氏低频); 机构重合:milano,politecnico; 节点论文数 alias=2/canonical=21",confirmed
+Francesco Tesolin [orcid:0000-0002-9743-5726],Francesco Tesolin [name:francesco-tesolin],"姓名归一相同+证据; 共同合著者11人(andrea l lacaita; buccoleri francesco; carlo samori); 机构重合:bioingegneria,dipartimento,elettronica,informazione; bio证据页相同; bio文本相同; 师承上下文吻合(degree_inst:Politecnico di Milano); 节点论文数 alias=3/canonical=21; ORCID保留:0000-0002-9743-5726",confirmed
+Tesolin F. [name:tesolin-f],Francesco Tesolin [name:francesco-tesolin],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=4/canonical=21,confirmed
+null Fu-Lung Hsueh [name:null-fu-lung-hsueh],Fu-Lung Hsueh [name:fu-lung-hsueh],姓名归一相同+证据; 共同合著者1人(hsieh hsieh hung); 节点论文数 alias=1/canonical=4,confirmed
+Gabriel M. Rebeiz [name:gabriel-m--rebeiz],Gabriel Rebeiz [name:gabriel-rebeiz],同姓同名+中间名兼容+证据; 共同合著者1人(eric wagner); 节点论文数 alias=1/canonical=59,confirmed
+Gabriele Atzeni [orcid:0000-0003-0346-4356],Gabriele Atzeni [name:gabriele-atzeni],"姓名归一相同+证据; 共同合著者5人(Jiang Gong; Long He); 机构重合:eth,rich,x00fc; 节点论文数 alias=1/canonical=1; ORCID保留:0000-0003-0346-4356",confirmed
+Gautam Gangasani [stub-1f20e86a19],Gautam R. Gangasani [name:gautam-r--gangasani],同姓同名+中间名兼容+证据; 师承上下文吻合(Peter R. Kinget); 节点论文数 alias=0/canonical=1,confirmed
+Gengzhen Qi [orcid:0000-0001-5035-8017],Gengzhen Qi [name:gengzhen-qi],姓名归一相同+证据; 共同合著者2人(in mak pui; martins p rui); 中文名相同; 节点论文数 alias=1/canonical=12; ORCID保留:0000-0001-5035-8017,confirmed
+G. Buren [name:g--buren],George von Büren [name:george-von-buren],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=1,confirmed
+Georges G. E. Gielen [name:georges-g--e--gielen],Georges Gielen [name:georges-gielen],同姓同名+中间名兼容+证据; 共同合著者1人(Wim Dehaene); bio证据页相同; 节点论文数 alias=3/canonical=47,confirmed
+G. Castoro [name:g--castoro],Giacomo Castoro [name:giacomo-castoro],"缩写式+同姓同首字母唯一候选(姓氏低频); 机构重合:milano,politecnico; 节点论文数 alias=2/canonical=14",confirmed
+Giacomo Castoro [orcid:0000-0002-8963-1575],Giacomo Castoro [name:giacomo-castoro],"姓名归一相同+证据; 共同合著者11人(andrea l lacaita; buccoleri francesco; carlo samori); 机构重合:bioingegneria,dipartimento,elettronica,informazione; bio证据页相同; bio文本相同; 师承上下文吻合(Andrea Leonardo Lacaita; degree_inst:Politecnico di Milano); 节点论文数 alias=3/canonical=14; ORCID保留:0000-0002-8963-1575",confirmed
+Giovanni Mangraviti [orcid:0000-0001-5134-7205],Giovanni Mangraviti [name:giovanni-mangraviti],姓名归一相同+证据; 共同合著者5人(cheng hsueh tsai; craninckx jan; federico pepe); bio证据页相同; bio文本相同; 节点论文数 alias=1/canonical=3; ORCID保留:0000-0001-5134-7205,confirmed
+"MARZIN, GIOVANNI [name:marzin--giovanni]",Giovanni Marzin [name:giovanni-marzin],姓名归一相同+证据; 共同合著者2人(carlo samori; levantino salvatore); bio证据页相同; 节点论文数 alias=5/canonical=2,confirmed
+G. R. Trotta [name:g--r--trotta],Giovanni R. Trotta [name:giovanni-r--trotta],缩写式与全名首字母一致; 节点论文数 alias=1/canonical=1,confirmed
+Giovanni Rocco Trotta [name:giovanni-rocco-trotta],Giovanni R. Trotta [name:giovanni-r--trotta],同姓同名+中间名兼容+证据; 共同合著者8人(Damiano Fagotti; Daniele Lodi Rizzini; Michele Rossoni); 节点论文数 alias=1/canonical=1,confirmed
+Steffan G. [name:steffan-g],Giovanni Steffan [name:giovanni-steffan],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=3,confirmed
+"Steffan, Giovanni [name:steffan--giovanni]",Giovanni Steffan [name:giovanni-steffan],姓名归一相同+证据; 共同合著者3人(agata iesurum; andrea bevilacqua; cherniak dmytro); 节点论文数 alias=1/canonical=3,confirmed
+Giuseppe Maria Sarda [name:giuseppe-maria-sarda],Giuseppe M. Sarda [name:giuseppe-m--sarda],同姓同名+中间名兼容+证据; 共同合著者1人(Marian Verhelst); 师承上下文吻合(Marian Verhelst); 节点论文数 alias=2/canonical=2,confirmed
+Greg Junek [name:greg-junek],Gregory V. Junek [name:gregory-v--junek],昵称变体; 共同合著者3人(Adam Y. Wang; Doohwan Jung; Hua Wang); 节点论文数 alias=1/canonical=1,confirmed
+Gregory Villiam Junek [name:gregory-villiam-junek],Gregory V. Junek [name:gregory-v--junek],同姓同名+中间名兼容+证据; 共同合著者2人(Doohwan Jung; Hua Wang); 节点论文数 alias=1/canonical=1,confirmed
+Guilherme Pereira Paim [name:guilherme-pereira-paim],Guilherme Paim [name:guilherme-paim],同姓同名+中间名兼容+证据; 共同合著者5人(Joren Dumoulin; Josse Van Delm; Marian Verhelst); 节点论文数 alias=1/canonical=4,confirmed
+null Guo-Wei Huang [name:null-guo-wei-huang],Guo-Wei Huang [name:guo-wei-huang],姓名归一相同(名低频); 节点论文数 alias=1/canonical=1,confirmed
+null Haecheon Kim [name:null-haecheon-kim],Haecheon Kim [name:haecheon-kim],姓名归一相同+证据; 共同合著者3人(heung lee sang; hyun kyu yu; ja lee yol); 节点论文数 alias=1/canonical=1,confirmed
+Haibao Chen [name:haibao-chen],Hai-Bao Chen [name:hai-bao-chen],姓名归一相同+证据; 共同合著者3人(Weifeng He; Weiguang Sheng; Zhigang Mao); 节点论文数 alias=1/canonical=1,confirmed
+Haikun Jia [orcid:0000-0003-4564-8938],Haikun Jia [name:haikun-jia],姓名归一相同+证据; 共同合著者7人(Shiyan Sun); 机构重合:tsinghua; 中文名相同; bio证据页相同; bio文本相同; 节点论文数 alias=2/canonical=113; ORCID保留:0000-0003-4564-8938,confirmed
+Jia Haiyang [stub-7d68c6c686],Haiyang Jia [name:haiyang-jia],姓名归一相同(长名元); 节点论文数 alias=0/canonical=2,confirmed
+null Hao Min [name:null-hao-min],Hao Min [name:hao-min],姓名归一相同+证据; 共同合著者2人(lei lu; tang zhangwen); 节点论文数 alias=1/canonical=19,confirmed
+"Yu, Hao [name:yu--hao]",Hao Yu [name:hao-yu],姓名归一相同+证据; 共同合著者2人(fei wei; kiat seng yeo); 中文名相同; 节点论文数 alias=1/canonical=4,confirmed
+Haoming Zhang [orcid:0009-0004-6515-7727],Haoming Zhang [name:haoming-zhang],姓名归一相同+证据; 共同合著者3人(Yuyang Zhu); 机构重合:tokyo; bio证据页相同; bio文本相同; 节点论文数 alias=2/canonical=2; ORCID保留:0009-0004-6515-7727,confirmed
+Haoxing Mark Ren [name:haoxing-mark-ren],Haoxing Ren [name:haoxing-ren],同姓同名+中间名兼容+证据; 共同合著者1人(David Z. Pan); 师承上下文吻合(David Z. Pan); 节点论文数 alias=1/canonical=5,confirmed
+H. Lakdawala [name:h--lakdawala],Hasnain Lakdawala [name:hasnain-lakdawala],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=2,confirmed
+H. Jackel [name:h--jackel],Heinz Jäckel [name:heinz-jackel],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=1,confirmed
+H. Ainspan [name:h--ainspan],Herschel A. Ainspan [name:herschel-a--ainspan],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=3,confirmed
+Herschel Ainspan [name:herschel-ainspan],Herschel A. Ainspan [name:herschel-a--ainspan],同姓同名+中间名兼容+证据; 共同合著者2人(Bodhisatwa Sadhu; Daniel J. Friedman); bio证据页相同; 节点论文数 alias=2/canonical=3,confirmed
+"Park, H.-J. [name:park--h-j]",Hong-June Park [name:hong-june-park],缩写式与全名首字母一致; 共同合著者2人(Byungsub Kim; Jae-Yoon Sim); 节点论文数 alias=1/canonical=8,confirmed
+"Park, HJ [name:park--hj]",Hong-June Park [name:hong-june-park],姓名归一相同+证据; 共同合著者1人(byungsub kim); 节点论文数 alias=4/canonical=8,confirmed
+"Chang, Hong-Yeh [name:chang--hong-yeh]",Hong-Yeh Chang [name:hong-yeh-chang],姓名归一相同+证据; 共同合著者2人(chieh liu ren; huei wang); 节点论文数 alias=1/canonical=2,confirmed
+Hongye Huang [orcid:0000-0001-6071-2075],Hongye Huang [name:hongye-huang],姓名归一相同+证据; 共同合著者14人(Atsushi Shirane; Wenqian Wang; Yifeng Kuai); 机构重合:tokyo; bio证据页相同; bio文本相同; 师承上下文吻合(degree_inst:Tokyo Institute of Technology); 节点论文数 alias=2/canonical=21; ORCID保留:0000-0001-6071-2075,confirmed
+Hongzhuo Liu [orcid:0009-0001-2180-2606],Hongzhuo Liu [name:hongzhuo-liu],姓名归一相同+证据; 共同合著者7人(Shiyan Sun); 机构重合:tsinghua; 中文名相同; bio证据页相同; bio文本相同; 节点论文数 alias=2/canonical=15; ORCID保留:0009-0001-2180-2606,confirmed
+Hooman Darabi [orcid:0000-0002-2765-4843],Hooman Darabi [name:hooman-darabi],"姓名归一相同+证据; 共同合著者5人(Arya Behzad); 机构重合:broadcom,jose,san; 中文名相同; bio证据页相同; bio文本相同; 节点论文数 alias=1/canonical=12; ORCID保留:0000-0002-2765-4843",confirmed
+Seyyed Hossein Razavi [stub-b9bf773c83],Hossein Razavi [name:hossein-razavi],人工/web核实; 师承上下文吻合(Behzad Razavi); 节点论文数 alias=0/canonical=6,confirmed
+H.C. Luong [name:h-c--luong],Howard C. Luong [name:howard-c--luong],缩写式与全名首字母一致; 节点论文数 alias=1/canonical=20,confirmed
+Howard Cam Luong [name:howard-cam-luong],Howard C. Luong [name:howard-c--luong],同姓同名+中间名兼容+证据; 共同合著者2人(Bingwei Jiang; Zhiqiang Huang); bio证据页相同; 师承上下文吻合(degree_inst:Hong Kong University of Science and Technology; Zhiqiang Huang); 节点论文数 alias=4/canonical=20,confirmed
+"Luong, Howard Cam [name:luong--howard-cam]",Howard C. Luong [name:howard-c--luong],同姓同名+中间名兼容+证据; 共同合著者1人(hong zhiliang); 节点论文数 alias=1/canonical=20,confirmed
+Hsiang-Wen Chen [orcid:0000-0002-1449-4625],Hsiang-Wen Chen [name:hsiang-wen-chen],姓名归一相同+证据; 共同合著者4人(belz matthew r; flynn michael p; seungheun song); bio证据页相同; bio文本相同; 节点论文数 alias=1/canonical=7; ORCID保留:0000-0002-1449-4625,confirmed
+null Hsieh-Hung Hsieh [name:null-hsieh-hung-hsieh],Hsieh-Hung Hsieh [name:hsieh-hung-hsieh],姓名归一相同+证据; 共同合著者1人(fu hsueh lung); 节点论文数 alias=1/canonical=2,confirmed
+"Chen, Hsin-Hua [name:chen--hsin-hua]",Hsin-Hua Chen [stub-fe52459d6d],姓名归一相同(名低频); 节点论文数 alias=1/canonical=0,confirmed
+"Wang, Huei [name:wang--huei]",Huei Wang [name:huei-wang],姓名归一相同+证据; 共同合著者2人(chang hong yeh; chieh liu ren); 中文名相同; 节点论文数 alias=2/canonical=1,confirmed
+Wu Huibo [stub-3757abc710],Huibo Wu [name:huibo-wu],姓名归一相同+证据; 师承上下文吻合(Wenhua Chen); 节点论文数 alias=0/canonical=13,confirmed
+Husna Ellis [name:husna-ellis],Husna T. Ellis [name:husna-t--ellis],同姓同名+中间名兼容+证据; 共同合著者10人(Anantha P. Chandrakasan; Deniz Umut Yildirim; Donghyeon Han); 节点论文数 alias=1/canonical=1,confirmed
+Hwanseok Yeo [name:hwanseok-yeo],Hwan-Seok Yeo [name:hwan-seok-yeo],姓名归一相同(姓氏低频); 节点论文数 alias=1/canonical=1,confirmed
+HyeGang Jun [name:hyegang-jun],HyeGang Gregory Jun [name:hyegang-gregory-jun],同姓同名+中间名兼容+证据; 共同合著者1人(Deming Chen); 节点论文数 alias=1/canonical=1,confirmed
+Hyunku Yu [name:hyunku-yu],Hyun-Kyu Yu [name:hyun-kyu-yu],人工/web核实; 共同合著者3人(Ja-Yol Lee; Mi-Jeong Park; Seongdo Kim); 节点论文数 alias=1/canonical=2,confirmed
+null Hyun-Kyu Yu [name:null-hyun-kyu-yu],Hyun-Kyu Yu [name:hyun-kyu-yu],姓名归一相同+证据; 共同合著者4人(haecheon kim; heung lee sang; ja lee yol); 节点论文数 alias=2/canonical=2,confirmed
+null Hyunchol Shin [name:null-hyunchol-shin],Hyunchol Shin [name:hyunchol-shin],姓名归一相同+证据; 共同合著者4人(eo seong yun; jaewook shin; jongsik kim); 节点论文数 alias=1/canonical=3,confirmed
+Hyungseok Kim [name:hyungseok-kim],Hyung Seok Kim [name:hyung-seok-kim],姓名归一相同(名低频); 节点论文数 alias=1/canonical=3,confirmed
+null In-Chul Hwang [name:null-in-chul-hwang],In-Chul Hwang [name:in-chul-hwang],姓名归一相同+证据; 共同合著者2人(byeong ha park; kun lee seok); 节点论文数 alias=1/canonical=1,confirmed
+In Hee Lee [stub-77a79c8147],Inhee Lee [name:inhee-lee],姓名归一相同(名低频); 节点论文数 alias=0/canonical=1,confirmed
+Jayol Lee [name:jayol-lee],Ja-Yol Lee [name:ja-yol-lee],姓名归一相同(名低频); 节点论文数 alias=1/canonical=4,confirmed
+null Ja-Yol Lee [name:null-ja-yol-lee],Ja-Yol Lee [name:ja-yol-lee],姓名归一相同+证据; 共同合著者3人(haecheon kim; heung lee sang; hyun kyu yu); 节点论文数 alias=1/canonical=4,confirmed
+null Jae-Yoon Sim [name:null-jae-yoon-sim],Jae-Yoon Sim [name:jae-yoon-sim],姓名归一相同+证据; 共同合著者2人(Hong-June Park); 节点论文数 alias=1/canonical=10,confirmed
+Jaehyouk Choi [orcid:0000-0002-3055-8684],Jaehyouk Choi [name:jaehyouk-choi],姓名归一相同+证据; 共同合著者7人(Jeonghyun Lee); 机构重合:seoul; bio证据页相同; bio文本相同; 师承上下文吻合(Juyeop Kim; degree_inst:Korea Advanced Institute of Science and Technology); 节点论文数 alias=2/canonical=52; ORCID保留:0000-0002-3055-8684,confirmed
+null Jaewook Shin [name:null-jaewook-shin],Jaewook Shin [name:jaewook-shin],姓名归一相同+证据; 共同合著者1人(hyunchol shin); 节点论文数 alias=1/canonical=3,confirmed
+"Shin, J [name:shin--j]",Jaewook Shin [name:jaewook-shin],人工/web核实; 节点论文数 alias=1/canonical=3,confirmed
+Jim Wieser [name:jim-wieser],James B. Wieser [name:james-b--wieser],昵称变体; 节点论文数 alias=1/canonical=1,confirmed
+James F. Buckwalter [stub-2ba66e8284],James Buckwalter [name:james-buckwalter],同姓同名+中间名兼容+证据; 师承上下文吻合(Jonathan Tao; Cameron Hill); 节点论文数 alias=0/canonical=1,confirmed
+James Franklin Buckwalter [stub-5e36c78f4c],James Buckwalter [name:james-buckwalter],同姓同名+中间名兼容(姓氏低频); 节点论文数 alias=0/canonical=1,confirmed
+James Chen [stub-d778032cae],James C.-T. Chen [stub-58eca5fe18],同姓同名(名低频); 节点论文数 alias=0/canonical=0,confirmed
+James K. Roberge [stub-385cd480e5],James Kerr Roberge [stub-046fda8aff],同姓同名+中间名兼容(姓氏低频); 节点论文数 alias=0/canonical=0,confirmed
+Jamin McCue [name:jamin-mccue],Jamin J. McCue [name:jamin-j--mccue],同姓同名+中间名兼容+证据; 共同合著者6人(Aji Mattamana; Gregory L. Creech; Pompei L. Orlando); 节点论文数 alias=1/canonical=1,confirmed
+"Craninckx, Jan [name:craninckx--jan]",Jan Craninckx [name:jan-craninckx],姓名归一相同+证据; 共同合著者3人(markulic nereo; piet wambacq; qixian shi); 节点论文数 alias=1/canonical=16,confirmed
+J. Craninckx [name:j--craninckx],Jan Craninckx [name:jan-craninckx],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=2/canonical=16,confirmed
+Jan Craninckx [orcid:0000-0002-3980-0203],Jan Craninckx [name:jan-craninckx],姓名归一相同+证据; 共同合著者5人(cheng hsueh tsai; federico pepe; giovanni mangraviti); bio证据页相同; bio文本相同; 师承上下文吻合(Pratap Tumkur Renukaswamy; Michiel Steyaert); 节点论文数 alias=1/canonical=16; ORCID保留:0000-0002-3980-0203,confirmed
+Jaydeep Kulkarni [name:jaydeep-kulkarni],Jaydeep P. Kulkarni [name:jaydeep-p--kulkarni],同姓同名+中间名兼容(姓氏低频); 节点论文数 alias=1/canonical=1,confirmed
+Jean Anne Currivan-Incorvia [stub-bb84e0328b],Jean Anne Incorvia [name:jean-anne-incorvia],同姓同名+中间名兼容(姓氏低频); 节点论文数 alias=0/canonical=1,confirmed
+J.O. Plouchart [name:j-o--plouchart],Jean-Olivier Plouchart [name:jean-olivier-plouchart],缩写式与全名首字母一致; 共同合著者2人(Bodhisatwa Sadhu; Scott Reynolds); 节点论文数 alias=2/canonical=8,confirmed
+Jeffrey Sean Walling [name:jeffrey-sean-walling],Jeffrey S. Walling [name:jeffrey-s--walling],同姓同名+中间名兼容+证据; 共同合著者2人(Anding Zhu; Robert Bogdan Staszewski); 节点论文数 alias=1/canonical=1,confirmed
+Jiaxing Sun [name:jiaxing-sun],Jia Xing Sun [name:jia-xing-sun],姓名归一相同+证据; 共同合著者3人(Feng Lin; Houjun Sun; Wenhua Chen); 节点论文数 alias=1/canonical=1,confirmed
+Jiahao Zhao [orcid:0000-0003-4052-694X],Jiahao Zhao [name:jiahao-zhao],姓名归一相同+证据; 共同合著者7人(feng liqun; han su; ji xuansheng); 中文名相同; 节点论文数 alias=1/canonical=8; ORCID保留:0000-0003-4052-694X,confirmed
+Chu Jiaming [stub-77925da61c],Jiaming Chu [name:jiaming-chu],姓名归一相同+证据; 师承上下文吻合(Wenhua Chen); 节点论文数 alias=0/canonical=2,confirmed
+Jian Liu [orcid:0000-0001-8057-2444],Jian Liu [name:jian-liu],姓名归一相同+证据; 共同合著者6人(Jincheng Yang; Peng Feng); 中文名相同; bio证据页相同; bio文本相同; 节点论文数 alias=1/canonical=12; ORCID保留:0000-0001-8057-2444,confirmed
+Liu Jie [stub-26da8e0a85],Jie Liu [name:jie-liu],姓名归一相同+证据; 中文名相同; 节点论文数 alias=0/canonical=2,confirmed
+Jie-Hong Roland Jiang [stub-ab86bdc98d],Jie-Hong R. Jiang [name:jie-hong-r--jiang],人工/web核实; 节点论文数 alias=0/canonical=1,confirmed
+Jihyun Kim [name:jihyun-kim],Jihyun F. Kim [name:jihyun-f--kim],同姓同名+中间名兼容+证据; 共同合著者4人(Hojin Park; Sung-Jin Kim; Taeik Kim); 节点论文数 alias=1/canonical=5,confirmed
+Carolyn Jill Mayeda [name:carolyn-jill-mayeda],Jill Mayeda [name:jill-mayeda],中间名作首名+证据; 共同合著者15人(Atsushi Shirane; Dongwon You; Hiroyuki Sakai); 节点论文数 alias=1/canonical=9,confirmed
+J. Strom [name:j--strom],Jim Strom [name:jim-strom],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=1,confirmed
+Jinglin Zhang [name:jinglin-zhang],Jingling Zhang [name:jingling-zhang],人工/web核实; 共同合著者3人(Baoyong Chi; Haikun Jia; Wei Deng); 节点论文数 alias=1/canonical=2,confirmed
+Johan van den Heuvel [name:johan-van-den-heuvel],Johan H. C. van den Heuvel [name:johan-h--c--van-den-heuvel],人工/web核实; 共同合著者11人(Benjamin Busze; Christian Bachmann; Erwin Allebes); 节点论文数 alias=2/canonical=3,confirmed
+J. Rimmelspacher [name:j--rimmelspacher],Johannes Rimmelspacher [name:johannes-rimmelspacher],缩写式+共同合著者; 共同合著者3人(Amelie Hagelauer; Robert Weigel; Vadim Issakov); 师承上下文吻合(Robert Weigel); 节点论文数 alias=2/canonical=4,confirmed
+John Wright [name:john-wright],John Charles Wright [name:john-charles-wright],同姓同名+中间名兼容+证据; 师承上下文吻合(Tanbir Haque; Borivoje Nikolic); 节点论文数 alias=1/canonical=1,confirmed
+John Wiley Crossley [stub-93a0c00915],John Crossley [name:john-crossley],同姓同名+中间名兼容+证据; 师承上下文吻合(Elad Alon); 节点论文数 alias=0/canonical=1,confirmed
+John Long [stub-4274d5c7f0],John R. Long [name:john-r--long],同姓同名+中间名兼容+证据; bio证据页相同; 师承上下文吻合(Wanghua Wu); 节点论文数 alias=0/canonical=5,confirmed
+"Long, J.R. (author) [name:long--j-r---author]",John R. Long [name:john-r--long],缩写式与全名首字母一致; 节点论文数 alias=1/canonical=5,confirmed
+"Long, John R. [name:long--john-r]",John R. Long [name:john-r--long],姓名归一相同+证据; 共同合著者2人(bai xuefei; wanghua wu); 节点论文数 alias=1/canonical=5,confirmed
+John Kustin [name:john-kustin],John W. Kustin [name:john-w--kustin],同姓同名+中间名兼容(姓氏低频); 节点论文数 alias=1/canonical=1,confirmed
+"Borremans, Jonathan [name:borremans--jonathan]",Jonathan Borremans [name:jonathan-borremans],姓名归一相同(长名元); 节点论文数 alias=1/canonical=2,confirmed
+Jong Seok Park [name:jong-seok-park],Jongseok Park [name:jongseok-park],姓名归一相同+证据; 共同合著者3人(Adam Y. Wang; Doohwan Jung; Hua Wang); 师承上下文吻合(Hua Wang); 节点论文数 alias=1/canonical=2,confirmed
+null Jongsik Kim [name:null-jongsik-kim],Jongsik Kim [name:jongsik-kim],姓名归一相同+证据; 共同合著者3人(eo seong yun; hyunchol shin; kim seungsoo); 节点论文数 alias=1/canonical=1,confirmed
+null Joonhee Lee [name:null-joonhee-lee],Joonhee Lee [name:joonhee-lee],姓名归一相同(长名元); 节点论文数 alias=1/canonical=2,confirmed
+Jose R Lopez-Ruiz [name:jose-r-lopez-ruiz],Jose R. L. Ruiz [name:jose-r--l--ruiz],同姓同名+中间名兼容+证据; 共同合著者4人(Euisik Yoon; Michael P. Flynn; Sung-Yun Park); 节点论文数 alias=1/canonical=1,confirmed
+Jose Tierno [name:jose-tierno],José A. Tierno [name:jose-a--tierno],同姓同名+中间名兼容+证据; 共同合著者9人(Alberto Valdes-Garcia; Alexander V. Rylyakov; Aydin Babakhani); 节点论文数 alias=1/canonical=6,confirmed
+Chang Jun [stub-43de841a87],Jun Chang [name:jun-chang],姓名归一相同+证据; 中文名相同; 师承上下文吻合(Zhangming Zhu; degree_inst:Xidian University); 节点论文数 alias=0/canonical=1,confirmed
+Jun Yin [orcid:0000-0002-4195-4551],Jun Yin [name:jun-yin],姓名归一相同+证据; 共同合著者4人(Ka-Fai Un); 中文名相同; bio证据页相同; bio文本相同; 师承上下文吻合(Xingqiang Peng; degree_inst:University of Macau); 节点论文数 alias=1/canonical=76; ORCID保留:0000-0002-4195-4551,confirmed
+"Chien, Jun-Chau [name:chien--jun-chau]",Jun-Chau Chien [name:jun-chau-chien],姓名归一相同(姓氏低频); 节点论文数 alias=1/canonical=3,confirmed
+Junhee Jung [name:junhee-jung],Jun-Hee Jung [name:jun-hee-jung],人工/web核实; 共同合著者7人(Byungki Han; Jaehong Jung; Jongwoo Lee); 节点论文数 alias=1/canonical=1,confirmed
+"Chang, Jung-Yu [name:chang--jung-yu]",Jung-Yu Chang [name:jung-yu-chang],姓名归一相同+证据; 共同合著者1人(iuan liu shen); 节点论文数 alias=1/canonical=1,confirmed
+Junheng Zhu [orcid:0000-0002-0329-1769],Junheng Zhu [name:junheng-zhu],姓名归一相同+证据; 共同合著者1人(Pavan Kumar Hanumolu); bio证据页相同; bio文本相同; 节点论文数 alias=1/canonical=4; ORCID保留:0000-0002-0329-1769,confirmed
+Junjun Qiu [orcid:0000-0002-3698-4369],Junjun Qiu [name:junjun-qiu],姓名归一相同+证据; 共同合著者14人(Atsushi Shirane; Wenqian Wang; Yifeng Kuai); 机构重合:tokyo; bio证据页相同; bio文本相同; 师承上下文吻合(degree_inst:Tokyo Institute of Technology); 节点论文数 alias=2/canonical=9; ORCID保留:0000-0002-3698-4369,confirmed
+Jussi Ryynänen [name:jussi-ryynanen],Jussi [name:jussi],人工/web核实; 共同合著者1人(kari stadius); 节点论文数 alias=1/canonical=5,confirmed
+Ryynänen [name:ryynanen],Jussi [name:jussi],"人工/web核实; 共同合著者6人(Kaunisto, Risto; Lindfors, Saska; Pärssinen, Aarno); 节点论文数 alias=5/canonical=5",confirmed
+Ryynänen Jussi [name:ryynanen-jussi],Jussi [name:jussi],人工/web核实; 共同合著者1人(kari stadius); 节点论文数 alias=1/canonical=5,confirmed
+Justin Kim [stub-7ab92c0960],Justin Kyungryun Kim [stub-cc0b17df48],同姓同名(名低频); 节点论文数 alias=0/canonical=0,confirmed
+Justin Correll [name:justin-correll],Justin M. Correll [name:justin-m--correll],同姓同名+中间名兼容+证据; 共同合著者2人(Michael P. Flynn; Seungjong Lee); 节点论文数 alias=1/canonical=2,confirmed
+Kai Xu [orcid:0000-0003-3837-7922],Kai Xu [name:kai-xu],"姓名归一相同+证据; 共同合著者4人(bogdan robert staszewski; chunbing guo; jian mingchao); 机构重合:king,london; 节点论文数 alias=1/canonical=7; ORCID保留:0000-0003-3837-7922",confirmed
+Stadius Kari [name:stadius-kari],Kari Stadius [name:kari-stadius],姓名归一相同+证据; 共同合著者1人(jussi ryynanen); 节点论文数 alias=1/canonical=1,confirmed
+"Stadius, Kari [name:stadius--kari]",Kari Stadius [name:kari-stadius],姓名归一相同(长名元); 节点论文数 alias=5/canonical=1,confirmed
+Yuasa Keito [name:yuasa-keito],Keito Yuasa [name:keito-yuasa],姓名归一相同+证据; 共同合著者5人(Atsushi Shirane; Dongwon You; Kenichi Okada); 节点论文数 alias=1/canonical=4,confirmed
+K. Okada [name:k--okada],Kenichi Okada [name:kenichi-okada],缩写式+同姓同首字母唯一候选(姓氏低频); 共同合著者1人(Wei Deng); 节点论文数 alias=1/canonical=104,confirmed
+Kenichi Okada [orcid:0000-0002-1082-7672],Kenichi Okada [name:kenichi-okada],姓名归一相同+证据; 共同合著者14人(Atsushi Shirane; Wenqian Wang; Yifeng Kuai); 机构重合:tokyo; bio证据页相同; bio文本相同; 师承上下文吻合(degree_inst:Tokyo Institute of Technology; Dongsheng Yang); 节点论文数 alias=2/canonical=104; ORCID保留:0000-0002-1082-7672,confirmed
+null Kevin Fong [name:null-kevin-fong],Kevin Fong [name:kevin-fong],姓名归一相同(姓氏低频); 节点论文数 alias=1/canonical=1,confirmed
+Kevin Jia-Nong Wang [stub-89d1e527b8],Kevin J. Wang [name:kevin-j--wang],同姓同名+中间名兼容+证据; 师承上下文吻合(Ian Galton); 节点论文数 alias=0/canonical=1,confirmed
+"Yeo, Kiat Seng [name:yeo--kiat-seng]",Kiat Seng Yeo [name:kiat-seng-yeo],姓名归一相同+证据; 共同合著者2人(fei wei; hao yu); 节点论文数 alias=1/canonical=4,confirmed
+Kiyoshi Yanagizawa [name:kiyoshi-yanagizawa],Kiyoshi Yanagisawa [name:kiyoshi-yanagisawa],拼写差1字母+强证据; 共同合著者4人(Atsushi Shirane; Jian Pang; Kenichi Okada); 节点论文数 alias=1/canonical=6,confirmed
+"Makinwa, K.A.A. (author) [name:makinwa--k-a-a---author]",Kofi A. A. Makinwa [name:kofi-a--a--makinwa],缩写式与全名首字母一致; 节点论文数 alias=1/canonical=73,confirmed
+James Shen [name:james-shen],Kuan-Yueh James Shen [name:kuan-yueh-james-shen],中间名作首名+证据; 共同合著者4人(Bo Xiang; Dan Zhang; James S. Ayers); 节点论文数 alias=1/canonical=3,confirmed
+null Kun-Seok Lee [name:null-kun-seok-lee],Kun-Seok Lee [name:kun-seok-lee],姓名归一相同+证据; 共同合著者2人(byeong ha park; chul hwang in); 节点论文数 alias=1/canonical=5,confirmed
+"Cheng, Kuo-hsing [name:cheng--kuo-hsing]",Kuo-Hsing Cheng [name:kuo-hsing-cheng],姓名归一相同+证据; 共同合著者3人(bin wei yang; chao sheng ting; lo lung yu); 节点论文数 alias=1/canonical=6,confirmed
+Kyojin D. Choo [stub-e0c4aaa30c],Kyojin Choo [name:kyojin-choo],同姓同名+中间名兼容+证据; 师承上下文吻合(David Blaauw); 节点论文数 alias=0/canonical=2,confirmed
+Kyojin David Choo [name:kyojin-david-choo],Kyojin Choo [name:kyojin-choo],同姓同名+中间名兼容+证据; 共同合著者2人(David T. Blaauw; Dennis Sylvester); 节点论文数 alias=1/canonical=2,confirmed
+L.R. Carley [name:l-r--carley],L. Richard Carley [name:l--richard-carley],缩写式与全名首字母一致; 节点论文数 alias=1/canonical=1,confirmed
+Larry Pileggi [name:larry-pileggi],Lawrence T. Pileggi [name:lawrence-t--pileggi],昵称变体; 共同合著者9人(Alberto Valdes-Garcia; Alexander V. Rylyakov; Aydin Babakhani); 节点论文数 alias=1/canonical=2,confirmed
+null Lei Lu [name:null-lei-lu],Lei Lu [name:lei-lu],姓名归一相同+证据; 共同合著者2人(hao min; tang zhangwen); 节点论文数 alias=1/canonical=1,confirmed
+Kang Li [stub-137418c117],Li Kang [name:li-kang],姓名归一相同+证据; 师承上下文吻合(Wenhua Chen); 节点论文数 alias=0/canonical=1,confirmed
+Li Li (Michigan) [stub-4850967e73],Li Li [name:li-li],人工/web核实; 师承上下文吻合(degree_inst:University of Michigan); 节点论文数 alias=0/canonical=1,confirmed
+"Lu, Liang-Hung [name:lu--liang-hung]",Liang-Hung Lu [name:liang-hung-lu],姓名归一相同(名低频); 节点论文数 alias=1/canonical=3,confirmed
+"Li, Lianming [name:li--lianming]",Lianming Li [name:lianming-li],姓名归一相同+证据; 共同合著者1人(patrick reynaert); 节点论文数 alias=1/canonical=5,confirmed
+Jiaxin Wan [name:jiaxin-wan],Lily Jiaxin Wan [name:lily-jiaxin-wan],中间名作首名+证据; 共同合著者2人(Deming Chen; Jinghua Wang); 节点论文数 alias=2/canonical=2,confirmed
+L.L.K. Leung [name:l-l-k--leung],Lincoln L. K. Leung [name:lincoln-l--k--leung],缩写式与全名首字母一致; 节点论文数 alias=1/canonical=1,confirmed
+Lai Kan Leung [stub-08e6c4584d],Lincoln L. K. Leung [name:lincoln-l--k--leung],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=0/canonical=1,confirmed
+Liqun Feng [orcid:0000-0002-4450-7618],Liqun Feng [name:liqun-feng],姓名归一相同+证据; 共同合著者7人(han su; ji xuansheng; jiahao zhao); 机构重合:tsinghua; 中文名相同; bio证据页相同; bio文本相同; 师承上下文吻合(degree_inst:Tsinghua University); 节点论文数 alias=1/canonical=11; ORCID保留:0000-0002-4450-7618,confirmed
+Liyuan Liu [orcid:0000-0003-2585-323X],Liyuan Liu [name:liyuan-liu],姓名归一相同+证据; 共同合著者6人(Jincheng Yang; Peng Feng); 中文名相同; bio证据页相同; bio文本相同; 节点论文数 alias=1/canonical=16; ORCID保留:0000-0003-2585-323X,confirmed
+Chen Long [name:chen-long],Long Chen [name:long-chen],姓名归一相同+证据; 共同合著者2人(Shuyang Li; Wenhua Chen); 师承上下文吻合(Wenhua Chen); 节点论文数 alias=2/canonical=7,confirmed
+Longhao Kuang [orcid:0009-0003-6296-1106],Longhao Kuang [name:longhao-kuang],姓名归一相同+证据; 共同合著者7人(feng liqun; han su; ji xuansheng); 节点论文数 alias=1/canonical=7; ORCID保留:0009-0003-6296-1106,confirmed
+Avallone L. [name:avallone-l],Luca Avallone [name:luca-avallone],缩写式+bio证据页相同; bio证据页相同; 节点论文数 alias=3/canonical=6,confirmed
+Bertulessi L. [name:bertulessi-l],Luca Bertulessi [name:luca-bertulessi],缩写式+bio证据页相同; bio证据页相同; 节点论文数 alias=3/canonical=22,confirmed
+"Bertulessi, Luca [name:bertulessi--luca]",Luca Bertulessi [name:luca-bertulessi],姓名归一相同+证据; 共同合著者7人(alessandro garghetti; andrea l lacaita; carlo samori); 节点论文数 alias=2/canonical=22,confirmed
+L. Bertulessi [name:l--bertulessi],Luca Bertulessi [name:luca-bertulessi],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=22,confirmed
+Luca Bertulessi [orcid:0000-0001-6167-6512],Luca Bertulessi [name:luca-bertulessi],姓名归一相同+证据; 共同合著者7人(Dmytro Cherniak); bio证据页相同; bio文本相同; 师承上下文吻合(degree_inst:Politecnico di Milano); 节点论文数 alias=1/canonical=22; ORCID保留:0000-0001-6167-6512,confirmed
+Lucien Breems [name:lucien-breems],Lucien J. Breems [name:lucien-j--breems],同姓同名+中间名兼容+证据; 师承上下文吻合(Muhammed Bolatkale); 节点论文数 alias=1/canonical=6,confirmed
+"Grimaldi, Luigi [name:grimaldi--luigi]",Luigi Grimaldi [name:luigi-grimaldi],姓名归一相同+证据; 共同合著者4人(carlo samori; cherniak dmytro; levantino salvatore); 节点论文数 alias=2/canonical=4,confirmed
+Luke D. Wormald [name:luke-d--wormald],Luke Wormald [name:luke-wormald],同姓同名+中间名兼容+证据; 共同合著者6人(Benjamin Datsko; Evangelos Dikopoulos; Michael P. Flynn); 节点论文数 alias=2/canonical=7,confirmed
+"Kuijk, Maarten [name:kuijk--maarten]",Maarten Kuijk [name:maarten-kuijk],姓名归一相同+证据; 共同合著者1人(piet wambacq); 节点论文数 alias=1/canonical=2,confirmed
+Madhavan Swaminathanl [name:madhavan-swaminathanl],Madhavan Swaminathan [name:madhavan-swaminathan],拼写差1字母+证据; 共同合著者3人(Pradyot Yadav; Tomás Palacios; Xingchen Li); 节点论文数 alias=1/canonical=2,confirmed
+M. Houdebine [name:m--houdebine],Marc Houdebine [name:marc-houdebine],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=1,confirmed
+M. Tiebout [name:m--tiebout],Marc Tiebout [name:marc-tiebout],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=2,confirmed
+M. Kossel [name:m--kossel],Marcel A. Kossel [name:marcel-a--kossel],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=2,confirmed
+Marco Carlino [stub-0ca0273af8],Marco F. Carlino [name:marco-f--carlino],同姓同名+中间名兼容+证据; 师承上下文吻合(Georges Gielen); 节点论文数 alias=0/canonical=1,confirmed
+M. Zanuso [name:m--zanuso],Marco Zanuso [name:marco-zanuso],"缩写式+共同合著者; 共同合著者3人(LACAITA, ANDREA LEONARDO; Levantino, Salvatore; Samori, Carlo); 节点论文数 alias=1/canonical=2",confirmed
+"ZANUSO, MARCO [name:zanuso--marco]",Marco Zanuso [name:marco-zanuso],"姓名归一相同+证据; 共同合著者5人(LACAITA, ANDREA LEONARDO; Levantino, Salvatore; MARZIN, GIOVANNI); 节点论文数 alias=2/canonical=2",confirmed
+Mario Mercandelli [orcid:0000-0003-0847-9207],Mario Mercandelli [name:mario-mercandelli],姓名归一相同+证据; 共同合著者7人(Dmytro Cherniak); bio证据页相同; bio文本相同; 师承上下文吻合(degree_inst:Politecnico di Milano); 节点论文数 alias=1/canonical=7; ORCID保留:0000-0003-0847-9207,confirmed
+Mercandelli M. [name:mercandelli-m],Mario Mercandelli [name:mario-mercandelli],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=3/canonical=7,confirmed
+"Mercandelli, Mario [name:mercandelli--mario]",Mario Mercandelli [name:mario-mercandelli],姓名归一相同+证据; 共同合著者3人(bertulessi luca; carlo samori; levantino salvatore); 节点论文数 alias=1/canonical=7,confirmed
+Mark Ferriss [name:mark-ferriss],Mark A. Ferriss [name:mark-a--ferriss],同姓同名+中间名兼容+证据; 共同合著者2人(Bodhisatwa Sadhu; Scott Reynolds); 节点论文数 alias=1/canonical=11,confirmed
+Mark Horowitz [stub-aaf8a17755],Mark A. Horowitz [stub-5baed499db],同姓同名+中间名兼容(姓氏低频); 节点论文数 alias=0/canonical=0,confirmed
+Martin D.F. Wong [stub-6e69167664],Martin D. F. Wong [name:martin-d--f--wong],姓名归一相同(姓氏低频); 节点论文数 alias=0/canonical=1,confirmed
+M. Schmatz [name:m--schmatz],Martin L. Schmatz [name:martin-l--schmatz],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=2/canonical=2,confirmed
+M. Kondou [name:m--kondou],Masafumi Kondou [name:masafumi-kondou],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=1,confirmed
+Masaru Osada [orcid:0000-0002-2551-4863],Masaru Osada [name:masaru-osada],姓名归一相同+证据; 共同合著者3人(Yuyang Zhu); 机构重合:tokyo; bio证据页相同; bio文本相同; 节点论文数 alias=2/canonical=6; ORCID保留:0000-0002-2551-4863,confirmed
+M. Miyahara [name:m--miyahara],Masaya Miyahara [name:masaya-miyahara],缩写式+同姓同首字母唯一候选(姓氏低频); 共同合著者1人(Wei Deng); 节点论文数 alias=1/canonical=7,confirmed
+"Babaie, M. (author) [name:babaie--m---author]",Masoud Babaie [name:masoud-babaie],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=19,confirmed
+M. Hossain [name:m--hossain],Masum Hossain [name:masum-hossain],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=3,confirmed
+"Gal-Katziri, Matan [name:gal-katziri--matan]",Matan Gal-Katziri [name:matan-gal-katziri],姓名归一相同+证据; 共同合著者1人(ali hajimiri); 节点论文数 alias=1/canonical=3,confirmed
+Matias Ignacio Jara [stub-add2f4e420],Matias Jara [name:matias-jara],同姓同名+中间名兼容+证据; 师承上下文吻合(Behzad Razavi); 节点论文数 alias=0/canonical=2,confirmed
+"BASSI, MATTEO [name:bassi--matteo]",Matteo Bassi [name:matteo-bassi],姓名归一相同+证据; 共同合著者2人(fabio padovan; levantino salvatore); 节点论文数 alias=1/canonical=4,confirmed
+Matthew R. Belz [orcid:0000-0001-5817-8539],Matthew R. Belz [name:matthew-r--belz],姓名归一相同+证据; 共同合著者4人(chen hsiang wen; flynn michael p; seungheun song); bio证据页相同; bio文本相同; 师承上下文吻合(Michael P. Flynn; degree_inst:University of Michigan); 节点论文数 alias=1/canonical=1; ORCID保留:0000-0001-5817-8539,confirmed
+"Raj, Mayank [name:raj--mayank]",Mayank Raj [name:mayank-raj],姓名归一相同(姓氏低频); 节点论文数 alias=1/canonical=1,confirmed
+Michael Laun [name:michael-laun],Michael A. Laun [name:michael-a--laun],同姓同名+中间名兼容+证据; 共同合著者1人(Michael P. Flynn); 节点论文数 alias=1/canonical=2,confirmed
+Mike Keaveney [name:mike-keaveney],Michael Keaveney [name:michael-keaveney],"昵称变体; 共同合著者9人(Brian Shelly; Dawei Mai; James Breslin); 机构重合:bosch,ireland,limerick,robert; bio证据页相同; 节点论文数 alias=2/canonical=3",confirmed
+Michael P. Flynn [orcid:0000-0001-5070-7512],Michael P. Flynn [name:michael-p--flynn],"姓名归一相同+证据; 共同合著者4人(belz matthew r; chen hsiang wen; seungheun song); 机构重合:ann,arbor,michigan; bio证据页相同; bio文本相同; 师承上下文吻合(Christine Weston; degree_inst:University of Michigan); 节点论文数 alias=1/canonical=43; ORCID保留:0000-0001-5070-7512",confirmed
+Kennedy M. P. [name:kennedy-m--p],Michael Peter Kennedy [name:michael-peter-kennedy],缩写式与全名首字母一致; 节点论文数 alias=2/canonical=9,confirmed
+M. Rossoni [name:m--rossoni],Michele Rossoni [name:michele-rossoni],"缩写式+同姓同首字母唯一候选(姓氏低频); 机构重合:milano,politecnico; 节点论文数 alias=2/canonical=21",confirmed
+Michele Rossoni [orcid:0009-0005-2684-8549],Michele Rossoni [name:michele-rossoni],"姓名归一相同+证据; 共同合著者11人(andrea l lacaita; buccoleri francesco; carlo samori); 机构重合:bioingegneria,dipartimento,elettronica,informazione; bio证据页相同; bio文本相同; 师承上下文吻合(Andrea Leonardo Lacaita; degree_inst:Politecnico di Milano); 节点论文数 alias=3/canonical=21; ORCID保留:0009-0005-2684-8549",confirmed
+M. Steyaert [name:m--steyaert],Michiel S. J. Steyaert [name:michiel-s--j--steyaert],缩写式+bio证据页相同; bio证据页相同; 节点论文数 alias=2/canonical=2,confirmed
+Michiel Steyaert [name:michiel-steyaert],Michiel S. J. Steyaert [name:michiel-s--j--steyaert],同姓同名+中间名兼容+证据; 共同合著者1人(Jan Craninckx); 师承上下文吻合(Lianming Li; Patrick Reynaert); 节点论文数 alias=2/canonical=2,confirmed
+"Steyaert, Michel [name:steyaert--michel]",Michiel S. J. Steyaert [name:michiel-s--j--steyaert],人工/web核实; 节点论文数 alias=1/canonical=2,confirmed
+Mingchao Jian [orcid:0009-0006-5702-6094],Mingchao Jian [name:mingchao-jian],姓名归一相同+证据; 共同合著者4人(bogdan robert staszewski; chunbing guo; kai xu); 机构重合:guangdong; 中文名相同; 节点论文数 alias=1/canonical=1; ORCID保留:0009-0006-5702-6094,confirmed
+Mohamed Elsayed [name:mohamed-elsayed],Mohamed M. Elsayed [name:mohamed-m--elsayed],同姓同名+中间名兼容+证据; 共同合著者1人(Edgar Sánchez-Sinencio); 节点论文数 alias=1/canonical=1,confirmed
+Mohammad Haghighat [name:mohammad-haghighat],Mohammad Reza Haghighat [name:mohammad-reza-haghighat],同姓同名+中间名兼容+证据; 共同合著者3人(Michael P. Flynn; Seungjong Lee; Taewook Kang); 节点论文数 alias=1/canonical=3,confirmed
+Mohammed Abdul-Latif [name:mohammed-abdul-latif],Mohammed M. Abdul-Latif [name:mohammed-m--abdul-latif],同姓同名+中间名兼容+证据; 共同合著者1人(Edgar Sánchez-Sinencio); 节点论文数 alias=1/canonical=1,confirmed
+Seyed Morteza Alavi [stub-cd00ca33d9],Morteza S. Alavi [name:morteza-s--alavi],中间名作首名+证据; 师承上下文吻合(degree_inst:Delft University of Technology; degree_inst:Delft University of Technology); 节点论文数 alias=0/canonical=3,confirmed
+Mostafa Ahmed [name:mostafa-ahmed],Mostafa Gamal Ahmed [name:mostafa-gamal-ahmed],同姓同名+中间名兼容+证据; 共同合著者4人(Mahmoud A. Khalil; Mohamed Badr Younis; Pavan Kumar Hanumolu); 节点论文数 alias=1/canonical=14,confirmed
+M. Talegaonkar [name:m--talegaonkar],Mrunmay Talegaonkar [name:mrunmay-talegaonkar],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=6,confirmed
+Mrunmay Talegaonkar [orcid:0000-0003-2559-6915],Mrunmay Talegaonkar [name:mrunmay-talegaonkar],姓名归一相同+证据; 共同合著者8人(Ahmed Elkholy; Amr Elshazly; Brian Young); bio证据页相同; bio文本相同; 节点论文数 alias=1/canonical=6; ORCID保留:0000-0003-2559-6915,confirmed
+Mrunmay Vyankatesh Talegaonkar [stub-fc7369c705],Mrunmay Talegaonkar [name:mrunmay-talegaonkar],同姓同名+中间名兼容+证据; 师承上下文吻合(Pavan Kumar Hanumolu; degree_inst:University of Illinois at Urbana-Champaign); 节点论文数 alias=0/canonical=6,confirmed
+Moon-Yang Park [name:moon-yang-park],Mun-Yang Park [name:mun-yang-park],中间名作首名+证据; 共同合著者3人(Ja-Yol Lee; Mi-Jeong Park; Seongdo Kim); 节点论文数 alias=1/canonical=1,confirmed
+null Mun-Yang Park [name:null-mun-yang-park],Mun-Yang Park [name:mun-yang-park],姓名归一相同+证据; 共同合著者1人(hyun kyu yu); 节点论文数 alias=1/canonical=1,confirmed
+Munjae Chae [orcid:0000-0001-9401-4734],Munjae Chae [name:munjae-chae],姓名归一相同+证据; 共同合著者2人(choi jaehyouk; jang seheon); 机构重合:seoul; bio证据页相同; bio文本相同; 节点论文数 alias=1/canonical=3; ORCID保留:0000-0001-9401-4734,confirmed
+Nan Qi [orcid:0000-0002-2267-620X],Nan Qi [name:nan-qi],姓名归一相同+证据; 共同合著者6人(Jincheng Yang; Peng Feng); 中文名相同; bio证据页相同; bio文本相同; 节点论文数 alias=1/canonical=15; ORCID保留:0000-0002-2267-620X,confirmed
+Nanjian Wu [orcid:0000-0001-8022-0262],Nanjian Wu [name:nanjian-wu],姓名归一相同+证据; 共同合著者6人(Jincheng Yang; Peng Feng); 中文名相同; bio证据页相同; bio文本相同; 节点论文数 alias=1/canonical=17; ORCID保留:0000-0001-8022-0262,confirmed
+Nathan Monroe [name:nathan-monroe],Nathan M. Monroe [name:nathan-m--monroe],同姓同名+中间名兼容+证据; 共同合著者5人(Anantha P. Chandrakasan; Eunseok Lee; Muhammad Ibrahim Wasiq Khan); 师承上下文吻合(Ruonan Han); 节点论文数 alias=2/canonical=6,confirmed
+"Markulic, Nereo [name:markulic--nereo]",Nereo Markulic [name:nereo-markulic],姓名归一相同+证据; 共同合著者3人(craninckx jan; piet wambacq; qixian shi); 节点论文数 alias=1/canonical=8,confirmed
+Niccolò Raffaele Lacaita [stub-707735b07b],Niccolò Lacaita [name:niccolo-lacaita],同姓同名+中间名兼容+证据; 师承上下文吻合(Francesco Svelto); 节点论文数 alias=0/canonical=1,confirmed
+Nick Vitale [name:nick-vitale],Nicholas Vitale [name:nicholas-vitale],昵称变体; 共同合著者12人(Boris Murmann; Changuk Lee; Dante G. Muratore); 节点论文数 alias=1/canonical=1,confirmed
+DA DALT N [name:da-dalt-n],Nicola Da Dalt [name:nicola-da-dalt],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=4,confirmed
+"Gupta, Nitin [name:gupta--nitin]",Nitin Gupta [name:nitin-gupta],姓名归一相同+证据; 共同合著者1人(abhirup lahiri); 节点论文数 alias=1/canonical=1,confirmed
+O. Degani [name:o--degani],Ofir B. Degani [name:ofir-b--degani],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=1,confirmed
+Omar Abdelatty [name:omar-abdelatty],Omar A. B. Abdelatty [name:omar-a--b--abdelatty],同姓同名+中间名兼容+证据; 共同合著者1人(Kyumin Kwon); 机构重合:michigan; 师承上下文吻合(David D. Wentzloff; degree_inst:University of Michigan); 节点论文数 alias=1/canonical=1,confirmed
+P. Aliberti [name:p--aliberti],Paolo Aliberti [name:paolo-aliberti],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=1,confirmed
+"Reynaert, Patrick [name:reynaert--patrick]",Patrick Reynaert [name:patrick-reynaert],姓名归一相同+证据; 共同合著者1人(li lianming); 节点论文数 alias=1/canonical=34,confirmed
+Patrick Chiang [stub-0f9a58ef76],Patrick Yin Chiang [name:patrick-yin-chiang],同姓同名+中间名兼容(姓氏低频); 节点论文数 alias=0/canonical=1,confirmed
+P. K. Hanumolu [name:p--k--hanumolu],Pavan Kumar Hanumolu [name:pavan-kumar-hanumolu],缩写式与全名首字母一致; 节点论文数 alias=1/canonical=61,confirmed
+Pawan Kumar Khanna [stub-92befc5ac1],Pawan K. Khanna [name:pawan-k--khanna],同姓同名+中间名兼容+证据; 师承上下文吻合(Behzad Razavi); 节点论文数 alias=0/canonical=4,confirmed
+P. Mousavi [name:p--mousavi],Pedram Mousavi [name:pedram-mousavi],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=1,confirmed
+P. Hisayasu [name:p--hisayasu],Philip Hisayasu [name:philip-hisayasu],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=1,confirmed
+Piet Wambacq [orcid:0000-0003-4388-7257],Piet Wambacq [name:piet-wambacq],姓名归一相同+证据; 共同合著者5人(cheng hsueh tsai; craninckx jan; federico pepe); bio证据页相同; bio文本相同; 师承上下文吻合(Pratap Tumkur Renukaswamy); 节点论文数 alias=1/canonical=9; ORCID保留:0000-0003-4388-7257,confirmed
+"Wambacq, Piet [name:wambacq--piet]",Piet Wambacq [name:piet-wambacq],姓名归一相同+证据; 共同合著者5人(bertrand parvais; craninckx jan; kuijk maarten); 节点论文数 alias=3/canonical=9,confirmed
+"Harpe, P.J.A. [name:harpe--p-j-a]",Pieter Harpe [name:pieter-harpe],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=1,confirmed
+P. Andreani [name:p--andreani],Pietro Andreani [name:pietro-andreani],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=7,confirmed
+P. Salvi [name:p--salvi],Pietro Salvi [name:pietro-salvi],"缩写式+同姓同首字母唯一候选(姓氏低频); 机构重合:milano,politecnico; 节点论文数 alias=2/canonical=8",confirmed
+Pietro Salvi [orcid:0009-0007-4707-6669],Pietro Salvi [name:pietro-salvi],"姓名归一相同+证据; 共同合著者10人(andrea l lacaita; buccoleri francesco; carlo samori); 机构重合:milano,politecnico; bio证据页相同; bio文本相同; 节点论文数 alias=2/canonical=8; ORCID保留:0009-0007-4707-6669",confirmed
+Pingda Guan [orcid:0000-0002-9296-3300],Pingda Guan [name:pingda-guan],姓名归一相同+证据; 共同合著者7人(Shiyan Sun); bio文本相同; 节点论文数 alias=1/canonical=17; ORCID保留:0000-0002-9296-3300,confirmed
+Po-Chun Huang [name:po-chun-huang],Po-Chiun Huang [name:po-chiun-huang],人工/web核实; 中文名相同; 节点论文数 alias=1/canonical=3,confirmed
+P.T. Balsara [name:p-t--balsara],Poras T. Balsara [name:poras-t--balsara],缩写式与全名首字母一致; 节点论文数 alias=1/canonical=1,confirmed
+Poras Balsara [name:poras-balsara],Poras T. Balsara [name:poras-t--balsara],同姓同名+中间名兼容(姓氏低频); 节点论文数 alias=1/canonical=1,confirmed
+"Renukaswamy, Pratap [name:renukaswamy--pratap]",Pratap Tumkur Renukaswamy [name:pratap-tumkur-renukaswamy],同姓同名+中间名兼容+证据; 共同合著者3人(craninckx jan; markulic nereo; piet wambacq); 节点论文数 alias=1/canonical=3,confirmed
+Pui-In Mak [orcid:0000-0002-3579-8740],Pui-In Mak [name:pui-in-mak],姓名归一相同+证据; 共同合著者5人(Ka-Fai Un); 中文名相同; bio证据页相同; bio文本相同; 师承上下文吻合(Zunsong Yang; degree_inst:University of Macau); 节点论文数 alias=1/canonical=218; ORCID保留:0000-0002-3579-8740,confirmed
+Qianxian Liao [orcid:0009-0008-7093-2547],Qianxian Liao [name:qianxian-liao],姓名归一相同+证据; 共同合著者7人(feng liqun; han su; ji xuansheng); 机构重合:tsinghua; 节点论文数 alias=1/canonical=7; ORCID保留:0009-0008-7093-2547,confirmed
+"Shi, Qixian [name:shi--qixian]",Qixian Shi [name:qixian-shi],姓名归一相同+证据; 共同合著者3人(craninckx jan; markulic nereo; piet wambacq); 节点论文数 alias=1/canonical=4,confirmed
+Rachel S. Rajarathnam [stub-d7dd975463],Rachel Selina Rajarathnam [name:rachel-selina-rajarathnam],同姓同名+中间名兼容+证据; 师承上下文吻合(David Z. Pan); 节点论文数 alias=0/canonical=2,confirmed
+R. Harjani [name:r--harjani],Ramesh Harjani [name:ramesh-harjani],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=4,confirmed
+Rasit Topaloglu [stub-9bac49a789],Rasit O. Topaloglu [name:rasit-o--topaloglu],同姓同名+中间名兼容(姓氏低频); 节点论文数 alias=0/canonical=1,confirmed
+Ray Chen [stub-2423aeac9c],Ray T. Chen [name:ray-t--chen],同姓同名+中间名兼容+证据; 师承上下文吻合(Shupeng Ning; Hanqing Zhu); 节点论文数 alias=0/canonical=9,confirmed
+Reed Parker [orcid:0009-0005-6384-6729],Reed Parker [name:reed-parker],姓名归一相同+证据; 共同合著者5人(Arya Behzad); 节点论文数 alias=1/canonical=1; ORCID保留:0009-0005-6384-6729,confirmed
+"Liu, Ren-Chieh [name:liu--ren-chieh]",Ren-Chieh Liu [name:ren-chieh-liu],姓名归一相同+证据; 共同合著者2人(chang hong yeh; huei wang); 节点论文数 alias=1/canonical=1,confirmed
+Yuldashev [name:yuldashev],Renat [name:renat],"人工/web核实; 共同合著者3人(Kuznetsov, Nikolay; Leonov, Gennady A.; Yuldashev, Marat); 节点论文数 alias=1/canonical=1",confirmed
+Riccardo Dell'Orto [orcid:0009-0004-0679-5972],Riccardo Dell'Orto [name:riccardo-dell-orto],"姓名归一相同+证据; 共同合著者4人(castoro giacomo; francesco tesolin; levantino salvatore); 机构重合:milano,politecnico; 节点论文数 alias=1/canonical=1; ORCID保留:0009-0004-0679-5972",confirmed
+R. Moleri [name:r--moleri],Riccardo Moleri [name:riccardo-moleri],"缩写式+同姓同首字母唯一候选(姓氏低频); 机构重合:milano,politecnico; 节点论文数 alias=2/canonical=11",confirmed
+Riccardo Moleri [orcid:0009-0003-7224-5090],Riccardo Moleri [name:riccardo-moleri],"姓名归一相同+证据; 共同合著者10人(andrea l lacaita; buccoleri francesco; carlo samori); 机构重合:milano,politecnico; bio证据页相同; bio文本相同; 节点论文数 alias=1/canonical=11; ORCID保留:0009-0003-7224-5090",confirmed
+R. Tonietto [name:r--tonietto],Riccardo Tonietto [name:riccardo-tonietto],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=1,confirmed
+"TONIETTO, RICCARDO [name:tonietto--riccardo]",Riccardo Tonietto [name:riccardo-tonietto],姓名归一相同+证据; 共同合著者2人(colin weltin wu; francesco svelto); 节点论文数 alias=1/canonical=1,confirmed
+R.B. Brown [name:r-b--brown],Richard Brown [stub-5bef5ec596],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=0,confirmed
+Richard Ruby [name:richard-ruby],Richard C. Ruby [name:richard-c--ruby],同姓同名+中间名兼容(姓氏低频); 节点论文数 alias=1/canonical=5,confirmed
+Richard Ruby [orcid:0000-0002-0865-7176],Richard C. Ruby [name:richard-c--ruby],同姓同名+中间名兼容(姓氏低频); 节点论文数 alias=1/canonical=5; ORCID保留:0000-0002-0865-7176,confirmed
+R.R. Spencer [name:r-r--spencer],Richard R. Spencer [name:richard-r--spencer],缩写式与全名首字母一致; 节点论文数 alias=1/canonical=1,confirmed
+R. Castello [name:r--castello],Rinaldo Castello [name:rinaldo-castello],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=2,confirmed
+R. Bogdan Staszewski [name:r--bogdan-staszewski],Robert Bogdan Staszewski [name:robert-bogdan-staszewski],缩写式+共同合著者; 共同合著者4人(Fujiang Lin; Weichen Tao; Yizhe Hu); 机构重合:dublin; 节点论文数 alias=2/canonical=102,confirmed
+R.B. Staszewski [name:r-b--staszewski],Robert Bogdan Staszewski [name:robert-bogdan-staszewski],缩写式与全名首字母一致; 共同合著者1人(chih hung ming); 节点论文数 alias=1/canonical=102,confirmed
+Robert B. Staszewski [name:robert-b--staszewski],Robert Bogdan Staszewski [name:robert-bogdan-staszewski],同姓同名+中间名兼容+证据; 共同合著者5人(Chunxiao Liu; Feifan Hong; Jiawen Chen); 机构重合:dublin; 节点论文数 alias=1/canonical=102,confirmed
+Robert Bogdan Staszewski [orcid:0000-0001-9848-1129],Robert Bogdan Staszewski [name:robert-bogdan-staszewski],姓名归一相同+证据; 共同合著者15人(Jon Strange; Khurram Muhammad; Patchara Sawakewang); 机构重合:dublin; bio证据页相同; bio文本相同; 师承上下文吻合(Wanghua Wu; degree_inst:Delft University of Technology); 节点论文数 alias=4/canonical=102; ORCID保留:0000-0001-9848-1129,confirmed
+Robert Staszewski [name:robert-staszewski],Robert Bogdan Staszewski [name:robert-bogdan-staszewski],同姓同名+中间名兼容(姓氏低频); 节点论文数 alias=1/canonical=102,confirmed
+"Staszewski, R. Bogdan [name:staszewski--r--bogdan]",Robert Bogdan Staszewski [name:robert-bogdan-staszewski],缩写式+共同合著者; 共同合著者3人(bai xuefei; john long r; wanghua wu); 节点论文数 alias=1/canonical=102,confirmed
+R.G. Meyer [name:r-g--meyer],Robert G. Meyer [name:robert-g--meyer],缩写式与全名首字母一致; 节点论文数 alias=1/canonical=1,confirmed
+R. Weigel [name:r--weigel],Robert Weigel [name:robert-weigel],缩写式+同姓同首字母唯一候选(姓氏低频); 共同合著者1人(J. Rimmelspacher); 节点论文数 alias=3/canonical=9,confirmed
+"Nonis, Roberto [name:nonis--roberto]",Roberto Nonis [name:roberto-nonis],姓名归一相同+证据; 共同合著者4人(carlo samori; cherniak dmytro; grimaldi luigi); 节点论文数 alias=1/canonical=6,confirmed
+Romesh Kumar Nandwana [orcid:0000-0003-0339-5792],Romesh Kumar Nandwana [name:romesh-kumar-nandwana],姓名归一相同+证据; 共同合著者8人(Ahmed Elkholy; Amr Elshazly; Brian Young); bio证据页相同; bio文本相同; 师承上下文吻合(Pavan Kumar Hanumolu; degree_inst:University of Illinois at Urbana-Champaign); 节点论文数 alias=1/canonical=10; ORCID保留:0000-0003-0339-5792,confirmed
+Romesh Nandwana [stub-4dab9a8d01],Romesh Kumar Nandwana [name:romesh-kumar-nandwana],同姓同名+中间名兼容+证据; 师承上下文吻合(Pavan Kumar Hanumolu; degree_inst:University of Illinois at Urbana-Champaign); 节点论文数 alias=0/canonical=10,confirmed
+Ronan van der Zee [stub-61aba2bce5],Ronan A. R. van der Zee [name:ronan-a--r--van-der-zee],同姓同名+中间名兼容(姓氏低频); 节点论文数 alias=0/canonical=1,confirmed
+Rui P. Martins [orcid:0000-0003-2821-648X],Rui P. Martins [name:rui-p--martins],姓名归一相同+证据; 共同合著者5人(Ka-Fai Un); 中文名相同; bio证据页相同; bio文本相同; 师承上下文吻合(degree_inst:University of Macau; Ka-Fai Un); 节点论文数 alias=1/canonical=163; ORCID保留:0000-0003-2821-648X,confirmed
+Rui Paulo Martins [name:rui-paulo-martins],Rui P. Martins [name:rui-p--martins],同姓同名+中间名兼容+证据; 共同合著者24人(Chi-Hang Chan; Franco Maloberti; Haoran Li); 节点论文数 alias=15/canonical=163,confirmed
+Riqi Wang [name:riqi-wang],Ruiqi Wang [name:ruiqi-wang],拼写差1字母+强证据; 共同合著者6人(Chenxi Zhao; Huihua Liu; Kai Kang); 节点论文数 alias=1/canonical=2,confirmed
+Sagar Kumashi [name:sagar-kumashi],Sagar R. Kumashi [name:sagar-r--kumashi],同姓同名+中间名兼容+证据; 共同合著者3人(Adam Y. Wang; Doohwan Jung; Hua Wang); 节点论文数 alias=1/canonical=1,confirmed
+Karman S. [name:karman-s],Saleh Karman [name:saleh-karman],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=3/canonical=5,confirmed
+"Karman, Saleh [name:karman--saleh]",Saleh Karman [name:saleh-karman],姓名归一相同+证据; 共同合著者6人(alessandro garghetti; andrea l lacaita; bertulessi luca); 节点论文数 alias=1/canonical=5,confirmed
+S. Finocchiaro [name:s--finocchiaro],Salvatore Finocchiaro [name:salvatore-finocchiaro],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=2,confirmed
+Levantino S. [name:levantino-s],Salvatore Levantino [name:salvatore-levantino],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=4/canonical=53,confirmed
+"Levantino, Salvatore [name:levantino--salvatore]",Salvatore Levantino [name:salvatore-levantino],姓名归一相同+证据; 共同合著者12人(alessandro garghetti; andrea l lacaita; andrea lacaita leonardo); 节点论文数 alias=12/canonical=53,confirmed
+S. Levantino [name:s--levantino],Salvatore Levantino [name:salvatore-levantino],"缩写式+同姓同首字母唯一候选(姓氏低频); 机构重合:milano,politecnico; 节点论文数 alias=2/canonical=53",confirmed
+Salvatore Levantino [orcid:0000-0003-0895-1700],Salvatore Levantino [name:salvatore-levantino],"姓名归一相同+证据; 共同合著者16人(Dmytro Cherniak); 机构重合:bioingegneria,dipartimento,elettronica,informazione; bio证据页相同; bio文本相同; 师承上下文吻合(Simone Mattia Dartizio; degree_inst:Politecnico di Milano); 节点论文数 alias=4/canonical=53; ORCID保留:0000-0003-0895-1700",confirmed
+Sangwon Son [name:sangwon-son],Sang Won Son [name:sang-won-son],姓名归一相同+证据; 共同合著者3人(Chih-Wei Yao; Pak-Kim Lau; Wanghua Wu); 机构重合:samsung; 节点论文数 alias=1/canonical=6,confirmed
+null Sang-Heung Lee [name:null-sang-heung-lee],Sang-Heung Lee [name:sang-heung-lee],姓名归一相同+证据; 共同合著者3人(haecheon kim; hyun kyu yu; ja lee yol); 节点论文数 alias=1/canonical=2,confirmed
+Sang Wook Han [stub-d1133aa90b],Sangwook Han [name:sangwook-han],姓名归一相同(长名元); 节点论文数 alias=0/canonical=2,confirmed
+Sang-yeop Lee [name:sang-yeop-lee],Sangyeop Lee [name:sangyeop-lee],姓名归一相同+证据; 共同合著者4人(Hiroyuki Ito; Kazuya Masu; Noboru Ishihara); 节点论文数 alias=2/canonical=3,confirmed
+Lakshminarasimha Sastry Garimella [name:lakshminarasimha-sastry-garimella],Sastry Garimella [name:sastry-garimella],中间名作首名+证据; 共同合著者2人(Alfred Davidson; Harish Krishnaswamy); 节点论文数 alias=1/canonical=2,confirmed
+Sayan Kumar [orcid:0009-0004-7895-9534],Sayan Kumar [name:sayan-kumar],姓名归一相同+证据; 共同合著者8人(Jon Strange; Khurram Muhammad; Patchara Sawakewang); 机构重合:dublin; bio证据页相同; bio文本相同; 节点论文数 alias=1/canonical=8; ORCID保留:0009-0004-7895-9534,confirmed
+Scott Reynolds [name:scott-reynolds],Scott K. Reynolds [name:scott-k--reynolds],同姓同名+中间名兼容+证据; 共同合著者9人(Alberto Valdes-Garcia; Alexander V. Rylyakov; Aydin Babakhani); 节点论文数 alias=2/canonical=2,confirmed
+Seheon Jang [orcid:0000-0002-7773-7874],Seheon Jang [name:seheon-jang],姓名归一相同+证据; 共同合著者2人(chae munjae; choi jaehyouk); 机构重合:seoul; bio证据页相同; bio文本相同; 节点论文数 alias=1/canonical=3; ORCID保留:0000-0002-7773-7874,confirmed
+"Park, Sehoon [name:park--sehoon]",Sehoon Park [stub-f1364310a3],姓名归一相同(名低频); 节点论文数 alias=1/canonical=0,confirmed
+Kato Sena [name:kato-sena],Sena Kato [name:sena-kato],姓名归一相同+证据; 共同合著者7人(Ashbir Aviat Fadila; Atsushi Shirane; Dongwon You); 节点论文数 alias=1/canonical=24,confirmed
+Ben Seng-Pan U [stub-2d75121122],Seng-Pan U [name:seng-pan-u],姓名归一相同(姓氏低频); 节点论文数 alias=0/canonical=1,confirmed
+null Seonghwan Cho [name:null-seonghwan-cho],SeongHwan Cho [name:seonghwan-cho],姓名归一相同+证据; 共同合著者1人(jang taekwang); 节点论文数 alias=1/canonical=12,confirmed
+Seong Hwan Cho [stub-9cb22ac064],SeongHwan Cho [name:seonghwan-cho],姓名归一相同(长名元); 节点论文数 alias=0/canonical=12,confirmed
+Seungheun Song [orcid:0000-0002-4803-9188],Seungheun Song [name:seungheun-song],姓名归一相同+证据; 共同合著者4人(belz matthew r; chen hsiang wen; flynn michael p); bio证据页相同; bio文本相同; 节点论文数 alias=1/canonical=12; ORCID保留:0000-0002-4803-9188,confirmed
+Seungjae Lee [orcid:0009-0007-2936-0121],Seungjae Lee [name:seungjae-lee],姓名归一相同+证据; 共同合著者1人(choi jaehyouk); 节点论文数 alias=1/canonical=2; ORCID保留:0009-0007-2936-0121,confirmed
+null Seungsoo Kim [name:null-seungsoo-kim],Seungsoo Kim [name:seungsoo-kim],姓名归一相同+证据; 共同合著者3人(eo seong yun; hyunchol shin; jongsik kim); 节点论文数 alias=1/canonical=1,confirmed
+S.A.R. Ahmadi Mehr [stub-54a21a26ec],Seyed Amir Reza Ahmadi Mehr [name:seyed-amir-reza-ahmadi-mehr],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=0/canonical=1,confirmed
+Seyeon Yoo [orcid:0000-0003-1785-2376],Seyeon Yoo [name:seyeon-yoo],"姓名归一相同+证据; 共同合著者4人(Jeonghyun Lee); 机构重合:diego,qualcomm,san; bio文本相同; 节点论文数 alias=1/canonical=15; ORCID保留:0000-0003-1785-2376",confirmed
+Shang-Hua Yang [stub-1dcc7be130],Shang Yang [name:shang-yang],同姓同名(名低频); 节点论文数 alias=0/canonical=2,confirmed
+S. Farahvash [name:s--farahvash],Shayan Farahvash [name:shayan-farahvash],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=1,confirmed
+"Liu, Shen-Iuan [name:liu--shen-iuan]",Shen-Iuan Liu [name:shen-iuan-liu],姓名归一相同+证据; 共同合著者3人(chang jung yu; chao ching hung; che fu liang); 中文名相同; 节点论文数 alias=4/canonical=58,confirmed
+Dong Shengnan [stub-a17c8e8853],Shengnan Dong [name:shengnan-dong],姓名归一相同(长名元); 节点论文数 alias=0/canonical=4,confirmed
+null Shey-Shi Lu [name:null-shey-shi-lu],Shey-Shi Lu [name:shey-shi-lu],姓名归一相同(名低频); 节点论文数 alias=1/canonical=2,confirmed
+Shiheng Yang [orcid:0000-0002-4883-160X],Shiheng Yang [name:shiheng-yang],姓名归一相同+证据; 共同合著者3人(in mak pui; jun yin; martins p rui); 中文名相同; bio证据页相同; bio文本相同; 节点论文数 alias=1/canonical=14; ORCID保留:0000-0002-4883-160X,confirmed
+"Kim, S [name:kim--s]",Shinwoong Kim [name:shinwoong-kim],人工/web核实; 共同合著者1人(byungsub kim); 节点论文数 alias=1/canonical=4,confirmed
+S. Dosho [name:s--dosho],Shiro Dosho [name:shiro-dosho],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=3,confirmed
+Shiwei Zhang [orcid:0009-0002-2558-3065],Shiwei Zhang [name:shiwei-zhang],姓名归一相同+证据; 共同合著者7人(Shiyan Sun); 机构重合:tsinghua; bio文本相同; 节点论文数 alias=1/canonical=10; ORCID保留:0009-0002-2558-3065,confirmed
+Fu Shouqing [stub-62f40c831e],Shouqing Fu [name:shouqing-fu],姓名归一相同+证据; 师承上下文吻合(Wenhua Chen); 节点论文数 alias=0/canonical=4,confirmed
+Shravan Nagam [stub-439aa6dfcd],Shravan S. Nagam [name:shravan-s--nagam],同姓同名+中间名兼容+证据; 师承上下文吻合(Peter R. Kinget); 节点论文数 alias=0/canonical=3,confirmed
+Wan Shun [stub-d32ad8ca93],Shun Wan [name:shun-wan],姓名归一相同+证据; 师承上下文吻合(Wenhua Chen); 节点论文数 alias=0/canonical=5,confirmed
+Li Shuyang [stub-af3fbac0e1],Shuyang Li [name:shuyang-li],姓名归一相同+证据; 师承上下文吻合(Wenhua Chen); 节点论文数 alias=0/canonical=17,confirmed
+Dartizio S. M. [name:dartizio-s--m],Simone Mattia Dartizio [name:simone-mattia-dartizio],缩写式与全名首字母一致; bio证据页相同; 节点论文数 alias=3/canonical=26,confirmed
+S. M. Dartizio [name:s--m--dartizio],Simone Mattia Dartizio [name:simone-mattia-dartizio],"缩写式与全名首字母一致; 机构重合:milano,politecnico; bio证据页相同; 师承上下文吻合(degree_inst:Politecnico di Milano; degree_inst:Politecnico di Milano); 节点论文数 alias=2/canonical=26",confirmed
+Simone M. Dartizio [orcid:0000-0001-5983-5609],Simone Mattia Dartizio [name:simone-mattia-dartizio],"同姓同名+中间名兼容+证据; 共同合著者12人(andrea l lacaita; buccoleri francesco; carlo samori); 机构重合:milano,politecnico; bio证据页相同; 师承上下文吻合(Salvatore Levantino; degree_inst:Politecnico di Milano); 节点论文数 alias=3/canonical=26; ORCID保留:0000-0001-5983-5609",confirmed
+Sina Arjmandpour [orcid:0000-0002-4587-425X],Sina Arjmandpour [name:sina-arjmandpour],"姓名归一相同+证据; 共同合著者5人(Jiang Gong; Long He); 机构重合:eth,rich,x00fc; 节点论文数 alias=1/canonical=1; ORCID保留:0000-0002-4587-425X",confirmed
+S. P. Voinigescu [name:s--p--voinigescu],Sorin P. Voinigescu [name:sorin-p--voinigescu],缩写式与全名首字母一致; 节点论文数 alias=1/canonical=5,confirmed
+S. Tertinek [name:s--tertinek],Stefan Tertinek [name:stefan-tertinek],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=1,confirmed
+S. Gallucci [name:s--gallucci],Stefano Gallucci [name:stefano-gallucci],"缩写式+同姓同首字母唯一候选(姓氏低频); 机构重合:milano,politecnico; 节点论文数 alias=2/canonical=8",confirmed
+Stefano Gallucci [orcid:0009-0002-0049-5595],Stefano Gallucci [name:stefano-gallucci],"姓名归一相同+证据; 共同合著者10人(andrea l lacaita; buccoleri francesco; carlo samori); 机构重合:milano,politecnico; bio证据页相同; bio文本相同; 节点论文数 alias=1/canonical=8; ORCID保留:0009-0002-0049-5595",confirmed
+S. Pellerano [name:s--pellerano],Stefano Pellerano [name:stefano-pellerano],缩写式+bio证据页相同; bio证据页相同; 节点论文数 alias=2/canonical=3,confirmed
+S.P. Bruss [name:s-p--bruss],Stephen P. Bruss [name:stephen-p--bruss],缩写式与全名首字母一致; 节点论文数 alias=1/canonical=1,confirmed
+Steven R. Dooley [name:steven-r--dooley],Steve R. Dooley [name:steve-r--dooley],昵称变体; 共同合著者6人(Aji Mattamana; Gregory L. Creech; Pompei L. Orlando); 节点论文数 alias=1/canonical=1,confirmed
+Su Han [orcid:0009-0004-2448-2945],Su Han [name:su-han],姓名归一相同+证据; 共同合著者7人(feng liqun; ji xuansheng; jiahao zhao); 中文名相同; 节点论文数 alias=1/canonical=2; ORCID保留:0009-0004-2448-2945,confirmed
+S. Chakraborty [name:s--chakraborty],Sudipto Chakraborty [name:sudipto-chakraborty],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=3,confirmed
+Sujay Sanjiv Patel [name:sujay-sanjiv-patel],Sujay Patel [name:sujay-patel],同姓同名+中间名兼容+证据; 共同合著者9人(Ahmed E. AbdelRahman; John Burns; Mahmoud A. Khalil); 节点论文数 alias=1/canonical=3,confirmed
+Suneui Park [orcid:0000-0001-5399-1782],Suneui Park [name:suneui-park],姓名归一相同+证据; 共同合著者4人(Jeonghyun Lee); bio证据页相同; bio文本相同; 师承上下文吻合(degree_inst:Korea Advanced Institute of Science and Technology); 节点论文数 alias=1/canonical=7; ORCID保留:0000-0001-5399-1782,confirmed
+SungGeun Kim [stub-8abb4f4593],Sung-Geun Kim [name:sung-geun-kim],姓名归一相同(名低频); 节点论文数 alias=0/canonical=3,confirmed
+"Han, Sung-Rung [name:han--sung-rung]",Sung-Rung Han [stub-9722e35a1a],姓名归一相同(姓氏低频); 节点论文数 alias=1/canonical=0,confirmed
+Sungwan Park [name:sungwan-park],Sunghwan Park [name:sunghwan-park],拼写差1字母+强证据; 共同合著者9人(Abanob Shehata; Anyi Tian; Atsushi Shirane); 节点论文数 alias=1/canonical=9,confirmed
+null Taekwang Jang [name:null-taekwang-jang],Tae-Kwang Jang [name:tae-kwang-jang],姓名归一相同(长名元); 节点论文数 alias=1/canonical=6,confirmed
+Taekwang Jang [name:taekwang-jang],Tae-Kwang Jang [name:tae-kwang-jang],姓名归一相同+证据; 共同合著者3人(David T. Blaauw; Dennis Sylvester; Ji-Hwan Seol); 节点论文数 alias=4/canonical=6,confirmed
+Taekwang Jang [orcid:0000-0002-4651-0677],Tae-Kwang Jang [name:tae-kwang-jang],姓名归一相同(姓氏低频); 节点论文数 alias=1/canonical=6; ORCID保留:0000-0002-4651-0677,confirmed
+null Tai-Cheng Lee [name:null-tai-cheng-lee],Tai-Cheng Lee [name:tai-cheng-lee],姓名归一相同(名低频); 节点论文数 alias=2/canonical=8,confirmed
+Tai-Shun Chan [name:tai-shun-chan],Tai-Shun Chang [name:tai-shun-chang],拼写差1字母+证据; 共同合著者2人(Tsung-Hsien Lin; Wei-Hao Chiu); 节点论文数 alias=1/canonical=1,confirmed
+null Tai-You Lu [name:null-tai-you-lu],Tai-You Lu [name:tai-you-lu],姓名归一相同+证据; 共同合著者1人(chen wei zen); 节点论文数 alias=1/canonical=3,confirmed
+null Takafumi Yamaji [name:null-takafumi-yamaji],Takafumi Yamaji [name:takafumi-yamaji],姓名归一相同+证据; 共同合著者2人(akihide sai; itakura tetsuro); 节点论文数 alias=1/canonical=1,confirmed
+T. Siriburanon [name:t--siriburanon],Teerachot Siriburanon [name:teerachot-siriburanon],缩写式+同姓同首字母唯一候选(姓氏低频); 共同合著者1人(Wei Deng); 节点论文数 alias=1/canonical=43,confirmed
+Teerachot Siriburanon [orcid:0000-0003-1658-9596],Teerachot Siriburanon [name:teerachot-siriburanon],姓名归一相同+证据; 共同合著者9人(Jon Strange; Khurram Muhammad; Patchara Sawakewang); 机构重合:dublin; bio证据页相同; bio文本相同; 师承上下文吻合(degree_inst:Tokyo Institute of Technology; Akira Matsuzawa); 节点论文数 alias=2/canonical=43; ORCID保留:0000-0003-1658-9596,confirmed
+T. Anand [name:t--anand],Tejasvi Anand [name:tejasvi-anand],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=7,confirmed
+Tejasvi Anand [orcid:0000-0002-1737-7950],Tejasvi Anand [name:tejasvi-anand],姓名归一相同+证据; 共同合著者8人(Ahmed Elkholy; Amr Elshazly; Brian Young); bio证据页相同; bio文本相同; 师承上下文吻合(Pavan Kumar Hanumolu; degree_inst:University of Illinois at Urbana-Champaign); 节点论文数 alias=1/canonical=7; ORCID保留:0000-0002-1737-7950,confirmed
+null Tetsuro Itakura [name:null-tetsuro-itakura],Tetsuro Itakura [name:tetsuro-itakura],姓名归一相同+证据; 共同合著者2人(akihide sai; takafumi yamaji); 节点论文数 alias=1/canonical=4,confirmed
+Tetsuya Iizuka [orcid:0000-0002-1512-4714],Tetsuya Iizuka [name:tetsuya-iizuka],"姓名归一相同+证据; 共同合著者3人(Yuyang Zhu); 机构重合:design,tokyo; bio证据页相同; bio文本相同; 节点论文数 alias=2/canonical=9; ORCID保留:0000-0002-1512-4714",confirmed
+T. Bauernfeind [name:t--bauernfeind],Thomas Bauernfeind [name:thomas-bauernfeind],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=1,confirmed
+Thomas B. Cho [name:thomas-b--cho],Thomas Byunghak Cho [name:thomas-byunghak-cho],同姓同名+中间名兼容(姓氏低频); 节点论文数 alias=1/canonical=6,confirmed
+T. Mayer [name:t--mayer],Thomas Mayer [name:thomas-mayer],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=1,confirmed
+T. Morf [name:t--morf],Thomas Morf [name:thomas-morf],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=2/canonical=1,confirmed
+T. Toifl [name:t--toifl],Thomas Toifl [name:thomas-toifl],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=2,confirmed
+T. Ussmueller [name:t--ussmueller],Thomas Ussmueller [name:thomas-ussmueller],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=1,confirmed
+Timothy Lu [name:timothy-lu],Timothy K. Lu [name:timothy-k--lu],同姓同名+中间名兼容+证据; 共同合著者9人(Anantha P. Chandrakasan; Arslan Riaz; Giovanni Traverso); 节点论文数 alias=1/canonical=1,confirmed
+Guo Ting [stub-ff24f20c96],Ting Guo [name:ting-guo],姓名归一相同(姓氏低频); 节点论文数 alias=0/canonical=1,confirmed
+"Chao, Ting-sheng [name:chao--ting-sheng]",Ting-Sheng Chao [name:ting-sheng-chao],姓名归一相同+证据; 共同合著者3人(bin wei yang; cheng hsing kuo; lo lung yu); 节点论文数 alias=1/canonical=1,confirmed
+T. Buckel [name:t--buckel],Tobias Buckel [name:tobias-buckel],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=1,confirmed
+Tony Quach [name:tony-quach],Tony K. Quach [name:tony-k--quach],同姓同名+中间名兼容+证据; 共同合著者6人(Aji Mattamana; Gregory L. Creech; Pompei L. Orlando); 节点论文数 alias=1/canonical=1,confirmed
+null Tsung-Hsien Lin [name:null-tsung-hsien-lin],Tsung-Hsien Lin [name:tsung-hsien-lin],姓名归一相同(名低频); 节点论文数 alias=1/canonical=13,confirmed
+V. Issakov [name:v--issakov],Vadim Issakov [name:vadim-issakov],缩写式+同姓同首字母唯一候选(姓氏低频); 共同合著者1人(J. Rimmelspacher); 节点论文数 alias=1/canonical=6,confirmed
+Valeria Bertacco [stub-efd514d5bc],Valeria M. Bertacco [stub-4e60b8d249],同姓同名+中间名兼容(姓氏低频); 节点论文数 alias=0/canonical=0,confirmed
+Vamshi Chillara [name:vamshi-chillara],Vamshi Krishna Chillara [name:vamshi-krishna-chillara],同姓同名+中间名兼容(姓氏低频); 节点论文数 alias=1/canonical=2,confirmed
+Venkata Suresh Rayudu [stub-4aeaa4699f],Venkata S Rayudu [name:venkata-s-rayudu],同姓同名+中间名兼容+证据; 师承上下文吻合(David Z. Pan; Ranjit Gharpurey); 节点论文数 alias=0/canonical=1,confirmed
+Visvesh Sathe [name:visvesh-sathe],Visvesh S. Sathe [name:visvesh-s--sathe],同姓同名+中间名兼容+证据; 共同合著者1人(Fahim ur Rahman); 节点论文数 alias=1/canonical=1,confirmed
+W. El-Halwagy [name:w--el-halwagy],Waleed El-Halwagy [name:waleed-el-halwagy],缩写式+同姓同首字母唯一候选(姓氏低频); 节点论文数 alias=1/canonical=2,confirmed
+Waleed Madany [orcid:0000-0002-5653-9983],Waleed Madany [name:waleed-madany],姓名归一相同+证据; 共同合著者14人(Atsushi Shirane; Wenqian Wang; Yifeng Kuai); 机构重合:tokyo; bio证据页相同; bio文本相同; 师承上下文吻合(degree_inst:Institute of Science Tokyo); 节点论文数 alias=2/canonical=9; ORCID保留:0000-0002-5653-9983,confirmed
+"Wu, Wanghua [name:wu--wanghua]",Wanghua Wu [name:wanghua-wu],姓名归一相同+证据; 共同合著者2人(bai xuefei; john long r); 节点论文数 alias=1/canonical=11,confirmed
+Wei Deng [orcid:0000-0002-6323-4539],Wei Deng [name:wei-deng],姓名归一相同+证据; 共同合著者7人(Shiyan Sun); 机构重合:tsinghua; 中文名相同; bio证据页相同; bio文本相同; 节点论文数 alias=2/canonical=136; ORCID保留:0000-0002-6323-4539,confirmed
+"Fei, Wei [name:fei--wei]",Wei Fei [name:wei-fei],姓名归一相同+证据; 共同合著者2人(hao yu; kiat seng yeo); 节点论文数 alias=1/canonical=1,confirmed
+"Lim, Wei Meng [name:lim--wei-meng]",Wei Meng Lim [name:wei-meng-lim],姓名归一相同(姓氏低频); 节点论文数 alias=1/canonical=2,confirmed
+"Yang, Wei-bin [name:yang--wei-bin]",Wei-Bin Yang [name:wei-bin-yang],姓名归一相同+证据; 共同合著者3人(chao sheng ting; cheng hsing kuo; lo lung yu); 节点论文数 alias=1/canonical=1,confirmed
+Weihan Yu [stub-be6ee6ab60],Wei-Han Yu [name:wei-han-yu],人工/web核实; 节点论文数 alias=0/canonical=41,confirmed
+null Wei-Zen Chen [name:null-wei-zen-chen],Wei-Zen Chen [name:wei-zen-chen],姓名归一相同+证据; 共同合著者1人(lu tai you); 节点论文数 alias=1/canonical=7,confirmed
+Weichen Tao [orcid:0009-0007-3769-8181],Weichen Tao [name:weichen-tao],姓名归一相同+证据; 共同合著者3人(Yuhao Yang); 机构重合:china; 中文名相同; bio文本相同; 节点论文数 alias=1/canonical=5; ORCID保留:0009-0007-3769-8181,confirmed
+Chen Wen [stub-61b412979f],Wen Chen [name:wen-chen],姓名归一相同+证据; 中文名相同; 师承上下文吻合(Xun Luo; degree_inst:University of Electronic Science and Technology of China); 节点论文数 alias=0/canonical=5,confirmed
+Wen-mei Hwu [name:wen-mei-hwu],Wen-Mei W. Hwu [name:wen-mei-w--hwu],同姓同名+中间名兼容+证据; 共同合著者1人(Deming Chen); 节点论文数 alias=1/canonical=1,confirmed
+Woo-Seok Choi [orcid:0000-0002-3556-8689],Woo-Seok Choi [name:woo-seok-choi],姓名归一相同+证据; 共同合著者1人(Pavan Kumar Hanumolu); bio证据页相同; bio文本相同; 节点论文数 alias=1/canonical=9; ORCID保留:0000-0002-3556-8689,confirmed
+Wooseok Choi [stub-d5cc67180b],Woo-Seok Choi [name:woo-seok-choi],姓名归一相同+证据; 师承上下文吻合(Pavan Kumar Hanumolu; degree_inst:University of Illinois at Urbana-Champaign); 节点论文数 alias=0/canonical=9,confirmed
+null Woogeun Rhee [name:null-woogeun-rhee],Woogeun Rhee [name:woogeun-rhee],姓名归一相同+证据; 共同合著者2人(wang zhihua; xueyi yu); 节点论文数 alias=1/canonical=58,confirmed
+Woogeun Rhee [orcid:0000-0003-2473-4132],Woogeun Rhee [name:woogeun-rhee],姓名归一相同+证据; 共同合著者7人(feng liqun; han su; ji xuansheng); 机构重合:tsinghua; bio证据页相同; bio文本相同; 师承上下文吻合(Yuanfeng Sun; degree_inst:Tsinghua University); 节点论文数 alias=1/canonical=58; ORCID保留:0000-0003-2473-4132,confirmed
+Xiangjian Kong [orcid:0000-0002-4123-5231],Xiangjian Kong [name:xiangjian-kong],姓名归一相同+证据; 共同合著者4人(bogdan robert staszewski; chunbing guo; jian mingchao); 机构重合:guangdong; 中文名相同; bio文本相同; 节点论文数 alias=1/canonical=2; ORCID保留:0000-0002-4123-5231,confirmed
+Xiaoyu Wang [stub-6c162ee334],Xiao-Yu Wang [stub-1170f2db37],姓名归一相同(名低频); 节点论文数 alias=0/canonical=0,confirmed
+Liu Xin [stub-b6db76784d],Xin Liu [name:xin-liu],姓名归一相同+证据; 师承上下文吻合(Wenhua Chen); 节点论文数 alias=0/canonical=15,confirmed
+Li Xingcun [stub-d8a12048ee],Xingcun Li [name:xingcun-li],姓名归一相同+证据; 师承上下文吻合(Wenhua Chen); 节点论文数 alias=0/canonical=18,confirmed
+Chi Xu [stub-00b83c3190],Xu Chi [name:xu-chi],姓名归一相同+证据; 师承上下文吻合(Yunqiu Wu); 节点论文数 alias=0/canonical=1,confirmed
+"Xu, Liangge [name:xu--liangge]",Xu Liangge [name:xu-liangge],姓名归一相同+证据; 共同合著者1人(kari stadius); 节点论文数 alias=4/canonical=1,confirmed
+Xuansheng Ji [orcid:0009-0005-3997-224X],Xuansheng Ji [name:xuansheng-ji],姓名归一相同+证据; 共同合著者7人(feng liqun; han su; jiahao zhao); 节点论文数 alias=1/canonical=6; ORCID保留:0009-0005-3997-224X,confirmed
+"Bai, Xuefei [name:bai--xuefei]",Xuefei Bai [name:xuefei-bai],姓名归一相同+证据; 共同合著者2人(john long r; wanghua wu); 节点论文数 alias=1/canonical=1,confirmed
+null Xueyi Yu [name:null-xueyi-yu],Xueyi Yu [name:xueyi-yu],姓名归一相同+证据; 共同合著者2人(rhee woogeun; wang zhihua); 节点论文数 alias=1/canonical=7,confirmed
+Yi Zhang [orcid:0000-0003-2888-4736],Yi Zhang [name:yi-zhang],姓名归一相同+证据; 共同合著者14人(Atsushi Shirane; Wenqian Wang; Yifeng Kuai); 机构重合:tokyo; 节点论文数 alias=1/canonical=28; ORCID保留:0000-0003-2888-4736,confirmed
+"Chen, Yi-Jan Emery [name:chen--yi-jan-emery]",Yi-Jan Emery Chen [name:yi-jan-emery-chen],姓名归一相同(来源格式变体); 节点论文数 alias=1/canonical=1,confirmed
+Liu Yiwen [stub-d17eea4a48],Yiwen Liu [name:yiwen-liu],姓名归一相同+证据; 师承上下文吻合(Yunqiu Wu); 节点论文数 alias=0/canonical=1,confirmed
+Yizhe Hu [orcid:0000-0003-3685-7666],Yizhe Hu [name:yizhe-hu],姓名归一相同+证据; 共同合著者4人(Yuhao Yang); 机构重合:china; 中文名相同; bio证据页相同; bio文本相同; 节点论文数 alias=2/canonical=19; ORCID保留:0000-0003-3685-7666,confirmed
+Yogesh K. Ramadass [stub-391cf46722],Yogesh Ramadass [name:yogesh-ramadass],同姓同名+中间名兼容+证据; 师承上下文吻合(Anantha P. Chandrakasan); 节点论文数 alias=0/canonical=1,confirmed
+Yoonseo Cho [orcid:0000-0002-6832-7929],Yoonseo Cho [name:yoonseo-cho],"姓名归一相同+证据; 共同合著者4人(Jeonghyun Lee); 机构重合:advanced,kaist,korea; bio证据页相同; bio文本相同; 节点论文数 alias=1/canonical=7; ORCID保留:0000-0002-6832-7929",confirmed
+Young Sik Hur [stub-c7b3f1d37e],Youngsik Hur [name:youngsik-hur],姓名归一相同(长名元); 节点论文数 alias=0/canonical=1,confirmed
+"Lo, Yu-lung [name:lo--yu-lung]",Yu-Lung Lo [name:yu-lung-lo],姓名归一相同+证据; 共同合著者3人(bin wei yang; chao sheng ting; cheng hsing kuo); 节点论文数 alias=1/canonical=3,confirmed
+Yuan Liang [orcid:0000-0003-0640-8544],Yuan Liang [name:yuan-liang],姓名归一相同+证据; 共同合著者1人(boon chirn chye); 节点论文数 alias=1/canonical=1; ORCID保留:0000-0003-0640-8544,confirmed
+Yuang Xiong [orcid:0009-0000-8111-0268],Yuang Xiong [name:yuang-xiong],姓名归一相同+证据; 共同合著者14人(Atsushi Shirane; Wenqian Wang; Yifeng Kuai); 机构重合:tokyo; bio证据页相同; bio文本相同; 节点论文数 alias=2/canonical=9; ORCID保留:0009-0000-8111-0268,confirmed
+"Chao, Yue ECE [name:chao--yue-ece]",Yue Chao [name:yue-chao],同姓同名+中间名兼容+证据; 共同合著者1人(hong zhiliang); 节点论文数 alias=1/canonical=5,confirmed
+null Yun Seong Eo [name:null-yun-seong-eo],Yun Seong Eo [name:yun-seong-eo],姓名归一相同+证据; 共同合著者3人(hyunchol shin; jongsik kim; kim seungsoo); 节点论文数 alias=1/canonical=1,confirmed
+Yuncheng Zhang [orcid:0000-0001-6467-3667],Yuncheng Zhang [name:yuncheng-zhang],姓名归一相同+证据; 共同合著者14人(Atsushi Shirane; Wenqian Wang; Yifeng Kuai); 机构重合:tokyo; bio证据页相同; bio文本相同; 节点论文数 alias=2/canonical=39; ORCID保留:0000-0001-6467-3667,confirmed
+Wang Yunfan [stub-66e4c520c2],Yunfan Wang [name:yunfan-wang],姓名归一相同+证据; 师承上下文吻合(Wenhua Chen); 节点论文数 alias=0/canonical=7,confirmed
+null Yunjae Suh [name:null-yunjae-suh],"Yunjae Suh, [name:yunjae-suh]",姓名归一相同+证据; 共同合著者2人(Hong-June Park); 节点论文数 alias=1/canonical=2,confirmed
+Yuyang Zhu [orcid:0009-0001-9021-4541],Yuyang Zhu [name:yuyang-zhu],姓名归一相同+证据; 共同合著者3人(Haoming Zhang; Masaru Osada; Tetsuya Iizuka); 机构重合:tokyo; bio证据页相同; bio文本相同; 节点论文数 alias=1/canonical=4; ORCID保留:0009-0001-9021-4541,confirmed
+Zezheng Liu [orcid:0009-0000-2285-593X],Zezheng Liu [name:zezheng-liu],姓名归一相同+证据; 共同合著者14人(Atsushi Shirane; Wenqian Wang; Yifeng Kuai); 机构重合:tokyo; bio证据页相同; bio文本相同; 节点论文数 alias=2/canonical=15; ORCID保留:0009-0000-2285-593X,confirmed
+Gao Zhan [stub-409e635a34],Zhan Gao [name:zhan-gao],姓名归一相同(姓氏低频); 节点论文数 alias=0/canonical=2,confirmed
+null Zhangwen Tang [name:null-zhangwen-tang],Zhangwen Tang [name:zhangwen-tang],姓名归一相同+证据; 共同合著者2人(hao min; lei lu); 节点论文数 alias=1/canonical=2,confirmed
+Zhao Zhang [orcid:0000-0002-9009-9045],Zhao Zhang [name:zhao-zhang],姓名归一相同+证据; 共同合著者6人(Jincheng Yang; Peng Feng); 中文名相同; bio证据页相同; bio文本相同; 节点论文数 alias=1/canonical=19; ORCID保留:0000-0002-9009-9045,confirmed
+Zheng Sun [orcid:0000-0002-5671-936X],Zheng Sun [name:zheng-sun],姓名归一相同+证据; 共同合著者14人(Atsushi Shirane; Wenqian Wang; Yifeng Kuai); 机构重合:tokyo; bio证据页相同; bio文本相同; 节点论文数 alias=2/canonical=13; ORCID保留:0000-0002-5671-936X,confirmed
+Zheng Wang (UESTC) [stub-50969f7aae],Zheng Wang [name:zheng-wang],人工/web核实; 节点论文数 alias=0/canonical=9,confirmed
+Zhengqi Xu [orcid:0009-0000-6033-3403],Zhengqi Xu [name:zhengqi-xu],姓名归一相同+证据; 共同合著者4人(belz matthew r; chen hsiang wen; flynn michael p); 节点论文数 alias=1/canonical=4; ORCID保留:0009-0000-6033-3403,confirmed
+null Zhihua Wang [name:null-zhihua-wang],Zhihua Wang [name:zhihua-wang],姓名归一相同+证据; 共同合著者2人(rhee woogeun; xueyi yu); 节点论文数 alias=1/canonical=181,confirmed
+Zhihua Wang [orcid:0000-0001-6567-0759],Zhihua Wang [name:zhihua-wang],姓名归一相同+证据; 共同合著者14人(Shiyan Sun); 机构重合:tsinghua; 中文名相同; bio证据页相同; bio文本相同; 师承上下文吻合(Fei Chen; degree_inst:Tsinghua University); 节点论文数 alias=3/canonical=181; ORCID保留:0000-0001-6567-0759,confirmed
+"Hong, Zhiliang [name:hong--zhiliang]",Zhiliang Hong [name:zhiliang-hong],姓名归一相同(长名元); 节点论文数 alias=1/canonical=2,confirmed
+Zhiwei Zong [orcid:0000-0001-6748-2153],Zhiwei Zong [name:zhiwei-zong],姓名归一相同+证据; 共同合著者5人(cheng hsueh tsai; craninckx jan; federico pepe); bio证据页相同; bio文本相同; 节点论文数 alias=1/canonical=2; ORCID保留:0000-0001-6748-2153,confirmed
+Zilu Liu [orcid:0000-0003-1343-7845],Zilu Liu [name:zilu-liu],"姓名归一相同+证据; 共同合著者2人(Li Wang); 机构重合:hong,kong,sar; 节点论文数 alias=1/canonical=1; ORCID保留:0000-0003-1343-7845",confirmed
+"Wang, Bo [name:wang--bo]",Bo Wang [name:bo-wang],存疑(exact_common_name_no_evidence): 姓名形式相近但证据不足/常见名同名风险; 共同合著者0; 论文数 1/1,uncertain
+Wang Chen [stub-3269804a5c],Chen Wang [name:chen-wang],存疑(exact_common_name_no_evidence): 姓名形式相近但证据不足/常见名同名风险; 共同合著者0; 论文数 0/4; 中文名 王琛/None,uncertain
+Chen Dong [stub-d40dbe6ea1],Dong Chen [name:dong-chen],存疑(exact_common_name_no_evidence): 姓名形式相近但证据不足/常见名同名风险; 共同合著者0; 论文数 0/1,uncertain
+"Liu, Gang [name:liu--gang]",Gang Liu [name:gang-liu],存疑(exact_common_name_no_evidence): 姓名形式相近但证据不足/常见名同名风险; 共同合著者0; 论文数 1/1,uncertain
+"Ju, H [name:ju--h]",Haisu Ju [name:haisu-ju],存疑(initial_rare_surname): 姓名形式相近但证据不足/常见名同名风险; 共同合著者0; 论文数 1/2,uncertain
+Li Hao [stub-55774fbeb4],Hao Li [name:hao-li],存疑(exact_common_name_no_evidence): 姓名形式相近但证据不足/常见名同名风险; 共同合著者0; 论文数 0/2; 中文名 李浩/None,uncertain
+Hao-Yen Tang [stub-ddbb9675bf],Hao Tang [name:hao-tang],存疑(sur_first_common_no_evidence): 姓名形式相近但证据不足/常见名同名风险; 共同合著者0; 论文数 0/1,uncertain
+"Ju, H [name:ju--h]",Haram Ju [name:haram-ju],存疑(initial_rare_surname): 姓名形式相近但证据不足/常见名同名风险; 共同合著者0; 论文数 1/1,uncertain
+J. F. Liu [name:j--f--liu],Jenlung Liu [name:jenlung-liu],存疑(initial_weak_evidence): 姓名形式相近但证据不足/常见名同名风险; 共同合著者1; 论文数 1/3,uncertain
+Li Jing [stub-7b8fcc3122],Jing Li [name:jing-li],存疑(exact_common_name_no_evidence): 姓名形式相近但证据不足/常见名同名风险; 共同合著者0; 论文数 0/1; 中文名 李静/None,uncertain
+Yang Li (HIT-Weihai) [stub-9a6037b3e2],Li Yang [stub-774b0c12ab],存疑(paren_disambig): 姓名形式相近但证据不足/常见名同名风险; 共同合著者0; 论文数 0/0; 中文名 李洋/None,uncertain
+Li Lin [name:li-lin],Lin Li [name:lin-li],存疑(exact_common_name_no_evidence): 姓名形式相近但证据不足/常见名同名风险; 共同合著者0; 论文数 2/3,uncertain
+Yu Peng [name:yu-peng],Peng Yu [name:peng-yu],存疑(exact_common_name_no_evidence): 姓名形式相近但证据不足/常见名同名风险; 共同合著者0; 论文数 1/1,uncertain
+Pin Su [stub-5a6ef108e6],Pin-En Su [name:pin-en-su],存疑(sur_first_common_no_evidence): 姓名形式相近但证据不足/常见名同名风险; 共同合著者0; 论文数 0/6,uncertain
+Xu Rui [stub-2cfb133861],Rui Xu [name:rui-xu],存疑(exact_common_name_no_evidence): 姓名形式相近但证据不足/常见名同名风险; 共同合著者0; 论文数 0/1; 中文名 徐瑞/None,uncertain
+Xi Wang [orcid:0000-0002-0622-2451],Xi Wang [name:xi-wang],存疑(exact_common_name_no_evidence): 姓名形式相近但证据不足/常见名同名风险; 共同合著者0; 论文数 1/1,uncertain
+Li Yang [stub-774b0c12ab],Yang Li [name:yang-li],存疑(exact_common_name_no_evidence): 姓名形式相近但证据不足/常见名同名风险; 共同合著者0; 论文数 0/3,uncertain
+Yi Wu [stub-e6a3a4d37f],Yi-Da Wu [name:yi-da-wu],存疑(sur_first_common_no_evidence): 姓名形式相近但证据不足/常见名同名风险; 共同合著者0; 论文数 0/2,uncertain
+Yiseng Zhang [name:yiseng-zhang],Yisen Zhang [name:yisen-zhang],存疑(manual_uncertain): 姓名形式相近但证据不足/常见名同名风险; 共同合著者2; 论文数 1/1,uncertain
+(Cody) Hao Yu [stub-33d6ba3a47],"Yu, Hao [name:yu--hao]",存疑(paren_disambig): 姓名形式相近但证据不足/常见名同名风险; 共同合著者0; 论文数 0/1; 中文名 None/余浩,uncertain
