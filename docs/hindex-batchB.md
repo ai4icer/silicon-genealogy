@@ -11,7 +11,7 @@
 - 同名高风险者以机构＋方向＋合著圈确证后才填：Hao Xu（复旦 ADC/PLL，Abidi 圈）、Yi Zhong（清华电子工程 ADC，Nan Sun/Lu Jie 圈，非清华生命科学同名者）、Chun Wang（Science Tokyo，Okada 圈 sub-THz）、Huihua Liu（UESTC，Kai Kang 圈，exaly 记录 top authors 含 Yiming Yu）、Yuncheng Zhang（Science Tokyo，Okada 圈）、Masoud Babaie（TU Delft 微电子系）。
 - 拒绝的拆分/合并/同名记录（未采用）：Rinaldo Castello exaly 74（混入 CMS 大型合作论文，改用 AD 51）；Zeyi Wang 电池方向同名者 22；Qiang Li 光子学同名者 exaly 199 篇/55 及磁性元件主题子集 37；Kenneth O exaly 55 篇/16（本人约 300 篇，严重拆分）；Francesco Svelto exaly 37 篇/17（严重拆分）；Joy Laskar exaly 198 篇/28 与 Georgia Tech 列表 375 篇不一致（拆分）；Dingxin Xu AD 页 H=42（明显合并错误，exaly 合著页仅 24 篇/209 引）；Hiroyuki Sakai exaly 拆分记录（front-end 6 与 15 并存）；Anding Zhu TOPSCINET 17（疑似单年指标，改用 exaly 233 篇/45）。
 - 个别已填值带保留：Hao Xu exaly 38 篇/15 混入 1 篇无关低引论文，高引列表均为本人、h 不受影响；Mike Shuo-Wei Chen exaly 75 文档/18 低于 AMiner 旧记录 23，属保守下限；Yuncheng Zhang Valency 119 作品/26 与 Scinapse 18、ScienceOfficial 近 5 年 23 之间口径不一，取生涯口径并标注；Deming Chen AD 66 来自 collaborator 摘要（exaly 49）；Igor L. Markov 75 为 Wikiwand 引述的 Google Scholar 2025-08 数值（>21,000 引）。
-- Magpie：请求 `group/main`，实际模型 `group/group-2`（transport windows），耗时 14.35 秒，token prompt 593 / completion 1,428 / 总计 2,021。Magpie 对全部 72 人 h 均返回 unknown，**未提供任何被采用的 h 数值**，仅作机构/同名风险线索；所有数值均经网页核实。
+- 模型辅助仅作线索，实际模型 `group/group-2`（transport windows），耗时 14.35 秒，token prompt 593 / completion 1,428 / 总计 2,021。模型辅助仅作线索，**未提供任何被采用的 h 数值**，仅作机构/同名风险线索；所有数值均经网页核实。
 
 ## 留空名单（16 人）及原因
 

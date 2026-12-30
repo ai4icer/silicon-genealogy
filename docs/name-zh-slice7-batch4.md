@@ -76,7 +76,7 @@
 | 345 | Jin Zhou |  | 留空（同名无法区分）：哥伦比亚/UIUC/联发科射频频率合成器AFC；周进、周晋为他人 |  |
 | 346 | Jin-Hyeok Choi |  | 留空（非中文名）：韩文名（三星） |  |
 | 347 | Jinchen Wang |  | 留空（未找到可靠证据）：MIT Han组，电子科大/格拉斯哥背景，无中文名对照 |  |
-| 348 | Jing Jin | 金晶 | 填上：机构中文主页：上海交通大学集成电路学院页作「金晶」，研究员，邮箱jinjing@sjtu.edu.cn，方向频率综合器设计，合作圈（Jianjun Zhou、Xiaoming Liu）与名单一致 | https://icisee.sjtu.edu.cn/jiaoshiml/723.html |
+| 348 | Jing Jin | 金晶 | 填上：机构中文主页：上海交通大学集成电路学院页作「金晶」，研究员，邮箱（邮箱略），方向频率综合器设计，合作圈（Jianjun Zhou、Xiaoming Liu）与名单一致 | https://icisee.sjtu.edu.cn/jiaoshiml/723.html |
 | 349 | Jing Zhang |  | 留空（同名无法区分）：小数分频CPPLL，无对照页，同名众多 |  |
 | 350 | Jingchu He |  | 留空（未找到可靠证据）：TU Delft Staszewski/Babaie组，现NXP，无中文名对照 |  |
 | 351 | Jinghong Chen |  | 留空（未找到可靠证据）：SMU/休斯顿LC-VCO PLL，UIUC博士2000；与较新论文可能身份分裂，未确认 |  |
@@ -94,7 +94,7 @@
 | 363 | Kunnong Zeng | 曾昆农 | 填上：团队整表：清华大学Woogeun Rhee课题组校友名单作「Kunnong Zeng (曾昆农, Huawei…上海)」，名单BBPLL论文为清华Rhee/王志华课题组 | https://www.sic.tsinghua.edu.cn/homepage_students_rhee.pdf |
 | 364 | Lan-Chou Cho |  | 留空（未找到可靠证据）：TSMC ADPLL/BLE发射机，无对照页 |  |
 | 365 | Lei Chen |  | 留空（未找到可靠证据）：三星圣何塞SPLL；陈磊、陳蕾等为他人 |  |
-| 366 | Li-Rong Zheng | 郑立荣 | 填上：机构中文主页：复旦大学教师页作「郑立荣」，邮箱lrzheng@fudan.edu.cn，KTH讲席教授、2010–2020复旦信息学院院长，著作署名Lirong Zheng；名单ADPLL/极化发射机论文署KTH与复旦ASIC国家重点实验室，身份一致 | https://fit.fudan.edu.cn/Data/View/1064 |
+| 366 | Li-Rong Zheng | 郑立荣 | 填上：机构中文主页：复旦大学教师页作「郑立荣」，邮箱（邮箱略），KTH讲席教授、2010–2020复旦信息学院院长，著作署名Lirong Zheng；名单ADPLL/极化发射机论文署KTH与复旦ASIC国家重点实验室，身份一致 | https://fit.fudan.edu.cn/Data/View/1064 |
 | 367 | Lianbo Wu |  | 留空（未找到可靠证据）：TU Delft硕士2014、ETH DPLL、北航背景，无中文名对照 |  |
 | 368 | Liang Rong |  | 留空（未找到可靠证据）：KTH ADPLL极化发射机（与郑立荣合作），无中文名对照 |  |
 | 369 | Liang, Che-Fu | 梁哲夫 | 填上：学位论文库：台大博硕士论文库作「Che-Fu Liang 梁哲夫」，指导教授劉深淵，2007年博士论文（时钟产生/CDR），关键词PLL/频率合成器 | https://tdr.lib.ntu.edu.tw/handle/123456789/25232?locale=en |
@@ -120,7 +120,7 @@
 | 389 | Stephen Au |  | 留空（西式/英文名）：博通圣何塞，英文名，无中文名证据 |  |
 | 390 | Szu-Yao Hung | 洪偲僥 | 填上：学位论文库：台大博硕士论文库作「Szu-Yao Hung 洪偲僥」（偲僥为生僻字），指导教授陳中平，2013年论文，与其后台大PLL幅度校准/UCLA频率合成器论文衔接 | https://tdr.lib.ntu.edu.tw/handle/123456789/17712 |
 | 391 | Ting Wu |  | 留空（同名无法区分）：Oregon State LC-VCO PLL/Rambus时钟，其他Ting Wu为他人 |  |
-| 392 | Tingting Mo | 莫亭亭 | 填上：团队整表：上海交通大学CARFIC团队成员页作「莫亭亭/副教授」（莫婷婷为另一人），邮箱motingting@ic.sjtu.edu.cn，模拟/射频IC，名单小数分频PLL与Jing Jin、Xiaoming Liu、Jianjun Zhou合作一致 | https://carfic.sjtu.edu.cn/%E5%9B%A2%E9%98%9F%E6%88%90%E5%91%98 |
+| 392 | Tingting Mo | 莫亭亭 | 填上：团队整表：上海交通大学CARFIC团队成员页作「莫亭亭/副教授」（莫婷婷为另一人），邮箱（邮箱略），模拟/射频IC，名单小数分频PLL与Jing Jin、Xiaoming Liu、Jianjun Zhou合作一致 | https://carfic.sjtu.edu.cn/%E5%9B%A2%E9%98%9F%E6%88%90%E5%91%98 |
 | 393 | Tony Wong |  | 留空（西式/英文名）：英文名，无中文名证据 |  |
 | 394 | Tun-Ju Wang |  | 留空（未找到可靠证据）：台大小数分频/亚采样PLL，无对照页 |  |
 | 395 | Wang, Huei | 王暉 | 填上：机构主页：台大电机系页作「王暉 Huei Wang」，讲座教授，微波/毫米波IC | https://www.ee.ntu.edu.tw/profile1.php?id=43 |
@@ -131,7 +131,7 @@
 | 400 | Weipeng Li |  | 留空（未找到可靠证据）：Yale/IBM 75GHz PLL前端2007；李伟鹏（流体力学等）为他人 |  |
 | 401 | Xiaofei Kuang |  | 留空（未找到可靠证据）：中科院半导体所快速锁定PLL ISSCC 2006，杭州电子科技大学副教授，ASTRI 2006–2010，无中文名对照页 |  |
 | 402 | Xiaofeng Yang |  | 留空（未找到可靠证据）：澳门大学博士2019环振PLL；杨晓峰（遥感/数学/医学）为他人 |  |
-| 403 | Xiaoming Liu | 刘晓鸣 | 填上：团队整表：上海交通大学CARFIC团队成员页作「刘晓鸣/助理研究员」（鳴，非明；刘晓明为他人），邮箱liuxiaoming@sjtu.edu.cn，模拟/射频IC，名单上交大PLL论文一致 | https://carfic.sjtu.edu.cn/%E5%9B%A2%E9%98%9F%E6%88%90%E5%91%98 |
+| 403 | Xiaoming Liu | 刘晓鸣 | 填上：团队整表：上海交通大学CARFIC团队成员页作「刘晓鸣/助理研究员」（鳴，非明；刘晓明为他人），邮箱（邮箱略），模拟/射频IC，名单上交大PLL论文一致 | https://carfic.sjtu.edu.cn/%E5%9B%A2%E9%98%9F%E6%88%90%E5%91%98 |
 | 404 | Xiaozhou Yan |  | 留空（未找到可靠证据）：中科院半导体所PLL（与Xiaofei Kuang、Nanjian Wu合作），无中文名对照 |  |
 | 405 | Xin-Jie Wang |  | 留空（未找到可靠证据）：TSMC渥太华/Carleton MDLL、BB-PLL，无对照页 |  |
 | 406 | Xing Chen |  | 留空（未找到可靠证据）：密歇根大学Wentzloff组BLE ADPLL发射机，无中文名对照 |  |

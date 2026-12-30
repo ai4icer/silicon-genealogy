@@ -387,7 +387,7 @@ def load_aliases():
 ALIAS_BY_ID, ALIAS_BY_NAME = load_aliases()
 
 def load_exclusions():
-    """data/person_exclusions.csv：应要求删除的学者（防后续批次回潮）。
+    """data/person_exclusions.csv：排除名单学者（防后续批次回潮）。
     构建时该姓名不建节点、不入合作/师承边、不建 stub；论文原文作者列表
     不改，站上不可搜、无人物卡、不入排名。"""
     path = ROOT / "data/person_exclusions.csv"
@@ -486,7 +486,7 @@ def build_graph():
             if _new:
                 a = dict(a, name=_new, openalex_id="")
             if norm_name(a["name"]) in EXCLUDED_NAMES:
-                continue  # 应要求删除：不建节点/合作边（作者序 ai 不变，他人角色系数不受影响）
+                continue  # 排除名单：不建节点/合作边（作者序 ai 不变，他人角色系数不受影响）
             pid = a["openalex_id"] or ("name:" + norm_name(a["name"]).replace(" ", "-"))
             _disp = a["name"]
             if pid in ALIAS_BY_ID:
@@ -636,7 +636,7 @@ def load_advisor_edges(persons):
                 continue
             if (norm_name(r.get("student", "")) in EXCLUDED_NAMES
                     or norm_name(r.get("advisor", "")) in EXCLUDED_NAMES):
-                continue  # 应要求删除：师承边与 stub 一并跳过
+                continue  # 排除名单：师承边与 stub 一并跳过
             s = resolve(r.get("student", ""))
             a = resolve(r.get("advisor", ""))
             if s == a or (s, a) in seen:
@@ -713,7 +713,7 @@ def load_bios(persons):
     known = {norm_name(p["name"]) for p in persons}
     for key, b in bios.items():
         if key in EXCLUDED_NAMES:
-            continue  # 应要求删除：不建简介 stub
+            continue  # 排除名单：不建简介 stub
         if key not in known:
             persons.append(
                 {"id": "stub-" + hashlib.sha1(key.encode()).hexdigest()[:10],

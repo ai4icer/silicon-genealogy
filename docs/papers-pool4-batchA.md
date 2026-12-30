@@ -10,7 +10,7 @@
 - 消歧逐篇核机构署名+合著圈：Chi/Jia 全 Tsinghua（合著圈 Wei Deng/Zhihua Wang/彼此）；Lacaita 全 Politecnico di Milano（Levantino/Samori/Bonfanti 圈）；Cong 全 UCLA（4 篇署名仅写 University of California，合著圈与题材确证）；Hu 为 Berkeley EECS + National Yang Ming Chiao Tung University 双署名（BSIM/负电容/铁电建模圈，1 篇署名被 Crossref 误挂 IIT Jodhpur、合著圈 Girish Pahwa/Harshit Agarwal 确证）；Wong 为 Stanford EE + TSMC Corporate Research 双署名（2D/CNT/增益单元存储圈）；Lim 为 Georgia Tech ECE，2025–2026 多篇署名转 University of Southern California（3D IC 圈连续，1 篇署名 Intel、合著 Madhavan Swaminathan 确证）；Kahng 全 UCSD；Pop 全 Stanford（与 Wong 同校合著多篇）。同名剔除 1 篇（见下）。
 - 查重对照 `data/papers_extra.csv`（1,708 篇）+ `data/graph.json` papers（2,977 篇）+ 既有 `papers_extra_pool*.csv`：DOI 集合 2,869、归一标题 2,954（去 ISSCC session 编号前缀）；另做模糊标题查重（token 预筛 + difflib，≥0.80 命中 0）。批次内 DOI 无重复；与并行 pool4 其他批次的合并去重待合并时做（落盘时仓内尚无其他 pool4 文件）。
 - topic 沿用主表 10 类关键词口径（wireline/optical → PLL → transceiver/RF 相控阵/DPD → sensor/reference → ADC/DAC → power → EDA 三人 digital/EDA、器件三人 device → VCO/oscillator → analog/mixed-signal）。
-- Magpie 线索：research 组 1 次（实际模型 remote-magpie/amd/DeepSeek-V4.1-Flash，prompt 341 / completion 2,080 / total 2,421 tokens，186.7s）。线索仅为主题/venue 提示、无 DOI，全部经 Crossref 核实后才入选；其中 Lacaita「Doherty PA/Colantonio 圈」与实查不符（实为 Levantino/Samori 的 PLL/ADC 圈），Lim 转 USC、Hu 双聘 NYCU、Wong TSMC 署名线索未提，均以 Crossref 署名为准更正。
+- 模型辅助仅作线索，prompt 341 / completion 2,080 / total 2,421 tokens，186.7s）。线索仅为主题/venue 提示、无 DOI，全部经 Crossref 核实后才入选；其中 Lacaita「Doherty PA/Colantonio 圈」与实查不符（实为 Levantino/Samori 的 PLL/ADC 圈），Lim 转 USC、Hu 双聘 NYCU、Wong TSMC 署名线索未提，均以 Crossref 署名为准更正。
 
 ## 限流与复核
 

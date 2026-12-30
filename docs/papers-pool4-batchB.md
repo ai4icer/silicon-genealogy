@@ -26,7 +26,7 @@
 
 - Crossref 429：首轮 rows=1000 共 5 次 429（硬停冷却 180 秒/次，终止）；rows=200 主查询 9 请求 + 补充 35 请求 + 探针 1 请求均 200、0 次 429。未绕限流、未并发轰炸。
 - **逐 DOI 复核：0/244 已做，244 篇全部待复核**（催收指令「不要再查询」下未跑 `works/{doi}` 复核轮）。CSV 字段直接来自 Crossref 主查询/补充查询返回的同一记录（title/container/年份/作者顺序），evidence_url = DOI 公开页；合并前须逐 DOI 复核标题/container/年份/作者顺序，并补完未完成补充组（Sanders TVLSI/TSTE、F. Lee、Sengupta、Sen）后再定版。
-- Magpie 标注：开工时派 daily 组做消歧/venue 第二意见（仅公开学者姓名），实际命中 remote-magpie/amd/DeepSeek-V4.1-Flash 并报 HTTP 429（token_concurrency_rate_limit）失败、无产出、token 用量未返回；其后未重试。本批采集、消歧、分类、写作均由 Muse 本地完成。
+- 模型辅助仅作线索，本批无产出，结论全靠公开页复核。
 
 ## 候选 / 剔除 / 入选
 

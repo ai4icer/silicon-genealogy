@@ -1,6 +1,6 @@
 # 芯谱数据质量审计 A：重复核实（dedup）
 
-基线 `a71e13d`：8190 学者 / 2977 论文（graph）/ 2946 师承边。审计只产出本文件与 `data/person_aliases_audit.csv`，未改主表/graph/site/scripts，未 commit。方法：脚本候选生成（姓名归一/中间名/缩写/连字符拼写/中文名/昵称/编辑距离1/姓序互换）+ 证据打分（共同合著者含归一姓名合著者、机构、中文名、bio 证据页、共同导师/学生、师承上下文）+ 疑难组 web 核实（dblp/Crossref/KU Leuven 等公开页）。未用 Magpie。
+基线 `a71e13d`：8190 学者 / 2977 论文（graph）/ 2946 师承边。审计只产出本文件与 `data/person_aliases_audit.csv`，未改主表/graph/site/scripts，未 commit。方法：脚本候选生成（姓名归一/中间名/缩写/连字符拼写/中文名/昵称/编辑距离1/姓序互换）+ 证据打分（共同合著者含归一姓名合著者、机构、中文名、bio 证据页、共同导师/学生、师承上下文）+ 疑难组 web 核实（dblp/Crossref/KU Leuven 等公开页）。未用 模型辅助仅作线索。
 
 ## 结论速览
 

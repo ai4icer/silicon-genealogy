@@ -8,7 +8,7 @@
 - 对照基准：`data/bios.csv` 简介表述（289/298 导师端点有简介）与 graph `institutions`。注意 graph institutions 是历年论文机构聚合 top3，很多导师端点为空，**不能单独作现单位证据**，只作线索（如 Jaehyouk Choi 的 institutions 已含 SNU、与旧简介冲突，触发复核）。
 - 证据：web 检索大学官方主页 / 教师页 / 讣闻等公开源，逐人核对。查不到确证标 `unknown`，不凭年龄或记忆推断。
 - 覆盖优先级：近五年活跃 PI、Top50、高学生数导师、简介与 institutions 不一致者、简介缺现单位者。本轮实际逐一检索 **70 人**（含 Top50 中 18 人）；其余 **244 人未核**，不计入任何结论，下轮可按学生数继续推进。
-- Magpie 使用：候选生成分 3 批并行派发（仅作线索，逐条 web 复核后才计入）。`group/main` 返回 10 条（actual_model 显示 `group/group-2`，5,200 tokens，8.15s）；`group/spread-evenly` 返回逝世名单（`group/group-2`，5,372 tokens，14.3s）；`group/research` 超时 330s 无输出，已终止未用。Magpie 输出未直接采信。
+- 模型辅助仅作线索，逐条 web 复核后才计入）。`group/main` 返回 10 条（actual_model 显示 `group/group-2`，5,200 tokens，8.15s）；`group/spread-evenly` 返回逝世名单（`group/group-2`，5,372 tokens，14.3s）；`group/research` 超时 330s 无输出，已终止未用。模型辅助仅作线索。
 
 ## 判定口径
 
