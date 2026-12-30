@@ -6,8 +6,8 @@
 
 Akira Matsuzawa [顶会14/顶刊5] — Institute of Science Tokyo 荣休教授，研究混合信号技术与 RF CMOS 集成电路设计，早期工作包括…
   - 徐祖楽 (Zule Xu) [顶会8/顶刊3] — 徐祖楽为imec荷兰研究员，曾任东京大学系统设计实验室高级助理教授，研究时间数字转换器及其在分数N频率合成器与数字PLL中的应… (Tokyo Institute of Technology 2015) [co-advised]
-  - Teerachot Siriburanon [顶会0/顶刊2] — Teerachot Siriburanon 是都柏林大学学院助理教授，研究 CMOS 无线收发系统以及面向无线/有线通信的时钟… (Tokyo Institute of Technology 2016) [co-advised]
-    - 胡诣哲 (Yizhe Hu) [顶会0/顶刊2] — 中国科学技术大学特任教授、博士生导师，研究数字化射频与全数字锁相环，方向包括电荷域 ADPLL、相控阵与毫米波数字雷达。 (University College Dublin 2019) [co-advised]
+  - Teerachot Siriburanon [顶会12/顶刊8] — Teerachot Siriburanon 是都柏林大学学院助理教授，研究 CMOS 无线收发系统以及面向无线/有线通信的时钟… (Tokyo Institute of Technology 2016) [co-advised]
+    - 胡诣哲 (Yizhe Hu) [顶会4/顶刊3] — 中国科学技术大学特任教授、博士生导师，研究数字化射频与全数字锁相环，方向包括电荷域 ADPLL、相控阵与毫米波数字雷达。 (University College Dublin 2019) [co-advised]
   - Dongsheng Yang [顶会3/顶刊1] — 曾在东京工业大学从事可综合时钟生成电路研究，代表工作为自动布局布线的两级分数N注入锁定PLL，采用软注入技术实现片上时钟生成。 (Tokyo Institute of Technology 2017) [co-advised]
 Al-Thaddeus Avestruz — 密歇根大学电气工程与计算机科学助理教授（2016 年加入），研究高性能电力电子与无线电能传输，面向储能、可再生能源、生物医学与…
   - Xiaofan Cui (University of Michigan 2022)
@@ -119,10 +119,10 @@ Amir Mortazawi — 密歇根大学教授、辐射实验室主任，研究射频/
   - Fatemeh Akbar (University of Michigan 2018)
 Andrea Leonardo Lacaita [顶会8/顶刊0] — 米兰理工大学电子学教授、微电子实验室主任，研究集成 LC 调谐振荡器的相位噪声、频率合成器新架构及集成电路测试的光学系统。
   - Stefano Brenna (Politecnico di Milano 2016)
-  - Angelo Parisi [顶会1/顶刊0] (Politecnico di Milano 2022)
-  - Francesco Buccoleri [顶会0/顶刊1] — 米兰理工大学信息技术博士，曾以数字控制振荡器与数字锁相环抖动最小化为博士论文主题，研究bang-bang数字PLL。 (Politecnico di Milano 2024)
-  - Giacomo Castoro [顶会0/顶刊3] — 米兰理工大学 ARPLab 射频团队博士毕业生，研究数字频率合成，代表工作为多 DTC 拓扑分数杂散抵消数字锁相环与高频谱纯度… (Politecnico di Milano 2025)
-  - Michele Rossoni [顶会0/顶刊3] — 米兰理工大学ARPLab博士生，研究低噪声分数N数字锁相环，代表工作为功率门控环形振荡器分数N数字PLL与DTC相关架构。 (Politecnico di Milano 2026)
+  - Angelo Parisi [顶会1/顶刊1] (Politecnico di Milano 2022)
+  - Francesco Buccoleri [顶会1/顶刊7] — 米兰理工大学信息技术博士，曾以数字控制振荡器与数字锁相环抖动最小化为博士论文主题，研究bang-bang数字PLL。 (Politecnico di Milano 2024)
+  - Giacomo Castoro [顶会4/顶刊4] — 米兰理工大学 ARPLab 射频团队博士毕业生，研究数字频率合成，代表工作为多 DTC 拓扑分数杂散抵消数字锁相环与高频谱纯度… (Politecnico di Milano 2025)
+  - Michele Rossoni [顶会8/顶刊4] — 米兰理工大学ARPLab博士生，研究低噪声分数N数字锁相环，代表工作为功率门控环形振荡器分数N数字PLL与DTC相关架构。 (Politecnico di Milano 2026)
 Andrew B. Kahng — 加州大学圣迭戈分校计算机科学与工程系及电气与计算机工程系杰出教授、高性能计算讲席教授，研究电子设计自动化，领导开源数字实现工具…
   - Igor L. Markov — 密歇根大学电气工程与计算机科学系教授（该校页面所列），研究应用算法与大规模优化，面向计算机辅助设计等计算问题。 (University of California, Los Angeles 2001)
     - Stephen M. Plaza (University of Michigan 2008) [co-advised]
@@ -186,9 +186,9 @@ Asif I. Khan — 佐治亚理工学院电气与计算机工程系副教授，研
   - Dipjyoti Das (Georgia Institute of Technology) [postdoc]
 Azad Naeemi — 佐治亚理工学院 ECE 教授，研究纳米尺度器件与互连及材料—器件—电路—系统跨层集成。
   - Da Eun Shim (Georgia Institute of Technology 2023) [co-advised]
-池保勇 (Baoyong Chi) [顶会0/顶刊2] — 清华大学集成电路学院教授，研究面向通信与雷达的射频/毫米波集成电路及射频微系统。
+池保勇 (Baoyong Chi) [顶会12/顶刊4] — 清华大学集成电路学院教授，研究面向通信与雷达的射频/毫米波集成电路及射频微系统。
   - Taikun Ma [顶会0/顶刊1] (Tsinghua University 2022)
-  - Pingda Guan [顶会0/顶刊1] (Tsinghua University 2023)
+  - Pingda Guan [顶会1/顶刊2] (Tsinghua University 2023)
   - Qixiu Wu [顶会1/顶刊0] (Tsinghua University 2024)
   - 黄向荣 (Xiangrong Huang) (Tsinghua University 2024)
   - Yaqian Sun [顶会1/顶刊0] (Tsinghua University 2025)
@@ -247,10 +247,10 @@ Bram Nauta [顶会4/顶刊3] — 特文特大学集成电路设计教授，以�
   - 高翔 (Xiang Gao) [顶会6/顶刊3] — 浙江大学微纳电子学院“百人计划”研究员，研究集成电路设计，代表方向为面向产品需求的亚采样锁相环，曾在ISSCC发表相关成果。 (University of Twente 2010)
 C. P. Wong — 佐治亚理工学院校董教授，研究聚合物材料、电子封装与互连及纳米功能材料。
   - Lara J. Martin (Georgia Institute of Technology 2008) [co-advised]
-俞捷 (C. Patrick Yue) [顶会0/顶刊1] — 香港科技大学电气与计算机工程系教授，研究光无线物理层电路与系统、高速有线通信 SoC 及毫米波通信与传感。
+俞捷 (C. Patrick Yue) [顶会4/顶刊3] — 香港科技大学电气与计算机工程系教授，研究光无线物理层电路与系统、高速有线通信 SoC 及毫米波通信与传感。
   - 路延 (Yan Lu) [顶会1/顶刊1] (Hong Kong University of Science and Technology 2013)
   - 潘权 (Quan Pan) [顶会1/顶刊0] (Hong Kong University of Science and Technology 2014)
-  - 贾海昆 (Haikun Jia) [顶会0/顶刊2] — 清华大学集成电路学院副教授、博士生导师，研究硅基毫米波与太赫兹集成电路及高速串行接口，方向含太赫兹信号源、毫米波收发阵列与FM… (Hong Kong University of Science and Technology 2016)
+  - 贾海昆 (Haikun Jia) [顶会9/顶刊2] — 清华大学集成电路学院副教授、博士生导师，研究硅基毫米波与太赫兹集成电路及高速串行接口，方向含太赫兹信号源、毫米波收发阵列与FM… (Hong Kong University of Science and Technology 2016)
   - Yipeng Wang (Hong Kong University of Science and Technology 2016)
   - Duona Luo (Hong Kong University of Science and Technology 2018)
   - Guang Zhu [顶会2/顶刊3] — 图内信息：锁相环研究者，代表方向为亚采样锁相环与数字锁相环，论文年份2019–2020年，机构信息在图内未标注。 (Hong Kong University of Science and Technology 2018)
@@ -263,7 +263,7 @@ C. P. Wong — 佐治亚理工学院校董教授，研究聚合物材料、电�
   - Bo Xu (Hong Kong University of Science and Technology 2022)
   - Rehan Azmat (Hong Kong University of Science and Technology 2022)
   - Yiru Wang (Hong Kong University of Science and Technology 2022)
-Carlo Samori [顶会1/顶刊1] — 米兰理工大学电气工程全职教授，研究缩放 CMOS 中的模拟/混合信号与射频集成电路设计，重点为频率合成、低噪声振荡器与高性能 …
+Carlo Samori [顶会10/顶刊13] — 米兰理工大学电气工程全职教授，研究缩放 CMOS 中的模拟/混合信号与射频集成电路设计，重点为频率合成、低噪声振荡器与高性能 …
   - Giovanni Marucci [顶会1/顶刊0] (Politecnico di Milano 2015)
   - Michele Rocco (Politecnico di Milano 2026)
 余超 (Chao Yu) — 东南大学信息科学与工程学院教授，研究数字预失真、高效率功率放大器设计与大规模 MIMO 阵列系统。
@@ -312,7 +312,7 @@ Daryl Egbert Hooper — 拉筹伯大学教授，1975 年创立该校首个工程
       - Kwang Young Kim (University of California, Los Angeles 1996)
       - Ahmadreza Rofougaran (University of California, Los Angeles 1999)
       - Qaiser Nehal (University of California, Los Angeles 2018)
-      - Dihang Yang [顶会0/顶刊1] — 曾任职于Broadcom美国公司，参与FBAR谐振器驱动的分数N锁相环研究，面向高性能频率综合应用。 (University of California, Los Angeles 2019)
+      - Dihang Yang [顶会3/顶刊2] — 曾任职于Broadcom美国公司，参与FBAR谐振器驱动的分数N锁相环研究，面向高性能频率综合应用。 (University of California, Los Angeles 2019)
     - Sik K. Liu (University of California, Berkeley 1981)
     - David C.-F. Soo (University of California, Berkeley 1985)
     - John W. Fattaruso (University of California, Berkeley 1986)
@@ -473,7 +473,7 @@ David A. Hodges — 曾任加州大学伯克利分校电气工程与计算机科
 David Blaauw [顶会1/顶刊0] — 密歇根大学电气工程与计算机科学系 Kensall D. Wise 学院教授，研究低功耗计算系统，涵盖低功耗射频、模拟混合信号与…
   - Yoonmyung Lee (University of Michigan 2012)
   - In Hee Lee (University of Michigan 2014)
-  - Taekwang Jang [顶会0/顶刊1] — Taekwang Jang 是苏黎世联邦理工学院模拟与混合信号电路副教授，研究微型计算机系统的混合模拟-数字电路与超低功耗电路。 (University of Michigan 2017)
+  - Taekwang Jang [顶会2/顶刊2] — Taekwang Jang 是苏黎世联邦理工学院模拟与混合信号电路副教授，研究微型计算机系统的混合模拟-数字电路与超低功耗电路。 (University of Michigan 2017)
     - Alessandro Novello (ETH Zurich 2024)
   - Wanyeong Jung (University of Michigan 2017)
   - Kyojin D. Choo (University of Michigan 2018)
@@ -962,7 +962,7 @@ Hoi Lee — 得克萨斯大学达拉斯分校电气与计算机工程系教授�
 徐鸿涛 (Hongtao Xu) — 复旦大学教授，任复旦无线集成电路与系统（WiCAS）团队负责人，此前曾在Intel Labs工作。研究方向为面向通信与传感的创…
   - 胡春晓 (Chunxiao Hu) (Fudan University)
 Howard Cam Luong [顶会4/顶刊0] — 香港科技大学教授，研究面向无线与便携应用的射频与模拟集成电路及系统，合著低压 RF CMOS 频率合成器著作。
-  - 郭春炳 (Chunbing Guo) [顶会1/顶刊0] (Hong Kong University of Science and Technology 2001)
+  - 郭春炳 (Chunbing Guo) [顶会0/顶刊1] (Hong Kong University of Science and Technology 2001)
   - Sin Luen Cheung (Hong Kong University of Science and Technology 2002)
   - Dan Wang (Hong Kong University of Science and Technology 2005)
   - Lai Kan Leung (Hong Kong University of Science and Technology 2006)
@@ -972,7 +972,7 @@ Howard Cam Luong [顶会4/顶刊0] — 香港科技大学教授，研究面向�
   - Sujiang Rong (Hong Kong University of Science and Technology 2010)
   - 吴亮 (Liang Wu) [顶会3/顶刊1] — 香港城市大学毫米波国家重点实验室高级研究员，曾任香港科技大学研究助理教授，研究射频与毫米波集成电路、CMOS 太赫兹系统，方向… (Hong Kong University of Science and Technology 2012)
   - Wing Lun Ng (Hong Kong University of Science and Technology 2012)
-  - 殷俊 (Jun Yin) [顶会0/顶刊1] — 澳门大学模拟与混合信号超大规模集成电路国家重点实验室副教授。研究方向包括射频至毫米波频率生成电路，以及面向物联网应用的低功耗C… (Hong Kong University of Science and Technology 2013)
+  - 殷俊 (Jun Yin) [顶会9/顶刊6] — 澳门大学模拟与混合信号超大规模集成电路国家重点实验室副教授。研究方向包括射频至毫米波频率生成电路，以及面向物联网应用的低功耗C… (Hong Kong University of Science and Technology 2013)
     - 彭兴强 (Xingqiang Peng) [顶会0/顶刊1] (University of Macau 2018) [co-advised]
   - 鄭士源 (Shiyuan Zheng) [顶会2/顶刊1] (Hong Kong University of Science and Technology 2013)
   - Yue Chao [顶会4/顶刊1] — 曾为香港科技大学电子及计算机工程学系学生，与梁锦和教授合作研究毫米波发射机与注入锁定锁相环，方向包括带杂散抵消锁相环的 86 … (Hong Kong University of Science and Technology 2015)
@@ -1068,7 +1068,7 @@ James Kerr Roberge — 1966年在麻省理工学院获Sc.D.学位，博士论文
       - Behrooz Abiri (California Institute of Technology 2018)
       - Brian Daffern Hong (California Institute of Technology 2019)
       - Parham Porsandeh Khial (California Institute of Technology 2022)
-Jan Craninckx [顶会0/顶刊1] — imec（鲁汶）Advanced RF方向研究员、imec fellow，博士工作聚焦低相噪CMOS压控振荡器与锁相环频率合成…
+Jan Craninckx [顶会6/顶刊8] — imec（鲁汶）Advanced RF方向研究员、imec fellow，博士工作聚焦低相噪CMOS压控振荡器与锁相环频率合成…
   - Pratap Tumkur Renukaswamy [顶会1/顶刊2] (Vrije Universiteit Brussel 2023) [co-advised]
 拉贝艾（译） (Jan M. Rabaey) [顶会2/顶刊1] — 加州大学伯克利分校荣休教授、Berkeley 无线研究中心与 Ubiquitous SwarmLab 创始主任，研究先进无线系…
   - Yanmei Li (University of California, Berkeley 2008) [co-advised]
@@ -1556,13 +1556,13 @@ Kaushik Roy — 普渡大学电子与计算机工程Edward G. Tiedemann Jr.杰�
   - Kun Hyuk Kang (Purdue University 2007) [co-advised]
 Kazuya Masu [顶会5/顶刊1] — 任日本产业技术综合研究所G-QuAT主任、东京科学大学荣休教授，曾任东京工业大学校长。研究活动领域为制造技术与电子器件及设备。
   - Sho Ikeda [顶会5/顶刊1] — 东京工业大学创新研究所方向研究者，研究级联分数分频锁相环，代表工作结合高频压电谐振器实现低相位波动频率合成。 (Tokyo Institute of Technology 2017)
-Kenichi Okada [顶会0/顶刊2] — Institute of Science Tokyo 电气电子工程教授，研究毫米波/太赫兹 CMOS 无线收发机、数字 PLL…
+Kenichi Okada [顶会18/顶刊9] — Institute of Science Tokyo 电气电子工程教授，研究毫米波/太赫兹 CMOS 无线收发机、数字 PLL…
   - 徐祖楽 (Zule Xu) [顶会8/顶刊3] — 徐祖楽为imec荷兰研究员，曾任东京大学系统设计实验室高级助理教授，研究时间数字转换器及其在分数N频率合成器与数字PLL中的应… (Tokyo Institute of Technology 2015) [co-advised]
-  - Teerachot Siriburanon [顶会0/顶刊2] — Teerachot Siriburanon 是都柏林大学学院助理教授，研究 CMOS 无线收发系统以及面向无线/有线通信的时钟… (Tokyo Institute of Technology 2016) [co-advised]
-    - 胡诣哲 (Yizhe Hu) [顶会0/顶刊2] — 中国科学技术大学特任教授、博士生导师，研究数字化射频与全数字锁相环，方向包括电荷域 ADPLL、相控阵与毫米波数字雷达。 (University College Dublin 2019) [co-advised]
+  - Teerachot Siriburanon [顶会12/顶刊8] — Teerachot Siriburanon 是都柏林大学学院助理教授，研究 CMOS 无线收发系统以及面向无线/有线通信的时钟… (Tokyo Institute of Technology 2016) [co-advised]
+    - 胡诣哲 (Yizhe Hu) [顶会4/顶刊3] — 中国科学技术大学特任教授、博士生导师，研究数字化射频与全数字锁相环，方向包括电荷域 ADPLL、相控阵与毫米波数字雷达。 (University College Dublin 2019) [co-advised]
   - Dongsheng Yang [顶会3/顶刊1] — 曾在东京工业大学从事可综合时钟生成电路研究，代表工作为自动布局布线的两级分数N注入锁定PLL，采用软注入技术实现片上时钟生成。 (Tokyo Institute of Technology 2017) [co-advised]
-  - Bangan Liu [顶会0/顶刊2] — 曾在东京工业大学从事研究，方向为全可综合分数分频 MDLL、DTC 非线性校准与数字锁相环等数字密集型时钟电路。 (Tokyo Institute of Technology 2019)
-  - Junjun Qiu [顶会0/顶刊2] — 东京工业大学冈田健一团队研究者，代表工作为32kHz参考2.4GHz分数N非均匀过采样锁相环，以自适应环路增益校准抑制抖动。 (Tokyo Institute of Technology 2022)
+  - Bangan Liu [顶会4/顶刊1] — 曾在东京工业大学从事研究，方向为全可综合分数分频 MDLL、DTC 非线性校准与数字锁相环等数字密集型时钟电路。 (Tokyo Institute of Technology 2019)
+  - Junjun Qiu [顶会4/顶刊1] — 东京工业大学冈田健一团队研究者，代表工作为32kHz参考2.4GHz分数N非均匀过采样锁相环，以自适应环路增益校准抑制抖动。 (Tokyo Institute of Technology 2022)
 Kenneth O — 德克萨斯大学达拉斯分校模拟电路与系统 TI 杰出大学讲席教授、Texas Analog Center of Excellenc…
   - Ibukunoluwa Momson (University of Texas at Dallas 2021)
   - Shenggang Dong (University of Texas at Dallas 2021)
@@ -1620,10 +1620,10 @@ Manos M. Tentzeris — 佐治亚理工学院 ECE 系教授、Ed and Pat Joy 天�
   - Lara J. Martin (Georgia Institute of Technology 2008) [co-advised]
   - Anya N. Traille (Georgia Institute of Technology 2009) [ms]
   - Li Yang (Georgia Institute of Technology 2009)
-  - Jaehyouk Choi [顶会1/顶刊1] — 曾任职于 UNIST，后任 KAIST 副教授，研究低功耗高性能模拟、混合信号与射频集成电路，代表性主题包括低抖动环振数字 P… (Georgia Institute of Technology 2010)
+  - Jaehyouk Choi [顶会17/顶刊15] — 曾任职于 UNIST，后任 KAIST 副教授，研究低功耗高性能模拟、混合信号与射频集成电路，代表性主题包括低抖动环振数字 P… (Georgia Institute of Technology 2010)
     - Yongsun Lee [顶会8/顶刊7] — 三星电子（华城）工程师，2020年起从事高速SerDes收发机设计，研究兴趣为时钟/频率生成与时钟数据恢复，代表方向低抖动数字… (Ulsan National Institute of Science and Technology 2020)
     - Juyeop Kim [顶会7/顶刊4] — 曾为韩国科学技术院电气工程系博士生，在 Jaehyouk Choi 实验室研究亚采样锁相环，获 IEEE SSCS 博士前成就… (Korea Advanced Institute of Science and Technology 2023)
-    - Suneui Park [顶会0/顶刊1] — 韩国科学技术院博士生方向研究者，研究模拟与混合信号集成电路，专注低功耗、低抖动时钟产生电路和注入锁定倍频。 (Korea Advanced Institute of Science and Technology)
+    - Suneui Park [顶会2/顶刊2] — 韩国科学技术院博士生方向研究者，研究模拟与混合信号集成电路，专注低功耗、低抖动时钟产生电路和注入锁定倍频。 (Korea Advanced Institute of Science and Technology)
   - Sang Hyun Woo (Georgia Institute of Technology 2010)
   - Amin Rida (Georgia Institute of Technology 2011)
   - Stephen T. Kim (Georgia Institute of Technology 2011)
@@ -1762,7 +1762,7 @@ Maryam Saeedifard — 佐治亚理工学院ECE教授，持Ken Byers讲席教授�
 Maysam Ghovanloo — 曾任佐治亚理工学院 ECE 教授，后任 Silicon Creations 高级设计工程师，研究植入式微电子器件、集成电路/微…
   - Hyung-Min Lee (Georgia Institute of Technology 2014)
   - Seung Bae Lee (Georgia Institute of Technology 2014)
-Michael P. Flynn [顶会0/顶刊1] — 密歇根大学电气与计算机工程系 Fawwaz T. Ulaby 学院教授，研究模数转换器，包括噪声整形 SAR ADC、SAR …
+Michael P. Flynn [顶会4/顶刊1] — 密歇根大学电气与计算机工程系 Fawwaz T. Ulaby 学院教授，研究模数转换器，包括噪声整形 SAR ADC、SAR …
   - Fatih Kocer (University of Michigan 2005)
   - Adam Mendrela (University of Michigan 2018)
   - Daniel Weyer [顶会1/顶刊0] (University of Michigan 2018)
@@ -1876,11 +1876,11 @@ Pavan Kumar Hanumolu [顶会22/顶刊13] — 伊利诺伊大学厄巴纳-香槟�
   - Amr Elshazly [顶会9/顶刊7] — 曾任职于 Intel（希尔斯伯勒），从事 SoC 与处理器低功耗模拟锁相环和时钟电路设计，代表方向包括宽范围低抖动模拟 PLL… (Oregon State University 2012)
   - Brian LeRoy Young (Oregon State University 2013)
   - Saurabh Saxena [顶会4/顶刊4] — 印度理工学院马德拉斯分校电气工程系助理教授，伊利诺伊大学厄巴纳-香槟分校博士，研究 ΔΣ 调制器、高速有线接口与时钟电路，方向… (University of Illinois at Urbana-Champaign 2015)
-  - Tejasvi Anand [顶会0/顶刊1] — 曾任俄勒冈州立大学助理教授，博士毕业于伊利诺伊大学，研究有线通信与频率合成器电路，强调高能效的时钟生成与串行链路设计。 (University of Illinois at Urbana-Champaign 2015)
+  - Tejasvi Anand [顶会5/顶刊2] — 曾任俄勒冈州立大学助理教授，博士毕业于伊利诺伊大学，研究有线通信与频率合成器电路，强调高能效的时钟生成与串行链路设计。 (University of Illinois at Urbana-Champaign 2015)
   - Ahmed Elkholy [顶会11/顶刊6] — 曾在伊利诺伊大学厄巴纳-香槟分校从事博士后研究，后加入 Broadcom，研究数字锁相环与注入锁定时钟倍频等低抖动时钟电路。 (University of Illinois at Urbana-Champaign 2016)
   - Guanghua Shu [顶会3/顶刊0] (University of Illinois at Urbana-Champaign 2016)
   - Mrunmay Vyankatesh Talegaonkar (University of Illinois at Urbana-Champaign 2016)
-  - Romesh Kumar Nandwana [顶会0/顶刊1] — 伊利诺伊大学集成电路与系统组博士毕业生，毕业后曾加入Cisco从事硅光链路工作；图内研究涉及数字PLL与级联注入锁定倍频。 (University of Illinois at Urbana-Champaign 2017)
+  - Romesh Kumar Nandwana [顶会5/顶刊3] — 伊利诺伊大学集成电路与系统组博士毕业生，毕业后曾加入Cisco从事硅光链路工作；图内研究涉及数字PLL与级联注入锁定倍频。 (University of Illinois at Urbana-Champaign 2017)
   - Romesh Nandwana (University of Illinois at Urbana-Champaign 2017)
   - Wooseok Choi (University of Illinois at Urbana-Champaign 2017)
   - Amr Khashaba [顶会2/顶刊2] — 伊利诺伊大学厄巴纳-香槟分校集成电路与系统组博士毕业生，毕业后加入联发科，研究环形振荡器时钟合成，方向包括带时间数字转换器的数… (University of Illinois at Urbana-Champaign 2020)
@@ -1920,10 +1920,10 @@ Peter Asbeck — 加州大学圣地亚哥分校荣休教授，化合物半导体
   - Bagher Rabet (University of California, San Diego 2019)
 菲利普 E. 艾伦（译） (Phillip E. Allen) — Phillip E. Allen 是佐治亚理工学院电气与计算机工程系荣休教授，著有《CMOS Analog Circuit D…
   - Nuttapong Srirattana (Georgia Institute of Technology 2005) [co-advised]
-Piet Wambacq [顶会0/顶刊1] — imec Fellow 兼布鲁塞尔自由大学教授，研究面向无线应用的模拟、射频与毫米波集成电路设计。
+Piet Wambacq [顶会5/顶刊4] — imec Fellow 兼布鲁塞尔自由大学教授，研究面向无线应用的模拟、射频与毫米波集成电路设计。
   - Julien Ryckaert [顶会1/顶刊0] (Vrije Universiteit Brussel 2007) [co-advised]
   - Sehoon Park (Vrije Universiteit Brussel 2022) [co-advised]
-  - Zhiwei Zong [顶会0/顶刊1] (Vrije Universiteit Brussel 2022)
+  - Zhiwei Zong [顶会1/顶刊1] (Vrije Universiteit Brussel 2022)
   - Pratap Tumkur Renukaswamy [顶会1/顶刊2] (Vrije Universiteit Brussel 2023) [co-advised]
   - Anirudh Praveen Kankuppe Raghavendra Swamy (Vrije Universiteit Brussel 2024)
 Ping K. Ko — 曾任 UC Berkeley 教师与香港科技大学工程学院院长，研究 MOS 技术、MOS 器件物理与建模及集成电路可靠性。
@@ -2001,7 +2001,7 @@ Rob Rutenbar — 匹兹堡大学研究高级副校长，曾任卡内基梅隆大
   - Tianqi Gao (University of Illinois at Urbana-Champaign 2020)
   - Adel Ejjeh (University of Illinois at Urbana-Champaign 2022)
   - Sunwoong Kim (University of Illinois at Urbana-Champaign) [postdoc]
-Robert Bogdan Staszewski [顶会0/顶刊4] — 都柏林大学学院全职教授、Equal1 Labs 联合创始人，研究纳米 CMOS 架构、频率合成器/发射机/接收机电路及单芯片 …
+Robert Bogdan Staszewski [顶会21/顶刊22] — 都柏林大学学院全职教授、Equal1 Labs 联合创始人，研究纳米 CMOS 架构、频率合成器/发射机/接收机电路及单芯片 …
   - Wanghua Wu [顶会7/顶刊4] — 三星半导体美国公司高级首席工程师兼设计经理，从事先进蜂窝射频集成电路设计，研究面向无线应用的CMOS频率综合与分数N锁相环。 (Delft University of Technology 2013) [co-advised]
   - Seyed Morteza Alavi (Delft University of Technology 2014)
   - Iman Madadi (Delft University of Technology 2015)
@@ -2014,7 +2014,7 @@ Robert Bogdan Staszewski [顶会0/顶刊4] — 都柏林大学学院全职教授
     - L.A. Enthoven (Delft University of Technology 2026) [co-advised]
   - Mina Shahmohammadi [顶会1/顶刊2] (Delft University of Technology 2016)
   - Augusto Ronchini Ximenes [顶会1/顶刊1] (Delft University of Technology 2019) [co-advised]
-  - 胡诣哲 (Yizhe Hu) [顶会0/顶刊2] — 中国科学技术大学特任教授、博士生导师，研究数字化射频与全数字锁相环，方向包括电荷域 ADPLL、相控阵与毫米波数字雷达。 (University College Dublin 2019)
+  - 胡诣哲 (Yizhe Hu) [顶会4/顶刊3] — 中国科学技术大学特任教授、博士生导师，研究数字化射频与全数字锁相环，方向包括电荷域 ADPLL、相控阵与毫米波数字雷达。 (University College Dublin 2019)
   - 宗志锐 (Zhirui Zong) [顶会1/顶刊2] (Delft University of Technology 2019)
   - Yue Chen [顶会0/顶刊2] (Delft University of Technology 2022)
   - Zhong Gao [顶会2/顶刊2] — 代尔夫特理工大学博士候选研究员，曾从事无线收发机设计，研究分数 N 数字锁相环与相位调制，代表工作为基于时间模式运算单元的低杂… (Delft University of Technology 2023) [co-advised]
@@ -2127,11 +2127,11 @@ Ronald Dreslinski — Ronald Dreslinski 是密歇根大学副教授，研究节�
 黄如 (Ru Huang) — 北京大学教授、中国科学院院士，研究新型低功耗逻辑与存储器件、神经形态器件、边缘智能计算芯片及可靠性与 EDA 技术，是围栅（G…
   - 蔡溥阳 (Puyang Cai) (Peking University 2024)
   - 符芷源 (Zhiyuan Fu) (Peking University 2024)
-马许愿（译） (Rui P. Martins) [顶会0/顶刊1] — 澳门大学电气与计算机工程系讲席教授、微电子研究院院长，模拟与混合信号 VLSI 国家重点实验室创始主任，研究模拟与混合信号 V…
+马许愿（译） (Rui P. Martins) [顶会4/顶刊1] — 澳门大学电气与计算机工程系讲席教授、微电子研究院院长，模拟与混合信号 VLSI 国家重点实验室创始主任，研究模拟与混合信号 V…
   - 譚錦榮 (Kam-Weng Tam) (University of Macau 2000) [co-advised]
   - 張毅 (Cheong Ngai) (University of Macau 2001)
   - Ben Seng-Pan U — 澳门大学教授、模拟与混合信号超大规模集成电路国家重点实验室副主任，研究模拟电路与高能效数据转换器。 (University of Macau 2002)
-    - 麦沛然 (Pui-In Mak) [顶会0/顶刊1] — 澳门大学讲座教授、模拟与混合信号 VLSI 国家重点实验室主任，研究射频/模拟/混合信号 CMOS 集成电路及面向无线、生物医… (University of Macau 2006) [co-advised]
+    - 麦沛然 (Pui-In Mak) [顶会12/顶刊7] — 澳门大学讲座教授、模拟与混合信号 VLSI 国家重点实验室主任，研究射频/模拟/混合信号 CMOS 集成电路及面向无线、生物医… (University of Macau 2006) [co-advised]
       - 林福堅 (Fujian Lin) (University of Macau 2014) [co-advised]
       - Ka-Fai Un [顶会0/顶刊1] — 澳门大学模拟与混合信号超大规模集成电路国家重点实验室助理教授（论文作者简介载其自2018年任职）。研究兴趣包括模拟人工智能电路… (University of Macau 2014) [co-advised]
         - Feifei Chen (University of Macau 2022) [co-advised]
@@ -2146,7 +2146,7 @@ Ronald Dreslinski — Ronald Dreslinski 是密歇根大学副教授，研究节�
       - 杨尊松 (Zunsong Yang) [顶会7/顶刊3] — 中国科学院微电子研究所研究员、未来通信芯片课题组长，曾任东京大学特任研究员，研究面向 5G/6G 的硅基频率综合器与收发机。 (University of Macau 2021) [co-advised]
       - Feifei Chen (University of Macau 2022)
   - Vai Mang I (University of Macau 2002) [co-advised]
-  - 麦沛然 (Pui-In Mak) [顶会0/顶刊1] — 澳门大学讲座教授、模拟与混合信号 VLSI 国家重点实验室主任，研究射频/模拟/混合信号 CMOS 集成电路及面向无线、生物医… (University of Macau 2006)
+  - 麦沛然 (Pui-In Mak) [顶会12/顶刊7] — 澳门大学讲座教授、模拟与混合信号 VLSI 国家重点实验室主任，研究射频/模拟/混合信号 CMOS 集成电路及面向无线、生物医… (University of Macau 2006)
     - 林福堅 (Fujian Lin) (University of Macau 2014) [co-advised]
     - Ka-Fai Un [顶会0/顶刊1] — 澳门大学模拟与混合信号超大规模集成电路国家重点实验室助理教授（论文作者简介载其自2018年任职）。研究兴趣包括模拟人工智能电路… (University of Macau 2014) [co-advised]
       - Feifei Chen (University of Macau 2022) [co-advised]
@@ -2204,17 +2204,17 @@ Saibal Mukhopadhyay — 佐治亚理工学院电气与计算机工程系 Joseph 
   - Yun Long (Georgia Institute of Technology 2019)
   - Hemant Kumawat (Georgia Institute of Technology 2025)
   - Minki Cho (Georgia Institute of Technology)
-Salvatore Levantino [顶会1/顶刊3] — 米兰理工大学研究者，研究混合信号与射频电路系统、CMOS 无线终端架构、低相噪振荡器与频率合成器，包括全数字分数 N 频率合成…
+Salvatore Levantino [顶会15/顶刊13] — 米兰理工大学研究者，研究混合信号与射频电路系统、CMOS 无线终端架构、低相噪振荡器与频率合成器，包括全数字分数 N 频率合成…
   - Dmytro Cherniak [顶会8/顶刊7] — 英飞凌科技（奥地利菲拉赫）研究人员，从事数字锁相环与频率合成研究，代表方向为基于数字bang-bang PLL的毫米波FMCW… (Politecnico di Milano 2019)
   - Luigi Grimaldi [顶会3/顶刊1] — 米兰理工大学 ARPLab 射频团队博士毕业生，研究面向蜂窝无线应用的数字锁相环频率综合，图内代表方向为亚采样与 bang-b… (Politecnico di Milano 2019)
   - Tuan Minh Vo (Politecnico di Milano 2019)
-  - Alessio Santiccioli [顶会1/顶刊0] — 曾在米兰理工大学DEIB攻读博士，研究无电感频率综合技术，代表方向为bang-bang数字锁相环，导师为Salvatore L… (Politecnico di Milano 2020)
-  - Luca Bertulessi [顶会1/顶刊0] — 米兰理工大学副教授（2024年11月起），研究毫米波振荡器、数字密集型分数N频率综合器与面向无线基带的高速模数转换器。 (Politecnico di Milano 2020)
-  - Mario Mercandelli [顶会1/顶刊0] — 曾在米兰理工大学DEIB攻读博士，研究低抖动、小面积分数N频率综合技术，代表方向为采样型与bang-bang数字锁相环。 (Politecnico di Milano 2020)
+  - Alessio Santiccioli [顶会2/顶刊6] — 曾在米兰理工大学DEIB攻读博士，研究无电感频率综合技术，代表方向为bang-bang数字锁相环，导师为Salvatore L… (Politecnico di Milano 2020)
+  - Luca Bertulessi [顶会5/顶刊5] — 米兰理工大学副教授（2024年11月起），研究毫米波振荡器、数字密集型分数N频率综合器与面向无线基带的高速模数转换器。 (Politecnico di Milano 2020)
+  - Mario Mercandelli [顶会1/顶刊4] — 曾在米兰理工大学DEIB攻读博士，研究低抖动、小面积分数N频率综合技术，代表方向为采样型与bang-bang数字锁相环。 (Politecnico di Milano 2020)
   - Mauro Leoncini (Politecnico di Milano 2022)
   - Alessandro Dago (Politecnico di Milano 2023)
   - Simone Mattia Dartizio [顶会9/顶刊8] — 米兰理工大学电子、信息与生物工程系研究员，研究bang-bang数字锁相环与频率综合器，代表工作为基于反恒定斜率DTC的低抖动… (Politecnico di Milano 2023)
-  - Francesco Tesolin [顶会0/顶刊3] — 米兰理工大学研究者，研究数字 bang-bang 锁相环与 DTC 校准，代表方向为面向相控阵的本振相位移相与低抖动分数分频频… (Politecnico di Milano 2024)
+  - Francesco Tesolin [顶会6/顶刊8] — 米兰理工大学研究者，研究数字 bang-bang 锁相环与 DTC 校准，代表方向为面向相控阵的本振相位移相与低抖动分数分频频… (Politecnico di Milano 2024)
   - Gabriele Be’ (Politecnico di Milano 2025)
   - Paolo Melillo (Politecnico di Milano 2025)
   - Simone Zaffin (Politecnico di Milano 2026)
@@ -2227,7 +2227,7 @@ Seth R. Sanders — 加州大学伯克利分校 EECS 系荣休教授，研究功
   - J. Mark Noworolski (University of California, Berkeley 1998)
   - Jinwen Xiao (University of California, Berkeley 2003)
   - Perry I-Pei Tsao (University of California, Berkeley 2003)
-  - Yi Zhang [顶会1/顶刊0] (University of California, Berkeley 2003)
+  - Yi Zhang [顶会0/顶刊1] (University of California, Berkeley 2003)
   - Angel Vladimirov Peterchev (University of California, Berkeley 2005)
   - Matthew K. Senesky (University of California, Berkeley 2005)
   - Gabriel Eirea (University of California, Berkeley 2006)
@@ -2463,12 +2463,12 @@ William G. Oldham — William G. Oldham 是加州大学伯克利分校电气工�
   - Subhasis Das (Stanford University 2016)
   - 韩松 (Song Han) (Stanford University 2017) [co-advised]
   - Yatish Turakhia (Stanford University 2019)
-Woogeun Rhee [顶会0/顶刊1] — 清华大学集成电路学院教授，研究节能短距无线电与移动物联网、超宽带收发机，以及含 PLL 的混合信号电路。
+Woogeun Rhee [顶会20/顶刊6] — 清华大学集成电路学院教授，研究节能短距无线电与移动物联网、超宽带收发机，以及含 PLL 的混合信号电路。
   - 喻学艺 (Xueyi Yu) [顶会4/顶刊3] — 清华大学李宇根教授团队博士毕业生，毕业后加入上海矽睿科技，研究射频与混合信号电路，方向包括三型与混合环路锁相环及电荷泵锁相环。 (Tsinghua University 2009) [co-advised]
   - Yuanfeng Sun [顶会5/顶刊2] — 清华大学实验室论文记录显示其为混合型LC-VCO锁相环作者，研究混合模式双路控制与双电平ΔΣ调制粗调技术。 (Tsinghua University 2011) [co-advised]
   - 周波 (Bo Zhou) (Tsinghua University 2012) [co-advised]
   - 倪萌 (Meng Ni) [顶会0/顶刊1] (Tsinghua University 2022) [co-advised]
-  - 冯礼群 (Liqun Feng) [顶会0/顶刊1] (Tsinghua University 2025)
+  - 冯礼群 (Liqun Feng) [顶会1/顶刊1] (Tsinghua University 2025)
 Wouter Serdijn — 代尔夫特理工大学生物电子学全职教授、生物电子学组负责人，研究植入与可穿戴医疗器件的集成生物医学电路与系统，包括生物信号调理、神…
   - Chutham Sawigun (Delft University of Technology 2014) [co-advised]
   - Yongjia Li (Delft University of Technology 2015) [co-advised]
@@ -2539,7 +2539,7 @@ Yves Rolain — Yves Rolain 是布鲁塞尔自由大学 ELEC 系荣休教授，�
   - 赵鑫 (Xin Zhao) (Xidian University)
 唐长文 (Zhangwen Tang) [顶会2/顶刊0] — Zhangwen Tang 是复旦大学微电子学院正教授，研究面向宽带收发机与数字电视调谐器应用的 CMOS 混合信号与射频电路。
   - 卢磊 (Lei Lu) [顶会1/顶刊0] (Fudan University) [co-advised]
-王志华 (Zhihua Wang) [顶会0/顶刊3] — 清华大学教授、IEEE Fellow，研究 CMOS 射频集成电路与生物医学应用，包括 RFID、PLL 与低功耗无线收发机。
+王志华 (Zhihua Wang) [顶会24/顶刊8] — 清华大学教授、IEEE Fellow，研究 CMOS 射频集成电路与生物医学应用，包括 RFID、PLL 与低功耗无线收发机。
   - 喻学艺 (Xueyi Yu) [顶会4/顶刊3] — 清华大学李宇根教授团队博士毕业生，毕业后加入上海矽睿科技，研究射频与混合信号电路，方向包括三型与混合环路锁相环及电荷泵锁相环。 (Tsinghua University 2009) [co-advised]
   - Fei Chen [顶会1/顶刊0] (Tsinghua University 2014)
 洪志良 (Zhiliang Hong) [顶会2/顶刊0] — 复旦大学教授，研究集成电路设计，代表性成果涵盖模拟集成电路教材、变压器耦合 PLL、全数字频率合成器与 DC-DC 变换器。

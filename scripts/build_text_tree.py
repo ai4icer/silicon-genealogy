@@ -56,8 +56,11 @@ def load_venue_tier():
         for p in g.get("persons", []):
             vt = p.get("venue_tier")
             if vt:
-                out[p["name"]] = f"顶会{vt['conf']}/顶刊{vt['journal']}"
-    return out
+                # 同名多节点取计数最大者（消歧 v1 已知局限）
+                prev = out.get(p["name"])
+                if prev is None or vt["total"] > prev[0]:
+                    out[p["name"]] = (vt["total"], f"顶会{vt['conf']}/顶刊{vt['journal']}")
+    return {k: v[1] for k, v in out.items()}
 
 
 def disp(name, zh, bios=None, venue=None):
