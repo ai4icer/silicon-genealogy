@@ -8,7 +8,7 @@
 
 | 入图学者 Scholars | 已证实师承边 Verified mentorship edges | 合作边 Collaboration edges | 入图论文 Papers |
 |---:|---:|---:|---:|
-| **3,464** | **323** | **12,560** | **1,275**（种子 seed 1,295） |
+| **3,600** | **470** | **12,560** | **1,275**（种子 seed 1,295） |
 
 每条师承边都带证据链接；抽检 50 条关系，50/50 可溯源。
 Every mentorship edge carries an evidence link; in a spot check of 50

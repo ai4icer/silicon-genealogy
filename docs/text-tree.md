@@ -1,6 +1,6 @@
 # 芯谱 Silicon Genealogy — 师承文本树
 
-已证实师承边 323 条（每条证据见 data/advisor_edges.csv）。
+已证实师承边 470 条（每条证据见 data/advisor_edges.csv）。
 缩进表示导师→学生；非 phd 关系显式标注。
 
 Akira Matsuzawa
@@ -8,6 +8,10 @@ Akira Matsuzawa
   - Teerachot Siriburanon (Tokyo Institute of Technology 2016) [co-advised]
     - Yizhe Hu (University College Dublin 2019) [co-advised]
   - Dongsheng Yang (Tokyo Institute of Technology 2017) [co-advised]
+Amir Mortazawi
+  - Jia-Shiang Fu (University of Michigan 2009)
+  - Xinen Zhu (University of Michigan 2009)
+  - Fatemeh Akbar (University of Michigan 2018)
 Andrea Leonardo Lacaita
   - Stefano Brenna (Politecnico di Milano 2016)
   - Angelo Parisi (Politecnico di Milano 2022)
@@ -24,6 +28,73 @@ Baoyong Chi
   - Qixiu Wu (Tsinghua University 2024)
   - Xiangrong Huang (Tsinghua University 2024)
   - Yaqian Sun (Tsinghua University 2025)
+Bernhard Boser
+  - Joseph A. Heanue (University of California, Berkeley 1996)
+  - Naiyavudhi Wongkomet (University of California, Berkeley 1998)
+  - Darrin J. Young (University of California, Berkeley 1999)
+  - Boris Murmann (University of California, Berkeley 2003)
+  - Xuesong Jiang (University of California, Berkeley 2003)
+  - Vladimir P. Petkov (University of California, Berkeley 2004)
+  - Baris Cagdaser (University of California, Berkeley 2005)
+  - Kenneth E. Wojciechowski (University of California, Berkeley 2005)
+  - Chinwuba David Ezekwe (University of California, Berkeley 2007)
+  - Turgut Sefket Aytur (University of California, Berkeley 2007)
+  - Octavian Florescu (University of California, Berkeley 2010)
+  - Karl Ryszard Skucha (University of California, Berkeley 2012)
+  - Paul Liu (University of California, Berkeley 2012)
+  - Mitchell Kline (University of California, Berkeley 2013)
+  - Richard Przybyla (University of California, Berkeley 2013)
+  - Igor Izyumin (University of California, Berkeley 2014)
+  - Pramod Murali (University of California, Berkeley 2015) [co-advised]
+  - Behnam Behroozpour Baghmisheh (University of California, Berkeley 2016)
+  - Hao-Yen Tang (University of California, Berkeley 2016)
+  - Burak Eminoglu (University of California, Berkeley 2017)
+  - Efthymios Papageorgiou (University of California, Berkeley 2019)
+Borivoje Nikolic
+  - Engling Yeo (University of California, Berkeley 2003)
+  - Socrates D. Vamvakos (University of California, Berkeley 2005)
+  - Dejan Marko Markovic (University of California, Berkeley 2006) [co-advised]
+  - Radu Zlatanovici (University of California, Berkeley 2006)
+  - Cheongyuen (Bill) Tsang (University of California, Berkeley 2008)
+  - Farhana Sheikh (University of California, Berkeley 2008)
+  - Liang Teck Pang (University of California, Berkeley 2008)
+  - Renaldi Winoto (University of California, Berkeley 2009)
+  - Zheng Guo (University of California, Berkeley 2009)
+  - Zhengya Zhang (University of California, Berkeley 2009)
+  - Ji-Hoon Park (University of California, Berkeley 2011)
+  - Seng Oon Toh (University of California, Berkeley 2011)
+  - Dusan Stepanovic (University of California, Berkeley 2012)
+  - Vinayak Nagpal (University of California, Berkeley 2012)
+  - Chaoying Wu (University of California, Berkeley 2014)
+  - Milos Jorgovanovic (University of California, Berkeley 2014)
+  - Brian Zimmer (University of California, Berkeley 2015) [co-advised]
+  - Matthew Weiner (University of California, Berkeley 2015)
+  - Sameet Ramakrishnan (University of California, Berkeley 2016)
+  - Xiao Xiao (University of California, Berkeley 2016)
+  - Antonio Puglielli (University of California, Berkeley 2017) [co-advised]
+  - Ben Keller (University of California, Berkeley 2017) [co-advised]
+  - Katerina Papadopoulou (University of California, Berkeley 2017)
+  - Amy Whitcombe (University of California, Berkeley 2018)
+  - Angie Wang (University of California, Berkeley 2018)
+  - Pi-Feng Chiu (University of California, Berkeley 2018)
+  - Steven Bailey (University of California, Berkeley 2018)
+  - Nick Sutardja (University of California, Berkeley 2019) [co-advised]
+  - Paul Rigge (University of California, Berkeley 2020)
+  - Alon Amid (University of California, Berkeley 2021) [co-advised]
+  - John Wright (University of California, Berkeley 2021)
+  - Keertana Settaluri (University of California, Berkeley 2021) [co-advised]
+  - Yue Dai (University of California, Berkeley 2023)
+  - Zhaokai Liu (University of California, Berkeley 2023)
+  - Harrison Liew (University of California, Berkeley 2024)
+  - Zhenghan Lin (University of California, Berkeley 2024)
+  - Abraham Gonzalez (University of California, Berkeley 2025) [co-advised]
+  - Daniel Grubb (University of California, Berkeley 2025)
+  - Felicia Guo (University of California, Berkeley 2025)
+  - Jerry Zhao (University of California, Berkeley 2025) [co-advised]
+  - Seah Kim (University of California, Berkeley 2025) [co-advised]
+  - Bob Zhou (University of California, Berkeley 2026)
+  - Nayiri Krzysztofowicz (University of California, Berkeley 2026)
+  - Sunjin Choi (University of California, Berkeley 2026) [co-advised]
 Bruce A. Wooley
   - Behzad Razavi (Stanford University 1992)
     - Joung Won Park (University of California, Los Angeles 2013)
@@ -69,10 +140,76 @@ C. Patrick Yue
 Carlo Samori
   - Giovanni Marucci (Politecnico di Milano 2015)
   - Michele Rocco (Politecnico di Milano 2026)
+Clark Nguyen
+  - Jing Wang (University of Michigan 2006)
+  - Sheng Shian Li (University of Michigan 2007)
+  - Li-Wen Hung (University of California, Berkeley 2011)
+  - Mehmet Akgul (University of California, Berkeley 2014)
+  - Yang Lin (University of California, Berkeley 2014)
+  - Henry Barrow (University of California, Berkeley 2015)
+  - Lingqi Wu (University of California, Berkeley 2015)
+  - Robert Schneider (University of California, Berkeley 2015)
+  - Thura Lin Naing (University of California, Berkeley 2015) [co-advised]
+  - Wei-chang Li (University of California, Berkeley 2015)
+  - Turker Beyazoglu (University of California, Berkeley 2016)
+  - Jalal Naghsh Nilchi (University of California, Berkeley 2017)
+  - Ruonan Liu (University of California, Berkeley 2017)
+  - Alper Ozgurluk (University of California, Berkeley 2019)
+  - Xintian Liu (University of California, Berkeley 2023)
+  - Qiutong Jin (University of California, Berkeley 2025)
+David Blaauw
+  - Yoonmyung Lee (University of Michigan 2012)
+  - In Hee Lee (University of Michigan 2014)
+  - Taekwang Jang (University of Michigan 2017)
+    - Alessandro Novello (ETH Zurich 2024)
+  - Wanyeong Jung (University of Michigan 2017)
+  - Kyojin D. Choo (University of Michigan 2018)
 David D. Wentzloff
+  - Abdullah Alghaihab (University of Michigan 2020)
   - Christine Weston (University of Michigan 2024) [co-advised]
+Dennis Sylvester
+  - Matthew R. Guthaus (University of Michigan 2006) [co-advised]
+  - Youngmin Kim (University of Michigan 2007)
+  - Jae-Sun Seo (University of Michigan 2010)
+  - Mingoo Seok (University of Michigan 2011)
+    - Teng Yang (Columbia University 2021) [co-advised]
+  - Dongsuk Jeon (University of Michigan 2014)
+Elad Alon
+  - Chintan Thakkar (University of California, Berkeley 2012)
+  - Lingkai Kong (University of California, Berkeley 2012)
+  - Hanh-Phuc Le (University of California, Berkeley 2013) [co-advised]
+  - John Wiley Crossley (University of California, Berkeley 2013)
+  - Alberto Puggelli (University of California, Berkeley 2014) [co-advised]
+  - Yue Lu (University of California, Berkeley 2014)
+  - Matthew Spencer (University of California, Berkeley 2015)
+  - Thura Lin Naing (University of California, Berkeley 2015) [co-advised]
+  - Yida Duan (University of California, Berkeley 2015)
+  - Muhammed Karim (University of California, Berkeley 2016) [co-advised]
+  - Antonio Puglielli (University of California, Berkeley 2017) [co-advised]
+  - Jaeduk Han (University of California, Berkeley 2017)
+  - Konstantin Trotskovsky (University of California, Berkeley 2018)
+  - Pengpeng Lu (University of California, Berkeley 2018)
+  - Seobin Jung (University of California, Berkeley 2018)
+  - Ali Moin (University of California, Berkeley 2019) [co-advised]
+  - Bonjern Yang (University of California, Berkeley 2019)
+  - Nick Sutardja (University of California, Berkeley 2019) [co-advised]
+  - Richard Lin (University of California, Berkeley 2021) [co-advised]
+  - Zhongkai Wang (University of California, Berkeley 2021)
+  - Emily Naviasky (University of California, Berkeley 2022) [co-advised]
+  - Ayan Biswas (University of California, Berkeley 2023) [co-advised]
+  - Meng Wei (University of California, Berkeley 2023) [co-advised]
+  - Paul Kwon (University of California, Berkeley 2023) [co-advised]
+  - Yi-Hsuan Shih (University of California, Berkeley 2025) [co-advised]
+Euisik Yoon
+  - Jaehyuk Choi (University of Michigan 2013)
+  - Yu-Chih Chen (University of Michigan 2014)
+  - Sung-Yun Park (University of Michigan 2016)
 Fabio Sebastiano
   - L.A. Enthoven (Delft University of Technology 2026) [co-advised]
+Gabriel Rebeiz
+  - Sanjay Raman (University of Michigan 1998)
+  - N. Scott Barker (University of Michigan 1999)
+  - Kamran Entesari (University of Michigan 2006)
 Howard Cam Luong
   - Chunbing Guo (Hong Kong University of Science and Technology 2001)
   - Sin Luen Cheung (Hong Kong University of Science and Technology 2002)
@@ -116,6 +253,11 @@ James Kerr Roberge
       - Donhee Ham (California Institute of Technology 2002)
       - Roberto Aparicio Joo (California Institute of Technology 2004)
       - Ehsan Afshari (California Institute of Technology 2007)
+        - Hamidreza Aghasi (University of Michigan 2017)
+        - Chen Jiang (University of Michigan 2018)
+        - Hossein Naghavi (University of Michigan 2023)
+        - Zainulabideen Khalifa (University of Michigan 2023)
+        - Morteza Fayazi (University of Michigan 2024) [co-advised]
       - Aydin Babakhani (California Institute of Technology 2009)
       - Hua Wang (California Institute of Technology 2009)
       - Edward A. Keehr (California Institute of Technology 2011)
@@ -124,9 +266,9 @@ James Kerr Roberge
 Jan M. Rabaey
   - Christopher Sutardja (University of California, Berkeley 2017)
   - Wen Li (University of California, Berkeley 2017)
-  - Ali Moin (University of California, Berkeley 2019)
+  - Ali Moin (University of California, Berkeley 2019) [co-advised]
   - George Alexandrov (University of California, Berkeley 2020)
-  - Andy Zhou (University of California, Berkeley 2021)
+  - Andy Zhou (University of California, Berkeley 2021) [co-advised]
   - Nathan Narevsky (University of California, Berkeley 2021)
   - Alisha Menon (University of California, Berkeley 2022)
   - Matthew Anderson (University of California, Berkeley 2022)
@@ -164,13 +306,18 @@ Mau-Chung Frank Chang
   - Chien-Heng Wong (University of California, Los Angeles 2018)
   - Yan Zhang (University of California, Los Angeles 2020) [co-advised]
 Michael P. Flynn
+  - Fatih Kocer (University of Michigan 2005)
+  - Lu Jie (University of Michigan 2021)
+  - Taewook Kang (University of Michigan 2021)
   - Christine Weston (University of Michigan 2024) [co-advised]
 Mike Shuo-Wei Chen
   - Cheng-Ru Ho (University of Southern California 2017)
   - Shiyu Su (University of Southern California 2019)
   - Rezwan A. Rasul (University of Southern California 2024)
-Mingoo Seok
-  - Teng Yang (Columbia University 2021) [co-advised]
+Mina Rais-Zadeh
+  - Azadeh Ansari (University of Michigan 2016)
+Mona Jarrahi
+  - Shang-Hua Yang (University of Michigan 2016)
 Noboru Ishihara
   - Sho Ikeda (Tokyo Institute of Technology 2017) [co-advised]
 Paul R. Gray
@@ -222,6 +369,18 @@ Piet Wambacq
   - Sehoon Park (Vrije Universiteit Brussel 2022) [co-advised]
   - Zhiwei Zong (Vrije Universiteit Brussel 2022)
   - Anirudh Praveen Kankuppe Raghavendra Swamy (Vrije Universiteit Brussel 2024)
+Richard Brown
+  - Matthew R. Guthaus (University of Michigan 2006) [co-advised]
+Rikky Muller
+  - Andy Zhou (University of California, Berkeley 2021) [co-advised]
+  - Mohammad Meraj Ghanbari (University of California, Berkeley 2022)
+  - Ryan Kaveh (University of California, Berkeley 2022)
+  - Sina Faraji Alamouti (University of California, Berkeley 2022)
+  - Adelson Chua (University of California, Berkeley 2023)
+  - Cem Yalcin (University of California, Berkeley 2023)
+  - Justin Doong (University of California, Berkeley 2024)
+  - Aviral Pandey (University of California, Berkeley 2025)
+  - Biqi Rebekah Zhao (University of California, Berkeley 2025) [co-advised]
 Robert Bogdan Staszewski
   - Wanghua Wu (Delft University of Technology 2013) [co-advised]
   - Seyed Morteza Alavi (Delft University of Technology 2014)
@@ -258,11 +417,11 @@ Robert G. Meyer
     - Yi-An Li (University of California, Berkeley 2020)
     - Luya Zhang (University of California, Berkeley 2021)
     - Nima Baniasadi (University of California, Berkeley 2021)
-    - Emily Naviasky (University of California, Berkeley 2022)
+    - Emily Naviasky (University of California, Berkeley 2022) [co-advised]
     - Hossein Najafiaghdam (University of California, Berkeley 2022)
     - Matthew Anderson (University of California, Berkeley 2022) [co-advised]
     - Alex Moreno (University of California, Berkeley 2023) [co-advised]
-    - Meng Wei (University of California, Berkeley 2023)
+    - Meng Wei (University of California, Berkeley 2023) [co-advised]
     - Benyuanyi Liu (University of California, Berkeley 2024)
     - Ethan Chou (University of California, Berkeley 2024)
     - Ali Ameri (University of California, Berkeley 2025)
@@ -278,6 +437,8 @@ Robert W. Brodersen
   - Anantha P. Chandrakasan (University of California, Berkeley 1994)
   - Ada S. Y. Poon (University of California, Berkeley 2004)
   - Danijela Cabric (University of California, Berkeley 2007)
+Ronald Dreslinski
+  - Morteza Fayazi (University of Michigan 2024) [co-advised]
 Rui P. Martins
   - Kam-Weng Tam (University of Macau 2000) [co-advised]
   - Cheong Ngai (University of Macau 2001)
@@ -350,8 +511,6 @@ Shadi Dayeh
   - Andrew Bourhis (University of California, San Diego) [co-advised]
 Shen-Iuan Liu
   - I-Ting Lee (National Taiwan University 2013)
-Taekwang Jang
-  - Alessandro Novello (ETH Zurich 2024)
 Tsung-Hsien Lin
   - Chun-Yu Lin (National Taiwan University 2022)
 Vladimir Stojanovic

@@ -1,4 +1,4 @@
-# 缺失清单 — 实验室批次核查状态（第四切片，2026-12-30）
+# 缺失清单 — 实验室批次核查状态（第五切片，2026-12-30）
 
 生产法：按实验室/学院批次整表核，记录已查/未查/无公开名单与每批修正数。
 
@@ -37,10 +37,13 @@
 | Berkeley EECS 年份页 2016–2025 | 52 | Niknejad 22/Stojanovic 20/Rabaey 10 |
 | Michigan WICS | 2 | Weston co-advised |
 
+| Berkeley 五导师年份页整表（Alon/Nikolic/Muller/Boser/Nguyen） | +113 | 1996–2026 全程，[advisor: X] 原文 |
+| Michigan ECE Alumni in Academia（电路/RF/MEMS/成像过滤） | +34 | Advisor: 字段整页核；非电路方向未入 |
+
 ## 未查/待后续批次
-- Berkeley 年份页 Alon/Nikolic/Muller/Boser/Nguyen 学生（同源可补）。
-- Michigan ECE「Alumni in Academia」Advisor 字段页（遇限流未核）。
+- Berkeley 其余导师年份页同源整表；共同导师非五人者未补边。
+- Michigan Alumni in Academia 非电路方向条目；Kaiyuan Yang 待 Chair 页。
 - Razavi 余 14 人、Galton 余 6 人：ProQuest 学位论文元数据/faculty bio。
 - MIT/Stanford/Georgia Tech：无整表 advisor 源，单点措辞未入。
 - Suneui Park（毕业年待确认）、Taeho Seong、Wei Deng（T2R2 导师记录待定位）。
-- 15 篇未匹配论文 + 约 693 篇 affiliation 未检查：限速解除后续跑。
+- 15 篇未匹配论文（再试回收 0）+ 658 篇 affiliation 未检查：限速解除后续跑。
