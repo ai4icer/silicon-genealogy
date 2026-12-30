@@ -274,7 +274,7 @@ def build_graph():
             p = persons.setdefault(pid, {"id": pid, "name": a["name"], "orcid": a.get("orcid"),
                 "institutions": Counter(), "topics": Counter(), "venues": Counter(),
                 "venue_tier": Counter(), "venue_first": 0, "venue_last": 0,
-                "venue_years": [],
+                "venue_years": [], "venue_recent": Counter(),
                 "paper_count": 0, "first_year": None, "last_year": None, "papers": []})
             p["paper_count"] += 1
             if venue_canon in TOP_CONF or venue_canon in TOP_JOURNAL:
@@ -286,6 +286,8 @@ def build_graph():
                 _y = w.get("year") or (int(rec["year"]) if str(rec["year"]).isdigit() else None)
                 if _y:
                     p["venue_years"].append(_y)
+                    if 2021 <= _y <= 2026:
+                        p["venue_recent"][venue_canon] += 1
             for inst in a["institutions"]:
                 p["institutions"][inst] += 1
             if rec.get("arch_technique"):
@@ -322,7 +324,11 @@ def build_graph():
                             "first_author": p["venue_first"],
                             "last_author": p["venue_last"],
                             "year_min": min(p["venue_years"]) if p["venue_years"] else None,
-                            "year_max": max(p["venue_years"]) if p["venue_years"] else None}
+                            "year_max": max(p["venue_years"]) if p["venue_years"] else None,
+                            "recent_counts": dict(p["venue_recent"].most_common()),
+                            "recent_conf": sum(p["venue_recent"][v] for v in TOP_CONF),
+                            "recent_journal": sum(p["venue_recent"][v] for v in TOP_JOURNAL),
+                            "recent_total": sum(p["venue_recent"].values())}
                            if p["venue_tier"] else None),
             "paper_count": p["paper_count"], "first_year": p["first_year"],
             "last_year": p["last_year"], "papers": p["papers"],

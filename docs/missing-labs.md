@@ -106,3 +106,13 @@
 | B 欧洲 TRX | 105 | Reynaert/Steyaert 22、Pavia 33、Twente 16、UCD Zhu 10（组级归属、note 明写）、TU Delft 9、ETH 5、Lund 2；Steyaert 64 名毕业生、ETH IDEAS/GEMS、Mattisson/Samori 余者查无整表 |
 | C 中国/亚洲 TRX | 38（合并 37） | 池保勇硕 6、陈文华硕 10、港科大 6、Okada 博 13、东南李智群 2；Zhao Zhang→Yue 为第三切片争议边、合并时再次剔除（争议即隐藏）；邓伟/康凯/吴韵秋/刘深渊/Choi 余者查无整表，Okada Yi Zhang 同名待消歧 |
 | D 现有补标+有线 TRX | 7（合并 6） | 现有学者 trx 补标 217 人；Carusone 2/Sheikholeslami 3/任俊彦 1，Mostafa Ayesh PhD 未核实只留批次 A 的 MS 边；Toronto Ming Yang、复旦周军同名暂缓 |
+
+## 扩批 A–F（+196 边，2,573→2,769）+ 排名板块
+| 批次 | 入边 | 备注 |
+|---|---|---|
+| A Steyaert 整表 | 59 | Lirias CV PhD Theses 65 条 (sup.)/(cosup.) 整表，完成度 65/64；硕士整表查无；Reynaert→Steyaert 2006 明文 |
+| B 中国余者 | 57 | 刘深渊 NTU 51（ECL 硕士整表约百人留下一批）；邓伟学生整表仍查无、只入本人博士边；康凯 1、吴韵秋 2、Choi 余者 2 |
+| C 欧洲余者 | 28 | Qiuting Huang 15、Samori 12、Mattisson 1（证据弱项 note 标注）；Hua Wang 毕业生仅主表已有 1 |
+| D 美国缺口 | 36 | Flynn 15（自述 26 仍差约 4）、Hanumolu 11、Apsel 5、Hall 3、Rebeiz 2（自述约 130 余者需 ProQuest） |
+| E 闵昊近几年 | 0 | 14 人顶会顶刊出处齐但无导师明文，候选记 docs/expand-batchE.md；王肖 2011 名单明文但无近几年顶会顶刊且同名待消歧 |
+| F 哈工大 | 16 | 含深圳；高志强/王永生等 6 组学生导师明文查无只写简介；威海校区未入 |

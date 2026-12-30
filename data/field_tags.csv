@@ -2813,3 +2813,366 @@ Morteza S. Alavi,trx
 Christian C. Enz,trx
 Liang Rong,trx
 Fenglin Yang,trx
+Ruben Windey,power
+Ruben Windey,analog
+Elly De Pelecijn,power
+Elly De Pelecijn,analog
+Athanasios Ramkaj,adc
+Athanasios Ramkaj,analog
+Wouter Diels,analog
+Wouter Diels,rf
+Saurabh Agarwal,analog
+Saurabh Agarwal,rf
+Nicolas Butzen,power
+Nicolas Butzen,analog
+Filipe Baumgratz,rf
+Filipe Baumgratz,rfic
+Filipe Baumgratz,trx
+Filipe Baumgratz,analog
+Jeffrey Prinzie,analog
+Jeffrey Prinzie,pll
+Athanasios Sarafianos,power
+Athanasios Sarafianos,analog
+Hans Meyvaert,power
+Hans Meyvaert,analog
+Wouter Volkaerts,rf
+Wouter Volkaerts,rfic
+Wouter Volkaerts,analog
+Piet Callemeyn,power
+Piet Callemeyn,analog
+Henk Motte,analog
+Henk Motte,rf
+Michal Rakowski,analog
+Michal Rakowski,rf
+Maarten Tytgat,rf
+Maarten Tytgat,rfic
+Maarten Tytgat,analog
+Kameswaran Vengattaramane,pll
+Kameswaran Vengattaramane,analog
+Ying Cao,adc
+Ying Cao,analog
+Fridolin Michel,analog
+Fridolin Michel,adc
+Brecht Machiels,rf
+Brecht Machiels,rfic
+Brecht Machiels,analog
+Tom Van Breussegem,power
+Tom Van Breussegem,analog
+Hagen Marien,analog
+Xu Wu,adc
+Xu Wu,analog
+Christophe De Roover,rfid
+Christophe De Roover,rf
+Christophe De Roover,analog
+Jorg Daniels,adc
+Jorg Daniels,analog
+Pieter Palmers,adc
+Pieter Palmers,analog
+Filip Tavernier,analog
+Filip Tavernier,rf
+Filip Tavernier,adc
+Mike Wens,power
+Mike Wens,analog
+Koen Cornelissens,adc
+Koen Cornelissens,analog
+Pieter Crombez,rf
+Pieter Crombez,rfic
+Pieter Crombez,trx
+Pieter Crombez,analog
+Jean-Michel Redouté,analog
+Wim Vereecken,rf
+Wim Vereecken,rfic
+Wim Vereecken,trx
+Wim Vereecken,analog
+Wouter De Cock,pll
+Wouter De Cock,rf
+Wouter De Cock,rfic
+Wouter De Cock,analog
+Willem Laflere,rf
+Willem Laflere,rfic
+Willem Laflere,trx
+Willem Laflere,analog
+Raf Schoofs,adc
+Raf Schoofs,analog
+Bert Serneels,analog
+Carolien Hermans,analog
+Carolien Hermans,rf
+Philippe Coppejans,adc
+Philippe Coppejans,analog
+Patrick Reynaert,rf
+Patrick Reynaert,rfic
+Patrick Reynaert,analog
+Koen Mertens,rf
+Koen Mertens,rfic
+Koen Mertens,trx
+Koen Mertens,analog
+Libin Yao,adc
+Libin Yao,analog
+Jürgen Deveugele,adc
+Jürgen Deveugele,analog
+João Ramos,rf
+João Ramos,rfic
+João Ramos,analog
+Vesselin Vassilev,analog
+Vesselin Vassilev,rf
+Vesselin Vassilev,eda
+Paul Leroux,rf
+Paul Leroux,rfic
+Paul Leroux,analog
+Tim Piessens,analog
+Peter Vancorenland,rf
+Peter Vancorenland,rfic
+Peter Vancorenland,trx
+Peter Vancorenland,analog
+Anne Van Den Bosch,adc
+Anne Van Den Bosch,analog
+Koen Uyttenhove,adc
+Koen Uyttenhove,analog
+Carl De Ranter,rf
+Carl De Ranter,rfic
+Carl De Ranter,trx
+Carl De Ranter,analog
+Bram De Muer,pll
+Bram De Muer,rf
+Bram De Muer,rfic
+Bram De Muer,analog
+Jan Vandenbussche,analog
+Jan Vandenbussche,eda
+Yves Geerts,adc
+Yves Geerts,analog
+Mark Ingels,analog
+Mark Ingels,rf
+Augusto Marques,adc
+Augusto Marques,analog
+Vincenzo Peluso,adc
+Vincenzo Peluso,analog
+Jose Bastos,analog
+Jose Bastos,device
+Wim Dehaene,analog
+Wim Dehaene,digital
+Raf Roovers,adc
+Raf Roovers,analog
+Jose Silva-Martinez,analog
+Kaizhe Guo,trx
+Kaizhe Guo,rfic
+Chi Xu,device
+Liu Yiwen,rfic
+Liu Yiwen,device
+Sung-Rung Han,analog
+Shao-Ku Kao,analog
+Che-Fu Liang,analog
+Che-Fu Liang,serdes
+Kun-Hung Tsai,analog
+Kun-Hung Tsai,rf
+Kun-Hung Tsai,rfic
+Bo-Yu Lin,analog
+Bo-Yu Lin,rf
+Bo-Yu Lin,rfic
+Chang-Lin Hsieh,analog
+Chang-Lin Hsieh,serdes
+Cheng-En Hsieh,analog
+Kuan-Lin Fu,analog
+Kuan-Lin Fu,serdes
+Hung-I Chen,analog
+Hung-I Chen,serdes
+Ko-Wen Liao,analog
+Ko-Wen Liao,serdes
+Kun-Hsun Liao,analog
+Kun-Hsun Liao,rf
+Chien-Kai Kao,analog
+Chien-Kai Kao,serdes
+Yuan-Fu Lin,analog
+Yuan-Fu Lin,serdes
+Yi-An Chang,analog
+Hsien-Che Chen,analog
+Hsien-Che Chen,serdes
+Shun-Chi Chang,analog
+Shun-Chi Chang,serdes
+Guan-Yu Su,analog
+Yuan Cheng Qian,analog
+Ming-Han Chou,analog
+Wei-Ming Chen,analog
+Wei-Ming Chen,serdes
+Min-Hsuan Wu,analog
+Min-Hsuan Wu,power
+Yun-Ta Wu,analog
+Zih-Ting Weng,analog
+Zih-Ting Weng,adc
+Yao-Hung Tsai,analog
+Hsin-Tung Jen,analog
+Ye-Sing Luo,analog
+Liang-Jen Chen,analog
+Ting-Kuei Kuan,analog
+Shih-Yuan Kao,analog
+Ke-Hou Chen,analog
+Chao-Ching Hung,analog
+Hwei-Yu Lee,analog
+Wei-Jen Huang,analog
+Wei-Ming Lin,analog
+Jung-Yu Chang,analog
+Jian-Hao Lu,analog
+I-Hsin Wang,analog
+Chao-Chyun Chen,analog
+Chi-Nan Chuang,analog
+Lan-Chou Cho,analog
+Chih-Fan Liao,analog
+Chihun Lee,analog
+Rong-Jyi Yang,analog
+Chia-Hsin Wu,analog
+Hsiang-Hui Chang,analog
+Weihsing Liu,analog
+Chien-Hung Kuo,analog
+Chih-Chun Tang,analog
+Guang-Kaai Dehng,analog
+Cheng-Chieh Chang,analog
+Ching-Yuan Yang,analog
+Heein Yoon,trx
+Heein Yoon,rfic
+Heein Yoon,analog
+Younghyun Lim,analog
+Younghyun Lim,power
+Robert Rogenmoser,digital
+Robert Rogenmoser,analog
+Philipp Basedau,analog
+Philipp Basedau,rf
+Christoph Kuratli,analog
+Christoph Kuratli,device
+Paolo Giovanni Orsatti,trx
+Paolo Giovanni Orsatti,rf
+Paolo Giovanni Orsatti,rfic
+Pio Balmelli,adc
+Pio Balmelli,analog
+Christian Benkeser,digital
+Christian Benkeser,trx
+Christoph Roth,digital
+Christoph Roth,trx
+Stefan Altorfer,digital
+Stefan Altorfer,trx
+Luca Bettini,adc
+Luca Bettini,analog
+Schekeb Fateh,adc
+Schekeb Fateh,analog
+Yijian Gong,device
+Yijian Gong,rf
+Marie-Christine Gosselin,device
+Marie-Christine Gosselin,rf
+Benjamin Sporrer,analog
+Benjamin Sporrer,rf
+Florian Glaser,digital
+Florian Glaser,analog
+Luca Benini,digital
+Luca Benini,eda
+Alessandro Truppi,trx
+Alessandro Truppi,rf
+Alessandro Truppi,rfic
+Davide Canavesi,analog
+Davide Canavesi,rf
+Luca Greco,digital
+Luca Greco,power
+Onur Aker,analog
+Onur Aker,power
+El Mehdi Messaoudi,rf
+El Mehdi Messaoudi,device
+Jose Néstor Pardo Herrera,adc
+Jose Néstor Pardo Herrera,analog
+Davide De Pasquale,adc
+Davide De Pasquale,analog
+Bahaaldeen Salih Mahmoud Azzam,analog
+Bahaaldeen Salih Mahmoud Azzam,power
+Leonardo Airoldi,adc
+Leonardo Airoldi,trx
+Giordano-Bruno Aldeni,analog
+Giordano-Bruno Aldeni,rf
+Abdurrahman H. Aljuhani,rfic
+Abdurrahman H. Aljuhani,trx
+Andreas Andreou,analog
+Anthony Kopa,trx
+Boyi Zheng,analog
+Chetna Malhotra,analog
+Chunyang Zhai,adc
+Da Wei,analog
+Dong Joon Lee,analog
+Ducheng Qian,analog
+Emory T. Enroth,trx
+Fred Buhler,rfic
+Fred Buhler,trx
+Hsiang-Wen Chen,analog
+Hyungil Chae,adc
+Ji Shi,analog
+Jimmy Jieming Zhang,analog
+John Bell,adc
+Jorge Pernillo,analog
+Justin Correll,analog
+Makrand Bhagwat Mahalley,analog
+Matthew R. Belz,pll
+Mohammad Mahdi Ghahramani,trx
+Mustansir Mukadam,trx
+Nicholas Collins,analog
+Omar El-Aassar,rfic
+Omar El-Aassar,trx
+Rui Tang,analog
+Rundao Lu,rfic
+Rundao Lu,trx
+Seong Joong Kim,analog
+Sergio Silva,analog
+Seungheun Song,adc
+Seungjong Lee,adc
+Shan X. Wang,analog
+Shuozhen Liu,analog
+Tyler Hack,analog
+Tyler Hack,trx
+Xiao-Yu Wang,trx
+Yi Zhu,analog
+Yong Lim,adc
+Zhiqiang Gao,rfic
+Zhiqiang Gao,analog
+Yongsheng Wang,adc
+Yongsheng Wang,analog
+Yongsheng Wang,digital
+Jinxiang Wang,digital
+Jinxiang Wang,device
+Mingyan Yu,digital
+Mingyan Yu,analog
+Liyi Xiao,digital
+Liyi Xiao,eda
+Mingxue Huo,device
+Haifeng Zhang,device
+Haifeng Zhang,analog
+Qun Wu,rf
+Qun Wu,device
+Kuang Zhang,rf
+Kuang Zhang,device
+Ming Yang (HIT),power
+Ming Yang (HIT),analog
+Aijiao Cui,digital
+Aijiao Cui,eda
+Mingjiang Wang,digital
+Qinghai Song,device
+Jingkai Qin,device
+Zhi Jiang,device
+Mingzhi Dai,device
+Mingzhi Dai,analog
+Junjun Xiao,device
+Yu Zhou,device
+Liang Zhen,device
+Yongtan Liu,rf
+Yongtan Liu,trx
+Faxin Yu,rfic
+Faxin Yu,analog
+Faxin Yu,rf
+Lei Xu,device
+Xuesen Qian,digital
+Xuesen Qian,eda
+Ziming Wang,digital
+Guiyi Cai,device
+Haibo Hu,device
+Jinxing Li,rf
+Jinxing Li,device
+Dong Li (HIT),device
+Chengyi Zhu,device
+Zhaoxin Li,device
+Zhaoxin Li,analog
+Xuming Ding,rf
+Xuming Ding,device
+Qiang Zhang (HIT),device
+Chengxi Zhang,digital

@@ -1,11 +1,40 @@
-# STATE — 芯谱 Silicon Genealogy（2026-12-30 TRX 方向扩充批次）
+# STATE — 芯谱 Silicon Genealogy（2026-12-30 扩批+排名板块）
 
 已公开：https://github.com/ai4icer/silicon-genealogy ，
-站点 https://ai4icer.github.io/silicon-genealogy/ 。
+站点 https://ai4icer.github.io/silicon-genealogy/ ，
+排名板块 https://ai4icer.github.io/silicon-genealogy/rankings.html 。
 发布前已改写本地历史脱敏（作者统一 GitHub noreply、内部工具名替换为中性说法），
 全历史隐私复扫 0 命中后才推送。
 
 ## 已完成（实测数字）
+- 扩批 A–F + 排名板块（2026-12-30，选定 Steyaert 整表+邓伟康凯等，
+  并入闵昊近几年顶会顶刊学生、哈工大、排名板块）：师承边 +196
+  （2,573→2,769），学者 5,537→5,701，简介 +145（记录 1,494、应用节点
+  1,557），中文名 +75（记录 629、应用节点 627），标签 +363
+  （trx 562/rfic 574/rfid 45）。批次：A Steyaert 整表 59（Lirias CV
+  PhD Theses (sup.)/(cosup.) 双源核，整表 65 条含主表已有 6，
+  完成度 65/64，Reynaert→Steyaert 2006 明文入边；Crols/Borremans/
+  Janssens 年份回填，Volkaerts/Tytgat/Machiels→Reynaert 改 co-advised）；
+  B 中国余者 57（刘深渊 NTU 51——口径更正：国立台湾大学非东南；
+  邓伟本人博士边→Okada 2012、康凯 1、吴韵秋 2、Choi 余者 2）；
+  C 欧洲余者 28（Qiuting Huang 15、Samori 硕 11+co 1、Mattisson 1、
+  Hua Wang 0）；D 美国缺口 36（Flynn 15、Hanumolu 11、Apsel 4+本人
+  导师边、Hall 2+本人导师边、Rebeiz 2）；E 闵昊近几年顶会顶刊学生
+  0 边（14 人有 2020–2026 顶会顶刊一作/合著出处但无导师明文，
+  合著不作师承证据，只记候选 docs/expand-batchE.md）；
+  F 哈工大（含深圳）16 边/33 简介/33 中文名（崔爱娇、宋清海、
+  张狂、吴群、张海峰、肖君军、王明江等组；哈尔滨/深圳现任模拟/RF
+  组近期 ISSCC/JSSC 明确记录查无，强项器件/光子/超构表面/硬件安全）。
+  日志 docs/expand-batchA-F.md，协调者抽查 Lirias Reynaert (sup.) 2006
+  原文一致。模型网关 main 组线索 1 次 200 秒超时无产出（token 0），
+  未重试；边/简介/中文名全部人工打开公开页核实。
+- 排名板块 site/rankings.html（中英双语、纯前端）：顶会+顶刊总计数/
+  顶会/顶刊/近五年活跃（2021–2026）/学生数（带证据师承边）/一作/末位
+  七榜，每榜 Top 100，十二领域筛选，显示中文名/译名、机构、领域、
+  计数明细、年份范围，点击跳回首页人物卡（?person=）。口径明示：
+  库内覆盖计数（图内论文+已核师承边）、非全生涯记录、非学术质量
+  排名，同名存疑不计；方法见 docs/data-model.md。
+
 - TRX 方向扩充批次（2026-12-30，Hill 要求优先近几年活跃、顶刊顶会都有）：
   新增 `trx` 标签（收发机，搜索 TRX/transceiver/收发机命中）534 人
   （现有学者补标 217 + 新组端点等）；师承边 +268（2,305→2,573），

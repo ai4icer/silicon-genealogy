@@ -4,23 +4,25 @@
 **Who mentored whom, who works with whom, and where the field is heading.**
 
 在线探索 / Live site: <https://ai4icer.github.io/silicon-genealogy/>
-（师承文本树 / Advisor text tree: <https://ai4icer.github.io/silicon-genealogy/tree.html>）
+（师承文本树 / Advisor text tree: <https://ai4icer.github.io/silicon-genealogy/tree.html>；排名板块 / Rankings: <https://ai4icer.github.io/silicon-genealogy/rankings.html>）
 
 | 入图学者 Scholars | 已证实师承边 Verified mentorship edges | 合作边 Collaboration edges | 入图论文 Papers |
 |---:|---:|---:|---:|
-| **5,537** | **2,573** | **12,560** | **1,275**（种子 seed 1,295） |
+| **5,701** | **2,769** | **12,560** | **1,275**（种子 seed 1,295） |
 
-每条师承边都带证据链接；抽检 50 条关系，50/50 可溯源。中文名仅在有公开证据时填写（当前 554 条证据记录（含知名学者通行译名 18，译名标「译」与本名区分；中文界面优先显示、支持中文搜索）。1,349 条中英简介（导师端点全量 + ≥2 篇学者全量，≥2 篇覆盖 1,110/1,110），领域标签含 rfid/rfic/trx（44/548/534 人，搜索 rf/rfic/RFID/TRX/transceiver/收发机互通）；人物卡带顶会顶刊库内计数（分 venue+一作/末位，非全生涯记录、非排名）。站点另有两人距离/共同祖先查询（师承图 BFS）。
+每条师承边都带证据链接；抽检 50 条关系，50/50 可溯源。中文名仅在有公开证据时填写（当前 629 条证据记录（含知名学者通行译名 18，译名标「译」与本名区分；中文界面优先显示、支持中文搜索）。1,494 条中英简介（导师端点全量 + ≥2 篇学者全量，≥2 篇覆盖 1,110/1,110），领域标签含 rfid/rfic/trx（45/574/562 人，搜索 rf/rfic/RFID/TRX/transceiver/收发机互通）；人物卡带顶会顶刊库内计数（分 venue+一作/末位）。站点另有两人距离/共同祖先查询（师承图 BFS）与[排名板块](https://ai4icer.github.io/silicon-genealogy/rankings.html)（顶会+顶刊/顶会/顶刊/近五年活跃/学生数/一作/末位多榜单，十二领域筛选；库内覆盖计数，非全生涯记录、非学术质量排名）。
 Every mentorship edge carries an evidence link; in a spot check of 50
 relations, 50/50 traced back to a source. Chinese names are shown only
-where a public source verifies them (554 evidence records, including 18 established transliterations of well-known scholars, marked 译).
-1,349 bilingual bios (all advisor endpoints plus every scholar with
+where a public source verifies them (629 evidence records, including 18 established transliterations of well-known scholars, marked 译).
+1,494 bilingual bios (all advisor endpoints plus every scholar with
 >=2 in-library papers, 1,110/1,110 covered);
-field tags include rfid/rfic/trx (44/548/534 people;
+field tags include rfid/rfic/trx (45/574/562 people;
 rf/rfic/RFID/TRX/transceiver search aliases). Profile cards show top-venue counts within this library
-(per-venue, first/last-author split; not a full publication record,
-not a ranking). The site also offers advisor-graph distance /
-common-ancestor queries.
+(per-venue, first/last-author split). The site also offers advisor-graph
+distance / common-ancestor queries and a [rankings board](https://ai4icer.github.io/silicon-genealogy/rankings.html)
+(top-venue total / conferences / journals / recent-five-years / students /
+first-author / last-author, filterable by twelve fields; in-library
+coverage counts, not a full publication record, not a quality ranking).
 
 ## 这是什么 / What this is
 

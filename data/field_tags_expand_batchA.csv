@@ -1,0 +1,141 @@
+name,field
+Ruben Windey,power
+Ruben Windey,analog
+Elly De Pelecijn,power
+Elly De Pelecijn,analog
+Athanasios Ramkaj,adc
+Athanasios Ramkaj,analog
+Wouter Diels,analog
+Wouter Diels,rf
+Saurabh Agarwal,analog
+Saurabh Agarwal,rf
+Nicolas Butzen,power
+Nicolas Butzen,analog
+Filipe Baumgratz,rf
+Filipe Baumgratz,rfic
+Filipe Baumgratz,trx
+Filipe Baumgratz,analog
+Jeffrey Prinzie,analog
+Jeffrey Prinzie,pll
+Athanasios Sarafianos,power
+Athanasios Sarafianos,analog
+Hans Meyvaert,power
+Hans Meyvaert,analog
+Wouter Volkaerts,rf
+Wouter Volkaerts,rfic
+Wouter Volkaerts,analog
+Piet Callemeyn,power
+Piet Callemeyn,analog
+Henk Motte,analog
+Henk Motte,rf
+Michal Rakowski,analog
+Michal Rakowski,rf
+Maarten Tytgat,rf
+Maarten Tytgat,rfic
+Maarten Tytgat,analog
+Kameswaran Vengattaramane,pll
+Kameswaran Vengattaramane,analog
+Ying Cao,adc
+Ying Cao,analog
+Fridolin Michel,analog
+Fridolin Michel,adc
+Brecht Machiels,rf
+Brecht Machiels,rfic
+Brecht Machiels,analog
+Tom Van Breussegem,power
+Tom Van Breussegem,analog
+Hagen Marien,analog
+Xu Wu,adc
+Xu Wu,analog
+Christophe De Roover,rfid
+Christophe De Roover,rf
+Christophe De Roover,analog
+Jorg Daniels,adc
+Jorg Daniels,analog
+Pieter Palmers,adc
+Pieter Palmers,analog
+Filip Tavernier,analog
+Filip Tavernier,rf
+Filip Tavernier,adc
+Mike Wens,power
+Mike Wens,analog
+Koen Cornelissens,adc
+Koen Cornelissens,analog
+Pieter Crombez,rf
+Pieter Crombez,rfic
+Pieter Crombez,trx
+Pieter Crombez,analog
+Jean-Michel Redouté,analog
+Wim Vereecken,rf
+Wim Vereecken,rfic
+Wim Vereecken,trx
+Wim Vereecken,analog
+Wouter De Cock,pll
+Wouter De Cock,rf
+Wouter De Cock,rfic
+Wouter De Cock,analog
+Willem Laflere,rf
+Willem Laflere,rfic
+Willem Laflere,trx
+Willem Laflere,analog
+Raf Schoofs,adc
+Raf Schoofs,analog
+Bert Serneels,analog
+Carolien Hermans,analog
+Carolien Hermans,rf
+Philippe Coppejans,adc
+Philippe Coppejans,analog
+Patrick Reynaert,rf
+Patrick Reynaert,rfic
+Patrick Reynaert,analog
+Koen Mertens,rf
+Koen Mertens,rfic
+Koen Mertens,trx
+Koen Mertens,analog
+Libin Yao,adc
+Libin Yao,analog
+Jürgen Deveugele,adc
+Jürgen Deveugele,analog
+João Ramos,rf
+João Ramos,rfic
+João Ramos,analog
+Vesselin Vassilev,analog
+Vesselin Vassilev,rf
+Vesselin Vassilev,eda
+Paul Leroux,rf
+Paul Leroux,rfic
+Paul Leroux,analog
+Tim Piessens,analog
+Peter Vancorenland,rf
+Peter Vancorenland,rfic
+Peter Vancorenland,trx
+Peter Vancorenland,analog
+Anne Van Den Bosch,adc
+Anne Van Den Bosch,analog
+Koen Uyttenhove,adc
+Koen Uyttenhove,analog
+Carl De Ranter,rf
+Carl De Ranter,rfic
+Carl De Ranter,trx
+Carl De Ranter,analog
+Bram De Muer,pll
+Bram De Muer,rf
+Bram De Muer,rfic
+Bram De Muer,analog
+Jan Vandenbussche,analog
+Jan Vandenbussche,eda
+Yves Geerts,adc
+Yves Geerts,analog
+Mark Ingels,analog
+Mark Ingels,rf
+Augusto Marques,adc
+Augusto Marques,analog
+Vincenzo Peluso,adc
+Vincenzo Peluso,analog
+Jose Bastos,analog
+Jose Bastos,device
+Wim Dehaene,analog
+Wim Dehaene,digital
+Raf Roovers,adc
+Raf Roovers,analog
+Jose Silva-Martinez,analog

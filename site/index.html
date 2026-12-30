@@ -71,7 +71,7 @@
   </section>
   <aside id="card"></aside>
 </main>
-<footer><span id="foot"></span> · <a href="tree.html">师承文本树 / Advisor text tree</a></footer>
+<footer><span id="foot"></span> · <a href="tree.html">师承文本树 / Advisor text tree</a> · <a href="rankings.html">排名板块 / Rankings</a></footer>
 <script src="graph-data.js"></script>
 <script>
 const I18N = {
@@ -125,6 +125,8 @@ for (const e of (G.advisor_edges||[])){
   stuOf.get(e.advisor).push(e.student);
 }
 let center = (G.persons.find(p=>p.paper_count>=3) || G.persons[0] || {}).id;
+const _qp = new URLSearchParams(location.search).get("person");
+if (_qp && G.persons.some(p=>p.id===_qp)) center = _qp;
 let distPair = null;
 
 function resolveName(q){

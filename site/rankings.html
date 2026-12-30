@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>芯谱排名板块 / Silicon Genealogy Rankings</title>
+<style>
+body{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;margin:0;background:#faf7f2;color:#222}
+header{padding:20px 24px 8px}h1{margin:0 0 6px;font-size:24px}
+.note{max-width:980px;line-height:1.6;color:#444;font-size:14px}
+.controls{padding:12px 24px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+button,select{font-size:14px;padding:6px 12px;border:1px solid #c9b8a3;border-radius:16px;background:#fff;cursor:pointer}
+button.on{background:#b3541e;color:#fff;border-color:#b3541e}
+table{border-collapse:collapse;margin:8px 24px 32px;background:#fff;min-width:min(1100px,94vw)}
+th,td{border-bottom:1px solid #eee;padding:7px 10px;text-align:left;font-size:14px;vertical-align:top}
+th{background:#f3ece2}.num{font-weight:700;font-size:16px}.muted{color:#777;font-size:12px}
+a{color:#8a3d12;text-decoration:none}a:hover{text-decoration:underline}
+.chip{display:inline-block;background:#f3ece2;border-radius:10px;padding:1px 7px;margin:1px;font-size:12px}
+footer{padding:0 24px 24px;color:#666;font-size:13px}
+</style></head><body>
+<header>
+<h1 id="title">芯谱排名板块</h1>
+<p class="note" id="note"></p>
+</header>
+<div class="controls" id="boards"></div>
+<div class="controls"><label id="fieldLabel"></label><select id="field"></select>
+<button id="langBtn">EN</button><a href="index.html" id="home"></a></div>
+<table><thead><tr id="head"></tr></thead><tbody id="rows"></tbody></table>
+<footer id="foot"></footer>
+<script src="graph-data.js"></script>
+<script>
+const G=window.GRAPH||{persons:[],advisor_edges:[]};
+const FIELDS=["pll","analog","rf","rfic","rfid","trx","adc","power","serdes","digital","eda","device"];
+const students=new Map();
+for(const e of G.advisor_edges) students.set(e.advisor,(students.get(e.advisor)||0)+1);
+const vt=p=>p.venue_tier||{counts:{},conf:0,journal:0,total:0,first_author:0,last_author:0,recent_total:0,recent_conf:0,recent_journal:0,recent_counts:{}};
+const BOARDS=[
+ {k:"total",zh:"顶会+顶刊总计数榜",en:"Top-venue total",val:p=>vt(p).total},
+ {k:"conf",zh:"顶会榜",en:"Top conferences",val:p=>vt(p).conf},
+ {k:"journal",zh:"顶刊榜",en:"Top journals",val:p=>vt(p).journal},
+ {k:"recent",zh:"近五年活跃榜（2021–2026）",en:"Recent 5 years (2021–2026)",val:p=>vt(p).recent_total||0},
+ {k:"students",zh:"学生数榜（带证据师承边）",en:"Students (verified edges)",val:p=>students.get(p.id)||0},
+ {k:"first",zh:"一作榜",en:"First-author",val:p=>vt(p).first_author},
+ {k:"last",zh:"末位榜",en:"Last-author",val:p=>vt(p).last_author},
+];
+let lang="zh",board="total",field="all";
+const T={
+ zh:{title:"芯谱排名板块",field:"领域筛选",home:"← 返回谱系图",all:"全部领域",
+  note:"口径：以下均为库内覆盖计数——顶会/顶刊计数只覆盖图内入图论文（种子 PLL/VCO 调研库匹配的 1,275 篇，其中顶会顶刊 1,245 篇），学生数只计已核带证据师承边。这不是全生涯发表记录，也不是学术质量排名；同名存疑者不另计。顶会：ISSCC/VLSI/IEDM/CICC/ESSCIRC/A-SSCC/RFIC/ISCAS/DAC/ICCAD/DATE/ASP-DAC；顶刊：JSSC/TCAS-I/TCAS-II/TMTT/TCAD/TED/TVLSI。每榜 Top 100，可按十二领域筛选，点击姓名跳回谱系图人物卡。",
+  head:["#","学者","计数","明细（顶会/顶刊/一作/末位/近五年/学生）","机构","领域","年份范围"],
+  foot:"芯谱 Silicon Genealogy · 数据随构建生成 · 中性呈现，不作人品评价"},
+ en:{title:"Silicon Genealogy Rankings",field:"Field",home:"← Back to genealogy",all:"All fields",
+  note:"Method: all figures are in-library coverage counts. Top-venue counts cover only papers in this graph (1,275 matched from the PLL/VCO seed survey, 1,245 of them top-venue); student counts cover only verified mentorship edges with evidence. This is not a full publication record and not a ranking of academic quality; ambiguous same-name attributions are not separately counted. Conferences: ISSCC/VLSI/IEDM/CICC/ESSCIRC/A-SSCC/RFIC/ISCAS/DAC/ICCAD/DATE/ASP-DAC. Journals: JSSC/TCAS-I/TCAS-II/TMTT/TCAD/TED/TVLSI. Top 100 per board, filterable by twelve fields; click a name to open the profile.",
+  head:["#","Scholar","Count","Detail (conf/journal/first/last/recent/students)","Institution","Fields","Years"],
+  foot:"Silicon Genealogy · generated at build time · neutral presentation"}};
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function disp(p){return (lang==="zh"&&p.name_zh)?`${p.name_zh}${p.name_zh_type==="transliteration"?"（译）":""} (${p.name})`:p.name}
+function render(){
+ const t=T[lang];document.documentElement.lang=lang==="zh"?"zh-CN":"en";
+ document.getElementById("title").textContent=t.title;
+ document.getElementById("note").textContent=t.note;
+ document.getElementById("fieldLabel").textContent=t.field;
+ document.getElementById("home").textContent=t.home;
+ document.getElementById("foot").textContent=t.foot;
+ document.getElementById("langBtn").textContent=lang==="zh"?"EN":"中文";
+ document.getElementById("boards").innerHTML=BOARDS.map(b=>
+  `<button data-k="${b.k}" class="${b.k===board?"on":""}">${esc(lang==="zh"?b.zh:b.en)}</button>`).join("");
+ document.querySelectorAll("#boards button").forEach(x=>x.onclick=()=>{board=x.dataset.k;render()});
+ const sel=document.getElementById("field");
+ sel.innerHTML=`<option value="all">${t.all}</option>`+FIELDS.map(f=>`<option ${f===field?"selected":""}>${f}</option>`).join("");
+ sel.value=field; sel.onchange=()=>{field=sel.value;render()};
+ document.getElementById("head").innerHTML=t.head.map(h=>`<th>${esc(h)}</th>`).join("");
+ const b=BOARDS.find(x=>x.k===board);
+ const rows=G.persons.filter(p=>field==="all"||(p.fields||[]).includes(field))
+  .map(p=>[b.val(p),p]).filter(x=>x[0]>0)
+  .sort((a,c)=>c[0]-a[0]||c[1].paper_count-a[1].paper_count).slice(0,100);
+ document.getElementById("rows").innerHTML=rows.map(([v,p],i)=>{const x=vt(p);
+  const detail=`${x.conf}/${x.journal}/${x.first_author}/${x.last_author}/${x.recent_total||0}/${students.get(p.id)||0}`
+   +Object.entries(x.counts||{}).slice(0,5).map(([k,n])=>` · ${k} ${n}`).join("");
+  const yrs=x.year_min?`${x.year_min}–${x.year_max}`:"";
+  return `<tr><td>${i+1}</td><td><a href="index.html?person=${encodeURIComponent(p.id)}">${esc(disp(p))}</a></td>`
+  +`<td class="num">${v}</td><td>${esc(detail)}</td><td>${esc((p.institutions||[])[0]||"")}</td>`
+  +`<td>${(p.fields||[]).map(f=>`<span class="chip">${esc(f)}</span>`).join("")}</td><td class="muted">${yrs}</td></tr>`}).join("");
+}
+document.getElementById("langBtn").onclick=()=>{lang=lang==="zh"?"en":"zh";render()};
+render();
+</script></body></html>

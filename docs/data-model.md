@@ -40,3 +40,12 @@
 种子：PLL/VCO 调研库 1,295 篇。补全：Crossref（当前默认）/ OpenAlex
 （`--source openalex`，共享 IP 预算受限时自动硬停不重试）。
 只用开放元数据与公开页面，不爬封闭数据库。
+
+## 排名板块口径（site/rankings.html）
+多榜单而非单一总分：顶会+顶刊总计数、顶会、顶刊、近五年活跃
+（2021–2026 顶会顶刊计数，venue_tier.recent_*）、学生数（带证据
+师承边计数）、一作、末位；每榜 Top 100，可按十二领域
+（pll/analog/rf/rfic/rfid/trx/adc/power/serdes/digital/eda/device）筛选。
+全部为库内覆盖计数（图内入图论文 + 已核师承边），非全生涯发表
+记录、非学术质量排名；同名存疑不另计。纯前端静态，数据随
+build_graph.py 构建生成（site/graph-data.js）。
