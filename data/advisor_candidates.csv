@@ -7,10 +7,10 @@ Zhao Zhang 0004,Nanjian Wu,5,0,inferred_candidate,L2_candidate,https://doi.org/1
 Sho Ikeda,Kazuya Masu,5,1,inferred_candidate,L2_candidate,https://doi.org/10.1109/jssc.2016.2637001 ; https://doi.org/10.1109/vlsic.2016.7573548 ; https://doi.org/10.1109/asscc.2014.7008936 ; https://doi.org/10.1109/rfic.2013.6569625 ; https://doi.org/10.1109/asscc.2012.6570785
 Mark A. Ferriss,Daniel J. Friedman,5,0,inferred_candidate,L2_candidate,https://doi.org/10.1109/isscc.2016.7417974 ; 10.9 A 13.1-to-28GHz fractional-N PLL in 32nm SOI CMOS with a ΔΣ noise-cancellation scheme. ; https://doi.org/10.1109/jssc.2014.2299273 ; https://doi.org/10.1109/jssc.2013.2239114 ; An integral path self-calibration scheme for a 20.1-26.7GHz dual-loop PLL in 32nm SOI CMOS.
 I-Ting Lee,Shen-Iuan Liu,5,1,inferred_candidate,L2_candidate,https://doi.org/10.1109/tcsii.2013.2268640 ; https://doi.org/10.1109/tvlsi.2012.2186990 ; https://doi.org/10.1109/tcsi.2013.2252715 ; https://doi.org/10.1109/tcsii.2012.2188474 ; https://doi.org/10.1109/jssc.2012.2209810
-Depeng Sun,Zhangming Zhu,4,3,inferred_candidate,L2_candidate,https://doi.org/10.1109/isscc49661.2025.10904662 ; https://doi.org/10.1109/isscc49661.2025.10904662 ; https://doi.org/10.1109/tmtt.2022.3145369 ; https://doi.org/10.1109/cicc65509.2026.11509466
+Depeng Sun,Zhangming Zhu,4,4,inferred_candidate,L2_candidate,https://doi.org/10.1109/isscc49661.2025.10904662 ; https://doi.org/10.1109/isscc49661.2025.10904662 ; https://doi.org/10.1109/tmtt.2022.3145369 ; https://doi.org/10.1109/cicc65509.2026.11509466
 Xinyu Shen,Liyuan Liu,4,4,inferred_candidate,L2_candidate,https://doi.org/10.1109/isscc49661.2025.10904612 ; https://doi.org/10.1109/cicc60959.2024.10529090 ; https://doi.org/10.1109/esscirc59616.2023.10268691 ; https://doi.org/10.1109/esscirc59616.2023.10268691
-Haoming Zhang,Tetsuya Iizuka,4,2,inferred_candidate,L2_candidate,https://doi.org/10.1109/isscc49661.2025.10904516 ; https://doi.org/10.1109/jssc.2025.3595657 ; https://doi.org/10.1109/jssc.2024.3516139 ; https://doi.org/10.1109/isscc49663.2026.11409292
-Weichen Tao,Yizhe Hu,4,3,inferred_candidate,L2_candidate,https://doi.org/10.1109/jssc.2025.3558534 ; https://doi.org/10.1109/esserc62670.2024.10719460 ; https://doi.org/10.23919/vlsitechnologyandcir57934.2023.10185415 ; https://doi.org/10.1109/jssc.2025.3566271
+Haoming Zhang,Tetsuya Iizuka,4,3,inferred_candidate,L2_candidate,https://doi.org/10.1109/isscc49661.2025.10904516 ; https://doi.org/10.1109/jssc.2025.3595657 ; https://doi.org/10.1109/jssc.2024.3516139 ; https://doi.org/10.1109/isscc49663.2026.11409292
+Weichen Tao,Yizhe Hu,4,4,inferred_candidate,L2_candidate,https://doi.org/10.1109/jssc.2025.3558534 ; https://doi.org/10.1109/esserc62670.2024.10719460 ; https://doi.org/10.23919/vlsitechnologyandcir57934.2023.10185415 ; https://doi.org/10.1109/jssc.2025.3566271
 Juyeop Kim,Jaehyouk Choi,4,0,inferred_candidate,L2_candidate,https://doi.org/10.1109/jssc.2023.3297618 ; https://doi.org/10.1109/isscc42613.2021.9365815 ; A 76fsrms Jitter and -40dBc Integrated-Phase-Noise 28-to-31GHz Frequency Synthesizer Based on Digital Sub-Sampling PLL Using Optimally Spaced Voltage Comparators and Background Loop-Gain Optimization. ; https://doi.org/10.1109/jssc.2019.2936765
 Yu Zhao 0056,Behzad Razavi,4,3,inferred_candidate,L2_candidate,https://doi.org/10.1109/jssc.2022.3225105 ; https://doi.org/10.1109/jssc.2022.3220547 ; https://doi.org/10.1109/isscc42614.2022.9731747 ; https://doi.org/10.23919/vlsicircuits52068.2021.9492419
 Jiang Gong,Masoud Babaie,4,0,inferred_candidate,L2_candidate,https://doi.org/10.1109/jssc.2022.3223629 ; https://doi.org/10.1109/jssc.2021.3105335 ; https://doi.org/10.1109/cicc51472.2021.9431541 ; https://doi.org/10.1109/rfic.2018.8429041
@@ -29,8 +29,8 @@ Teerachot Siriburanon,Akira Matsuzawa,4,1,inferred_candidate,L2_candidate,https:
 Wei Deng 0001,Akira Matsuzawa,4,0,inferred_candidate,L2_candidate,14.1 A 0.048mm2 3mW synthesizable fractional-N PLL with a soft injection-locking technique. ; https://doi.org/10.1109/jssc.2014.2348311 ; 15.1 A 0.0066mm2 780μW fully synthesizable PLL with a current-output DAC and an interpolative phase-coupled oscillator using edge-injection technique. ; https://doi.org/10.1109/esscirc.2012.6341293
 Minyoung Song,Chulwoo Kim,4,0,inferred_candidate,L2_candidate,https://doi.org/10.1109/tvlsi.2012.2227068 ; https://doi.org/10.1109/tcsi.2013.2265975 ; https://doi.org/10.1109/cicc.2009.5280849 ; https://doi.org/10.1109/cicc.2008.4672119
 Amr Elshazly,Pavan Kumar Hanumolu,4,0,inferred_candidate,L2_candidate,https://doi.org/10.1109/isscc.2012.6176993 ; A 1.5GHz 1.35mW -112dBc/Hz in-band noise digital phase-locked loop with 50fs/mV supply-noise sensitivity. ; https://doi.org/10.1109/isscc.2011.5746233 ; https://doi.org/10.1109/jssc.2011.2162912
-Pietro Salvi,Salvatore Levantino,3,2,inferred_candidate,L2_candidate,https://doi.org/10.1109/jssc.2024.3501196 ; https://doi.org/10.1109/cicc60959.2024.10529003 ; https://doi.org/10.1109/isscc49663.2026.11409352
-Yanchao Liu,Ronghua Ni,3,1,inferred_candidate,L2_candidate,https://doi.org/10.1109/cicc63670.2025.10983724 ; https://doi.org/10.1109/isscc49663.2026.11409271 ; https://doi.org/10.1109/jssc.2026.3735859
+Pietro Salvi,Salvatore Levantino,3,3,inferred_candidate,L2_candidate,https://doi.org/10.1109/jssc.2024.3501196 ; https://doi.org/10.1109/cicc60959.2024.10529003 ; https://doi.org/10.1109/isscc49663.2026.11409352
+Yanchao Liu,Ronghua Ni,3,3,inferred_candidate,L2_candidate,https://doi.org/10.1109/cicc63670.2025.10983724 ; https://doi.org/10.1109/isscc49663.2026.11409271 ; https://doi.org/10.1109/jssc.2026.3735859
 Pratap Tumkur Renukaswamy,Jan Craninckx,3,2,inferred_candidate,L2_candidate,https://doi.org/10.1109/jssc.2023.3331519 ; https://doi.org/10.1109/isscc42615.2023.10067404 ; https://doi.org/10.1109/jssc.2020.3021311
 Zhong Gao,Masoud Babaie,3,3,inferred_candidate,L2_candidate,https://doi.org/10.1109/jssc.2024.3393478 ; https://doi.org/10.1109/jssc.2022.3209338 ; https://doi.org/10.1109/isscc42614.2022.9731561
 Suneui Park,Jaehyouk Choi,3,2,inferred_candidate,L2_candidate,https://doi.org/10.1109/jssc.2022.3210212 ; https://doi.org/10.1109/jssc.2021.3123156 ; https://doi.org/10.1109/asscc.2017.8240283
@@ -59,24 +59,24 @@ Dingxin Xu,Kenichi Okada,2,2,inferred_candidate,L2_candidate,https://doi.org/10.
 Xiangjian Kong,Chunbing Guo,2,2,inferred_candidate,L2_candidate,https://doi.org/10.1109/jssc.2025.3532504 ; https://doi.org/10.1109/vlsitechnologyandcir46783.2024.10631552
 Li Wang,C. Patrick Yue,2,2,inferred_candidate,L2_candidate,https://doi.org/10.1109/jssc.2024.3488277 ; https://doi.org/10.23919/vlsitechnologyandcir57934.2023.10185269
 Michele Rossoni,Salvatore Levantino,2,2,inferred_candidate,L2_candidate,https://doi.org/10.1109/jssc.2024.3469556 ; https://doi.org/10.1109/isscc49657.2024.10454388
-Stefano Gallucci,Salvatore Levantino,2,1,inferred_candidate,L2_candidate,https://doi.org/10.1109/jssc.2025.3618958 ; https://doi.org/10.1109/cicc65509.2026.11509462
+Stefano Gallucci,Salvatore Levantino,2,2,inferred_candidate,L2_candidate,https://doi.org/10.1109/jssc.2025.3618958 ; https://doi.org/10.1109/cicc65509.2026.11509462
 Dihang Yang,Reed Parker,2,1,inferred_candidate,L2_candidate,https://doi.org/10.1109/jssc.2025.3548028 ; https://doi.org/10.1109/rfic51843.2021.9490409
-Chawin Khongprasongsiri,Teerachot Siriburanon,2,1,inferred_candidate,L2_candidate,https://doi.org/10.23919/vlsitechnologyandcir65189.2025.11074797 ; https://doi.org/10.1109/jssc.2026.3721352
+Chawin Khongprasongsiri,Teerachot Siriburanon,2,2,inferred_candidate,L2_candidate,https://doi.org/10.23919/vlsitechnologyandcir65189.2025.11074797 ; https://doi.org/10.1109/jssc.2026.3721352
 Ningyuan Zhang,Huailin Liao,2,2,inferred_candidate,L2_candidate,https://doi.org/10.23919/vlsitechnologyandcir65189.2025.11074790 ; https://doi.org/10.1109/esserc62670.2024.10719581
-Daxu Zhang,Kenichi Okada 0001,2,1,inferred_candidate,L2_candidate,https://doi.org/10.1109/cicc63670.2025.10983671 ; https://doi.org/10.1109/jssc.2026.3706350
-Yongqi Hu,Xufeng Kou,2,1,inferred_candidate,L2_candidate,https://doi.org/10.1109/cicc63670.2025.10983717 ; https://doi.org/10.1109/jssc.2026.3725003
-Mahmoud A. Khalil,Pavan Kumar Hanumolu,2,1,inferred_candidate,L2_candidate,https://doi.org/10.1109/isscc49657.2024.10454445 ; https://doi.org/10.1109/jssc.2026.3683111
+Daxu Zhang,Kenichi Okada 0001,2,2,inferred_candidate,L2_candidate,https://doi.org/10.1109/cicc63670.2025.10983671 ; https://doi.org/10.1109/jssc.2026.3706350
+Yongqi Hu,Xufeng Kou,2,2,inferred_candidate,L2_candidate,https://doi.org/10.1109/cicc63670.2025.10983717 ; https://doi.org/10.1109/jssc.2026.3725003
+Mahmoud A. Khalil,Pavan Kumar Hanumolu,2,2,inferred_candidate,L2_candidate,https://doi.org/10.1109/isscc49657.2024.10454445 ; https://doi.org/10.1109/jssc.2026.3683111
 Seheon Jang,Jaehyouk Choi,2,1,inferred_candidate,L2_candidate,https://doi.org/10.1109/isscc49657.2024.10454495 ; https://doi.org/10.1109/jssc.2024.3456105
 Francesco Tesolin,Salvatore Levantino,2,2,inferred_candidate,L2_candidate,https://doi.org/10.1109/jssc.2024.3460178 ; https://doi.org/10.1109/jssc.2023.3272483
 Liqun Feng,Zhihua Wang 0001,2,2,inferred_candidate,L2_candidate,https://doi.org/10.1109/jssc.2023.3343952 ; https://doi.org/10.1109/a-sscc58667.2023.10347998
-Zonglin Ye,Zheng Wang 0050,2,1,inferred_candidate,L2_candidate,https://doi.org/10.1109/jssc.2023.3339679 ; https://doi.org/10.1109/isscc49663.2026.11408980
-Riccardo Moleri,Salvatore Levantino,2,1,inferred_candidate,L2_candidate,https://doi.org/10.1109/vlsitechnologyandcir46783.2024.10631343 ; https://doi.org/10.1109/jssc.2026.3663074
+Zonglin Ye,Zheng Wang 0050,2,2,inferred_candidate,L2_candidate,https://doi.org/10.1109/jssc.2023.3339679 ; https://doi.org/10.1109/isscc49663.2026.11408980
+Riccardo Moleri,Salvatore Levantino,2,2,inferred_candidate,L2_candidate,https://doi.org/10.1109/vlsitechnologyandcir46783.2024.10631343 ; https://doi.org/10.1109/jssc.2026.3663074
 Yiqing Xu,Liyuan Liu,2,2,inferred_candidate,L2_candidate,https://doi.org/10.1109/a-sscc60305.2024.10848887 ; https://doi.org/10.1109/a-sscc60305.2024.10848887
 Yongwoo Jo,Jaehyouk Choi,2,1,inferred_candidate,L2_candidate,https://doi.org/10.1109/isscc42615.2023.10067748 ; https://doi.org/10.1109/jssc.2023.3321837
 Junjun Qiu,Kenichi Okada 0001,2,1,inferred_candidate,L2_candidate,https://doi.org/10.1109/isscc42615.2023.10067516 ; https://doi.org/10.1109/isscc42613.2021.9365861
 Zunsong Yang,Tetsuya Iizuka,2,2,inferred_candidate,L2_candidate,https://doi.org/10.23919/vlsitechnologyandcir57934.2023.10185259 ; https://doi.org/10.1109/vlsitechnologyandcir46769.2022.9830382
 Wen Chen,Xun Luo,2,2,inferred_candidate,L2_candidate,https://doi.org/10.1109/cicc57935.2023.10121208 ; https://doi.org/10.1109/rfic54546.2022.9863104
-Yixi Li,Liyuan Liu,2,1,inferred_candidate,L2_candidate,https://doi.org/10.1109/a-sscc58667.2023.10347983 ; https://doi.org/10.1109/isscc49663.2026.11408963
+Yixi Li,Liyuan Liu,2,2,inferred_candidate,L2_candidate,https://doi.org/10.1109/a-sscc58667.2023.10347983 ; https://doi.org/10.1109/isscc49663.2026.11408963
 Hyojun Kim,Deog-Kyoon Jeong,2,2,inferred_candidate,L2_candidate,https://doi.org/10.1109/isscc42614.2022.9731714 ; https://doi.org/10.1109/jssc.2022.3148174
 Chanwoong Hwang,Jaehyouk Choi,2,2,inferred_candidate,L2_candidate,https://doi.org/10.1109/isscc42614.2022.9731646 ; https://doi.org/10.1109/jssc.2022.3141782
 Dihang Yang,Weiyu Leng,2,1,inferred_candidate,L2_candidate,https://doi.org/10.1109/isscc42614.2022.9731628 ; https://doi.org/10.1109/jssc.2022.3209614
@@ -89,4 +89,5 @@ Minseob Lee,Jae-Yoon Sim,2,2,inferred_candidate,L2_candidate,https://doi.org/10.
 Xiang Gao 0028,Li Lin 0009,2,1,inferred_candidate,L2_candidate,https://doi.org/10.1109/isscc.2016.7417963 ; https://doi.org/10.1109/isscc.2015.7062978
 Sangwoo Han,Jongsun Kim,2,1,inferred_candidate,L2_candidate,https://doi.org/10.1109/asscc.2013.6691052 ; https://doi.org/10.1109/ipec.2012.6522683
 Subhanshu Gupta,David J. Allstot,2,1,inferred_candidate,L2_candidate,https://doi.org/10.1109/jssc.2012.2185530 ; https://doi.org/10.1109/rfic.2011.5940594
-Feifan Hong,Teerachot Siriburanon,2,1,inferred_candidate,L2_candidate,https://doi.org/10.1109/jssc.2025.3640957 ; https://doi.org/10.1109/vlsitechnologyandcir65830.2026.11577587
+Feifan Hong,Teerachot Siriburanon,2,2,inferred_candidate,L2_candidate,https://doi.org/10.1109/jssc.2025.3640957 ; https://doi.org/10.1109/vlsitechnologyandcir65830.2026.11577587
+Haoran Li 0016,Jun Yin 0001,2,2,inferred_candidate,L2_candidate,https://doi.org/10.1109/jssc.2025.3629876 ; https://doi.org/10.1109/cicc65509.2026.11509587

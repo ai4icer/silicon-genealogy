@@ -4,12 +4,12 @@
  "matched_papers": 1275,
  "persons": 3601,
  "coauthor_edges": 12560,
- "advisor_edges_verified": 487,
+ "advisor_edges_verified": 492,
  "stub_persons": 325,
  "persons_ge2_papers": 1110,
- "institutions_covered": 216,
- "name_zh_count": 90,
- "name_zh_endpoint_count": 45,
+ "institutions_covered": 232,
+ "name_zh_count": 213,
+ "name_zh_endpoint_count": 51,
  "top_persons": [
   {
    "name": "Robert Bogdan Staszewski",

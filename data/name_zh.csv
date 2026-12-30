@@ -1,78 +1,195 @@
 name,name_zh,evidence_url,evidence_note
+Anding Zhu,祝安定,https://news.uestc.edu.cn/info/1015/30595.htm,電子科技大學中文新聞明載「Anding Zhu (祝安定)」，都柏林大學學院教授、IEEE Fellow，射頻功率放大器/非線性建模方向，與其 CSL/ADPLL 論文作者身份一致。
+Baoyong Chi,池保勇,https://icas.tsinghua-sz.edu.cn/WebPeople/Detail/105,清华集成电路学院教授页作「池保勇」并列 Baoyong Chi 署名论文；射频毫米波与模拟集成电路方向与名单一致
+Bo Li,李博,https://patentimages.storage.googleapis.com/a6/fa/8c/52be9933aeaf85/CN119182364B.pdf,中科院微电子所专利 CN119182364B 发明人含「李博」；与名单 SSPLL 论文共同作者张卫东、闫薇薇、孟祥鹤同专利对应；同所抗辐射方向另有同名李博为不同人
 Bowen Wang,汪博闻,https://web.xidian.edu.cn/zhmzhu/team.html,西安电子科技大学朱樟明团队整表讲师作「汪博闻」；其清华大学博士期间为王志华团队 UWB 方向（专利 CN113037303B 发明人含汪博闻），与 Bowen Wang 在西安电子科技大学的 UWB/PLL 论文署名对应
+C. Patrick Yue,俞捷,https://seng.hkust.edu.hk/about/people/faculty/chik-patrick-yue,港科大教师页作「Chik Patrick YUE 俞捷」；简历署名 C. Patrick Yue；与名单机构方向一致
+Che-Fu Liang,梁哲夫,https://tdr.lib.ntu.edu.tw/handle/123456789/25232?locale=en,台大博硕论文库作「Che-Fu Liang 梁哲夫」，导师劉深淵，PLL/频率合成器/CDR 博士论文，与名单方向一致
+Cheng-En Liu,劉丞恩,https://tdr.lib.ntu.edu.tw/handle/123456789/60932,台大学位论文库作 Authors「Cheng-En Liu 劉丞恩」指導教授林宗賢关键词含鎖相迴路；繁体原样
+Cheong Ngai,張毅,https://fca.mpu.edu.mo/zh-hant/about/academic-staff,澳門理工大學中文學術人員整表列「張毅 / 教授 / 明德樓 M520」，同頁聯絡欄 M520 辦公室郵箱為 ncheong@mpu.edu.mo（Ngai Cheong），英文頁對應 CHEONG NGAI；以同辦公室+郵箱前綴配對確認，endpoint 條目無方向欄，在此披露配對邏輯。
 Chi-Hang Chan,陳知行,https://ime.um.edu.mo/category/people/faculty/,澳门大学微电子研究院教职员整表作「陳知行 Chi-Hang Chan」，与名单机构一致
+Chi-Huan Chiang,蔣季寰,http://tdr.lib.ntu.edu.tw/jspui/handle/123456789/18590?locale=en,台大博碩士論文庫作者欄「Chi-Huan Chiang 蔣季寰」，指導教授劉深淵，2014碩士論文為數位 MDLL 與具頻寬校正之數位 BBPLL，與名單 BBDPLL/DLL/BBPLL 方向一致。
+Chia-Min Chen,陳家敏,https://ir.lib.nycu.edu.tw/handle/11536/103434?locale=en,阳明交大机构典藏专利条目作者作「陳家敏、洪崇智」低压降电压稳压器；同库期刊条目作 Chia-Min Chen 与 Chung-Chih Hung；同导师同方向对应；繁体原样
+Chien-Nan Jimmy Liu,劉建男,https://iee.nycu.edu.tw/tw/teacher/p1.php?num=84&page=1&kind=8,"陽明交通大學電子研究所師資頁標題「劉建男 (Liu, Chien-Nan Jimmy) 教授」，類比/混合訊號建模與合成方向，曾任中央大學，與論文作者身份一致。"
+Chih-Hsiang Chang,張智翔,"https://etds.lib.nchu.edu.tw/thesis/search/?query_term=頻率合成器&query_field=ckeyword&query_op=&match_type=phrase&filter_bool=and&filter_term=""楊清淵""&filter_field=cadvisor.raw&filter_op=term&filter_bool=and&filter_term=""楊清淵""&filter_field=cadvisor.raw&filter_op=term",中興大學学位论文系统博士论文列表作「研究生：張智翔 指導教授：楊清淵」高速頻率合成器，与 Chih-Hsiang Chang 同组 CPPLL 署名一致
+Chih-Kong Ken Yang,楊志剛,https://en.wikipedia.org/wiki/Chih-Kong_Ken_Yang,英文維基條目首句「Chih-Kong Ken Yang (Chinese: 楊志剛…)」，UCLA 電機教授、Stanford 學碩博士，與名單 UCLA ECE 機構一致；未找到機構中文頁，此為本批唯一百科來源，身份無歧義故填並在此披露。
+Chih-Lu Wei,魏志旅,https://tdr.lib.ntu.edu.tw/handle/123456789/18584?locale=en,台大博碩士論文庫作者欄「Chih-Lu Wei 魏志旅」，指導教授劉深淵，2014碩士論文為次諧波注入鎖相迴路與 ΔΣ TDC 數位 PLL，與名單 DPLL/ILPLL 方向一致。
+Chin-Cheng Kuo,郭晉誠,http://mseda.iee.nycu.edu.tw/alumni/graduate_members.html,劉建男實驗室校友名人錄列「郭晉誠 Casey (97學年度博士班畢業)」，論文題目 Bottom-up PLL Behavioral Modeling for Supply Noise Interactions，郵箱 chincheng.casey@gmail.com，以 chincheng 拼音+PLL 建模題目配對，與其電源雜訊 PLL 行為建模論文一致；注意大同大學同名郭晉誠（模糊控制）為另一人，未採用。
+Chin-Yang Wu,吳青陽,https://tdr.lib.ntu.edu.tw/handle/123456789/58697?locale=en,台大博碩士論文庫作者欄「Chin-Yang Wu 吳青陽」，指導教授李致毅，2014碩士論文含注入式鎖相迴路有線收發器，與其台積電 injection-type PLL 作者身份一致。
+Ching-Yuan Yang,楊清淵,https://etds.lib.nchu.edu.tw/thesis/detail/f1296b64c5747818ababaf76c4b3489e/,中興大學学位论文系统作「指導教授：楊清淵 Ching-Yuan Yang」，ADPLL 论文，与名单方向一致
+Chua-Chin Wang,王朝欽,https://rpb64.nsysu.edu.tw/p/404-1220-146871.php?Lang=zh-tw,國立中山大學計畫成員頁明載「王朝欽 Chua-Chin Wang」，電機系、積體電路設計專長，繁體寫法按台灣機構來源原樣（大陸講座頁作簡體「王朝钦」）。
+Chun-Hsing Li,李俊興,https://thz.ee.ntu.edu.tw/member/principal-investigator/,台大电机系 THz 实验室 PI 页作「Chun-Hsing Li 李俊興」；繁体原样
+Chun-Pang Wu,吳駿邦,https://tdr.lib.ntu.edu.tw/handle/123456789/33166?locale=en,学位论文库：台大博硕士论文库作「Chun-Pang Wu 吳駿邦」，指导教授曹恆偉，2006年博士论文（PGA/RSSI），与名单台大PLL论文及合作者一致
 Chunbing Guo,郭春炳,https://sme.gdut.edu.cn/info/1063/3028.htm,"广东工业大学集成电路学院中文页作「郭春炳教授」，低抖动锁相环研究，参考文献署名 Guo, Chunbing，与名单机构一致"
+Chung-Chih Hung,洪崇智,https://cm.nycu.edu.tw/teachers.php?pa=getItem&teacher_id=290&locale=tw,阳明交大电信工程研究所合聘教授页作「洪崇智」并含英文简历 Chung-Chih Hung；繁体原样
+Chunqi Shi,石春琦,https://xblk.ecnu.edu.cn/CN/lexeme/showArticleByLexeme.do?articleID=26370,华东师范大学学报中英对照署名作「石春琦／Chunqi SHI」；与名单机构方向一致
+Dai-En Jhou,周代恩,https://tdr.lib.ntu.edu.tw/handle/123456789/7797?mode=simple,学位论文库：台大博硕士论文库作「Dai-En Jhou 周代恩」，指导教授李泰成，2017年MDLL小数分频频率合成器论文，与名单方向直接对应
+Dawei Ye,叶大蔚,http://faculty.hust.edu.cn/yedaywei/zh_CN/index.htm,机构中文主页：华中科技大学集成电路学院页题「叶大蔚」（蔚，非大伟），研究员，复旦博士2018–2021、隆德硕士，方向含PLL/ILCM/TDC/DTC，英文页作Dawei Ye且履历相同
 Depeng Sun,孙德鹏,https://web.xidian.edu.cn/zhmzhu/team.html,西安电子科技大学朱樟明团队整表副高作「孙德鹏」，与名单机构一致
+Dongsheng Liu,刘冬生,http://faculty.hust.edu.cn/liudongsheng/en/index.htm,机构主页：华中科技大学集成电路学院教授页正文作「刘冬生，华中科技大学集成电路学院教授」，名单PLL论文为该校课题组（Ang Hu、Kefeng Zhang、Xuecheng Zou）合作
+Fa Foster Dai,代伐,https://www.jos.ac.cn/fileBDTXB/oldPDF/11050501.pdf,Journal of Semiconductors 中英对照署名作「Fa Foster Dai(代伐)」，Auburn University；作「代伐」非「戴发」
+Fanyi Meng,孟凡易,http://faculty.tju.edu.cn/186297/zh_CN/index.htm,机构中文主页：天津大学微电子学院教授「孟凡易」（凡易，非凡溢/繁怡；孟繁怡为另一人），南洋理工大学IC博士，毫米波/太赫兹方向，著作列表含Fanyi Meng，与名单级联PLL（南洋理工时期）一致
+Feng Bu,步枫,https://aics.xidian.edu.cn/info/1007/1312.htm,西电重点实验室新闻作第一作者「步枫」并附英文论文信息 Feng Bu；朱樟明团队采样 PLL 方向一致；注意不是卜锋
 Fujian Lin,林福堅,https://ime.um.edu.mo/zh-hans/people-zh-hant/fujian-lin-2/,澳门大学微电子研究院人员页作「林福堅 Fujian LIN」，2014年博士毕业，低功耗宽带无线接收机论文
 Fujiang Lin,林福江,https://leinao.ustc.edu.cn/2021/0430/c25925a483553/page.htm,中国科学技术大学页面作「林福江」，信息学院教授，邮箱 linfj，射频建模与芯片设计方向，与名单机构一致
 Gaofeng Jin,金高锋,https://patentimages.storage.googleapis.com/ab/52/84/bac1f2e66afbbf/CN110798207A.pdf,浙江大学专利 CN110798207A 发明人作「高翔、罗鲍、金高锋」，锁相环带宽拓展电路，与名单机构一致；个别活动报道误作「金高峰」，以专利发明人名单为准
 Guike Li,李贵柯,https://iopscience.iop.org/issue/1674-1056/33/2,Chinese Physics B 第33卷第2期目录中英对照署名作「Gui-Ke Li (李贵柯)」，与同团队张钊、吴南健、刘力源等共同署名，与名单机构一致；作「贵柯」非「贵科」
 Haikun Jia,贾海昆,https://www.ime.tsinghua.edu.cn/info/1025/1571.htm,清华大学集成电路学院中文页作「贾海昆」，毫米波/太赫兹集成电路方向，代表作含与 Zhihua Wang 等合作的 VCO/PLL 论文，与名单机构一致
+Hanjun Jiang,姜汉钧,https://www.sic.tsinghua.edu.cn/info/1014/1814.htm,清華大學集成電路學院中文師資頁「姜汉钧」，模擬/射頻集成電路方向，頁內著作列 Hanjun Jiang，與名單清華微電子所機構一致。
+Hao Min,闵昊,https://sme.fudan.edu.cn/60/b4/c31133a352436/page.htm,复旦微电子学院教师页作「闵昊」并列 Hao Min 署名代表论文；与名单机构方向一致
 Hao Xu,许灏,http://sme.fudan.edu.cn/6b/47/c31156a420679/page.htm,复旦大学微电子学院教师页作「许灏」，青年研究员，代表作含 H. Xu 与闫娜合作的 PLL 论文，与名单机构一致；作「许灏」非「徐浩」
+Hao Yu,余浩,https://sme.sustech.edu.cn/index/teacher/neiye/id/33.html,南方科技大學中文師資頁「余浩教授」：復旦學士、UCLA 博士、2010–2017 新加坡南洋理工助理教授/VIRTUS 主任，代表作署名 Hao Yu，與其在 NTU/復旦的 PLL 論文軌跡一致（非「于浩」）。
+Haoyuan Gao,高皓原,https://c.91souke.com/extdomains/patentimages.storage.googleapis.com/2c/ed/47/3ceebbc4254c20/CN117579059A.pdf,复旦大学专利 CN117579059A 发明人作「许灏 闫娜 高皓原」环形振荡器锁相环；与闫娜组 PLL 论文对应；注意不是高浩元
 Haoyun Jiang,姜皓云,https://patents.google.com/patent/CN114153136A/en,北京大学专利 CN114153136A 发明人作「刘军华、姜皓云、宿小磊、廖怀林」，数字时间转换器方向，与名单机构一致；作「皓云」非「昊云」
 He-Gong Wei,魏和功,https://ime.um.edu.mo/zh-hans/category/people-zh-hans/page/7/,澳门大学微电子研究院中文人员页作「魏和功 He Gong WEI」，2011年博士毕业，SAR ADC 论文，后任职 Silicon Labs 并曾于 UCLA 博士后
+Hen-Wai Tsao,曹恆偉,https://www.ee.ntu.edu.tw/publist1.php?id=17,机构主页：台大电机系页题「Publication List of 曹恆偉 Hen-Wai Tsao」，列表含与Chun-Pang Wu、Jingshown Wu合作论文
+Hong-Yeh Chang,張鴻埜,https://udb.moe.edu.tw/ulist/Department?institution_id=000021E6E940&institution_name=%E5%9C%8B%E7%AB%8B%E4%B8%AE%E5%A4%AE%E5%A4%A7%E5%AD%B8&division_id=000021E6F12B,师资整表：教育部大学校院数据库中央大学电机工程学系师资表作「張鴻埜，微波及毫米積體電路/通訊系統工程/微波工程」（埜，非野/業）；中英对照见台湾博硕士论文系统指导教授栏「張鴻埜/Hong-Yeh Chang」（该站验证码拦截未能打开，机构与方向与本页一致）
+Hong-Yi Huang,黃弘一,https://ee.ntpu.edu.tw/?page_id=2192,國立臺北大學電機系專任師資整表列「黃弘一 Hong-Yi Huang」副教授，交大電子博士，混合訊號積體電路專長，與其 ADPLL 論文（與劉仁傑、鄭國興合作）方向一致。
+Honglan Jiang,姜红兰,https://icisee.sjtu.edu.cn/jiaoshiml/721.html,上海交大集成电路学院教师页作「姜红兰」论文署名 Honglan Jiang 并与 Hui Wang 合作；注意不是蒋红兰
+Hongshuai Zhang,张红帅,https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/21273?yxsh=31,电子科大研招导师页作「张红帅教授」成果列表含 Hongshuai Zhang 的 ISSCC/JSSC ADC 论文；与名单一致
 Hongzhi Liang,梁鸿志,https://web.xidian.edu.cn/zhmzhu/team.html,西安电子科技大学朱樟明团队整表副高作「梁鸿志」，与名单机构一致
 Hongzhuo Liu,刘鸿倬,https://patentimages.storage.googleapis.com/fd/b1/58/34ba981b7441c4/CN117155381A.pdf,清华大学专利 CN117155381A 发明人作「邓伟、刘鸿倬、贾海昆、池保勇」，锁相环方向，与名单机构（清华大学）一致；作「鸿倬」非「宏卓」
+Hsieh-Hung Hsieh,謝協宏,https://tdr.lib.ntu.edu.tw/browse?type=author&value=%E8%AC%9D%E5%8D%94%E5%AE%8F,学位论文库：台大博硕士论文库作者浏览作「Hsieh-Hung Hsieh; 謝協宏」，2008年台大电子所CMOS毫米波IC论文，与其后TSMC PLL/TDC论文衔接
 Huailin Liao,廖怀林,https://eecs.pku.edu.cn/xxkxjsxy/szdw1/zzjs1.htm,北京大学信息科学技术学院在职教师整表（微纳电子学系）作「廖怀林」，与名单机构一致
+Huanlin Xie,谢欢林,https://xbzrb.gdut.edu.cn/en/article/pdf/preview/10.12052/gdutxb.240145.pdf,广东工业大学学报 2024 中英对照署名作「谢欢林／Xie Huan-lin」集成电路学院郭春炳组；与名单一致
+Hui Wang,王辉,https://icisee.sjtu.edu.cn/news/3598.html,上海交大集成电路学院新闻作「王辉副教授」ACE 课题组高性能锁相环；与名单机构方向一致
 Huizhen Jenny Qian,钱慧珍,https://news.uestc.edu.cn/info/1003/4788.htm,电子科技大学新闻作「通讯作者为钱慧珍、罗讯」，与名单机构一致
+Jen-Chieh Liu,劉仁傑,https://vlsicad2020.conf.tw/site/order/1342/SessionDetail.aspx?sid=1342&lang=cht&snid=OS2,2020 VLSI Design/CAD 研討會 Oral S11「Wireline Transceiver and PLL Design」議程：Session chair 為「劉仁傑教授」，同場次論文作者 Jen-Chieh Liu（國立聯合大學電機系）發表 ADPLL，中文名與英文名同頁對應、機構與方向一致。
 Jia-Shiang Fu,傅家相,"https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id=""110NCU05442116"".&searchmode=basic",臺灣博碩士論文知識加值系統作指導教授「傅家相」、指導教授(外文) Jia-Shiang Fu，國立中央大學電機工程學系，相位偏移器論文
 Jian Liu,刘剑,https://iopscience.iop.org/issue/1674-1056/33/2,Chinese Physics B 第33卷第2期目录中英对照署名作「Jian Liu (刘剑)」，与同团队张钊、吴南健、刘力源等共同署名，与名单机构一致；作「剑」非「建」
 Jiang Gong,龚江,https://yjsjy.uestc.edu.cn/gmis/jcsjgl/dsfc/dsgrjj/21436?yxsh=28,电子科技大学研招网导师页作导师姓名「龚江」，载 SiTime 与苏黎世联邦理工大学经历、时钟芯片方向，成果署名 Jiang Gong，与名单机构一致
+Jianhui Wu,吴建辉,http://faculty.nuaa.edu.cn/yanchenggang/en/index.htm,"专利发明人+论文列表：南京航空航天大学闫成刚主页论文列表含「Chenggang Yan, Jianhui Wu et al.」注入锁定频率合成器TCAS-II 2020，同页专利行作「一种低功耗高分辨率的数字相位发生器，发明人：吴建辉，闫成刚等」"
+Jianjun Zhou,周健军,https://icisee.sjtu.edu.cn/jiaoshiml/722.html,机构中文主页：上海交通大学集成电路学院页题「周健军」（健军，非建军），论文列表含与Jing Jin、Xiaoming Liu、Tingting Mo合作的小数分频PLL论文，与名单一致
+Jiaxin Liu,刘佳欣,https://www.icicm.net/committee.html,ICICM 会议委员会双语页作「Jiaxin Liu（UESTC）／刘佳欣（电子科技大学）」；与名单机构一致
+Jing Jin,金晶,https://icisee.sjtu.edu.cn/jiaoshiml/723.html,机构中文主页：上海交通大学集成电路学院页作「金晶」，研究员，邮箱jinjing@sjtu.edu.cn，方向频率综合器设计，合作圈（Jianjun Zhou、Xiaoming Liu）与名单一致
+Jingshown Wu,吳靜雄,http://www.ee.ntu.edu.tw/bio1.php?id=4,机构主页：台大电机系简介页作「Jingshown Wu (吳靜雄)」，台大教授、康奈尔博士
 Jri Lee,李致毅,http://www.ee.ntu.edu.tw/bio2.php?id=91,國立臺灣大學電機系簡傳頁標題作「李致毅教授的簡傳 - Biography of Jri Lee」，正文為臺大電機系教師、鎖相環與收發機方向
+Jun Chang,常军,https://aics.xidian.edu.cn/info/1007/1302.htm,西电重点实验室新闻作「第一学生作者为常军」英文论文信息作者含 Jun Chang；朱樟明团队与名单一致
 Jun Yin,殷俊,https://ime.um.edu.mo/zh-hans/category/people-zh-hans/faculty-zh-hans/,澳门大学微电子研究院中文教职员页作「殷俊 Jun Yin」，副教授，与名单机构一致
 Jun-Chau Chien,簡俊超,https://www.cna.com.tw/postwrite/chi/423702,中央社訊息平台中文稿作「簡俊超（Jun-Chau Chien）教授」，高速 CMOS 混合訊號電路領域，述及臺灣大學與加州大學柏克萊分校合作
+Jun-Hong Weng,翁峻鴻,http://ee.thu.edu.tw/front/Faculty/member.php?ID=dGh1X2VlJkZhY3VsdHk=&PID=3,東海大學電機系系所成員頁著作列表明載「Jun-Hong Weng(翁峻鴻)」，與其東海大學電機系 Ka-band PLL 頻率合成器論文機構/方向一致。
 Junhua Liu,刘军华,https://eecs.pku.edu.cn/xxkxjsxy/szdw1/zzjs1.htm,北京大学信息科学技术学院在职教师整表（微纳电子学系）作「刘军华」，与名单机构一致
+Junyan Ren,任俊彦,https://iopscience.iop.org/article/10.1088/1674-4926/36/5/055009/meta,J. Semicond. 中英对照署名作「Junyan Ren (任俊彦)」，复旦大学 ASIC 国家重点实验室，与名单一致
 Ka-Meng Lei,李家明,https://ime.um.edu.mo/category/people/alumni/page/2/,澳门大学微电子研究院校友整表作「李家明 Ka-Meng Lei」，与师承记录（澳门大学，2016年博士）一致
 Kam-Weng Tam,譚錦榮,https://www.fst.um.edu.mo/personal/kentam/,"澳门大学科技学院个人页作「Kam Weng TAM, Ken 譚錦榮」，载澳门大学电子与电机工程博士（2000年），与师承记录一致"
+Kang-Chun Peng,彭康峻,https://ccee.nkust.edu.tw/p/412-1054-7709.php?Lang=zh-tw,"机构中文主页：高雄科技大学教授页作「彭康峻」（峻，非俊/駿），论文列表含「Kang-Chun Peng, Yan-Ru Lu, Zhi-Hong Huang, Quantization Noise Cancellation of Fractional-N Frequency Synthesizers」及注入锁定环路论文"
+Kefeng Zhang,张科峰,http://faculty.hust.edu.cn/chenxiaofei/en/lwcg/1446300/list/2.htm,论文列表中英对照（间接链）：华中科技大学陈晓飞论文列表同页含英文论文「Kefeng Zhang」与Dongsheng Liu、Xuecheng Zou合作（PA/VCO/频率合成器）及中文论文「夏方达，张科峰，陈晓飞，…半导体技术2015」；同课题组、同合作者、同时期，作「张科峰」（科峰，非克峰）
+Keping Wang,王科平,http://faculty-cn.tju.edu.cn/eastlab/zh_CN/index.htm,机构中文主页：天津大学页作「王科平」（科平，非克平；艺术家王克平为另一人），教师拼音名称Wang Keping，讲席教授，模拟/射频IC，ISSCC/JSSC列表含Keping Wang论文及FBAR振荡器工作，与东南大学时期FBAR无PLL接收机衔接
+Kun-Hung Tsai,蔡坤宏,https://nol.ntu.edu.tw/nol/coursesearch/print_table.php?class=&course_id=921%20U1660&dpt_code=9210&lang=CH&semester=109-1&ser_no=30736,课程页+学位论文记录：台大「鎖相迴路原理及應用」课程页（授课教师劉深淵）进度表作「蔡坤宏_Basic Design Concepts and Flow of PLLs」；中英对照见台湾博硕士论文系统「研究生：蔡坤宏/Kun-Hung Tsai，台大电子所博士2010，指导教授劉深淵，毫米波頻段鎖相迴路之設計與實現」（该站验证码拦截未能打开，导师与方向与本页一致；蔡昆宏为另一人）
+Kunnong Zeng,曾昆农,https://www.sic.tsinghua.edu.cn/homepage_students_rhee.pdf,"团队整表：清华大学Woogeun Rhee课题组校友名单作「Kunnong Zeng (曾昆农, Huawei…上海)」，名单BBPLL论文为清华Rhee/王志华课题组"
+Kuo-Hsing Cheng,鄭國興,https://www.mxeduc.org.tw/SiliconAWards/2013/docs\10th\work\10th-00026.pdf,旺宏金矽奖作品集作「指導教授鄭國興 中央大學電機工程學系」，研究領域时脈同步电路、分数型 PLL 展频时脈产生器，与 Kuo-Hsing Cheng 中央大学电机 PLL 署名一致
+Li-Rong Zheng,郑立荣,https://fit.fudan.edu.cn/Data/View/1064,机构中文主页：复旦大学教师页作「郑立荣」，邮箱lrzheng@fudan.edu.cn，KTH讲席教授、2010–2020复旦信息学院院长，著作署名Lirong Zheng；名单ADPLL/极化发射机论文署KTH与复旦ASIC国家重点实验室，身份一致
 Liang Wu,吴亮,https://sse.cuhk.edu.cn/article/1896,香港中文大学（深圳）理工学院中文页作通讯作者「吴亮」、参考文献署名 L. Wu，射频/毫米波/太赫兹集成电路与高性能信号源方向，与该名下 VCO/PLL 论文方向一致
+"Liang, Che-Fu",梁哲夫,https://tdr.lib.ntu.edu.tw/handle/123456789/25232?locale=en,学位论文库：台大博硕士论文库作「Che-Fu Liang 梁哲夫」，指导教授劉深淵，2007年博士论文（时钟产生/CDR），关键词PLL/频率合成器
+Liang-Hung Lu,呂良鴻,https://gice.ntu.edu.tw/Professor_mygice.php?group=EM,台大電子工程學研究所師資整表並列「呂良鴻 專任教授 / Liang-Hung Lu」，射頻微波與混合訊號積體電路方向一致。
+Lianming Li,李连鸣,https://radio.seu.edu.cn/2020/0209/c27534a316901/page.htm,東南大學中文課程頁「李连鸣研究员」，郵箱 Lianming.Li@seu.edu.cn、英文形式 Li Lianming，魯汶大學博士、毫米波集成電路方向，與其東南大學/紫金山實驗室 nested-PLL 論文一致。
+"Lin, Chin-Shen",林晉申,https://tdr.lib.ntu.edu.tw/handle/123456789/29310?locale=en,学位论文库：台大博硕士论文库作「Chin-Shen Lin 林晉申」（晉申；林進盛、林金聖为他人），指导教授王暉，2007年博士论文（毫米波频率转换）
+Linxiao Shen,沈林晓,http://scholar.pku.edu.cn/linxiaoshen/publications/year/2020,机构中文主页：北京大学学者页题「沈林晓（Linxiao Shen）」，2020年列表含DPLL结构VCO CT ΔΣ ADC JSSC 2020（Shaolan Li、Nan Sun合作）及混合PLL-ΔΣM读出论文，与名单一致
+Liqun Feng,冯礼群,https://www.sic.tsinghua.edu.cn/homepage_students_rhee.pdf,清华 Rhee 课题组学生名单作「Liqun Feng（冯礼群）」中英对照；与名单机构方向一致
+Lisheng Chen,陈力生,https://web.xidian.edu.cn/zhmzhu/team.html,西电朱樟明团队整表正高作「陈力生」；与名单采样 PLL 共同作者关系一致
+"Liu, Shen-Iuan",劉深淵,https://www.ee.ntu.edu.tw/bio1.php?id=45,"台大電機系中文簡傳頁標題「劉深淵特聘教授的簡傳 - Biography of Shen-Iuan Liu」，類比/數位積體電路方向一致；與批次A Shen-Iuan Liu 為同一人，本批英文名形式為 Liu, Shen-Iuan 故另列。"
 Liyuan Liu,刘力源,https://semi.cas.cn/rcdw/yjyjrc/rc_bdtwl/202310/t20231011_6892417.html,中国科学院半导体研究所官网作「刘力源」，研究员，代表作含 Liyuan Liu 与吴南健等合作的 PLL 论文，与名单机构一致
 Long Kong,孔龙,https://finance.sina.com.cn/wm/2025-03-29/doc-inerihkq9304935.shtml,新闻报道引复旦大学微电子学院网站信息作「孔龙」，载 UCLA 博士、苹果公司总部首席工程师经历及射频集成电路方向，与名单机构 Apple 一致
 Maliang Liu,刘马良,https://patentimages.storage.googleapis.com/6a/4a/6c/de0225f0e192bb/CN109921797B.pdf,西安电子科技大学专利 CN109921797B 发明人作「刘马良、朱海鹏、朱樟明、杨银堂」，与名单机构一致
+Mao-Hsuan Chou,周楙軒,http://ir.lib.nycu.edu.tw/handle/11536/78473,学位论文库：阳明交通大学机构典藏页相关论文行作「適用於Serial-ATA之展頻時脈產生器及其內建自我測試電路 / 周楙軒;MaoHsuan Chou;蘇朝琴;ChauChin Su」（楙为生僻字），与其后TSMC ADPLL/TDC论文衔接
 Mau-Chung Frank Chang,张懋中,https://www.hkias.cityu.edu.hk/zh-cn/our-people/senior-fellows/professor-mau-chung-frank-chang,香港城市大学香港高等研究院中文页标题作「张懋中教授」，正文为 Professor Mau-Chung Frank Chang、UCLA Wintek Chair，与名单机构一致；繁体作張懋中
 Mike Shuo-Wei Chen,陳碩偉,https://www.nstc.gov.tw/la/ch/detail/2e3da91e-d34e-427d-8409-33c5f3d9778f,臺灣國家科學及技術委員會駐洛杉磯科技組中文新聞頁作「USC陳碩偉教授」，與名單機構 University of Southern California 一致
+Ming-Hung Chang,張銘宏,https://ir.lib.nycu.edu.tw:443/handle/11536/103769?mode=full,阳明交大机构典藏专利条目作者作「莊立溥、張銘宏、黃威」全數位延遲鎖定迴路；同库会议论文条目作 Chang Ming-Hung 与 Hwang Wei；同组同方向对应；繁体原样
+Mingchao Jian,简明朝,https://xbzrb.gdut.edu.cn/en/article/pdf/preview/10.12052/gdutxb.240145.pdf,广东工业大学学报中英对照署名作「简明朝／Jian Ming-chao」；专利 CN114063695B 发明人亦作简明朝；与名单一致
 Na Yan,闫娜,https://sme.fudan.edu.cn/60/61/c31157a352353/page.htm,复旦大学微电子学院教师页作「闫娜」，教授，代表作含 Na Yan 署名的 PLL 论文，与名单机构一致
 Nan Sun,孙楠,https://www.sic.tsinghua.edu.cn/xygk/zzjg/xswyh.htm,清华大学集成电路学院委员会整表作「孙楠」（集成电路学位评定分委员会委员），与名单机构一致
 Nanjian Wu,吴南健,https://iopscience.iop.org/issue/1674-1056/33/2,Chinese Physics B 第33卷第2期目录中英对照署名作「Nan-Jian Wu (吴南健)」，与同团队张钊、刘力源、刘剑等共同署名，与名单机构（中国科学院半导体研究所）一致
+Ni Xu,徐妮,https://www.sic.tsinghua.edu.cn/homepage_students_rhee.pdf,"清華大學 Woogeun Rhee 學生/校友名錄明載「Ni Xu (徐妮, Ph.D.'2015, Credo Semiconductor)」，與其 Rhee 組 DPLL/TDC-ADPLL/type-I PLL 論文一致。"
+Ning Li,李宁,https://iopscience.iop.org/article/10.1088/1674-4926/36/5/055009/meta,J. Semicond. 中英对照署名作「Ning Li (李宁)」，复旦大学 ASIC 国家重点实验室，与任俊彦组名单方向一致
+Po-Chiun Huang,黃柏鈞,https://www.ee.nthu.edu.tw/pchuang/,清華大學（新竹）電機系個人頁標題「黃柏鈞教授 - Prof. Po-Chiun Huang」，2002年加入該系，混合訊號積體電路方向一致。
 Pui-In Mak,麦沛然,https://ime.um.edu.mo/zh-hans/category/people-zh-hans/faculty-zh-hans/,澳门大学微电子研究院中文教职员页作「麦沛然 Pui In Mak」，全国重点实验室主任，与名单机构一致；繁体作麥沛然
 Qian Xie,谢倩,https://news.uestc.edu.cn/info/1054/23363.htm,电子科技大学新闻作「谢倩副教授」，智能集成电路与系统实验室成员，清华大学博士、加州大学圣地亚哥分校博士后，与名单机构一致
+Qiuting Huang,黄秋庭,https://picture.iczhiku.com/resource/eetop/SykTjGGSfYzWqBnm.pdf,中文简介PDF（第三方托管）：「黄秋庭教授简介」载1993年起ETH Zürich、哈工大1982、KU Leuven博士1987、东南大学长江讲座教授，ISSCC列表含Qiuting Huang论文，履历与英文ETH简介一致；未找到官方中文机构页，来源为eetop托管PDF
 Quan Pan,潘权,https://www.iccs.org/tutorial.html,"电路与系统国际会议教程页作「Quan Pan, SUSTech / 潘权, 南方科技大学」，SerDes/CDR 与频率综合器方向，与名单机构一致"
+Rong Zhou,周荣,https://web.xidian.edu.cn/zhmzhu/team.html,西电朱樟明团队整表副高/博士后作「周荣」；与名单采样 PLL 共同作者关系一致
 Ruixue Ding,丁瑞雪,https://web.xidian.edu.cn/zhmzhu/team.html,西安电子科技大学朱樟明团队整表正高作「丁瑞雪」，与名单机构一致
+Runxi Zhang,张润曦,https://xblk.ecnu.edu.cn/CN/lexeme/showArticleByLexeme.do?articleID=26369,华东师范大学学报中英对照署名作「张润曦／Runxi ZHANG」与石春琦同团队；与名单一致
 Ruonan Han,韩若楠,https://cn.weforum.org/stories/technological-innovation/este-diminuto-chip-podria-proteger-contra-la-falsificacion-es,世界经济论坛中文文章作「韩若楠（Ruonan Han）」，麻省理工学院电气工程与计算机科学系副教授、微系统技术实验室太赫兹集成电子学小组负责人，与名单机构一致
 Shang-Hua Yang,楊尚樺,https://www.ee.nthu.edu.tw/shanghua/team/index.html,台湾清华大学电机系课题组页作「Shang-Hua Yang 楊尚樺」，课题组负责人、副教授，与师承记录一致
 Shen-Iuan Liu,劉深淵,https://www.ee.ntu.edu.tw/bio1.php?id=45,國立臺灣大學電機系簡傳頁標題作「劉深淵特聘教授的簡傳 - Biography of Shen-Iuan Liu」，正文為臺大電機系特聘教授、類比與數位積體電路方向，與名單機構一致
 Sheng Shian Li,李昇憲,https://web.nstc.gov.tw/cen/oaa/award_112/Sheng-Shian-Li.html,台湾国科会学术研究奖项页作「李昇憲 Sheng-Shian Li」，载密西根大学电机博士（2007年）、台湾清华大学奈米工程与微系统研究所教授，与师承记录一致
+Shey-Shi Lu,呂學士,https://www.ee.ntu.edu.tw/profile1.php?id=35,机构主页：台大电机系页作「呂學士 Shey-Shi Lu」（呂，非盧），特聘教授，模拟/数字/射频方向，列表含小数分频频率合成器论文
 Shi-Yu Huang,黃錫瑜,https://www.ee.nthu.edu.tw/~syhuang/,台湾清华大学电机系个人页作「黃錫瑜 Prof. Shi-Yu Huang」，PLL/DLL/TDC 方向，与名单机构一致
+Shiheng Yang,楊世恆,https://ime.um.edu.mo/zh-hans/people/shiheng-yang/,"澳门大学微电子研究院页作「Shiheng Yang, 楊世恆」，含 Hybrid PLL 论文，与名单 MDLL/SSPLL 一致；简体页仍作繁体「楊世恆」，按原样"
 Shiyuan Zheng,鄭士源,https://publications.ust.hk/Annual_Report/2009-2010/files/assets/basic-html/page40.html,香港科技大學 2009-2010 年報中英雙語頁作「鄭士源」對應 Shiyuan Zheng，電子及計算機工程學系博士生
 Shubin Liu,刘术彬,https://web.xidian.edu.cn/zhmzhu/team.html,西安电子科技大学朱樟明团队整表正高作「刘术彬」，与名单机构一致
+Su Han,韩溯,https://www.sic.tsinghua.edu.cn/homepage_students_rhee.pdf,清华 Rhee 课题组学生名单作「Su Han（韩溯）」中英对照；注意是韩溯不是韩苏
+Sung-Lin Tsai,蔡松林,http://tdr.lib.ntu.edu.tw/jspui/handle/123456789/64272?locale=en,台大博硕论文库作「Sung-Lin Tsai 蔡松林」，导师林宗賢，全数位小數頻率合成器/ADPLL，与名单机构方向一致
+Szu-Yao Hung,洪偲僥,https://tdr.lib.ntu.edu.tw/handle/123456789/17712,学位论文库：台大博硕士论文库作「Szu-Yao Hung 洪偲僥」（偲僥为生僻字），指导教授陳中平，2013年论文，与其后台大PLL幅度校准/UCLA频率合成器论文衔接
 Tai-Cheng Lee,李泰成,https://dee.site.nthu.edu.tw/p/16-1175-49336.php?Lang=zh-tw,國立清華大學電機系中文演講頁作「李泰成教授 (台灣大學電子所)」，附英文簡歷 Tai-Cheng Lee、臺大電子所教授、PLL 與資料轉換器方向
+Tailong Xu,徐太龍,https://ime.um.edu.mo/people/tailong-xu/,澳门大学微电子研究院人员页作「徐太龍 Tailong Xu」并列 SSPLL 论文；繁体原样
+Te-Wen Liao,廖德文,http://ndltd.ncl.edu.tw/handle/95743510156138004472,臺灣博碩士論文系統作研究生「廖德文／De-Wen Liao」指導教授洪崇智／Chung-Chih Hung；阳明交大机构典藏相关条目作 Liao Te-Wen；同导师同频率合成器方向对应；繁体原样
+Te-Yen Chiu,邱德彥,https://thz.ee.ntu.edu.tw/member/alumni/,"台大 THz Lab 校友整表作「Te-Yen Chiu 邱德彥, EE, NCU (Ph.D. student, ESS, NTHU)」；该实验室随导师李鎮宜团队跨校迁移，与名单 NTU 署名同组"
+Tingting Mo,莫亭亭,https://carfic.sjtu.edu.cn/%E5%9B%A2%E9%98%9F%E6%88%90%E5%91%98,团队整表：上海交通大学CARFIC团队成员页作「莫亭亭/副教授」（莫婷婷为另一人），邮箱motingting@ic.sjtu.edu.cn，模拟/射频IC，名单小数分频PLL与Jing Jin、Xiaoming Liu、Jianjun Zhou合作一致
+Tongde Huang,黄同德,https://chat.know-pa.cn/scholar/091097bf-c6b8-4018-93cb-b411f25fd4b1,吴文（南京理工大学）学者主页同页著录英文 SSPLL 论文作者 Tongde Huang 与中文会议论文「谢宇辰，黄同德，沙宇星，吴文（2025）基于65nm CMOS工艺的低抖动低杂散电荷泵锁相环」，同组同方向对应
 Tsung-Hsien Lin,林宗賢,https://www.ee.ntu.edu.tw/bio1.php?id=93,國立臺灣大學電機系簡傳頁標題作「林宗賢特聘教授的簡傳 - Biography of Tsung-Hsien Lin」，正文為臺大電機系教授、無線收發機與時鐘頻率產生方向
+Tzuen-Hsi Huang,黃尊禧,https://thesis.lib.ncku.edu.tw/thesis/detail/8137e9db141c0d98073d6ca84fc9b627/?seq=6&goto=1,"成功大學博碩士論文系統：指導教授欄「黃尊禧 Huang, Tzuen-Hsi」，電機工程學系，論文為 UWB 快速切換頻率合成器（PLL），機構與方向一致。"
+"Wang, Huei",王暉,https://www.ee.ntu.edu.tw/profile1.php?id=43,机构主页：台大电机系页作「王暉 Huei Wang」，讲座教授，微波/毫米波IC
+Wei Chu,璩瑋,http://windy.ee.nthu.edu.tw/IC-Dex/lab.people.html,清大黄錫瑜实验室成员整表 Alumni/Master 2019 作「璩瑋 Wei Chu」，与名单 NTHU DLL 及导师一致；姓氏作「璩」
 Wei Deng,邓伟,https://www.sic.tsinghua.edu.cn/info/1014/1823.htm,清华大学集成电路学院教师页作「邓伟」，长聘副教授，射频/毫米波/太赫兹芯片方向，代表作含多篇 PLL/VCO 论文，与名单机构一致
+Wei Hwang,黃威,https://iee.nycu.edu.tw/tw/teacher/p1.php?num=134&page=1&kind=37,"阳明交大电子所教师页作「黃威 (Hwang, Wei) 終身講座教授」，IEEE Fellow、MIRC 主任，与名单一致"
+Wei Li,李巍,http://sme.fudan.edu.cn/5f/fd/c31147a352253/page.htm,复旦微电子学院教师页作「李巍」，射频/模拟/毫米波 IC，代表论文署名 Wei Li 含频率综合器，与名单复旦 PLL 组一致；作「李巍」非「李伟」
+Wei-Ming Lin,林韋名,https://tdr.lib.ntu.edu.tw/handle/123456789/162?offset=520,学位论文库：台大电子所论文列表页可见2010年论文「使用CMOS與LTPS製程設計與實現具有充電泵校正之時脈產生器」作者「Wei-Ming Lin; 林韋名」，与Wei-Ming Lin/Shen-Iuan Liu LTPS PLL论文对应（单篇记录页未定位，列表页中英对照可见）
+Wei-Sung Chang,張惟淞,https://tdr.lib.ntu.edu.tw/handle/123456789/50367,台大博碩士論文庫作者欄「Wei-Sung Chang 張惟淞」，指導教授李泰成，2016博士論文為次取樣頻率合成器/ADC-based DPLL，與名單 MDLL/ADC-based DPLL/SSPLL 方向一致。
+Wei-Tang Tseng,曾惟騰,https://thz.ee.ntu.edu.tw/member/alumni/,"台大 THz Lab 校友整表作「Wei-Tang Tseng 曾惟騰, GIEE, NTU」；与名单 NTHU ESS 为同一实验室跨校署名"
 Wei-Zen Chen,陳巍仁,https://ir.lib.nycu.edu.tw/handle/11536/94622/full,阳明交通大学机构典藏中英对照作「陳巍仁 / CHEN WEI-ZEN」，电子工程学系，与名单机构一致；作「巍仁」非「伟仁」
+Weidong Zhang,张卫东,https://patentimages.storage.googleapis.com/a6/fa/8c/52be9933aeaf85/CN119182364B.pdf,中科院微电子所专利 CN119182364B 发明人含「张卫东」；与名单 SSPLL 共同作者同专利对应
 Weihan Yu,于維翰,https://ime.um.edu.mo/category/people/alumni/page/2/,澳门大学微电子研究院校友整表作「于維翰 Weihan Yu」，与师承记录（澳门大学，2018年）一致；姓为「于」非「余」
+Weiwei Yan,闫薇薇,https://patentimages.storage.googleapis.com/a6/fa/8c/52be9933aeaf85/CN119182364B.pdf,中科院微电子所专利 CN119182364B 发明人含「闫薇薇」；与名单 SSPLL 共同作者同专利对应
 Wen Chen,陈文,https://news.uestc.edu.cn/info/1003/4788.htm,电子科技大学新闻论文表作「陈文（本科生）」为罗讯团队 IMS 论文第一作者，与名单机构一致
+Wen Wu,吴文,https://www.njitrip.com/view-794f8ef725604e4ca4a759145dd67de9-6ac96b4e679441ae9223e1088d905ef9.html,南京江北新区研创园新闻作「南京理工大学微电子学院（集成电路学院）教授吴文」，与名单 NJUST SSPLL 组一致
 Wenting Wang,王文婷,https://rfid.home.ece.ust.hk/phase1/clock%20generator.htm,香港科技大学电子及计算机工程学系项目页在 Howard Cam Luong 课题组下作「Evelyn Wenting WANG (王文婷)」，Clock Generator 项目，与该名下时钟/PLL 方向一致
 Xianbo Li,李显博,https://seit.sysu.edu.cn/taxonomy/term/65,中山大学电子与信息工程学院副教授整表作「李显博」，邮箱 lixianbo3、模数混合集成电路与无线光通信方向，与师承记录（香港科技大学博士、现中山大学副教授）一致
 Xiang Gao,高翔,https://ic.zju.edu.cn/cdgmjcdlsjyjs_54634/list2.htm,浙江大学集成电路学院师资整表作「高翔」，百人计划研究员，模拟及射频集成电路方向，邮箱 xiang.gao，与名单机构一致
+Xiang Yi,易翔,http://faculty.scut.edu.cn/wdz/yx5/main.htm,华南理工大学教师页作「易翔」，南洋理工大学博士、NTU/MIT 博士后，方向射频/毫米波/太赫兹频率综合器；名单 Xiang Yi 为姓名顺序异写
+Xianghe Meng,孟祥鹤,https://patentimages.storage.googleapis.com/a6/fa/8c/52be9933aeaf85/CN119182364B.pdf,中科院微电子所专利 CN119182364B 发明人含「孟祥鹤」；与名单 SSPLL 共同作者同专利对应；注意不是孟祥河
+Xiangjian Kong,孔祥键,https://patents.google.com/patent/CN114063695B/en,广东工业大学专利 CN114063695B 发明人含「孔祥键」；与郭春炳组 SSPLL 论文共同作者简明朝同专利对应
 Xiangrong Huang,黄向荣,https://thurid.lib.tsinghua.edu.cn/scholar/dissertation/653324,清华大学学位论文指导列表作「黄向荣（集成电路学院，博士）2024年，导师池保勇」，毫米波相控阵方向，与师承记录一致
 Xiangyu Meng,孟祥雨,https://seit.sysu.edu.cn/taxonomy/term/65,中山大学电子与信息工程学院副教授整表作「孟祥雨」，邮箱 mengxy26、硅基毫米波及太赫兹通信集成电路方向；其公开简介载清华大学博士（2017年）、香港科技大学博士后、2018年11月加入中山大学，与师承记录的香港科技大学与中山大学副教授对应
+Xiaohua Huang,黄小华,https://www.sic.tsinghua.edu.cn/homepage_students_rhee.pdf,"清華大學 Woogeun Rhee 碩士生名錄載「Xiaohua Hang (黄小华, now with imec, KU Leuven)」——來源英文姓拼作 Hang，疑為筆誤；其軌跡（清華微電子所碩士、BBPLL 論文與 Rhee/王志華合作、後赴 KU Leuven/imec、TU Delft）與名單作者一致，故填並披露拼寫差異。"
 Xiaohua Yu,于晓华,https://sklics.fudan.edu.cn/rcdw/jsml.htm,复旦大学集成芯片与系统全国重点实验室教师名录（超高速电路与系统创新中心）作「于晓华」，与倪熔华同中心，与 Xiaohua Yu 与 Ronghua Ni 合作的 PLL 论文署名对应
 Xiaolong Liu,刘小龙,https://sustech.edu.cn/zh/faculties/xiaolongliu.html,南方科技大学中文师资页作「刘小龙」，深港微电子学院助理教授，高性能锁相环/频率综合器方向，与名单机构一致
+Xiaoming Liu,刘晓鸣,https://carfic.sjtu.edu.cn/%E5%9B%A2%E9%98%9F%E6%88%90%E5%91%98,团队整表：上海交通大学CARFIC团队成员页作「刘晓鸣/助理研究员」（鳴，非明；刘晓明为他人），邮箱liuxiaoming@sjtu.edu.cn，模拟/射频IC，名单上交大PLL论文一致
+Xing Quan,权星,https://web.xidian.edu.cn/xquan/paper.html,西电个人主页标题作「权星」论文列表含 Xing Quan 的 PLL 与振荡器论文；与名单一致
 Xingqiang Peng,彭兴强,https://www.gov.mo/zh-hans/news/63779/,澳门特别行政区政府中文新闻页列澳门大学科技学院电机及电脑工程系学生「彭兴强」；该名后续为澳门大学模拟与混合信号超大规模集成电路国家重点实验室博士生，机构与学系一致
 Xinyu Shen,沈鑫宇,https://patentimages.storage.googleapis.com/3f/ca/51/3feb1f76b1a1f8/CN116388753A.pdf,中国科学院半导体研究所专利 CN116388753A 发明人作「沈鑫宇、张钊、刘力源、刘剑、吴南健」，频率综合器方向，与名单机构一致；作「鑫宇」非「新宇」
+Xinyu Yang,杨新宇,http://faculty.uestc.edu.cn/zhanghongshuai/zh_CN/index.htm,电子科大张红帅主页组内成员中英简历作「杨新宇 / Xinyu Yang」，且论文列表含 Xinyu Yang 署名 MDLL 论文，与名单一致
+Xiyuan Tang,唐希源,https://bicasl.sjtu.edu.cn/info/1005/1491.htm,上海交通大學 BiCASL 中文頁介紹「北京大學唐希源助理教授」，英文簡歷並列 Xiyuan Tang（交大、UT Austin、北京大學助理教授），混合訊號/ADC/PLL 方向一致。
 Xun Luo,罗讯,https://news.uestc.edu.cn/info/1003/4788.htm,电子科技大学新闻作「罗讯教授团队」，通讯作者为钱慧珍、罗讯，与名单机构一致
 Yan Lu,路延,https://web.ee.tsinghua.edu.cn/luyan/zh_CN/,清华大学电子工程系中文主页作「路延」，教师拼音名称 LU Yan，载香港科技大学博士、澳门大学任职后加入清华，与名单机构一致
 Yan Zhu,诸嫣,https://ime.um.edu.mo/zh-hans/category/people-zh-hans/faculty-zh-hans/,澳门大学微电子研究院中文教职员页作「诸嫣 Yan Zhu」，副教授，与名单机构一致；繁体作諸嫣
 Yang Jiang,江洋,https://ime.um.edu.mo/zh-hans/category/people-zh-hans/page/4/,澳门大学微电子研究院中文人员整表作「江洋 Yang Jiang」，与师承记录（澳门大学，2019年）一致
+Yang Zhao,赵阳,https://icisee.sjtu.edu.cn/jiaoshiml/zhaoyang.html,上海交大集成电路学院教师页作「赵阳」；该校生物电路与系统实验室页列 BASS-PLL 论文作者 Yang Zhao 与 Honglan Jiang、Hui Wang、Deyong Li 同组；与名单 PLL 及 ACE 组对应判定同一人
+Yao-Hong Liu,劉耀鴻,https://tdr.lib.ntu.edu.tw/bitstream/123456789/8978/1/ntu-98-1.pdf,台大博士论文封面作「劉耀鴻 / Yao-Hong Liu」，指导教授林宗賢，2009 年，与 imec 简历 NTU 2009 PhD 一致
+Yao-Huang Kao,高曜煌,http://ndltd.ncl.edu.tw/handle/04693974373236650479,臺灣博碩士論文系統作指導教授「高曜煌／Yao-Huang Kao」國立交通大學電信工程；名单中华大学为其后任职机构；繁体原样
+Yen-Cheng Kuan,管延城,https://icst.nycu.edu.tw/icst/ch/app/artwebsite/view?module=artwebsite&id=36026&serno=a4d43439-c1fc-44bf-aac4-0599dfeb60b0,阳明交大国际半导体产业学院中文页作「管延城 教授」，UCLA 博士、台大电机学士，邮箱 yckuan@nycu.edu.tw，与 Yen-Cheng Kuan 履历一致；作「延城」非「彥成」
+Yi Shen,沈易,https://web.xidian.edu.cn/zhmzhu/team.html,西安电子科技大学朱樟明团队整表正高作「沈易」，与名单 Xidian PLL 一致
+Yi-Bin Hsieh,謝義濱,https://ir.lib.nycu.edu.tw:443/handle/11536/78473?mode=full,阳明交大机构典藏博士论文作者作「謝義濱／Yi-Bin Hsieh」指導教授高曜煌；展频讯号产生器方向与名单一致；繁体原样
+Yi-Chieh Huang,黃逸傑,http://tdr.lib.ntu.edu.tw/jspui/handle/123456789/25840?locale=en,台大博碩士論文庫作者欄「Yi-Chieh Huang 黃逸傑」，指導教授劉深淵，2011碩士論文含次諧波注入鎖相迴路，與名單 CPPLL/fractional-N/SILPLL 方向一致。
+Yiyu Shen,沈羿禹,https://www.sic.tsinghua.edu.cn/homepage_students_rhee.pdf,"清華大學 Woogeun Rhee 學生/校友名錄明載「Yiyu Shen (沈羿禹, now with Delft University of Technology)」，與名單 TU Delft 機構完全一致。"
 Yizhe Hu,胡诣哲,https://faculty.ustc.edu.cn/huyz/zh_CN/index.htm,中国科学技术大学中文主页作「胡诣哲（Yizhe Hu）」，集成电路学院教授、全数字锁相环方向，与名单机构一致
 Yong Chen,陈勇,http://web.ee.tsinghua.edu.cn/chenyong/zh_CN/index.htm,清华大学电子工程系中文主页作「陈勇」，简介载2016至2024年在澳门大学模拟与混合信号超大规模集成电路国家重点实验室、2024年加入清华，模拟/射频/毫米波方向，与名单机构一致
+Yongfu Li,李永福,https://icisee.sjtu.edu.cn/jiaoshiml/liyongfu.html,上海交大集成电路学院教师页作「李永福 长聘副教授」，邮箱 yongfu.li@sjtu.edu.cn，与名单一致
+Yongqi Hu,胡勇琦,https://www.shanghaitech.edu.cn/2026/0920/c1001a1127436/page.htm,上海科技大学新闻作级联锁相环论文第一作者「胡勇琦」2025 届博士寇煦丰组；与名单一致
+Yu-Lung Lo,羅有龍,https://sso.nknu.edu.tw/DataOpen2Search/vita.aspx?UNID=3458,國立高雄師範大學教師頁標題「羅有龍 Yu-Lung Lo」，中文姓名/英文姓名欄並列，電子工程學系教授、中央大學電機博士，與其低功耗 PLL 論文機構/方向一致。
 Yunbo Huang,黄云波,https://people.ucas.edu.cn/~huangyunbo,中国科学院大学个人页作「黄云波」，代表作即 Yunbo Huang 在澳门大学期间的 PLL 论文（含与 Kai Cheng、Hongyu Ren 合作），与名单机构一致
 Zhangming Zhu,朱樟明,https://web.xidian.edu.cn/zhmzhu/team.html,西安电子科技大学团队整表作「朱樟明」，团队负责人，与名单机构一致
 Zhao Zhang,张钊,https://iopscience.iop.org/issue/1674-1056/33/2,Chinese Physics B 第33卷第2期目录中英对照署名作「Zhao Zhang (张钊)」，与同团队吴南健、刘力源、刘剑等共同署名，与名单机构（中国科学院半导体研究所）一致
 Zheng Wang,王政,https://www.icicm.net/track26.html,集成电路与微系统国际会议分论坛页作「Zheng Wang 王政」，电子科技大学教授，时钟产生与频率综合器专题，与名单机构一致
+Zheng-Hong Zhang,張正宏,http://windy.ee.nthu.edu.tw/IC-Dex/lab.people.html,清大黄錫瑜实验室整表 Alumni/Master 2018 作「張正宏 Zheng-Hong Chang」；其 DLL 论文署名 Zheng-Hong Zhang 与同组 Wei Chu、导师 Shi-Yu Huang 同篇，Chang/Zhang 为「張」之威妥玛/拼音异写
 Zhicheng Lin,林志成,https://ime.um.edu.mo/category/people/alumni/page/2/,澳门大学微电子研究院校友整表作「林志成 Zhicheng Lin」，与师承记录（澳门大学，2014年）一致
 Zhihua Wang,王志华,https://www.tsinghua.edu.cn/info/1175/20026.htm,清华大学新闻页明作「王志华（Zhihua Wang）」，清华微电子学研究所教授，低功耗模拟与射频集成电路方向，与名单机构一致
+Zhiping Yu,余志平,https://www.tenlong.com.tw/products/9781119909040?list_name=m-E05,"PLL 专著页作者简介中英对照作「Zhiping Yu, Professor at School of Integrated Circuits, Tsinghua University / 余志平博士是北京清華大學集成電路學院的教授」；清华集成电路学院离退休整表亦含余志平"
 Zhiqiang Huang,黄智强,https://cross2012.github.io/,个人主页标题作「Zhiqiang Huang(黄智强)」，载香港科技大学博士、三星半导体（美国）经历及2022年加入香港科技大学（广州）微电子学域，与名单机构一致
+Zhiwei Xu,徐志伟,https://www.icgmrs.org/2022,"ICGMRS 2022 主旨演講雙語名單並列「Prof. Zhiwei Xu, Zhejiang University / 徐志伟教授，浙江大学」；其履歷軌跡（復旦學士、UCLA 電機碩博士、射頻收發器業界經歷、2015年加入浙江大學）與 UCLA Frank Chang 組毫米波 PLL 作者一致，非中科院計算所同名徐志伟。"
 Zhiyuan Chen,陳之原,https://ime.um.edu.mo/zh-hans/category/people-zh-hans/page/4/,澳门大学微电子研究院中文人员整表作「陳之原 Zhiyuan Chen」，与师承记录（澳门大学，2018年）一致；作「之原」非「志远」
+Zhuo Zhang,张桌,https://www.sic.tsinghua.edu.cn/homepage_students_rhee.pdf,"清華大學 Woogeun Rhee 名錄載「Zhang Zhuo (张桌, M.S.'2011)」（名錄中姓名順序顛倒），本科生名單亦列 Zhuo Zhang，與其清華 type-I PLL 論文（與 Rhee/王志華合作）一致；注意非「张钊」（Zhao Zhang，另一人）。"
+Zong-Xi Yang,楊宗熙,https://ir.lib.nycu.edu.tw:443/handle/11536/63357?mode=full&locale=en,阳明交大机构典藏相关论文列表作「楊宗熙;Zong-Xi Yang;黃威;Wei Hwang」ADPLL 频率合成器，与名单 NCTU MIRC 一致
 Zonglin Ye,叶宗霖,https://news.uestc.edu.cn/info/1005/6586.htm,电子科技大学新闻作「博士生叶宗霖、耿新林为共同第一作者」，王政教授团队 JSSC 锁相环论文，与名单机构一致；作「宗霖」非「宗林」
 Zule Xu,徐祖楽,https://sites.google.com/site/xuzule/,个人主页标题作「Zule Xu / 徐 祖楽」，载 imec-Netherlands 研究员及东京大学 Systems Design Lab 任职经历，与名单机构一致；末字为来源所用日文汉字「楽」，按来源原样记录
 Zunsong Yang,杨尊松,http://www.ime.cas.cn/jgsz/kybm/lab9/yjfx/202311/t20231110_6930963.html,中国科学院微电子研究所课题组中文页作课题组负责人「杨尊松」，载澳门大学博士、东京大学任职后入职该所，频率综合器方向，代表作署名 Zunsong Yang，与名单机构一致

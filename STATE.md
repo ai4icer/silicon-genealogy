@@ -1,4 +1,4 @@
-# STATE — 芯谱 Silicon Genealogy（2026-12-30 第六切片）
+# STATE — 芯谱 Silicon Genealogy（2026-12-30 第七切片）
 
 已公开：https://github.com/ai4icer/silicon-genealogy ，
 站点 https://ai4icer.github.io/silicon-genealogy/ 。
@@ -10,12 +10,19 @@
   （第四切片 Crossref 顺序回收未匹配 125/140，剩余 15 未匹配，
   另 5 篇匹配但作者列表为空未入图）。
 - 入图学者 3,601 人（≥2 篇者 1,110 人，含师承 stub 节点 325 人），
-  合作边 12,560 条，机构覆盖 216 个（Crossref affiliation 回填；
-  第六切片续跑检查 560 篇后 429 硬停、填入 23 篇，剩余 98 篇未检查）。
-- 中文名 name_zh：优先名单 220 条核查填上 78 人（证据 data/name_zh.csv，
-  应用到 90 个人物节点、其中师承端点 45 人），中文界面优先显示、支持中文搜索；
-  留空者无确证公开证据，不按拼音猜汉字。
-- 师承边已证实 **487 条**（第六切片 88 候选全核净增 17；
+  合作边 12,560 条，机构覆盖 232 个（Crossref affiliation 回填；
+  第七切片续跑 98 篇全部检查完毕、填入 29 篇/208 作者槽位，
+  affiliation 未检查清零；OpenAlex 探针仍 429，约 14:04 UTC 重置）。
+- 中文名 name_zh：证据记录 195 条（第六切片优先名单 220 条填上 78 人；
+  第七切片目标池 412 条填上 117 人、留空 295 条），应用到 213 个人物节点、
+  其中师承端点 51 人，中文界面优先显示、支持中文搜索；
+  留空者无确证公开证据，不按拼音猜汉字。逐条判定见
+  docs/name-zh-slice6-batchA/B.md 与 name-zh-slice7-batch1-4.md。
+  目标池口径：无中文名且姓氏拼音疑似华人者，中国机构/高产/师承端点优先，
+  排除已核 220 条后取 412 条（原名单未落盘，第七切片透明重建）。
+- 师承边已证实 **492 条**（第七切片 91 候选全核净增 5：证实 1 / 证伪 10 /
+  无法证实 47 / already_verified 33，详见 docs/advisor-verification-slice7.md；
+  第六切片 88 候选全核净增 17；
   第五切片净增 147：Berkeley 五导师
   Alon/Nikolic/Muller/Boser/Nguyen 年份页整表 113、Michigan ECE
   Alumni in Academia 34；另修正存量 4 条 relation_type phd→co-advised；
@@ -42,27 +49,28 @@
 ## 数据源限速记录
 - OpenAlex：仍 429（共享日预算耗尽，单探针确认后停源；
   第五切片探针 Retry-After 约 04:21 UTC 重置）。
-- Crossref：顺序 1 req/s 可用；第六切片 affiliation 续跑检查 560 篇后
-  429 硬停（affil_checked 累计 1,119，剩余 98 篇未检查），
-  续跑 scripts/crossref_backfill.py affiliations。
-- 模型网关：第六切片线索整理 1 次成功（仅作线索，未作证据）；
+- Crossref：顺序 1 req/s 可用；第七切片 affiliation 续跑 98 篇全部
+  检查完毕（填入 29 篇），未检查清零。
+- 模型网关：第七切片线索整理 1 次成功（仅作线索，未作证据）；
   师承边与中文名全部人工打开公开页面核实。
 
 ## 与验收指标差距
 | 指标 | 目标 | 现状 |
 |---|---|---|
 | 入图学者 | ≥300 | 3,601 ✅ |
-| 师承边（带证据） | ≥180 | 487 ✅ |
+| 师承边（带证据） | ≥180 | 492 ✅ |
 | 师承抽检准确率 | ≥96%（50 条） | 关系 50/50；weak 9 条已补锚 |
 | 节点展开 | <800ms | ✅ avg 0.59ms / p95 1.11ms / max 1.84ms（Node DOM-stub 计算口径，100 次；数据解析 avg 24ms） |
 
 ## 下一步
 1. 师承扩边：Berkeley 其余导师同源整表、Michigan 非电路方向条目；
    Razavi 余 14 人、Galton 余 6 人待 ProQuest/faculty bio；
-   Kaiyuan Yang 待 Chair 页复核；候选重算 91 条待下一轮核。
-2. 中文名扩覆盖：优先名单外（目标池 632 条）与留空 142 条待后续批次。
-3. 剩余 15 篇未匹配（Crossref 相似度均 <0.85）+ 98 篇 affiliation
-   未检查：限速解除后续跑。
+   Kaiyuan Yang 待 Chair 页复核；候选重算 92 条待下一轮核
+   （与已核大面积重叠，新增量递减）。
+2. 中文名扩覆盖：目标池外疑似华人姓名约 650 条未核 + 两轮留空
+   （142+295 条）待后续批次；学生作者中文证据稀缺是主要瓶颈。
+3. 剩余 15 篇未匹配（Crossref 相似度均 <0.85）；affiliation 已清零，
+   OpenAlex 重置后可再回填机构轨迹。
 4. 消歧 v2（机构轨迹+二度合著）。
 5. 二期生产法：按实验室/学院批次、缺失清单、交叉核查公开修正计数；
    两人距离/共同祖先、公开 API。

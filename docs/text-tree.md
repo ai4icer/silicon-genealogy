@@ -1,6 +1,6 @@
 # 芯谱 Silicon Genealogy — 师承文本树
 
-已证实师承边 487 条（每条证据见 data/advisor_edges.csv）。
+已证实师承边 492 条（每条证据见 data/advisor_edges.csv）。
 缩进表示导师→学生；非 phd 关系显式标注。
 
 Akira Matsuzawa
@@ -22,7 +22,7 @@ Anthony Chan Carusone
   - Kentaro Yamamoto (University of Toronto 2012)
 Asad M. Madni
   - Yan Zhang (University of California, Los Angeles 2020) [co-advised]
-Baoyong Chi
+池保勇 (Baoyong Chi)
   - Taikun Ma (Tsinghua University 2022)
   - Pingda Guan (Tsinghua University 2023)
   - Qixiu Wu (Tsinghua University 2024)
@@ -95,6 +95,8 @@ Borivoje Nikolic
   - Bob Zhou (University of California, Berkeley 2026)
   - Nayiri Krzysztofowicz (University of California, Berkeley 2026)
   - Sunjin Choi (University of California, Berkeley 2026) [co-advised]
+Bram Nauta
+  - 高翔 (Xiang Gao) (University of Twente 2010)
 Bruce A. Wooley
   - Behzad Razavi (Stanford University 1992)
     - Joung Won Park (University of California, Los Angeles 2013)
@@ -121,7 +123,7 @@ Bruce A. Wooley
     - Sameh Ibrahim (University of California, Los Angeles)
     - Shiuh-hua Wood Chiang (University of California, Los Angeles)
     - 李泰成 (Tai-Cheng Lee) (University of California, Los Angeles)
-C. Patrick Yue
+俞捷 (C. Patrick Yue)
   - 路延 (Yan Lu) (Hong Kong University of Science and Technology 2013)
   - 潘权 (Quan Pan) (Hong Kong University of Science and Technology 2014)
   - 贾海昆 (Haikun Jia) (Hong Kong University of Science and Technology 2016)
@@ -167,6 +169,8 @@ David Blaauw
 David D. Wentzloff
   - Abdullah Alghaihab (University of Michigan 2020)
   - Christine Weston (University of Michigan 2024) [co-advised]
+David J. Allstot
+  - Subhanshu Gupta (University of Washington 2010) [co-advised]
 Dennis Sylvester
   - Matthew R. Guthaus (University of Michigan 2006) [co-advised]
   - Youngmin Kim (University of Michigan 2007)
@@ -200,6 +204,8 @@ Elad Alon
   - Meng Wei (University of California, Berkeley 2023) [co-advised]
   - Paul Kwon (University of California, Berkeley 2023) [co-advised]
   - Yi-Hsuan Shih (University of California, Berkeley 2025) [co-advised]
+Eric A. M. Klumperink
+  - 高翔 (Xiang Gao) (University of Twente 2010) [co-advised]
 Euisik Yoon
   - Jaehyuk Choi (University of Michigan 2013)
   - Yu-Chih Chen (University of Michigan 2014)
@@ -308,7 +314,7 @@ Manos M. Tentzeris
     - Suneui Park (Korea Advanced Institute of Science and Technology)
 张懋中 (Mau-Chung Frank Chang)
   - Hao Wu (University of California, Los Angeles 2014)
-  - Yen-Cheng Kuan (University of California, Los Angeles 2014)
+  - 管延城 (Yen-Cheng Kuan) (University of California, Los Angeles 2014)
   - Boyu Hu (University of California, Los Angeles 2016)
   - Zuow-Zun Chen (University of California, Los Angeles 2017)
   - Chien-Heng Wong (University of California, Los Angeles 2018)
@@ -333,6 +339,7 @@ Patrick P. Mercier
 Paul R. Gray
   - Thomas B. Cho (University of California, Berkeley 1995)
   - Jacques C. Rudell (University of California, Berkeley 2000)
+    - Subhanshu Gupta (University of Washington 2010) [co-advised]
   - Li Lin (University of California, Berkeley 2000)
   - Luns Tee (University of California, Berkeley 2007)
 Pavan Kumar Hanumolu
@@ -451,11 +458,13 @@ Robert W. Brodersen
     - Jaehong Jung (Massachusetts Institute of Technology) [co-advised]
   - Ada S. Y. Poon (University of California, Berkeley 2004)
   - Danijela Cabric (University of California, Berkeley 2007)
+Robert Weigel
+  - Johannes Rimmelspacher (Friedrich-Alexander-Universität Erlangen-Nürnberg 2019)
 Ronald Dreslinski
   - Morteza Fayazi (University of Michigan 2024) [co-advised]
 Rui P. Martins
   - 譚錦榮 (Kam-Weng Tam) (University of Macau 2000) [co-advised]
-  - Cheong Ngai (University of Macau 2001)
+  - 張毅 (Cheong Ngai) (University of Macau 2001)
   - Ben Seng-Pan U (University of Macau 2002)
     - 麦沛然 (Pui-In Mak) (University of Macau 2006) [co-advised]
       - 林福堅 (Fujian Lin) (University of Macau 2014) [co-advised]
@@ -554,7 +563,7 @@ Vladimir Stojanovic
   - Yi-Hsuan Shih (University of California, Berkeley 2025) [co-advised]
 Woogeun Rhee
   - Yuanfeng Sun (Tsinghua University 2011) [co-advised]
-  - Liqun Feng (Tsinghua University 2025)
+  - 冯礼群 (Liqun Feng) (Tsinghua University 2025)
 Xiaofan Jiang
   - Daniel De Godoy (Columbia University 2019) [co-advised]
 Yannis P. Tsividis

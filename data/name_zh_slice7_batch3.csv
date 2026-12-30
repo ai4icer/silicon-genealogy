@@ -1,0 +1,29 @@
+name,name_zh,evidence_url,evidence_note
+"Liu, Shen-Iuan",劉深淵,https://www.ee.ntu.edu.tw/bio1.php?id=45,"台大電機系中文簡傳頁標題「劉深淵特聘教授的簡傳 - Biography of Shen-Iuan Liu」，類比/數位積體電路方向一致；與批次A Shen-Iuan Liu 為同一人，本批英文名形式為 Liu, Shen-Iuan 故另列。"
+Wei-Sung Chang,張惟淞,https://tdr.lib.ntu.edu.tw/handle/123456789/50367,台大博碩士論文庫作者欄「Wei-Sung Chang 張惟淞」，指導教授李泰成，2016博士論文為次取樣頻率合成器/ADC-based DPLL，與名單 MDLL/ADC-based DPLL/SSPLL 方向一致。
+Zhiwei Xu,徐志伟,https://www.icgmrs.org/2022,"ICGMRS 2022 主旨演講雙語名單並列「Prof. Zhiwei Xu, Zhejiang University / 徐志伟教授，浙江大学」；其履歷軌跡（復旦學士、UCLA 電機碩博士、射頻收發器業界經歷、2015年加入浙江大學）與 UCLA Frank Chang 組毫米波 PLL 作者一致，非中科院計算所同名徐志伟。"
+Anding Zhu,祝安定,https://news.uestc.edu.cn/info/1015/30595.htm,電子科技大學中文新聞明載「Anding Zhu (祝安定)」，都柏林大學學院教授、IEEE Fellow，射頻功率放大器/非線性建模方向，與其 CSL/ADPLL 論文作者身份一致。
+Chih-Kong Ken Yang,楊志剛,https://en.wikipedia.org/wiki/Chih-Kong_Ken_Yang,英文維基條目首句「Chih-Kong Ken Yang (Chinese: 楊志剛…)」，UCLA 電機教授、Stanford 學碩博士，與名單 UCLA ECE 機構一致；未找到機構中文頁，此為本批唯一百科來源，身份無歧義故填並在此披露。
+Hanjun Jiang,姜汉钧,https://www.sic.tsinghua.edu.cn/info/1014/1814.htm,清華大學集成電路學院中文師資頁「姜汉钧」，模擬/射頻集成電路方向，頁內著作列 Hanjun Jiang，與名單清華微電子所機構一致。
+Hao Yu,余浩,https://sme.sustech.edu.cn/index/teacher/neiye/id/33.html,南方科技大學中文師資頁「余浩教授」：復旦學士、UCLA 博士、2010–2017 新加坡南洋理工助理教授/VIRTUS 主任，代表作署名 Hao Yu，與其在 NTU/復旦的 PLL 論文軌跡一致（非「于浩」）。
+Hong-Yi Huang,黃弘一,https://ee.ntpu.edu.tw/?page_id=2192,國立臺北大學電機系專任師資整表列「黃弘一 Hong-Yi Huang」副教授，交大電子博士，混合訊號積體電路專長，與其 ADPLL 論文（與劉仁傑、鄭國興合作）方向一致。
+Jen-Chieh Liu,劉仁傑,https://vlsicad2020.conf.tw/site/order/1342/SessionDetail.aspx?sid=1342&lang=cht&snid=OS2,2020 VLSI Design/CAD 研討會 Oral S11「Wireline Transceiver and PLL Design」議程：Session chair 為「劉仁傑教授」，同場次論文作者 Jen-Chieh Liu（國立聯合大學電機系）發表 ADPLL，中文名與英文名同頁對應、機構與方向一致。
+Jun-Hong Weng,翁峻鴻,http://ee.thu.edu.tw/front/Faculty/member.php?ID=dGh1X2VlJkZhY3VsdHk=&PID=3,東海大學電機系系所成員頁著作列表明載「Jun-Hong Weng(翁峻鴻)」，與其東海大學電機系 Ka-band PLL 頻率合成器論文機構/方向一致。
+Liang-Hung Lu,呂良鴻,https://gice.ntu.edu.tw/Professor_mygice.php?group=EM,台大電子工程學研究所師資整表並列「呂良鴻 專任教授 / Liang-Hung Lu」，射頻微波與混合訊號積體電路方向一致。
+Lianming Li,李连鸣,https://radio.seu.edu.cn/2020/0209/c27534a316901/page.htm,東南大學中文課程頁「李连鸣研究员」，郵箱 Lianming.Li@seu.edu.cn、英文形式 Li Lianming，魯汶大學博士、毫米波集成電路方向，與其東南大學/紫金山實驗室 nested-PLL 論文一致。
+Ni Xu,徐妮,https://www.sic.tsinghua.edu.cn/homepage_students_rhee.pdf,"清華大學 Woogeun Rhee 學生/校友名錄明載「Ni Xu (徐妮, Ph.D.'2015, Credo Semiconductor)」，與其 Rhee 組 DPLL/TDC-ADPLL/type-I PLL 論文一致。"
+Po-Chiun Huang,黃柏鈞,https://www.ee.nthu.edu.tw/pchuang/,清華大學（新竹）電機系個人頁標題「黃柏鈞教授 - Prof. Po-Chiun Huang」，2002年加入該系，混合訊號積體電路方向一致。
+Tzuen-Hsi Huang,黃尊禧,https://thesis.lib.ncku.edu.tw/thesis/detail/8137e9db141c0d98073d6ca84fc9b627/?seq=6&goto=1,"成功大學博碩士論文系統：指導教授欄「黃尊禧 Huang, Tzuen-Hsi」，電機工程學系，論文為 UWB 快速切換頻率合成器（PLL），機構與方向一致。"
+Xiaohua Huang,黄小华,https://www.sic.tsinghua.edu.cn/homepage_students_rhee.pdf,"清華大學 Woogeun Rhee 碩士生名錄載「Xiaohua Hang (黄小华, now with imec, KU Leuven)」——來源英文姓拼作 Hang，疑為筆誤；其軌跡（清華微電子所碩士、BBPLL 論文與 Rhee/王志華合作、後赴 KU Leuven/imec、TU Delft）與名單作者一致，故填並披露拼寫差異。"
+Xiyuan Tang,唐希源,https://bicasl.sjtu.edu.cn/info/1005/1491.htm,上海交通大學 BiCASL 中文頁介紹「北京大學唐希源助理教授」，英文簡歷並列 Xiyuan Tang（交大、UT Austin、北京大學助理教授），混合訊號/ADC/PLL 方向一致。
+Yi-Chieh Huang,黃逸傑,http://tdr.lib.ntu.edu.tw/jspui/handle/123456789/25840?locale=en,台大博碩士論文庫作者欄「Yi-Chieh Huang 黃逸傑」，指導教授劉深淵，2011碩士論文含次諧波注入鎖相迴路，與名單 CPPLL/fractional-N/SILPLL 方向一致。
+Yiyu Shen,沈羿禹,https://www.sic.tsinghua.edu.cn/homepage_students_rhee.pdf,"清華大學 Woogeun Rhee 學生/校友名錄明載「Yiyu Shen (沈羿禹, now with Delft University of Technology)」，與名單 TU Delft 機構完全一致。"
+Yu-Lung Lo,羅有龍,https://sso.nknu.edu.tw/DataOpen2Search/vita.aspx?UNID=3458,國立高雄師範大學教師頁標題「羅有龍 Yu-Lung Lo」，中文姓名/英文姓名欄並列，電子工程學系教授、中央大學電機博士，與其低功耗 PLL 論文機構/方向一致。
+Zhuo Zhang,张桌,https://www.sic.tsinghua.edu.cn/homepage_students_rhee.pdf,"清華大學 Woogeun Rhee 名錄載「Zhang Zhuo (张桌, M.S.'2011)」（名錄中姓名順序顛倒），本科生名單亦列 Zhuo Zhang，與其清華 type-I PLL 論文（與 Rhee/王志華合作）一致；注意非「张钊」（Zhao Zhang，另一人）。"
+Cheong Ngai,張毅,https://fca.mpu.edu.mo/zh-hant/about/academic-staff,澳門理工大學中文學術人員整表列「張毅 / 教授 / 明德樓 M520」，同頁聯絡欄 M520 辦公室郵箱為 ncheong@mpu.edu.mo（Ngai Cheong），英文頁對應 CHEONG NGAI；以同辦公室+郵箱前綴配對確認，endpoint 條目無方向欄，在此披露配對邏輯。
+Chi-Huan Chiang,蔣季寰,http://tdr.lib.ntu.edu.tw/jspui/handle/123456789/18590?locale=en,台大博碩士論文庫作者欄「Chi-Huan Chiang 蔣季寰」，指導教授劉深淵，2014碩士論文為數位 MDLL 與具頻寬校正之數位 BBPLL，與名單 BBDPLL/DLL/BBPLL 方向一致。
+Chien-Nan Jimmy Liu,劉建男,https://iee.nycu.edu.tw/tw/teacher/p1.php?num=84&page=1&kind=8,"陽明交通大學電子研究所師資頁標題「劉建男 (Liu, Chien-Nan Jimmy) 教授」，類比/混合訊號建模與合成方向，曾任中央大學，與論文作者身份一致。"
+Chih-Lu Wei,魏志旅,https://tdr.lib.ntu.edu.tw/handle/123456789/18584?locale=en,台大博碩士論文庫作者欄「Chih-Lu Wei 魏志旅」，指導教授劉深淵，2014碩士論文為次諧波注入鎖相迴路與 ΔΣ TDC 數位 PLL，與名單 DPLL/ILPLL 方向一致。
+Chin-Cheng Kuo,郭晉誠,http://mseda.iee.nycu.edu.tw/alumni/graduate_members.html,劉建男實驗室校友名人錄列「郭晉誠 Casey (97學年度博士班畢業)」，論文題目 Bottom-up PLL Behavioral Modeling for Supply Noise Interactions，郵箱 chincheng.casey@gmail.com，以 chincheng 拼音+PLL 建模題目配對，與其電源雜訊 PLL 行為建模論文一致；注意大同大學同名郭晉誠（模糊控制）為另一人，未採用。
+Chin-Yang Wu,吳青陽,https://tdr.lib.ntu.edu.tw/handle/123456789/58697?locale=en,台大博碩士論文庫作者欄「Chin-Yang Wu 吳青陽」，指導教授李致毅，2014碩士論文含注入式鎖相迴路有線收發器，與其台積電 injection-type PLL 作者身份一致。
+Chua-Chin Wang,王朝欽,https://rpb64.nsysu.edu.tw/p/404-1220-146871.php?Lang=zh-tw,國立中山大學計畫成員頁明載「王朝欽 Chua-Chin Wang」，電機系、積體電路設計專長，繁體寫法按台灣機構來源原樣（大陸講座頁作簡體「王朝钦」）。
