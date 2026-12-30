@@ -11,17 +11,21 @@
  "name_zh_count": 499,
  "name_zh_transliteration_count": 19,
  "field_counts": {
-  "pll": 3276,
-  "serdes": 79,
-  "rf": 202,
-  "adc": 73,
-  "analog": 234,
-  "digital": 262,
-  "eda": 345,
-  "device": 415,
-  "power": 142
+  "pll": 3274,
+  "rf": 279,
+  "analog": 326,
+  "power": 165,
+  "serdes": 92,
+  "adc": 99,
+  "device": 444,
+  "eda": 368,
+  "digital": 284
  },
  "name_zh_endpoint_count": 223,
+ "bio_count": 257,
+ "bio_evidence_count": 255,
+ "bio_advisor_count": 240,
+ "advisor_endpoint_count": 240,
  "top_persons": [
   {
    "name": "Robert Bogdan Staszewski",

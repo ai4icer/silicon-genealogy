@@ -33,13 +33,29 @@ def load_name_zh():
     return zh
 
 
-def disp(name, zh):
+def load_bios():
+    """学者简介短版（data/bios.csv 的 bio_zh，截断展示；全文与证据见站点人物卡）。"""
+    path = ROOT / "data" / "bios.csv"
+    bios = {}
+    if path.exists():
+        with open(path, newline="", encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                if r.get("name") and r.get("bio_zh"):
+                    b = r["bio_zh"].strip()
+                    bios[r["name"].strip()] = b if len(b) <= 64 else b[:63] + "…"
+    return bios
+
+
+def disp(name, zh, bios=None):
     z = zh.get(name)
-    return f"{z} ({name})" if z else name
+    s = f"{z} ({name})" if z else name
+    b = (bios or {}).get(name)
+    return f"{s} — {b}" if b else s
 
 
-def build_lines(edges, zh=None):
+def build_lines(edges, zh=None, bios=None):
     zh = zh or {}
+    bios = bios or {}
     children = defaultdict(list)
     students = set()
     for e in edges:
@@ -55,19 +71,19 @@ def build_lines(edges, zh=None):
             rel = "" if e["relation_type"] == "phd" else f" [{e['relation_type']}]"
             year = f" {e['degree_year']}" if e.get("degree_year") else ""
             inst = f" ({e['degree_institution']}{year})" if e.get("degree_institution") else ""
-            lines.append(("  " * depth + f"- {disp(e['student'], zh)}{inst}{rel}", e))
+            lines.append(("  " * depth + f"- {disp(e['student'], zh, bios)}{inst}{rel}", e))
             if e["student"] not in seen:
                 walk(e["student"], depth + 1, seen | {e["student"]})
 
     for r in roots:
-        lines.append((disp(r, zh), None))
+        lines.append((disp(r, zh, bios), None))
         walk(r, 1, {r})
     return lines
 
 
 def main():
     edges = load_edges()
-    lines = build_lines(edges, load_name_zh())
+    lines = build_lines(edges, load_name_zh(), load_bios())
     md = ["# 芯谱 Silicon Genealogy — 师承文本树", "",
           f"已证实师承边 {len(edges)} 条（每条证据见 data/advisor_edges.csv）。",
           "缩进表示导师→学生；非 phd 关系显式标注。", ""]

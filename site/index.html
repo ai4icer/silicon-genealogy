@@ -31,6 +31,14 @@
   .node{cursor:pointer} .node text{font-size:11px;fill:var(--ink)} .node:hover circle{stroke:var(--accent);stroke-width:2}
   #dist{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-top:16px}
   #dist h2{font-size:17px;margin:0 0 10px} #dist .bar{margin:0}
+  .bio{font-size:14px;line-height:1.75;margin:10px 0 2px}
+  .bio a{color:var(--muted);font-size:12px;white-space:nowrap}
+  #results{background:#fff;border:1px solid var(--line);border-radius:12px;margin:-4px 0 12px;overflow:hidden}
+  #results:empty{display:none}
+  .result{padding:10px 14px;border-bottom:1px dashed var(--line);cursor:pointer;font-size:14px}
+  .result:last-child{border-bottom:none} .result:hover{background:#f7f3ea}
+  .result .rname{font-weight:600} .result .rbio{color:var(--muted);font-size:13px;margin-top:2px;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
   #distResult{margin-top:12px;font-size:14px;line-height:1.9}
   #distResult .path b{color:var(--accent)} #distResult .muted{color:var(--muted)}
 </style>
@@ -48,6 +56,7 @@
       <datalist id="names"></datalist>
       <button id="langBtn">EN</button>
     </div>
+    <div id="results"></div>
     <svg id="graph" viewBox="0 0 760 560" role="img"></svg>
     <div class="legend" id="legend"></div>
     <div id="dist">
@@ -71,7 +80,7 @@ const I18N = {
       edges:"合作边", advisor:"师承边（已审核）",
       legAdvisor:"师承（导师→学生，已审核）", legCoauthor:"合作（合著）",
       legCollab:"学术协作（同圈高频合著）",
-      papersIn:"入图论文", years:"活跃年份", inst:"机构", topics:"方向", top:"Top 合作者",
+      papersIn:"入图论文", years:"活跃年份", inst:"机构", topics:"方向", fields:"领域", bio:"简介", source:"来源", top:"Top 合作者",
       rep:"代表作", together:"篇合著",
       distTitle:"两人距离 / 共同祖先（师承图）", distA:"学者 A，如 Shanthi Pavan", distB:"学者 B，如 David J. Allstot",
       distBtn:"查询", distSteps:n=>`师承距离 ${n} 步`, distSame:"同一人", distNone:"师承图中暂无路径相连",
@@ -83,7 +92,7 @@ const I18N = {
       edges:"Co-authorship edges", advisor:"Advisor edges (reviewed)",
       legAdvisor:"Advisor → student (reviewed)", legCoauthor:"Co-authorship",
       legCollab:"Intellectual collaboration (frequent co-authors)",
-      papersIn:"Papers in scope", years:"Active years", inst:"Institutions", topics:"Directions",
+      papersIn:"Papers in scope", years:"Active years", inst:"Institutions", topics:"Directions", fields:"Fields", bio:"Bio", source:"Source",
       top:"Top collaborators", rep:"Selected papers", together:"joint papers",
       distTitle:"Distance / common ancestors (advisor graph)", distA:"Scholar A, e.g. Shanthi Pavan", distB:"Scholar B, e.g. David J. Allstot",
       distBtn:"Query", distSteps:n=>`Advisor-graph distance: ${n} step(s)`, distSame:"Same person", distNone:"No path in the advisor graph yet",
@@ -249,11 +258,13 @@ function drawCard(){
   const t=I18N[lang], p=byId.get(center);
   if(!p){document.getElementById("card").innerHTML="";return}
   const top = collaborators(center).slice(0,8);
+  const bio = lang==="zh" ? (p.bio_zh||p.bio_en) : (p.bio_en||p.bio_zh);
   document.getElementById("card").innerHTML = `
     <h2>${esc(disp(p))}</h2>
     <div class="sub">${esc((p.institutions||[]).join(" · "))}</div>
+    ${p.fields&&p.fields.length?`<div>`+p.fields.map(x=>`<span class="chip">${esc(x.toUpperCase())}</span>`).join("")+`</div>`:""}
+    ${bio?`<p class="bio">${esc(bio)}${p.bio_evidence_url?` <a href="${esc(p.bio_evidence_url)}" target="_blank" rel="noopener">[${t.source}]</a>`:""}</p>`:""}
     <div><b>${p.paper_count}</b> ${t.papersIn} · ${t.years} ${p.first_year||"—"}–${p.last_year||"—"}</div>
-    ${p.fields&&p.fields.length?`<h3>${t.topics}</h3>`+p.fields.map(x=>`<span class="chip">${esc(x.toUpperCase())}</span>`).join(""):""}
     ${p.topics&&p.topics.length?`<h3>${t.topics}</h3>`+p.topics.map(x=>`<span class="chip">${esc(x)}</span>`).join(""):""}
     ${(advAdj.get(center)||[]).length?`<h3>${t.legAdvisor}</h3>`+(advAdj.get(center)||[]).map(a=>`<div class="collab" data-id="${esc(a.id)}"><span>${esc(disp(byId.get(a.id))||a.id)}</span><span>${esc(a.rel)}</span></div>`).join(""):""}
     <h3>${t.top}</h3>
@@ -267,6 +278,27 @@ function drawCard(){
 
 const dl=document.getElementById("names");
 dl.innerHTML = G.persons.slice(0,800).flatMap(p=>p.name_zh?[`<option value="${esc(p.name_zh)}">`,`<option value="${esc(p.name)}">`]:[`<option value="${esc(p.name)}">`]).join("");
+function drawResults(q){
+  const el=document.getElementById("results");
+  q=(q||"").trim(); if(q.length<2){el.innerHTML="";return;}
+  const lq=q.toLowerCase();
+  const hits=G.persons.filter(p=>p.name.toLowerCase().includes(lq)
+      ||(p.name_zh&&p.name_zh.includes(q))
+      ||(p.fields||[]).some(f=>f===lq)
+      ||(p.bio_zh&&p.bio_zh.includes(q))||(p.bio_en&&p.bio_en.toLowerCase().includes(lq)))
+    .sort((a,b)=>(b.paper_count||0)-(a.paper_count||0)).slice(0,8);
+  el.innerHTML=hits.map(p=>{
+    const bio=lang==="zh"?(p.bio_zh||p.bio_en):(p.bio_en||p.bio_zh);
+    return `<div class="result" data-id="${esc(p.id)}"><span class="rname">${esc(disp(p))}</span> `
+      +(p.fields||[]).map(f=>`<span class="chip">${esc(f.toUpperCase())}</span>`).join("")
+      +(bio?`<div class="rbio">${esc(bio)}</div>`:"")+`</div>`;
+  }).join("");
+  el.querySelectorAll(".result").forEach(r=>r.addEventListener("click",()=>{
+    center=r.dataset.id; el.innerHTML="";
+    document.getElementById("search").value=(byId.get(center)||{}).name||""; render();
+  }));
+}
+document.getElementById("search").addEventListener("input",e=>drawResults(e.target.value));
 document.getElementById("search").addEventListener("change",e=>{
   const q=e.target.value.trim().toLowerCase();
   const hit=G.persons.find(p=>p.name.toLowerCase()===q||(p.name_zh&&p.name_zh===e.target.value.trim()))

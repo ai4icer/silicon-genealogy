@@ -1,4 +1,4 @@
-# STATE — 芯谱 Silicon Genealogy（2026-12-30 三期第三批）
+# STATE — 芯谱 Silicon Genealogy（2026-12-30 学者简介批次）
 
 已公开：https://github.com/ai4icer/silicon-genealogy ，
 站点 https://ai4icer.github.io/silicon-genealogy/ 。
@@ -6,6 +6,16 @@
 全历史隐私复扫 0 命中后才推送。
 
 ## 已完成（实测数字）
+- 学者简介批次（导师端点全量，2026-12-30）：240 位导师端点 240/240 带
+  中英简介（bio_zh/bio_en 各 1–2 句，data/bios.csv），238 条带公开证据
+  URL、2 条 graph-only（John Charles Wright、Bin Xia 同名无法消歧），
+  应用到 257 个人物节点（含 17 个同名重复节点）。领域标签按证据页核定：
+  新增 288 个、修正移除 13 个，原无标签 21 位导师全部补齐；
+  field_counts 现 pll 3,274/analog 326/rf 279/adc 99/power 165/
+  serdes 92/digital 284/eda 368/device 444。站点人物卡显示简介+领域+
+  来源链接，搜索结果带领域与简介片段，文本树显示中文短版。
+  六批并行核查（docs/bios-batch.md），协调者抽查 3 条证据页原文一致。
+  剩余：高频端点与 ≥2 篇学者（1,110 人）简介分批续。
 - 三期第三批（Rutenbar CMU+Wong余者等定向补全，2026-12-30）：新增师承边 82 条
   （2,103→2,185），学者 5,114→5,195（stub 1,838→1,919），中文名证据
   471→482 条（本名 +6 至 465；译名 +5 至 17；应用节点 488→499，

@@ -15,7 +15,6 @@ Alireza Kheirkhahi,rf
 Amirreza Safaripour Tabbalvandani,rf
 Amr Ahmed,rf
 Anantha P. Chandrakasan,analog
-Anantha P. Chandrakasan,rf
 Andrew M. Abo,analog
 Ari Klein,analog
 Arnold R. Feldman,analog
@@ -98,7 +97,6 @@ Grant Anderson,analog
 Gregory T. Uehara,analog
 Guangjun Wen,analog
 Hae-Seung Lee,analog
-Hae-Seung Lee,rf
 Haideh Khorramabadi,analog
 Hakan Dogan,rf
 Hanie Ghaedrahmati,analog
@@ -303,7 +301,6 @@ Varish Diddi,rf
 Venu Gopinathan,analog
 Vlad Kesler,analog
 Vladimir Stojanovic,analog
-Vladimir Stojanovic,rf
 Wei Xiong,analog
 Willy M. C. Sansen,rf
 Woogeun Rhee,rf
@@ -316,7 +313,6 @@ Yang Guo,analog
 Yang Yang,rf
 Yangjin Oh,analog
 Yannis P. Tsividis,analog
-Yannis P. Tsividis,rf
 Yiming Yu,rf
 Yiyang Shu,rf
 Yogesh K. Ramadass,analog
@@ -418,7 +414,6 @@ Achintya Madduri,power
 Ahmed Nabih,power
 Al-Thaddeus Avestruz,power
 Alexandra von Meier,power
-Ali H. Nayfeh,power
 Angel Vladimirov Peterchev,power
 Anna K. Stuhlmacher,power
 Artin Der Minassians,power
@@ -605,7 +600,6 @@ Paul Kwon,serdes
 Pavan Bhargava,serdes
 Pavan Kumar Hanumolu,serdes
 Peter Park,serdes
-Peter R. Kinget,serdes
 Rozhan Rabbani,serdes
 Ruocheng Wang,serdes
 Sajjad Moazeni,serdes
@@ -1043,7 +1037,6 @@ Rachel S. Rajarathnam,eda
 Rajeev Murgai,eda
 Ranjit Gharpurey,eda
 Rasit Topaloglu,eda
-Ray Chen,eda
 Richard L. Rudell,eda
 Roberto Passerone,eda
 Rong Chen,eda
@@ -1424,7 +1417,6 @@ Padmanava Sen,rf
 Nuttapong Srirattana,rf
 Phillip E. Allen,analog
 Rana J. Pratap,rf
-Gary S. May,digital
 Dane Thompson,rf
 Lara J. Martin,rf
 C. P. Wong,device
@@ -1525,7 +1517,6 @@ Chunxiao Hu,digital
 Kunle Olukotun,digital
 Martin D.F. Wong,eda
 Rob Rutenbar,eda
-Hongtao Xu,digital
 Maritha Wang,device
 Eric Pop,device
 Lauren Hoang,device
@@ -1595,7 +1586,6 @@ Yu-Ling Hsueh,device
 Gerhard Klimeck,device
 Junzhe Geng,device
 Archana Tankasala,device
-Yu Wang,device
 Fan Chen,device
 Kai Miao,device
 Hesameddin Ilatikhameneh,device
@@ -1745,3 +1735,289 @@ Zhaoxin Hu,rf
 Kevin Kai Wei Low,rf
 Gökhan Gültepe,rf
 Terence Wu,rf
+David Z. Pan,rf
+David Z. Pan,analog
+David Z. Pan,eda
+John D. Cressler,rf
+Jason Cong,eda
+Boris Murmann,serdes
+Borivoje Nikolic,digital
+Borivoje Nikolic,analog
+Paul R. Gray,adc
+Robert K. Brayton,eda
+Rob Rutenbar,analog
+Andrew B. Kahng,digital
+Anthony Chan Carusone,adc
+Anthony Chan Carusone,analog
+Sung Kyu Lim,eda
+Gerhard Klimeck,eda
+Yannis P. Tsividis,adc
+Anantha P. Chandrakasan,power
+Mark Horowitz,serdes
+Mark Horowitz,analog
+Mark Horowitz,eda
+Tomás Palacios,rf
+Tomás Palacios,power
+Peter R. Kinget,power
+Peter R. Kinget,rf
+Peter R. Kinget,analog
+Ali M. Niknejad,rf
+Ali M. Niknejad,analog
+Elad Alon,analog
+John Wawrzynek,rf
+Rui P. Martins,power
+Rui P. Martins,analog
+Behzad Razavi,rf
+Behzad Razavi,adc
+Behzad Razavi,analog
+Krste Asanović,eda
+Robert G. Meyer,analog
+Vladimir Stojanovic,digital
+Ian Galton,adc
+Deming Chen,eda
+Howard Cam Luong,rf
+Howard Cam Luong,analog
+Pavan Kumar Hanumolu,power
+Pavan Kumar Hanumolu,analog
+Clark Nguyen,rf
+Clark Nguyen,device
+Clark Nguyen,analog
+C. Patrick Yue,serdes
+C. Patrick Yue,rf
+Hoi Lee,analog
+Bruce A. Wooley,adc
+Salvatore Levantino,rf
+Salvatore Levantino,analog
+Jan M. Rabaey,rf
+Pui-In Mak,rf
+Pui-In Mak,analog
+Kofi A. A. Makinwa,analog
+Mike Shuo-Wei Chen,rf
+Mike Shuo-Wei Chen,adc
+Mike Shuo-Wei Chen,analog
+Robert Bogdan Staszewski,rf
+Mau-Chung Frank Chang,rf
+Mau-Chung Frank Chang,device
+Chi Hang Chan,analog
+Rikky Muller,rf
+Rikky Muller,analog
+Yan Zhu,rf
+Yan Zhu,analog
+Ali Sheikholeslami,digital
+Ali Sheikholeslami,analog
+Saibal Mukhopadhyay,eda
+Michael P. Flynn,rf
+Michael P. Flynn,analog
+John Long,serdes
+John Long,rf
+Ray Chen,device
+Andrea Leonardo Lacaita,rf
+Andrea Leonardo Lacaita,analog
+Baoyong Chi,rf
+David Blaauw,rf
+David Blaauw,digital
+David Blaauw,analog
+Dennis Sylvester,power
+Dennis Sylvester,digital
+Ehsan Afshari,rf
+Ehsan Afshari,analog
+Kenichi Okada,rf
+Masoud Babaie,rf
+Masoud Babaie,analog
+Michael H. Perrott,serdes
+Peter Asbeck,device
+Piet Wambacq,rf
+Piet Wambacq,analog
+Un-Ku Moon,analog
+Asad A. Abidi,rf
+Asad A. Abidi,adc
+Asad A. Abidi,analog
+John Papapolymerou,device
+Junyan Ren,rf
+Junyan Ren,adc
+Lawrence E. Larson,device
+Wouter Serdijn,power
+Wouter Serdijn,analog
+Yong Chen,serdes
+Yong Chen,rf
+Yong Chen,analog
+Yu Wang,eda
+Akira Matsuzawa,rf
+Akira Matsuzawa,adc
+Akira Matsuzawa,analog
+Amir Mortazawi,rf
+Amir Mortazawi,device
+Chih-Kong Ken Yang,serdes
+Chih-Kong Ken Yang,analog
+Euisik Yoon,rf
+Euisik Yoon,device
+Gabor Temes,analog
+Jaehyouk Choi,serdes
+Jaehyouk Choi,rf
+Jaehyouk Choi,analog
+Kenneth O,device
+Kenneth O,analog
+Robert W. Brodersen,rf
+Robert W. Brodersen,digital
+Robert W. Brodersen,analog
+Robert W. Brodersen,eda
+Zhangming Zhu,adc
+Zhiliang Hong,power
+Zhiliang Hong,adc
+Bo Zhang,device
+Carlo Samori,rf
+Carlo Samori,adc
+Carlo Samori,analog
+David A. Hodges,digital
+David A. Hodges,adc
+David D. Wentzloff,eda
+David D. Wentzloff,analog
+Fabio Sebastiano,analog
+Fred Wang,device
+Huazhong Yang,power
+Huazhong Yang,adc
+Huazhong Yang,analog
+Jianjun Zhou,serdes
+Jianjun Zhou,rf
+Jianjun Zhou,adc
+Jiawei Xu,power
+Jiawei Xu,adc
+Joel L. Dawson,rf
+Kai Kang,device
+Kartikeya Mayaram,analog
+Kartikeya Mayaram,eda
+Klaas Bult,analog
+Ping K. Ko,eda
+Ranjit Gharpurey,rf
+Ranjit Gharpurey,analog
+Ru Huang,eda
+Terri Fiez,analog
+Weifeng Sun,device
+Yugen Li,analog
+Zhihua Wang,analog
+Ali H. Nayfeh,device
+Asad M. Madni,rf
+Asad M. Madni,device
+Azad Naeemi,device
+Ben Seng-Pan U,adc
+Ben Seng-Pan U,analog
+Bram Nauta,rf
+Bram Nauta,analog
+Chris Verhoeven,rf
+Daryl Egbert Hooper,device
+Daryl Egbert Hooper,analog
+David A. Johns,adc
+David A. Johns,analog
+David J. Allstot,rf
+Dejan Marko Markovic,digital
+Dejan Marko Markovic,eda
+Dimitri Antoniadis,eda
+Donald O. Pederson,eda
+Douglas J. Hamilton,device
+Edoardo Charbon,device
+Eric A. M. Klumperink,rf
+Eric A. M. Klumperink,analog
+Eric Brewer,digital
+Gary S. May,device
+Gary S. May,eda
+Guangjun Wen,rf
+Hao Min,power
+Hongtao Xu,rf
+Hongtao Xu,analog
+Hua Wang,analog
+Huaqiang Wu,digital
+Ifana Mahbub,power
+Ifana Mahbub,analog
+Ioannis Kymissis,device
+Jacques C. Rudell,rf
+Jacques C. Rudell,analog
+James K. Roberge,power
+James K. Roberge,analog
+James Kerr Roberge,rf
+James Kerr Roberge,power
+James Kerr Roberge,analog
+Jan Craninckx,rf
+Jan Craninckx,adc
+Jan Craninckx,analog
+Jianhui Wu,analog
+Jim Plummer,power
+Jin Liu,adc
+Jin Liu,analog
+Jinfeng Kang,digital
+John R. Whinnery,rf
+Jun Yin,rf
+Jun Yin,analog
+Jun-Chau Chien,rf
+Jun-Chau Chien,analog
+Junfa Mao,serdes
+Ka-Fai Un,rf
+Ka-Fai Un,digital
+Ka-Fai Un,analog
+Kaushik Roy,digital
+Kazuya Masu,device
+Kwang-Jin Koh,rf
+Luca Roselli,power
+Lucien Breems,analog
+Man-Kay Law,power
+Man-Kay Law,analog
+Mark A. Horowitz,serdes
+Mark A. Horowitz,analog
+Mark A. Horowitz,eda
+Michiel Steyaert,rf
+Michiel Steyaert,power
+Mina Rais-Zadeh,rf
+Mina Rais-Zadeh,device
+Mingoo Seok,power
+Mingoo Seok,digital
+Mingoo Seok,analog
+Mitchell D. Trott,digital
+Mona Jarrahi,rf
+Mona Jarrahi,device
+Nan Marie Jokerst,device
+Noboru Ishihara,analog
+Patrick P. Mercier,power
+Patrick P. Mercier,rf
+Pushan Tang,eda
+Ramesh Harjani,rf
+Ramesh Harjani,analog
+Reza Lotfi,analog
+Richard Brown,digital
+Richard Brown,device
+Richard Brown,analog
+Robert Weigel,rf
+Ronald Dreslinski,digital
+Ronald Dreslinski,eda
+Ruixue Ding,adc
+Ruonan Han,rf
+Shadi Dayeh,device
+Shadi Dayeh,analog
+Shen-Iuan Liu,serdes
+Shen-Iuan Liu,adc
+Shen-Iuan Liu,analog
+Shengli Lu,digital
+Siyang Liu,device
+Stefan Heinen,power
+Stefan Heinen,rf
+Stefan Heinen,analog
+Stoyan Nihtianov,device
+Sudhakar Pamarti,rf
+Taekwang Jang,power
+Taekwang Jang,analog
+Teerachot Siriburanon,rf
+Thomas A. Henzinger,digital
+Thomas H. Lee,rf
+Thomas H. Lee,analog
+Tsung-Hsien Lin,rf
+Tsung-Hsien Lin,adc
+Tsung-Hsien Lin,analog
+Valeria M. Bertacco,digital
+William G. Oldham,device
+Xiaofan Jiang,digital
+Xiaofang Zhou,digital
+Xiaofang Zhou,eda
+Xiaohua Tian,rf
+Xiaohua Tian,digital
+Yimao Cai,digital
+Yuan Xie,eda
+Yves Rolain,rf
+Zhangwen Tang,analog

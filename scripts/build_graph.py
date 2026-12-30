@@ -272,6 +272,7 @@ def build_graph():
             "last_year": p["last_year"], "papers": p["papers"],
             # 以下字段由师承核查/社区贡献填充（EDA Family Tree / Caltech CHIC 借鉴），可空
             "name_zh": None, "fields": ["pll"],
+            "bio_zh": None, "bio_en": None, "bio_evidence_url": None,
             "degree_institution": None, "degree_year": None,
             "career_path": [], "industry_destination": None})
     person_list.sort(key=lambda p: -p["paper_count"])
@@ -299,7 +300,9 @@ def load_advisor_edges(persons):
             stubs[key] = {"id": sid, "name": name.strip(), "orcid": None,
                           "institutions": [], "topics": [], "venues": {},
                           "paper_count": 0, "first_year": None, "last_year": None,
-                          "papers": [], "name_zh": None, "fields": [], "degree_institution": None,
+                          "papers": [], "name_zh": None, "fields": [],
+                          "bio_zh": None, "bio_en": None, "bio_evidence_url": None,
+                          "degree_institution": None,
                           "degree_year": None, "career_path": [],
                           "industry_destination": None, "stub": True}
             by_name[key] = sid
@@ -360,18 +363,50 @@ def load_field_tags(persons):
             p["fields"] = sorted(set(p.get("fields") or []) | t)
     return dict(Counter(f for p in persons for f in p.get("fields") or []))
 
+def load_bios(persons):
+    """学者简介（data/bios.csv）：bio_zh/bio_en 各 1-2 句（机构/职位+领域+
+    代表方向），每条带公开证据URL（大学主页/实验室页/百科/出版社）；
+    查不到公开页者仅写图内可证信息、evidence_url 留空并标注 graph-only。
+    按归一化英文名匹配。返回 (应用节点数, 带证据数)。"""
+    path = ROOT / "data/bios.csv"
+    if not path.exists():
+        return 0, 0
+    bios = {}
+    with open(path, encoding="utf-8", newline="") as f:
+        for r in csv.DictReader(f):
+            if r.get("name") and (r.get("bio_zh") or r.get("bio_en")):
+                bios[norm_name(r["name"])] = (
+                    (r.get("bio_zh") or "").strip() or None,
+                    (r.get("bio_en") or "").strip() or None,
+                    (r.get("evidence_url") or "").strip() or None,
+                    [f.strip() for f in (r.get("field_suggest") or "").split(";") if f.strip()])
+    n = ev = 0
+    for p in persons:
+        b = bios.get(norm_name(p["name"]))
+        if b:
+            p["bio_zh"], p["bio_en"], p["bio_evidence_url"] = b[:3]
+            if b[3]:
+                # 简介批次按证据页核定的领域标签为权威集（可移除种子默认 pll 等误标）
+                p["fields"] = sorted(set(b[3]))
+            n += 1
+            ev += bool(b[2])
+    return n, ev
+
 def cmd_build():
     persons, edges, papers = build_graph()
     advisor_edges, stubs = load_advisor_edges(persons)
     persons = persons + stubs
     name_zh_count = load_name_zh(persons)
-    field_counts = load_field_tags(persons)
+    load_field_tags(persons)
+    bio_count, bio_evidence_count = load_bios(persons)
+    field_counts = dict(Counter(f for p in persons for f in p.get("fields") or []))
     graph = {"persons": persons, "coauthor_edges": edges, "papers": papers,
              "advisor_edges": advisor_edges}
     (ROOT / "data/graph.json").write_text(
         json.dumps(graph, ensure_ascii=False), encoding="utf-8")
     # 站点精简数据（file:// 可直接加载，无跨域问题）
     slim = {"persons": [{k: p.get(k) for k in ("id", "name", "name_zh", "name_zh_type", "fields", "institutions", "topics",
+             "bio_zh", "bio_en", "bio_evidence_url",
              "paper_count", "first_year", "last_year", "papers")} for p in persons],
             "edges": [{"source": e["source"], "target": e["target"], "weight": e["weight"]}
                       for e in edges],
@@ -391,6 +426,11 @@ def cmd_build():
              "name_zh_transliteration_count": sum(1 for p in persons if p.get("name_zh_type") == "transliteration"),
              "field_counts": field_counts,
              "name_zh_endpoint_count": sum(1 for p in persons if p.get("name_zh") and p["id"] in endpoint_ids),
+             "bio_count": bio_count,
+             "bio_evidence_count": bio_evidence_count,
+             "bio_advisor_count": sum(1 for p in persons if p.get("bio_zh")
+                 and p["id"] in {e["advisor"] for e in advisor_edges}),
+             "advisor_endpoint_count": len({e["advisor"] for e in advisor_edges}),
              "top_persons": [{"name": p["name"], "papers": p["paper_count"]}
                              for p in persons[:10]]}
     (ROOT / "data/stats.json").write_text(

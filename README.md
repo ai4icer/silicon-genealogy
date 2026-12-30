@@ -10,11 +10,13 @@
 |---:|---:|---:|---:|
 | **5,195** | **2,185** | **12,560** | **1,275**（种子 seed 1,295） |
 
-每条师承边都带证据链接；抽检 50 条关系，50/50 可溯源。中文名仅在有公开证据时填写（当前 482 条证据记录：本名 465 + 知名学者通行译名 17，译名标「译」与本名区分；中文界面优先显示、支持中文搜索）。站点另有两人距离/共同祖先查询（师承图 BFS）。
+每条师承边都带证据链接；抽检 50 条关系，50/50 可溯源。中文名仅在有公开证据时填写（当前 482 条证据记录：本名 465 + 知名学者通行译名 17，译名标「译」与本名区分；中文界面优先显示、支持中文搜索）。240 位导师端点已全量带中英简介与领域标签（238 条带公开证据链接，人物卡与搜索结果可见）。站点另有两人距离/共同祖先查询（师承图 BFS）。
 Every mentorship edge carries an evidence link; in a spot check of 50
 relations, 50/50 traced back to a source. Chinese names are shown only
 where a public source verifies them (482 evidence records: 465 native names
 plus 17 established transliterations of well-known scholars, marked 译).
+All 240 advisor endpoints carry bilingual bios with field tags
+(238 with public evidence links, shown on profile cards and in search).
 The site also offers advisor-graph distance / common-ancestor queries.
 
 ## 这是什么 / What this is
