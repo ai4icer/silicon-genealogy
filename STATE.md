@@ -13,7 +13,7 @@
 - 别名存疑 20 对：Ju, H 确证补全名 Hyungsik Ju 入 person_aliases
   （564 行）；余 19 对无新证据保留存疑。重名 uncertain 2 组
   （Hao Xu、Na Yan 各 1 篇离群）无新证据，保留披露不混计。
-- 总量不变：学者 8,567、师承边 2,944、论文 3,475、h-index 171。
+- 总量：学者 8,566（2026-12-30 应要求删除 1 名学者，见 data/person_exclusions.csv 防回潮）、师承边 2,944、合作边 40,134、论文 3,475、h-index 171。
 - Magpie 未用：单位/合并判断全人工核官方页，模型无新证据可提供。
 
 # STATE — 芯谱 Silicon Genealogy（2026-12-30 第四圈+h-index扩围+数据质量审计）
