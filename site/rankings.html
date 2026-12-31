@@ -2,6 +2,7 @@
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>芯谱排名板块 / Silicon Genealogy Rankings</title>
+<link rel="preload" as="script" href="graph-data.js">
 <meta name="description" content="芯谱 Silicon Genealogy 排名板块：顶会顶刊计数、venue 加权分与 h-index 多榜单，库内覆盖口径。Rankings by in-library top-venue counts, venue-weighted score and h-index.">
 <style>
 :root{--bg:#faf8f3;--surface:#fffdf8;--ink:#1d2530;--muted:#6b7280;--line:#e5ded0;--accent:#b3541e;--blue:#2f5d8a;--chip:#f3ecdd;--shadow:0 1px 3px rgba(60,45,20,.08),0 8px 24px rgba(60,45,20,.06)}
@@ -37,6 +38,19 @@ a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
 .chip{display:inline-block;background:var(--chip);border-radius:999px;padding:1px 8px;margin:1px;font-size:12px;color:var(--muted)}
 footer{padding-bottom:36px;color:var(--muted);font-size:13px;line-height:1.8}
 @media(max-width:640px){.stat{min-width:calc(50% - 7px)}header{padding-top:22px}}
+</style>
+<link rel="stylesheet" href="motion.css">
+<style>
+header{text-align:center;padding-top:46px}
+h1{letter-spacing:.02em}
+.stats{justify-content:center}.nav{justify-content:center}
+.note{margin-left:auto;margin-right:auto;text-align:left}
+.controls{justify-content:center}
+#boards{position:sticky;top:0;z-index:5;padding:10px 6px;border-radius:16px;
+  background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(10px)}
+.board td{transition:background var(--dur-fast) var(--ease)}
+.tblwrap,.weights{border-radius:20px}
+@media(max-width:640px){header{padding-top:26px}#boards{position:static}}
 </style></head><body>
 <header>
 <h1 id="title">芯谱排名板块</h1>
@@ -48,20 +62,21 @@ footer{padding-bottom:36px;color:var(--muted);font-size:13px;line-height:1.8}
 </nav>
 <p class="note" id="note"></p>
 </header>
+<div id="boot"><div class="boot-in"><div class="boot-t">正在载入谱系数据… Loading genealogy data…</div><div class="skl" style="width:62%"></div><div class="skl" style="width:88%"></div><div class="skl" style="width:45%"></div></div></div>
+
 <main>
 <div class="controls" id="boards"></div>
 <div class="controls"><label id="fieldLabel"></label><select id="field"></select>
 <button id="langBtn">EN</button></div>
-<div class="tblwrap"><table class="board"><thead><tr id="head"></tr></thead><tbody id="rows"></tbody></table></div>
-<section class="weights" id="weights"></section>
-<section class="weights" id="inst"></section>
-<section class="weights" id="fun"></section>
+<div class="tblwrap reveal-io"><table class="board"><thead><tr id="head"></tr></thead><tbody id="rows"></tbody></table></div>
+<section class="weights reveal-io" id="weights"></section>
+<section class="weights reveal-io" id="inst"></section>
+<section class="weights reveal-io" id="fun"></section>
 </main>
 <footer id="foot"></footer>
-<script src="graph-data.js"></script>
-<script src="fun-data.js"></script>
-<script src="inst-data.js"></script>
+<script src="motion.js"></script>
 <script>
+function __init(){
 const G=window.GRAPH||{persons:[],advisor_edges:[],meta:{}};
 const M=G.meta||{};
 const FIELDS=["pll","analog","rf","rfic","rfid","trx","adc","power","serdes","digital","eda","device"];
@@ -113,7 +128,8 @@ function render(){
  const t=T[lang];document.documentElement.lang=lang==="zh"?"zh-CN":"en";
  document.getElementById("title").textContent=t.title;
  document.getElementById("stats").innerHTML=t.stats.map(([n,l])=>
-  `<div class="stat"><b>${(n||0).toLocaleString()}</b><span>${l}</span></div>`).join("");
+  `<div class="stat"><b data-count="${n||0}">${(n||0).toLocaleString()}</b><span>${l}</span></div>`).join("");
+ if(!render._counted){render._counted=1;Motion.countStats(document.getElementById("stats"))}
  document.getElementById("note").textContent=t.note;
  document.getElementById("fieldLabel").textContent=t.field;
  document.getElementById("foot").textContent=t.foot;
@@ -137,13 +153,14 @@ function render(){
  const rows=G.persons.filter(p=>field==="all"||(field==="__none"?!(p.fields||[]).length:(p.fields||[]).includes(field)))
   .map(p=>[b.val(p),p]).filter(x=>x[0]>0)
   .sort((a,c)=>c[0]-a[0]||wg(c[1]).score-wg(a[1]).score||c[1].paper_count-a[1].paper_count).slice(0,100);
+ const maxV=rows.length?rows[0][0]:1;
  document.getElementById("rows").innerHTML=rows.map(([v,p],i)=>{const x=vt(p),w=wg(p);
   let detail=`${w.score}/${w.recent}/${w.first_corr} · ${x.conf}/${x.journal}/${x.first_author}/${x.corresponding_author}/${x.recent_total||0}/${students.get(p.id)||0}`;
   if(p.h_index)detail+=` · h=${p.h_index.h} (${p.h_index.source_label||""}, ${p.h_index.date||""})`;
   detail+=Object.entries(x.counts||{}).slice(0,5).map(([k,n])=>` · ${k} ${n}`).join("");
   const yrs=x.year_min?`${x.year_min}–${x.year_max}`:"";
-  return `<tr><td>${i+1}</td><td><a href="index.html?person=${encodeURIComponent(p.id)}">${esc(disp(p))}</a></td>`
-  +`<td class="num">${v}</td><td>${esc(detail)}</td><td>${esc((p.institutions||[])[0]||"")}</td>`
+  return `<tr class="reveal" style="--i:${Math.min(i,25)}"><td>${i+1}</td><td><a href="index.html?person=${encodeURIComponent(p.id)}">${esc(disp(p))}</a></td>`
+  +`<td class="num">${v}<div class="barfill" style="--i:${Math.min(i,25)};width:${Math.max(3,Math.round(100*v/maxV))}%"></div></td><td>${esc(detail)}</td><td>${esc((p.institutions||[])[0]||"")}</td>`
   +`<td>${(p.fields||[]).map(f=>`<span class="chip">${esc(f)}</span>`).join("")}</td><td class="muted">${yrs}</td></tr>`}).join("");
 }
 
@@ -179,8 +196,8 @@ function renderInst(){
     .map(h=>`<th>${esc(h)}</th>`).join("")+`</tr></thead><tbody>`
   +rows.map(([x,m],i)=>{
      const name=zh&&x.name_zh?`${x.name_zh} (${x.name})`:x.name;
-     let html=`<tr><td>${i+1}</td><td><a href="#" data-inst="${esc(x.name)}">${esc(name)}</a></td>`
-      +`<td class="num">${m[instBoard].toLocaleString()}</td>`
+     let html=`<tr class="reveal" style="--i:${Math.min(i,20)}"><td>${i+1}</td><td><a href="#" data-inst="${esc(x.name)}">${esc(name)}</a></td>`
+      +`<td class="num">${m[instBoard].toLocaleString()}<div class="barfill" style="--i:${Math.min(i,20)};width:${Math.max(3,Math.round(100*m[instBoard]/(rows[0][1][instBoard]||1)))}%"></div></td>`
       +`<td>${m.power} · ${m.papers} · ${m.recent} · ${m.scholars} · ${m.mentors}/${m.students} · h=${m.h_sum} (${m.h_n}${zh?"人":""})</td></tr>`;
      if(instOpen===x.name){
        const mem=x.members.filter(id=>instField==="all"||(D.members[id].fields||[]).includes(instField));
@@ -217,8 +234,10 @@ render();renderInst();
   +`<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px">`
   +defs.map(([k,zh,en,note])=>`<div><h3 style="margin:8px 0 2px">${zh} <span class="muted">${en}</span></h3>`
     +`<p class="muted" style="margin:0 0 6px;line-height:1.6">${esc(note)}</p><table>`
-    +(F.boards[k]||[]).map((x,i)=>`<tr><td>${i+1}</td><td><a href="index.html?person=${encodeURIComponent(x.id)}">${esc((x.nickname_zh?x.nickname_zh+" · ":"")+(x.name_zh?x.name_zh+" ("+x.name+")":x.name))}</a><div class="muted">${esc(x.detail||"")}</div></td><td class="w">${x.value}</td></tr>`).join("")
+    +(F.boards[k]||[]).map((x,i)=>`<tr class="reveal" style="--i:${i}"><td>${i+1}</td><td><a href="index.html?person=${encodeURIComponent(x.id)}">${esc((x.nickname_zh?x.nickname_zh+" · ":"")+(x.name_zh?x.name_zh+" ("+x.name+")":x.name))}</a><div class="muted">${esc(x.detail||"")}</div></td><td class="w">${x.value}</td></tr>`).join("")
     +`</table></div>`).join("")
   +`</div><p class="note">六度实测：平均最短路径 ${F.stats.avg_path} 步，${F.stats.le6_pct}% 的两人组合 ≤6 步（师承+合作图，${F.stats.sample_sources} 源点精确 BFS 抽样）。详见<a href="tree.html#six">族谱页「IC圈有多小」</a>。</p>`;
 })();
+}
+Motion.load(["graph-data.js","fun-data.js","inst-data.js"],__init);
 </script></body></html>

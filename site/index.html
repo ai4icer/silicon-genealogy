@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>芯谱 Silicon Genealogy — IC 学术谱系</title>
+<link rel="preload" as="script" href="graph-data.js">
 <meta name="description" content="芯谱 Silicon Genealogy：可点击的 IC 学术谱系图，谁带谁、谁跟谁做、方向往哪走。An explorable academic genealogy of the IC design community: advisor lineage, co-authorship and research directions.">
 
 <style>
@@ -49,6 +50,25 @@
   #distResult{margin-top:12px;font-size:14px;line-height:1.9}
   #distResult .path b{color:var(--accent)} #distResult .muted{color:var(--muted)}
 </style>
+<link rel="stylesheet" href="motion.css">
+<style>
+  header{text-align:center;padding-top:46px;max-width:1240px}
+  h1{letter-spacing:.02em;font-size:clamp(34px,5.4vw,52px)}
+  .tag{max-width:780px;margin:10px auto 0;line-height:1.75}
+  .stats{justify-content:center}.nav{justify-content:center}
+  main{max-width:1240px;grid-template-columns:minmax(0,1fr) 364px;gap:22px}
+  .bar input{padding:14px 18px;border-radius:16px;box-shadow:var(--shadow);font-size:16px}
+  .bar button{border-radius:16px;padding:14px 18px}
+  #graph{height:600px;border-radius:20px}
+  #card{position:sticky;top:18px;max-height:calc(100vh - 36px);overflow:auto;border-radius:20px;padding:24px;scrollbar-width:thin}
+  #sixBanner{text-align:center;border-radius:16px!important}
+  .result{transition:background var(--dur-fast) var(--ease)}
+  .collab{transition:color var(--dur-fast) var(--ease),padding-left var(--dur-fast) var(--ease)}
+  .collab:hover{padding-left:4px}
+  @media(max-width:820px){header{padding-top:26px}main{grid-template-columns:1fr}
+    #graph{height:440px}#card{position:static;max-height:none}
+    .bar{flex-wrap:wrap}.bar input{flex:1 1 100%}.bar button{flex:1}}
+</style>
 </head>
 <body>
 <header>
@@ -57,6 +77,7 @@
   <div class="stats" id="stats"></div>
   <nav class="nav"><a href="index.html" class="on">谱系图 / Graph</a><a href="tree.html">师承树 / Tree</a><a href="rankings.html">排名 / Rankings</a></nav>
 </header>
+<div id="boot"><div class="boot-in"><div class="boot-t">正在载入谱系数据… Loading genealogy data…</div><div class="skl" style="width:62%"></div><div class="skl" style="width:88%"></div><div class="skl" style="width:45%"></div></div></div>
 <div style="max-width:1120px;margin:auto;padding:0 22px"><p id="sixBanner" style="background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 18px;line-height:1.7"></p></div>
 <main>
   <section>
@@ -82,9 +103,9 @@
   <aside id="card"></aside>
 </main>
 <footer><span id="foot"></span> · <a href="tree.html">师承文本树 / Advisor text tree</a> · <a href="rankings.html">排名板块 / Rankings</a></footer>
-<script src="graph-data.js"></script>
-<script src="fun-data.js"></script>
+<script src="motion.js"></script>
 <script>
+function __init(){
 const I18N = {
   zh:{tag:"谁带谁、谁跟谁做、方向往哪走 —— 全 IC 设计学术谱系（模拟/RF/ADC/电源/SerDes/数字/EDA/器件）",
       search:"搜索学者姓名（中/英文），如 王志华 / Razavi", persons:"入图学者", papers:"入图论文",
@@ -209,6 +230,7 @@ function drawDist(){
     ? common.map(c=>`<b>${esc(disp(byId.get(c.id))||c.id)}</b> <span class="muted">(${t.distGen(c.a,c.b)})</span>`).join(" · ")
     : `<span class="muted">${t.distNoAncestor}</span>`)+`</div>`;
   el.innerHTML=html;
+  el.classList.remove("reveal");void el.offsetWidth;el.classList.add("reveal");
 }
 
 function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
@@ -226,7 +248,8 @@ function render(){
   document.getElementById("stats").innerHTML =
     [[M.persons||G.persons.length,t.persons],[M.papers||0,t.papers],[M.coauthor_edges||G.edges.length,t.edges],
      [M.advisor_edges||(G.advisor_edges||[]).length,t.advisor]]
-    .map(([n,l])=>`<div><b>${Number(n).toLocaleString()}</b><span>${l}</span></div>`).join("");
+    .map(([n,l])=>`<div><b data-count="${Number(n)}">${Number(n).toLocaleString()}</b><span>${l}</span></div>`).join("");
+  if(!render._counted){render._counted=1;Motion.countStats(document.getElementById("stats"))}
   document.getElementById("legend").innerHTML =
     `<span><i class="sw" style="background:#b3541e"></i>${t.legAdvisor}</span>
      <span><i class="sw" style="background:#2f5d8a"></i>${t.legCoauthor}</span>
@@ -235,6 +258,15 @@ function render(){
   drawGraph(); drawCard(); drawDist();
 }
 
+let _prevPos=new Map(),_animId=0;
+function lineageSet(id){
+  const set=new Set([id]);
+  const up=[id];while(up.length){const x=up.pop();
+    for(const a of advOf.get(x)||[])if(!set.has(a)){set.add(a);up.push(a)}}
+  const down=[id];while(down.length){const x=down.pop();
+    for(const a of stuOf.get(x)||[])if(!set.has(a)){set.add(a);down.push(a)}}
+  return set;
+}
 function drawGraph(){
   const svg = document.getElementById("graph");
   const cx=380, cy=280;
@@ -242,36 +274,73 @@ function drawGraph(){
   const nbrs = collaborators(center).slice(0,24);
   for (const id of advIds) if(!nbrs.some(n=>n.id===id)) nbrs.push({id,w:0});
   const adv = advAdj.get(center)||[];
-  let s = "";
   const pos = new Map([[center,[cx,cy]]]);
   nbrs.forEach((n,i)=>{
     const a = 2*Math.PI*i/Math.max(nbrs.length,1) - Math.PI/2;
     const r = 205 - Math.min(n.w,6)*9;
     pos.set(n.id,[cx+r*Math.cos(a)*1.32, cy+r*Math.sin(a)]);
   });
+  const start = id => _prevPos.get(id) || [cx,cy];
+  let s = `<circle class="halo" cx="${cx}" cy="${cy}" r="17"/>`;
   for (const n of nbrs){
-    const [x,y]=pos.get(n.id);
-    const strong = n.w>=3;
-    s += `<line x1="${cx}" y1="${cy}" x2="${x}" y2="${y}" stroke="${strong?"#5f7f5a":"#2f5d8a"}"
-      stroke-width="${1+Math.min(n.w,8)*0.7}" opacity="${strong?0.85:0.45}"/>`;
+    const [x,y]=start(n.id), strong=n.w>=3;
+    s += `<line class="edge" data-b="${esc(n.id)}" x1="${cx}" y1="${cy}" x2="${x}" y2="${y}"
+      stroke="${strong?"#5f7f5a":"#2f5d8a"}" stroke-width="${1+Math.min(n.w,8)*0.7}"
+      opacity="${strong?0.85:0.45}"/>`;
   }
   for (const a of adv){
-    const p = pos.get(a.id); if(!p) continue;
-    s += `<line x1="${cx}" y1="${cy}" x2="${p[0]}" y2="${p[1]}" stroke="#b3541e" stroke-width="2.6"/>`;
+    if(!pos.has(a.id)) continue;
+    const [x,y]=start(a.id);
+    s += `<line class="edge adv" data-b="${esc(a.id)}" x1="${cx}" y1="${cy}" x2="${x}" y2="${y}"
+      stroke="#b3541e" stroke-width="2.6"/>`;
   }
-  const node = (id,x,y,r,fill,bold)=>{
+  const node = (id,r,fill,bold)=>{
     const p=byId.get(id); if(!p) return "";
-    const raw = (lang==="zh"&&p.name_zh)?p.name_zh:p.name;
-    const name = raw.length>22 ? raw.slice(0,21)+"…" : raw;
+    const raw=(lang==="zh"&&p.name_zh)?p.name_zh:p.name;
+    const name=raw.length>22?raw.slice(0,21)+"…":raw;
+    const [x,y]=start(id);
     return `<g class="node" data-id="${esc(id)}"><circle cx="${x}" cy="${y}" r="${r}" fill="${fill}"/>
       <text x="${x}" y="${y+r+13}" text-anchor="middle" ${bold?'font-weight="700" font-size="13"':""}>${esc(name)}</text></g>`;
   };
-  for (const n of nbrs){const [x,y]=pos.get(n.id); s+=node(n.id,x,y,5+Math.min(n.w,6)*1.4,"#dbe6f0",false)}
-  s += node(center,cx,cy,17,"#b3541e",true);
+  for (const n of nbrs) s+=node(n.id,5+Math.min(n.w,6)*1.4,"#dbe6f0",false);
+  s += node(center,17,"#b3541e",true);
+  svg.classList.remove("dimming");
   svg.innerHTML = s;
-  svg.querySelectorAll(".node").forEach(g=>g.addEventListener("click",()=>{
-    center=g.dataset.id; render();
-  }));
+  const nodeEls=[...svg.querySelectorAll(".node")].map(g=>({
+    g,id:g.dataset.id,c:g.querySelector("circle"),t:g.querySelector("text"),
+    from:start(g.dataset.id),to:pos.get(g.dataset.id),
+    r:+g.querySelector("circle").getAttribute("r"),isNew:!_prevPos.has(g.dataset.id)}));
+  const edgeEls=[...svg.querySelectorAll(".edge")].map(l=>({
+    l,from:start(l.dataset.b),to:pos.get(l.dataset.b)}));
+  _prevPos=new Map(pos);
+  cancelAnimationFrame(_animId);
+  const D=Motion.reduced?0:480, t0=performance.now();
+  const frame=now=>{
+    const k=D?Math.min(1,(now-t0)/D):1, e=1-Math.pow(1-k,3);
+    for(const n of nodeEls){
+      const x=n.from[0]+(n.to[0]-n.from[0])*e, y=n.from[1]+(n.to[1]-n.from[1])*e;
+      n.c.setAttribute("cx",x);n.c.setAttribute("cy",y);
+      n.t.setAttribute("x",x);n.t.setAttribute("y",y+n.r+13);
+      if(n.isNew)n.g.style.opacity=e;
+    }
+    for(const ed of edgeEls){
+      ed.l.setAttribute("x2",ed.from[0]+(ed.to[0]-ed.from[0])*e);
+      ed.l.setAttribute("y2",ed.from[1]+(ed.to[1]-ed.from[1])*e);
+    }
+    if(k<1)_animId=requestAnimationFrame(frame);
+  };
+  _animId=requestAnimationFrame(frame);
+  svg.querySelectorAll(".node").forEach(g=>{
+    g.addEventListener("click",()=>{center=g.dataset.id;render()});
+    g.addEventListener("mouseenter",()=>{
+      const set=lineageSet(g.dataset.id);
+      svg.classList.add("dimming");
+      nodeEls.forEach(n=>n.g.classList.toggle("lit",set.has(n.id)));
+      edgeEls.forEach(ed=>ed.l.classList.toggle("lit",
+        ed.l.classList.contains("adv")&&set.has(ed.l.dataset.b)&&set.has(center)));
+    });
+    g.addEventListener("mouseleave",()=>svg.classList.remove("dimming"));
+  });
 }
 
 function drawCard(){
@@ -294,6 +363,10 @@ function drawCard(){
     ${top.map(n=>`<div class="collab" data-id="${esc(n.id)}"><span>${esc(disp(byId.get(n.id))||n.id)}</span><span>${n.w} ${t.together}</span></div>`).join("")}
     <h3>${t.rep}</h3>
     ${[...(p.papers||[]).filter(x=>x.status),...(p.papers||[]).filter(x=>!x.status)].slice(0,5).map(x=>`<div class="paper">${esc(x.title)} <span>${esc(x.venue||"")} ${x.year||""}</span>${x.status?` <a href="${esc(x.official_url||"#")}" target="_blank" rel="noopener">[${x.status==="retracted"?(lang==="zh"?"已撤稿（官方）":"Retracted (official)"):x.status==="concern"?(lang==="zh"?"官方关注声明":"Expression of concern"):(lang==="zh"?"已更正（官方）":"Corrected (official)")}${x.notice_date?" "+esc(x.notice_date):""}]</a>`:""}</div>`).join("")}`;
+  const _card=document.getElementById("card");
+  if(drawCard._last!==center){drawCard._last=center;
+    _card.classList.remove("card-in");void _card.offsetWidth;_card.classList.add("card-in");
+    _card.scrollTop=0;}
   document.querySelectorAll("#card .collab").forEach(el=>el.addEventListener("click",()=>{
     center=el.dataset.id; render();
   }));
@@ -316,9 +389,9 @@ function drawResults(q){
       ||(p.weighted&&Object.keys(p.weighted.venues||{}).some(v=>v.toLowerCase()===lq))
       ||(p.bio_zh&&p.bio_zh.includes(q))||(p.bio_en&&p.bio_en.toLowerCase().includes(lq)))
     .sort((a,b)=>isFieldOrVenue?(((b.venue_tier||{}).total||0)-((a.venue_tier||{}).total||0))||((b.paper_count||0)-(a.paper_count||0)):((b.paper_count||0)-(a.paper_count||0))).slice(0,8);
-  el.innerHTML=hits.map(p=>{
+  el.innerHTML=hits.map((p,i)=>{
     const bio=lang==="zh"?(p.bio_zh||p.bio_en):(p.bio_en||p.bio_zh);
-    return `<div class="result" data-id="${esc(p.id)}"><span class="rname">${esc(disp(p))}</span> `
+    return `<div class="result reveal" style="--i:${i}" data-id="${esc(p.id)}"><span class="rname">${esc(disp(p))}</span> `
       +(p.fields||[]).map(f=>`<span class="chip">${esc(f.toUpperCase())}</span>`).join("")
       +(p.venue_tier?` <span class="chip">${I18N[lang].venueTier} ${p.venue_tier.total}</span>`:"")
       +(bio?`<div class="rbio">${esc(bio)}</div>`:"")+`</div>`;
@@ -347,9 +420,10 @@ document.getElementById("langBtn").addEventListener("click",()=>{
   lang = lang==="zh" ? "en" : "zh"; document.documentElement.lang = lang==="zh"?"zh-CN":"en"; render();
 });
 render();
+(function(){var F=window.FUN;if(!F||!F.stats.avg_path)return;
+document.getElementById("sixBanner").innerHTML="🌐 <b>IC 圈有多小？</b>实测平均最短路径 <b>"+F.stats.avg_path+" 步</b>，<b>"+F.stats.le6_pct+"%</b> 的任意两人 ≤6 步相连（师承+合作图）。<a href=\"tree.html#six\">看六度实测与随机两人演示 →</a> · <a href=\"tree.html#kin\">我俩同源吗 →</a> · <a href=\"rankings.html#fun\">趣味榜（战力/桃李/开山/枢纽/六度）→</a>";})();
+}
+Motion.load(["graph-data.js","fun-data.js"],__init);
 </script>
-
-<script>(function(){var F=window.FUN;if(!F||!F.stats.avg_path)return;
-document.getElementById("sixBanner").innerHTML="🌐 <b>IC 圈有多小？</b>实测平均最短路径 <b>"+F.stats.avg_path+" 步</b>，<b>"+F.stats.le6_pct+"%</b> 的任意两人 ≤6 步相连（师承+合作图）。<a href=\"tree.html#six\">看六度实测与随机两人演示 →</a> · <a href=\"tree.html#kin\">我俩同源吗 →</a> · <a href=\"rankings.html#fun\">趣味榜（战力/桃李/开山/枢纽/六度）→</a>";})();</script>
 </body>
 </html>
