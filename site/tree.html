@@ -3,16 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>芯谱师承树 / Silicon Genealogy Advisor Tree</title>
-<meta name="description" content="芯谱 Silicon Genealogy 师承树：按世代分层、学生按毕业年份时序排列的 IC 学术谱系。Advisor tree of the IC design community, layered by generation with students in graduation-year order.">
+<title>芯谱族谱 / Silicon Genealogy Family Tree</title>
+<meta name="description" content="芯谱 Silicon Genealogy 族谱式师承树：祖师在上、世代分层、血脉高亮、共同祖师与六度分隔实测。Genealogy-style advisor tree with common-ancestor finder and six-degrees measurement.">
 <style>
-:root{--bg:#faf8f3;--surface:#fffdf8;--ink:#1d2530;--muted:#6b7280;--line:#e5ded0;--accent:#b3541e;--blue:#2f5d8a;--green:#5f7f5a;--chip:#f3ecdd;--hl:#fde68a;--shadow:0 1px 3px rgba(60,45,20,.08),0 8px 24px rgba(60,45,20,.06)}
-@media(prefers-color-scheme:dark){:root{--bg:#14171c;--surface:#1d2129;--ink:#e8e4da;--muted:#9aa3b2;--line:#333a47;--accent:#e08a4c;--blue:#7fb0dd;--green:#9dc08f;--chip:#2a2f3a;--hl:#7c5c10;--shadow:none}}
+:root{--bg:#faf8f3;--surface:#fffdf8;--ink:#1d2530;--muted:#6b7280;--line:#e5ded0;--accent:#b3541e;--blue:#2f5d8a;--green:#5f7f5a;--chip:#f3ecdd;--hl:#fde68a;--blood:#f59e0b;--shadow:0 1px 3px rgba(60,45,20,.08),0 8px 24px rgba(60,45,20,.06)}
+@media(prefers-color-scheme:dark){:root{--bg:#14171c;--surface:#1d2129;--ink:#e8e4da;--muted:#9aa3b2;--line:#333a47;--accent:#e08a4c;--blue:#7fb0dd;--green:#9dc08f;--chip:#2a2f3a;--hl:#7c5c10;--blood:#f59e0b;--shadow:none}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
 header,main,footer{max-width:1080px;margin:auto;padding:0 22px}
 header{padding-top:34px}
-h1{font-family:Georgia,"Songti SC","STSong",serif;font-size:clamp(28px,5vw,42px);margin:0;letter-spacing:.01em}
+h1{font-family:Georgia,"Songti SC","STSong",serif;font-size:clamp(28px,5vw,42px);margin:0}
 h1 .en{color:var(--muted);font-size:.52em;font-weight:400}
+h2{font-family:Georgia,"Songti SC",serif;font-size:22px;margin:0 0 8px}
 .tag{color:var(--muted);margin:8px 0 0;line-height:1.7}
 .stats{display:flex;gap:14px;flex-wrap:wrap;margin:20px 0 6px}
 .stat{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 18px;box-shadow:var(--shadow);min-width:128px}
@@ -22,9 +23,9 @@ h1 .en{color:var(--muted);font-size:.52em;font-weight:400}
 .nav a{color:var(--ink);text-decoration:none;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 14px;font-size:14px}
 .nav a.on{background:var(--accent);border-color:var(--accent);color:#fff}
 .bar{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 8px}
-.bar input{flex:1;min-width:200px;padding:11px 14px;font-size:16px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink)}
-button{padding:10px 16px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);cursor:pointer;font-size:14px}
-button:hover{border-color:var(--accent);color:var(--accent)}
+.bar input{flex:1;min-width:180px;padding:11px 14px;font-size:16px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink)}
+button{padding:10px 16px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);cursor:pointer;font-size:14px;transition:border-color .2s,color .2s,transform .15s}
+button:hover{border-color:var(--accent);color:var(--accent)}button:active{transform:scale(.97)}
 .ruler{display:flex;gap:6px;flex-wrap:wrap;align-items:center;color:var(--muted);font-size:13px;margin:10px 0 16px}
 .ruler .g{border-radius:999px;padding:2px 10px;background:var(--chip);color:var(--ink)}
 #results{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-bottom:12px}
@@ -32,50 +33,88 @@ button:hover{border-color:var(--accent);color:var(--accent)}
 .result{padding:10px 14px;border-bottom:1px dashed var(--line);cursor:pointer;font-size:14px}
 .result:last-child{border-bottom:none}.result:hover{background:var(--chip)}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:16px 18px;margin:0 0 14px}
-.node{margin:2px 0}
-.row{display:flex;align-items:baseline;gap:8px;padding:4px 6px;border-radius:8px;flex-wrap:wrap}
+.node{margin:3px 0}
+.row{position:relative;display:flex;align-items:center;gap:8px;padding:7px 12px;border-radius:10px;flex-wrap:wrap;
+ border:1px solid var(--line);border-left:4px solid var(--accent);background:var(--surface);
+ transition:background .25s,border-color .25s,box-shadow .25s,opacity .25s}
+.row::before{content:"";position:absolute;left:-19px;top:50%;width:15px;border-top:2px solid var(--line)}
+.node.root>.row::before{display:none}
 .row:hover{background:var(--chip)}
-.row.hl{background:var(--hl)}
-.tgl{width:24px;height:24px;padding:0;border-radius:7px;font-size:13px;line-height:1;flex:none;align-self:center}
+.row.hl{background:var(--hl);border-color:var(--blood)}
+.row.blood{border-color:var(--blood);box-shadow:0 0 0 2px var(--blood) inset}
+.row.dim{opacity:.38}
+.tgl{width:24px;height:24px;padding:0;border-radius:7px;font-size:13px;line-height:1;flex:none}
 .tgl.leaf{visibility:hidden}
-.name{font-weight:600;color:var(--ink);text-decoration:none;font-size:15px}
+.name{font-weight:700;color:var(--ink);text-decoration:none;font-size:15px;cursor:pointer;background:none;border:none;padding:0}
 .name:hover{color:var(--accent);text-decoration:underline}
 .name .en{color:var(--muted);font-weight:400;font-size:13px}
+.prof{color:var(--blue);font-size:12px;text-decoration:none}
 .chip{display:inline-block;background:var(--chip);border-radius:999px;padding:1px 9px;font-size:12px;color:var(--muted)}
 .chip.gen{color:var(--accent);font-weight:700}
 .chip.year{color:var(--blue);font-variant-numeric:tabular-nums}
 .meta{color:var(--muted);font-size:13px}
-.ev{color:var(--muted);font-size:12px;text-decoration:none}
-.ev:hover{color:var(--accent)}
-.kids{margin-left:13px;padding-left:17px;border-left:2px solid var(--line)}
+.ev{color:var(--muted);font-size:12px;text-decoration:none}.ev:hover{color:var(--accent)}
+.kids{margin-left:13px;padding-left:17px;border-left:2px solid var(--line);animation:unfold .45s ease both;transform-origin:top}
 .kids.d1{border-left-color:var(--accent)}.kids.d2{border-left-color:var(--blue)}
 .kids.d3{border-left-color:var(--green)}.kids.d4{border-left-color:#a08434}
+@keyframes unfold{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.kids{animation:none}button{transition:none}}
 .more{margin:6px 0 6px 30px;font-size:13px;padding:6px 12px}
-.pager{display:flex;gap:10px;align-items:center;justify-content:center;margin:18px 0 30px;color:var(--muted);font-size:14px}
-.crumb{line-height:2;font-size:14px;margin-bottom:8px}
-.crumb b{color:var(--accent)}
+.pager{display:flex;gap:10px;align-items:center;justify-content:center;margin:18px 0 30px;color:var(--muted);font-size:14px;flex-wrap:wrap}
+.crumb{line-height:2;font-size:14px;margin-bottom:8px}.crumb b{color:var(--accent)}
+.pathline{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:12px 0;line-height:1.6}
+.pnode{border:1.5px solid var(--line);border-radius:10px;padding:5px 12px;background:var(--surface);font-weight:600;font-size:14px;opacity:.35;transition:opacity .4s,border-color .4s,background .4s,transform .4s}
+.pnode.lit{opacity:1;border-color:var(--blood);background:var(--hl);transform:translateY(-2px)}
+.pnode.apex{border-color:var(--accent);border-width:2.5px}
+.parr{color:var(--muted);font-size:12px;text-align:center}
+.hist{display:flex;gap:3px;align-items:flex-end;height:90px;margin:14px 0 4px}
+.hist div{flex:1;background:var(--accent);border-radius:4px 4px 0 0;min-height:2px;opacity:.85;transition:height .6s ease}
+.histlab{display:flex;gap:3px;color:var(--muted);font-size:11px}.histlab span{flex:1;text-align:center}
+.note{color:var(--muted);font-size:13px;line-height:1.75}
 footer{padding-bottom:36px;color:var(--muted);font-size:13px;line-height:1.8}
-@media(max-width:640px){.kids{margin-left:8px;padding-left:11px}.stat{min-width:calc(50% - 7px)}header{padding-top:22px}}
+@media(max-width:640px){.kids{margin-left:7px;padding-left:11px}.row::before{left:-13px;width:9px}.stat{min-width:calc(50% - 7px)}header{padding-top:22px}}
 </style>
 </head>
 <body>
 <header>
-  <h1>芯谱师承树 <span class="en">Silicon Genealogy — Advisor Tree</span></h1>
-  <p class="tag">全 IC 设计学术谱系：按世代分层，学生按毕业年份时序排列；每条师承边带证据链接，点击姓名进人物卡。
-  <span id="edgeCount">Verified advisor edges: 2946</span>.</p>
+  <h1>芯谱族谱 <span class="en">Silicon Genealogy — Family Tree</span></h1>
+  <p class="tag">祖师在上、世代分层、学生按毕业年份时序排列；悬停一位学者，整条血脉（祖先链+子孙链）点亮；点击姓名以他为根重绘族谱。
+  <span id="edgeCount"></span></p>
   <div class="stats" id="stats"></div>
   <nav class="nav">
     <a href="index.html">谱系图 / Graph</a>
-    <a href="tree.html" class="on">师承树 / Tree</a>
+    <a href="tree.html" class="on">族谱 / Tree</a>
     <a href="rankings.html">排名 / Rankings</a>
+    <a href="rankings.html#fun">趣味榜 / Fun boards</a>
   </nav>
 </header>
 <main>
+  <section class="card" id="kin">
+    <h2>我俩同源吗？ <span class="meta">Same lineage?</span></h2>
+    <p class="note">选两位学者，找最近共同祖师与各自上溯代数，路径逐代点亮；无共同祖师时如实显示，并给出师承+合作图的最短联系路径（六度）。</p>
+    <div class="bar">
+      <input id="kinA" list="peopleList" placeholder="学者 A，如 王志华 / Razavi">
+      <input id="kinB" list="peopleList" placeholder="学者 B，如 池保勇 / Kinget">
+      <datalist id="peopleList"></datalist>
+      <button id="kinBtn">查同源</button>
+    </div>
+    <div id="kinOut"></div>
+  </section>
+
+  <section class="card" id="six">
+    <h2>IC 圈有多小？ <span class="meta">Six degrees, measured</span></h2>
+    <div class="stats" id="sixStats"></div>
+    <div class="hist" id="sixHist"></div><div class="histlab" id="sixHistLab"></div>
+    <p class="note" id="sixNote"></p>
+    <div class="bar"><button id="randBtn">🎲 随机两人，看几步相连</button></div>
+    <div id="randOut"></div>
+  </section>
+
   <div class="bar">
     <input id="search" autocomplete="off" placeholder="搜索学者定位（中/英文名），如 王志华 / Razavi">
     <button id="expandBtn">展开两层</button>
     <button id="collapseBtn">全部折叠</button>
-    <button id="resetBtn" hidden>回到完整树</button>
+    <button id="resetBtn" hidden>回到完整族谱</button>
   </div>
   <div id="results"></div>
   <div class="ruler" id="ruler"></div>
@@ -85,8 +124,10 @@ footer{padding-bottom:36px;color:var(--muted);font-size:13px;line-height:1.8}
 </main>
 <footer>精选实质分支，非排名、非完整名单；争议先隐藏后核查。文本版见仓库 docs/text-tree.md；更正通道见 docs/contributing.md。数据 CC BY 4.0。</footer>
 <script src="graph-data.js"></script>
+<script src="fun-data.js"></script>
 <script>
-const G=window.GRAPH||{persons:[],advisor_edges:[],meta:{}};
+const G=window.GRAPH||{persons:[],advisor_edges:[],edges:[],meta:{}};
+const FUN=window.FUN||{stats:{},boards:{}};
 const byId=new Map(G.persons.map(p=>[p.id,p]));
 const kidsOf=new Map(), advOf=new Map();
 for(const e of G.advisor_edges){
@@ -95,12 +136,11 @@ for(const e of G.advisor_edges){
   if(!advOf.has(e.student))advOf.set(e.student,[]);
   advOf.get(e.student).push(e);
 }
-for(const v of kidsOf.values())v.sort((a,b)=>((a.degree_year||9999)-(b.degree_year||9999))||nameOf(a.student).localeCompare(nameOf(b.student)));
 function nameOf(id){const p=byId.get(id);return p?(p.name_zh||p.name):id}
 function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+for(const v of kidsOf.values())v.sort((a,b)=>((a.degree_year||9999)-(b.degree_year||9999))||nameOf(a.student).localeCompare(nameOf(b.student)));
 const students=new Set(G.advisor_edges.map(e=>e.student));
 const roots=[...kidsOf.keys()].filter(id=>!students.has(id));
-// descendant counts (memoised, cycle-guarded)
 const descMemo=new Map();
 function descCount(id,seen){
   if(descMemo.has(id))return descMemo.get(id);
@@ -109,7 +149,6 @@ function descCount(id,seen){
   seen.delete(id); descMemo.set(id,n); return n;
 }
 roots.sort((a,b)=>descCount(b)-descCount(a));
-// global generation = longest advisor chain from a root (relaxation, capped)
 const gen=new Map(); roots.forEach(r=>gen.set(r,0));
 for(let i=0;i<40;i++){let changed=false;
   for(const e of G.advisor_edges){const g=gen.get(e.advisor);
@@ -118,70 +157,179 @@ for(let i=0;i<40;i++){let changed=false;
 const genCounts=new Map();
 for(const g of gen.values())genCounts.set(g,(genCounts.get(g)||0)+1);
 const maxGen=Math.max(0,...genCounts.keys());
-
-document.getElementById("edgeCount").textContent="Verified advisor edges: "+G.advisor_edges.length;
 const endpoints=new Set([...students,...kidsOf.keys()]);
+
+document.getElementById("edgeCount").textContent="Verified advisor edges: "+G.advisor_edges.length+".";
 document.getElementById("stats").innerHTML=
   [[G.advisor_edges.length,"已证实师承边 Verified edges"],[roots.length,"谱系源头 Roots"],
-   [endpoints.size,"树内学者 Scholars in tree"],[maxGen+1,"世代层数 Generations"]]
+   [endpoints.size,"族谱内学者 Scholars"],[maxGen+1,"世代层数 Generations"]]
   .map(([n,l])=>`<div class="stat"><b>${n.toLocaleString()}</b><span>${l}</span></div>`).join("");
 document.getElementById("ruler").innerHTML="<span>世代标尺 Generation ruler：</span>"+
-  [...genCounts.entries()].sort((a,b)=>a[0]-b[0]).map(([g,n])=>`<span class="g">G${g} · ${n}</span>`).join("");
+  [...genCounts.entries()].sort((a,b)=>a[0]-b[0]).map(([g,n])=>`<span class="g">第${g}代 G${g} · ${n}</span>`).join("");
 
+// ---- six degrees panel ----
+const S=FUN.stats||{};
+if(S.avg_path){
+  document.getElementById("sixStats").innerHTML=
+    [[S.avg_path,"平均最短路径（步）Avg path"],[S.le6_pct+"%","任意两人 ≤6 步 Within 6 steps"],
+     [S.giant_pct+"%","在最大连通圈内 In giant component"],[S.sample_diameter,"抽样最远距离 Sample diameter"]]
+    .map(([n,l])=>`<div class="stat"><b>${n}</b><span>${l}</span></div>`).join("");
+  const hist=S.hist||{}, keys=Object.keys(hist).map(Number).sort((a,b)=>a-b);
+  const mx=Math.max(...keys.map(k=>hist[k]));
+  document.getElementById("sixHist").innerHTML=keys.map(k=>`<div style="height:${Math.max(3,hist[k]/mx*100)}%" title="${k}步 ${hist[k]}%"></div>`).join("");
+  document.getElementById("sixHistLab").innerHTML=keys.map(k=>`<span>${k}步<br>${hist[k]}%</span>`).join("");
+  document.getElementById("sixNote").textContent=
+    `实测口径：师承边+合作边构成的无向图，共 ${S.persons.toLocaleString()} 位学者、${S.components} 个连通分量，最大连通圈 ${S.giant.toLocaleString()} 人（${S.giant_pct}%）。在最大圈内确定性随机抽 ${S.sample_sources} 位学者为源点逐一精确 BFS：平均最短路径 ${S.avg_path} 步，${S.le6_pct}% 的两人组合在 6 步内相连——五人/六人理论在 IC 圈大体成立，但尾巴不短（抽样最远 ${S.sample_diameter} 步）。库内覆盖口径，图越全距离越短。`;
+}
+
+// ---- combined graph BFS (advisor + coauthor) ----
+const adj=new Map(), edgeKind=new Map();
+function addAdj(a,b,kind){
+  if(!adj.has(a))adj.set(a,[]); if(!adj.has(b))adj.set(b,[]);
+  adj.get(a).push(b); adj.get(b).push(a);
+  const k=a<b?a+"|"+b:b+"|"+a;
+  if(kind==="师承"||!edgeKind.has(k))edgeKind.set(k,kind);
+}
+for(const e of G.advisor_edges)addAdj(e.advisor,e.student,"师承");
+for(const e of G.edges||[])addAdj(e.source,e.target,"合作");
+function bfsPath(a,b){
+  if(a===b)return[a];
+  const prev=new Map([[a,null]]), q=[a];
+  while(q.length){const x=q.shift();
+    for(const y of adj.get(x)||[]){if(prev.has(y))continue;prev.set(y,x);
+      if(y===b){const path=[b];let c=b;while(prev.get(c)){c=prev.get(c);path.unshift(c)}return path}
+      q.push(y)}}
+  return null;
+}
+function kindOf(a,b){return edgeKind.get(a<b?a+"|"+b:b+"|"+a)||""}
+function animatePath(el,path,labels){
+  el.innerHTML=`<div class="pathline">`+path.map((id,i)=>
+    (i?`<span class="parr">—${esc(labels?labels[i-1]:"")}→</span>`:"")+
+    `<span class="pnode" data-i="${i}">${esc(nameOf(id))}</span>`).join("")+"</div>";
+  const nodes=el.querySelectorAll(".pnode");
+  nodes.forEach((n,i)=>setTimeout(()=>n.classList.add("lit"),120*i));
+}
+
+// ---- kinship ----
+function resolve(q){
+  q=(q||"").trim(); if(!q)return null;
+  const lq=q.toLowerCase();
+  let hit=G.persons.find(p=>p.name_zh===q||p.name.toLowerCase()===lq);
+  if(hit)return hit;
+  const cand=G.persons.filter(p=>p.name.toLowerCase().includes(lq)||(p.name_zh&&p.name_zh.includes(q)));
+  cand.sort((a,b)=>(descCount(b.id)+(kidsOf.get(b.id)||[]).length)-(descCount(a.id)+(kidsOf.get(a.id)||[]).length));
+  return cand[0]||null;
+}
+function ancestorDist(id){
+  const dist=new Map([[id,0]]), prev=new Map(), q=[id];
+  while(q.length){const x=q.shift();
+    for(const e of advOf.get(x)||[]){if(dist.has(e.advisor))continue;
+      dist.set(e.advisor,dist.get(x)+1);prev.set(e.advisor,x);q.push(e.advisor)}}
+  return{dist,prev};
+}
+function chainUp(prev,from,to){const path=[to];let c=to;while(c!==from){c=prev.get(c);if(c===undefined)return[to];path.push(c)}return path}
+document.getElementById("peopleList").innerHTML=
+  G.persons.filter(p=>endpoints.has(p.id)).slice(0,4000)
+  .map(p=>`<option value="${esc(p.name_zh||p.name)}">`).join("");
+document.getElementById("kinBtn").onclick=()=>{
+  const out=document.getElementById("kinOut");
+  const pa=resolve(document.getElementById("kinA").value), pb=resolve(document.getElementById("kinB").value);
+  if(!pa||!pb){out.innerHTML=`<p class="note">没找到这位学者，换个名字试试（中英文均可）。</p>`;return}
+  if(pa.id===pb.id){out.innerHTML=`<p class="note">同一个人，当然同源。</p>`;return}
+  const A=ancestorDist(pa.id), B=ancestorDist(pb.id);
+  let best=null;
+  for(const[id,d]of A.dist){if(B.dist.has(id)){const tot=d+B.dist.get(id);
+    if(!best||tot<best.tot)best={id,da:d,db:B.dist.get(id),tot}}}
+  if(best){
+    const upA=chainUp(A.prev,pa.id,best.id);           // A -> ... -> ancestor
+    const upB=chainUp(B.prev,pb.id,best.id).reverse(); // ancestor -> ... -> B
+    const path=[...upA,...upB.slice(1)];
+    out.innerHTML=`<p><b>${esc(nameOf(pa.id))}</b> 与 <b>${esc(nameOf(pb.id))}</b> 同源：最近共同祖师 <b style="color:var(--accent)">${esc(nameOf(best.id))}</b>，A 上溯 ${best.da} 代 · B 上溯 ${best.db} 代。</p><div id="kinPath"></div>`;
+    animatePath(document.getElementById("kinPath"),path,path.slice(1).map((_,i)=>i<best.da?"师承↑":"师承↓"));
+    const apex=document.querySelectorAll("#kinPath .pnode")[best.da];
+    if(apex)apex.classList.add("apex");
+  }else{
+    const path=bfsPath(pa.id,pb.id);
+    if(path){
+      out.innerHTML=`<p><b>${esc(nameOf(pa.id))}</b> 与 <b>${esc(nameOf(pb.id))}</b> 无共同祖师记录（师承图内不同源），但在师承+合作图里 ${path.length-1} 步相连：</p><div id="kinPath"></div>`;
+      animatePath(document.getElementById("kinPath"),path,path.slice(1).map((id,i)=>kindOf(path[i],id)));
+    }else out.innerHTML=`<p class="note">两人暂不在同一连通圈内（库内覆盖有限，补边后可能相连）。</p>`;
+  }
+};
+document.getElementById("randBtn").onclick=()=>{
+  const pool=G.persons.filter(p=>adj.has(p.id)&&(adj.get(p.id)||[]).length>=2);
+  let a,b,path,tries=0;
+  do{a=pool[Math.floor(Math.random()*pool.length)];b=pool[Math.floor(Math.random()*pool.length)];
+     path=a.id!==b.id?bfsPath(a.id,b.id):null;tries++}while((!path||path.length<4)&&tries<30);
+  const out=document.getElementById("randOut");
+  if(!path){out.innerHTML=`<p class="note">这次没抽到相连的两人，再点一次。</p>`;return}
+  out.innerHTML=`<p><b>${esc(nameOf(a.id))}</b> 与 <b>${esc(nameOf(b.id))}</b>：${path.length-1} 步相连${path.length-1<=6?"（六度之内 ✓）":""}。</p><div id="randPath"></div>`;
+  animatePath(document.getElementById("randPath"),path,path.slice(1).map((id,i)=>kindOf(path[i],id)));
+};
+
+// ---- genealogy tree ----
 const PAGE=25, KID_PAGE=50;
 let page=0, focusId=null;
 const expanded=new Set(), kidShown=new Map();
-
-function nodeHTML(id,depth,edge,hlId){
+function nodeHTML(id,depth,edge,hlId,isRoot){
   const p=byId.get(id)||{name:id};
   const kids=kidsOf.get(id)||[];
   const open=expanded.has(id);
   const zh=p.name_zh?`${esc(p.name_zh)}${p.name_zh_type==="transliteration"?"（译）":""} <span class="en">(${esc(p.name)})</span>`:esc(p.name);
-  let h=`<div class="node"><div class="row${id===hlId?" hl":""}" id="row-${esc(id)}">`
+  const inst=(edge&&edge.degree_institution)||(p.institutions||[])[0]||"";
+  let h=`<div class="node${isRoot?" root":""}"><div class="row${id===hlId?" hl":""}" id="row-${esc(id)}" data-id="${esc(id)}">`
     +`<button class="tgl${kids.length?"":" leaf"}" data-tgl="${esc(id)}" aria-label="toggle">${open?"−":"+"}</button>`
-    +`<span class="chip gen">G${depth}</span>`
-    +`<a class="name" href="index.html?person=${encodeURIComponent(id)}">${zh}</a>`;
-  if(edge&&edge.degree_year)h+=`<span class="chip year">${edge.degree_year}</span>`;
-  if(edge&&edge.degree_institution)h+=`<span class="meta">${esc(edge.degree_institution)}</span>`;
+    +`<span class="chip gen">第${depth}代</span>`
+    +`<button class="name" data-focus="${esc(id)}" title="以他为根重绘族谱">${zh}</button>`
+    +`<a class="prof" href="index.html?person=${encodeURIComponent(id)}">人物卡</a>`;
+  if(edge&&edge.degree_year)h+=`<span class="chip year">${edge.degree_year} 毕业</span>`;
+  if(inst)h+=`<span class="meta">${esc(inst)}</span>`;
   if(edge&&edge.relation_type&&edge.relation_type!=="phd")h+=`<span class="chip">${esc(edge.relation_type)}</span>`;
   if(kids.length)h+=`<span class="meta">学生 ${kids.length} · 后代 ${descCount(id)}</span>`;
-  if(edge&&edge.evidence_url)h+=`<a class="ev" href="${esc(edge.evidence_url)}" target="_blank" rel="noopener">[证据 evidence]</a>`;
+  if(edge&&edge.evidence_url)h+=`<a class="ev" href="${esc(edge.evidence_url)}" target="_blank" rel="noopener">[证据]</a>`;
   h+="</div>";
   if(open&&kids.length){
     const shown=kidShown.get(id)||KID_PAGE;
     h+=`<div class="kids d${Math.min(depth+1,4)}">`
-      +kids.slice(0,shown).map(e=>nodeHTML(e.student,depth+1,e,hlId)).join("");
+      +kids.slice(0,shown).map(e=>nodeHTML(e.student,depth+1,e,hlId,false)).join("");
     if(kids.length>shown)h+=`<button class="more" data-more="${esc(id)}">显示更多学生（还有 ${kids.length-shown} 位，按毕业年份）…</button>`;
     h+="</div>";
   }
   return h+"</div>";
+}
+function bloodline(id){
+  const set=new Set([id]);
+  const up=[id]; while(up.length){const x=up.pop();
+    for(const e of advOf.get(x)||[])if(!set.has(e.advisor)){set.add(e.advisor);up.push(e.advisor)}}
+  const down=[id]; while(down.length){const x=down.pop();
+    for(const e of kidsOf.get(x)||[])if(!set.has(e.student)){set.add(e.student);down.push(e.student)}}
+  return set;
 }
 function render(){
   const tree=document.getElementById("tree"), pager=document.getElementById("pager"),
         focus=document.getElementById("focus");
   document.getElementById("resetBtn").hidden=!focusId;
   if(focusId){
-    // ancestor breadcrumb (shortest chain up) + focused subtree, highlighted
     const chain=[focusId]; let cur=focusId; const seen=new Set([cur]);
     while((advOf.get(cur)||[]).length){
       const e=advOf.get(cur)[0]; if(seen.has(e.advisor))break;
       chain.unshift(e.advisor); seen.add(e.advisor); cur=e.advisor;
     }
-    focus.innerHTML=`<div class="card"><div class="crumb">上溯链 Ancestors：`
-      +chain.map((id,i)=>i===chain.length-1?`<b>${esc(nameOf(id))}</b>`:`<a href="index.html?person=${encodeURIComponent(id)}">${esc(nameOf(id))}</a>`).join(" → ")
-      +`</div>${nodeHTML(focusId,gen.get(focusId)||0,null,focusId)}</div>`;
+    focus.innerHTML=`<div class="card"><div class="crumb">祖师链 Ancestors：`
+      +chain.map((id,i)=>i===chain.length-1?`<b>${esc(nameOf(id))}</b>`:`<button class="name" data-focus="${esc(id)}" style="font-size:14px">${esc(nameOf(id))}</button>`).join(" → ")
+      +`</div>${nodeHTML(focusId,gen.get(focusId)||0,null,focusId,true)}</div>`;
     tree.innerHTML=""; pager.innerHTML="";
   }else{
     focus.innerHTML="";
     const slice=roots.slice(page*PAGE,(page+1)*PAGE);
-    tree.innerHTML=slice.map(r=>`<div class="card">${nodeHTML(r,0,null,null)}</div>`).join("");
+    tree.innerHTML=slice.map(r=>`<div class="card">${nodeHTML(r,0,null,null,true)}</div>`).join("");
     const pages=Math.ceil(roots.length/PAGE);
     pager.innerHTML=`<button id="prev" ${page===0?"disabled":""}>← 上一页</button>`
       +`<span>源头谱系 ${page+1} / ${pages} 页（共 ${roots.length} 支，按后代数排序）</span>`
       +`<button id="next" ${page>=pages-1?"disabled":""}>下一页 →</button>`;
     const pv=document.getElementById("prev"),nx=document.getElementById("next");
-    if(pv)pv.onclick=()=>{page--;render();scrollTo(0,0)};
-    if(nx)nx.onclick=()=>{page++;render();scrollTo(0,0)};
+    if(pv)pv.onclick=()=>{page--;render();scrollTo(0,document.getElementById("tree").offsetTop-20)};
+    if(nx)nx.onclick=()=>{page++;render();scrollTo(0,document.getElementById("tree").offsetTop-20)};
   }
   document.querySelectorAll("[data-tgl]").forEach(b=>b.onclick=()=>{
     const id=b.dataset.tgl;
@@ -190,6 +338,23 @@ function render(){
   document.querySelectorAll("[data-more]").forEach(b=>b.onclick=()=>{
     const id=b.dataset.more;
     kidShown.set(id,(kidShown.get(id)||KID_PAGE)+KID_PAGE); render();
+  });
+  document.querySelectorAll("[data-focus]").forEach(b=>b.onclick=()=>{
+    focusId=b.dataset.focus; expandDepth(focusId,2); render();
+    const row=document.getElementById("row-"+focusId);
+    if(row)row.scrollIntoView({block:"center",behavior:"smooth"});
+  });
+  document.querySelectorAll(".row").forEach(r=>{
+    r.addEventListener("mouseenter",()=>{
+      const set=bloodline(r.dataset.id);
+      document.querySelectorAll(".row").forEach(x=>{
+        x.classList.toggle("blood",set.has(x.dataset.id));
+        x.classList.toggle("dim",!set.has(x.dataset.id));
+      });
+    });
+    r.addEventListener("mouseleave",()=>{
+      document.querySelectorAll(".row").forEach(x=>x.classList.remove("blood","dim"));
+    });
   });
 }
 function expandDepth(id,d){
@@ -212,11 +377,11 @@ searchEl.addEventListener("input",()=>{
     .sort((a,b)=>descCount(b.id)-descCount(a.id)).slice(0,8);
   resultsEl.innerHTML=hits.map(p=>`<div class="result" data-id="${esc(p.id)}"><b>${esc(nameOf(p.id))}</b>`
     +(p.name_zh?` <span class="meta">(${esc(p.name)})</span>`:"")
-    +` <span class="chip gen">G${gen.get(p.id)??"—"}</span>`
+    +` <span class="chip gen">第${gen.get(p.id)??"—"}代</span>`
     +` <span class="meta">学生 ${(kidsOf.get(p.id)||[]).length} · 后代 ${descCount(p.id)}</span></div>`).join("");
   resultsEl.querySelectorAll(".result").forEach(r=>r.onclick=()=>{
     focusId=r.dataset.id; resultsEl.innerHTML=""; searchEl.value=nameOf(focusId);
-    expandDepth(focusId,1); render();
+    expandDepth(focusId,2); render();
     const row=document.getElementById("row-"+focusId);
     if(row)row.scrollIntoView({block:"center",behavior:"smooth"});
   });

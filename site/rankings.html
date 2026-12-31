@@ -54,9 +54,11 @@ footer{padding-bottom:36px;color:var(--muted);font-size:13px;line-height:1.8}
 <button id="langBtn">EN</button></div>
 <div class="tblwrap"><table class="board"><thead><tr id="head"></tr></thead><tbody id="rows"></tbody></table></div>
 <section class="weights" id="weights"></section>
+<section class="weights" id="fun"></section>
 </main>
 <footer id="foot"></footer>
 <script src="graph-data.js"></script>
+<script src="fun-data.js"></script>
 <script>
 const G=window.GRAPH||{persons:[],advisor_edges:[],meta:{}};
 const M=G.meta||{};
@@ -144,4 +146,26 @@ function render(){
 }
 document.getElementById("langBtn").onclick=()=>{lang=lang==="zh"?"en":"zh";render()};
 render();
+
+// ---- fun boards (neutral, formula public) ----
+(function(){
+ const F=window.FUN||{boards:{},stats:{}};
+ const defs=[
+  ["power","⚔️ 战力榜","Power index","综合指数：加权分50%+h-index30%+学生数20%，对数归一化到100；无h记录按0计。公式见下，可复议。"],
+  ["taoli","🍑 桃李榜","Descendants","带证据师承边的全部后代（学生+徒孙…）总数。"],
+  ["kaishan","🏔️ 开山榜","Lineage depth","后代最深世代数（开枝散叶的纵深）。"],
+  ["hub","🕸️ 枢纽榜","Hubs","师承+合作图中的直接邻居数。"],
+  ["six","🎯 六度榜","Closest to everyone","到全图所有人的平均最短路径最小者（候选集精确BFS）。"],
+ ];
+ const el=document.getElementById("fun");
+ if(!el||!F.boards.power)return;
+ el.innerHTML=`<h2>趣味榜 Fun boards（中性好玩，非质量排名）</h2>`
+  +`<p class="note">库内覆盖口径：只计图内论文与带证据师承边，不是全生涯记录，更不是人品分。${esc(F.formula||"")}</p>`
+  +`<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px">`
+  +defs.map(([k,zh,en,note])=>`<div><h3 style="margin:8px 0 2px">${zh} <span class="muted">${en}</span></h3>`
+    +`<p class="muted" style="margin:0 0 6px;line-height:1.6">${esc(note)}</p><table>`
+    +(F.boards[k]||[]).map((x,i)=>`<tr><td>${i+1}</td><td><a href="index.html?person=${encodeURIComponent(x.id)}">${esc(x.name_zh?x.name_zh+" ("+x.name+")":x.name)}</a><div class="muted">${esc(x.detail||"")}</div></td><td class="w">${x.value}</td></tr>`).join("")
+    +`</table></div>`).join("")
+  +`</div><p class="note">六度实测：平均最短路径 ${F.stats.avg_path} 步，${F.stats.le6_pct}% 的两人组合 ≤6 步（师承+合作图，${F.stats.sample_sources} 源点精确 BFS 抽样）。详见<a href="tree.html#six">族谱页「IC圈有多小」</a>。</p>`;
+})();
 </script></body></html>

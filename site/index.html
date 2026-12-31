@@ -57,6 +57,7 @@
   <div class="stats" id="stats"></div>
   <nav class="nav"><a href="index.html" class="on">谱系图 / Graph</a><a href="tree.html">师承树 / Tree</a><a href="rankings.html">排名 / Rankings</a></nav>
 </header>
+<div style="max-width:1120px;margin:auto;padding:0 22px"><p id="sixBanner" style="background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 18px;line-height:1.7"></p></div>
 <main>
   <section>
     <div class="bar">
@@ -82,6 +83,7 @@
 </main>
 <footer><span id="foot"></span> · <a href="tree.html">师承文本树 / Advisor text tree</a> · <a href="rankings.html">排名板块 / Rankings</a></footer>
 <script src="graph-data.js"></script>
+<script src="fun-data.js"></script>
 <script>
 const I18N = {
   zh:{tag:"谁带谁、谁跟谁做、方向往哪走 —— 全 IC 设计学术谱系（模拟/RF/ADC/电源/SerDes/数字/EDA/器件）",
@@ -346,5 +348,8 @@ document.getElementById("langBtn").addEventListener("click",()=>{
 });
 render();
 </script>
+
+<script>(function(){var F=window.FUN;if(!F||!F.stats.avg_path)return;
+document.getElementById("sixBanner").innerHTML="🌐 <b>IC 圈有多小？</b>实测平均最短路径 <b>"+F.stats.avg_path+" 步</b>，<b>"+F.stats.le6_pct+"%</b> 的任意两人 ≤6 步相连（师承+合作图）。<a href=\"tree.html#six\">看六度实测与随机两人演示 →</a> · <a href=\"tree.html#kin\">我俩同源吗 →</a> · <a href=\"rankings.html#fun\">趣味榜（战力/桃李/开山/枢纽/六度）→</a>";})();</script>
 </body>
 </html>
