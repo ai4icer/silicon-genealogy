@@ -599,6 +599,12 @@ CANON = [
  ("King Abdullah University of Science and Technology","阿卜杜拉国王科技大学",
   ["KAUST"],["KAUST"]),
  ("Boston University","波士顿大学",[],[]),
+ # ---- expand16确证小扩围（泛型提取名归一，不净增） ----
+ ("Ferric Inc","Ferric Inc",[],[]),
+ ("Digital Analog Integration Inc","Digital Analog Integration Inc",[],[]),
+ ("Radarchip Technology Company","Radarchip Technology Company",[],[]),
+ ("Racyics GmbH","Racyics GmbH",[],[]),
+ ("Sigchip","夏芯微电子",[],[]),
 ]
 CANON = [(en, zh, list(dict.fromkeys([en] + subs)),
           list(dict.fromkeys([a for a in [zh, en] + aliases if a])))
@@ -885,6 +891,18 @@ def bio_inst(bio_zh, bio_en, occ_zh=None, occ_en=None, tainted=None):
         if DEGREE_BEFORE.search(before_clause[-40:]) and \
                 not student_current and \
                 not EXPLICIT_BEFORE.search(before_close):
+            continue
+        # degree-advisor parenthetical ("Cornell ECE, 2018 (chair Alyssa
+        # Apsel)", "University of Michigan, 2017 (advisor ...)"): the
+        # chair/advisor inside the parenthesis is the degree advisor, not
+        # a current role at that institution; a role word before the
+        # parenthesis (X大学博士后（博士导师Y）) or current-student status
+        # (X大学博士生（导师Y）) still qualifies
+        paren_adv = re.search(
+            r'[(（]\s*(?:chair|advisor|advised by|导师|博士导师|硕士导师)\b',
+            after_clause[:36], re.I)
+        if paren_adv and not student_current and not (
+                role_after and role_after.start() < paren_adv.start()):
             continue
         # "（后 X）" = later at X (bare 后 elsewhere is too ambiguous)
         explicit = bool(EXPLICIT_BEFORE.search(before_clause[-16:])) or \
