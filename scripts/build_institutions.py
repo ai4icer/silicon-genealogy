@@ -51,8 +51,10 @@ CANON = [
  ("Beijing Jiaotong University","北京交通大学",[],[]),
  ("Beihang University","北京航空航天大学",[],["北航"]),
  ("Tianjin University","天津大学",[],[]),
- ("Huazhong University of Science and Technology","华中科技大学",[],[]),
- ("Wuhan University","武汉大学",[],[]),
+ # expand19: 华中理工大学 merged into HUST (2000)
+ ("Huazhong University of Science and Technology","华中科技大学",[],["华中理工大学"]),
+ # expand19: 武汉测绘科技大学 merged into Wuhan University (2000)
+ ("Wuhan University","武汉大学",[],["武汉测绘科技大学"]),
  ("Sun Yat-sen University","中山大学",[],[]),
  ("South China University of Technology","华南理工大学",[],[]),
  ("Shenzhen University","深圳大学",[],[]),
@@ -66,12 +68,17 @@ CANON = [
  ("Northwestern Polytechnical University","西北工业大学",[],[]),
  ("Xi'an Jiaotong University","西安交通大学",["Xian Jiaotong University"],[]),
  ("Dalian University of Technology","大连理工大学",[],[]),
- ("Jilin University","吉林大学",[],[]),
+ # expand19: 吉林工业大学 merged into Jilin University (2000)
+ ("Jilin University","吉林大学",[],["吉林工业大学"]),
  ("Shandong University","山东大学",[],[]),
  ("Xiamen University","厦门大学",[],[]),
  ("Hunan University","湖南大学",[],[]),
  ("Chongqing University","重庆大学",[],[]),
  ("Sichuan University","四川大学",[],[]),
+ # expand19: exact entry so a current-role bio normalizes instead of a
+ # zh generic fragment; paper-affiliation wording alone still does not
+ # qualify (Zhizhan Yang stays uncovered, sandbox-verified)
+ ("Southwest Jiaotong University","西南交通大学",[],[]),
  ("National University of Defense Technology","国防科技大学",[],[]),
  ("Institute of Microelectronics, Chinese Academy of Sciences","中科院微电子研究所",
   ["Institute of Microelectronics of the Chinese Academy of Sciences",
@@ -86,6 +93,12 @@ CANON = [
  ("Institute of Automation, Chinese Academy of Sciences","中科院自动化研究所",
   ["Institute of Automation of the Chinese Academy of Sciences"],
   ["中国科学院自动化研究所","中科院自动化所"]),
+ # expand19: UCAS is a distinct university, not a CAS institute; the two
+ # current dual-role bios (CAS institute + UCAS) keep the institute as
+ # primary (earliest tier-1 mention), sandbox-verified no flip
+ ("University of Chinese Academy of Sciences","中国科学院大学",
+  # bare 国科大 NOT added: also used for 国防科技大学, ambiguous
+  ["UCAS"],["UCAS"]),
  # ---- Hong Kong / Macau / Taiwan ----
  ("University of Hong Kong","香港大学",["HKU"],["HKU"]),
  ("Chinese University of Hong Kong","香港中文大学",["CUHK"],["CUHK","港中文"]),
@@ -150,7 +163,7 @@ CANON = [
  ("Seoul National University","首尔大学",[],["首尔国立大学"]),
  ("Sungkyunkwan University","成均馆大学",[],["韩国成均馆大学"]),
  ("POSTECH","浦项科技大学",["Pohang University of Science and Technology"],
-  ["Pohang University of Science and Technology"]),
+  ["Pohang University of Science and Technology","浦项工科大学"]),
  ("UNIST","蔚山科学技术院",["Ulsan National Institute of Science and Technology"],
   ["Ulsan National Institute of Science and Technology"]),
  ("Hanyang University","汉阳大学",[],[]),
@@ -208,8 +221,12 @@ CANON = [
  ("EPFL","洛桑联邦理工学院",
   ["Ecole Polytechnique Federale de Lausanne"],
   ["École Polytechnique Fédérale de Lausanne"]),
- ("KU Leuven","鲁汶大学",[],[]),
- ("Vrije Universiteit Brussel","布鲁塞尔自由大学",["VUB"],["VUB"]),
+ # expand19: 荷语鲁汶大学/荷语布鲁塞尔自由大学 are the exact Dutch-side
+ # names; bare 鲁汶大学/布鲁塞尔自由大学 could denote UCLouvain/ULB in a
+ # future bio (0 such hits now), the qualified forms cannot
+ ("KU Leuven","鲁汶大学",[],["荷语鲁汶大学"]),
+ ("Vrije Universiteit Brussel","布鲁塞尔自由大学",["VUB"],
+  ["VUB","荷语布鲁塞尔自由大学"]),
  ("Ghent University","根特大学",[],[]),
  ("imec","imec",["=Imc","Holst Centre"],[]),
  ("University College Dublin","都柏林大学学院",[],["都柏林大学"]),
