@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Wuxia nicknames -> data/nicknames.csv (rerunnable).
 
-Manual rows (basis not starting with 规则生成） are preserved verbatim and
-never overwritten. Generated rows cover the power Top 500 (same formula as
-build_fun.py; scholars with a bio or weighted score) plus forced young
-scholars. Title tier by power rank + seniority proxies (students/h/papers):
+All existing rows are preserved verbatim and never overwritten (the first
+504 keep their names). Generated rows cover every scholar with a substantive
+record: paper_count>=2, a bio, or an advisor-edge endpoint, plus forced
+young scholars. Title tier by power rank + seniority proxies (students/h/papers):
 senior ranks get 名宿/巨擘/侠客/剑客， young scholars 少侠/新锐/新秀
 (never 宗师）. Prefix = institution short name (from inst-data attribution)
 + field phrase; collisions resolved with deterministic variants.
@@ -39,20 +39,45 @@ def power(p):
     h = (p.get('h_index') or {}).get('h', 0)
     return round(100 * (0.5 * ln(w, maxw) + 0.3 * ln(h, maxh)
                         + 0.2 * ln(len(kids[p['id']]), maxs)), 1)
-ranked = sorted((p for p in persons
-                 if p.get('bio_zh') or (p.get('weighted') or {}).get('score', 0) > 0),
-                key=lambda p: (-power(p), p['name']))
+ranked = sorted(persons, key=lambda p: (-power(p), p['name']))
 rank_of = {p['id']: i + 1 for i, p in enumerate(ranked)}
 
 FORCED = {  # young scholars explicitly included (Hill 2026-12-31)
     'Cong Tao': ('复旦宽带少侠', 'Young Knight of Fudan Wideband RF'),
     'Chenhui Zhou': ('超声成像新锐', 'Rising Star of Ultrasound Imaging'),
     'Lei Li (HIT)': ('航天读出少侠', 'Young Knight of Space Readout Chips'),
+    'Yuxiao Zhao': ('复旦无源感知少侠', 'Young Knight of Fudan Battery-Less Sensing'),
 }
 
 # (keywords in bio/topics, zh phrase, en phrase) specific -> general
 TOPICS = [
+    (['backscatter', '反向散射', 'battery-less', 'battery-free', 'ambient iot', '无源'], '无源感知', 'Battery-Less Sensing'),
+    (['rfid', '射频识别'], '射频识别', 'RFID'),
     (['超声', 'ultrasound'], '超声成像', 'Ultrasound Imaging'),
+    (['neural', '神经网络', 'machine learning', 'deep learning', '人工智能'], '智能计算', 'Intelligent Computing'),
+    (['cryogenic', '低温', 'quantum', '量子'], '低温量子', 'Cryogenic & Quantum'),
+    (['implant', '植入', 'wearable', '可穿戴'], '植入可穿戴', 'Implantable & Wearable'),
+    (['lidar', '激光雷达', 'imaging', '成像'], '智能成像', 'Imaging'),
+    (['antenna', '天线'], '天线射频', 'Antennas'),
+    (['filter', '滤波'], '射频滤波', 'RF Filters'),
+    (['mixer', '混频'], '混频前端', 'Mixers'),
+    (['reference', 'bandgap', '基准'], '电压基准', 'Voltage References'),
+    (['temperature sensor', '温度传感'], '温度感测', 'Temperature Sensing'),
+    (['clock', '时钟', 'timing', 'jitter', '抖动'], '时钟时序', 'Clocking'),
+    (['security', '安全', 'puf', 'cryptograph'], '硬件安全', 'Hardware Security'),
+    (['reliability', '可靠性', 'aging', '老化'], '可靠性', 'Reliability'),
+    (['solar', '光伏', 'photovoltaic'], '光伏能量', 'Photovoltaics'),
+    (['motor', '电机', '驱动'], '电机驱动', 'Motor Drives'),
+    (['gan', '氮化镓', 'sic', '碳化硅', 'wide-bandgap'], '宽禁带', 'Wide-Bandgap'),
+    (['sram', 'dram', '存储器'], '存储电路', 'Memory Circuits'),
+    (['risc', 'cpu', '处理器', 'processor'], '处理器', 'Processors'),
+    (['fpga', 'accelerator', '加速器'], '加速计算', 'Accelerators'),
+    (['verification', '验证', 'formal'], '形式验证', 'Verification'),
+    (['synthesis', '综合', 'routing', '布线', 'placement', '布局'], '算图设计', 'EDA'),
+    (['transistor', '晶体管', 'mosfet', 'finfet', 'gaa'], '器件物理', 'Devices'),
+    (['receiver', '接收机'], '射频接收', 'RF Receivers'),
+    (['transmitter', '发射机'], '射频发射', 'RF Transmitters'),
+    (['wireless power', '无线充电', '无线供电'], '无线供电', 'Wireless Power'),
     (['航天', '像素硅', '抗辐照', 'radiation', 'space pixel'], '航天读出', 'Space Readout'),
     (['太赫兹', 'terahertz', 'THz'], '太赫兹', 'Terahertz'),
     (['毫米波', 'millimeter', 'mm-wave', 'mmWave'], '毫米波', 'Millimeter-Wave'),
@@ -139,18 +164,23 @@ def suffix_pool(p, rank):
     return ['少侠', '新锐', '新秀']
 
 def topic_of(p):
-    text = (p.get('bio_zh') or '') + ' ' + ' '.join(p.get('topics') or [])
+    text = ((p.get('bio_zh') or '') + ' ' + ' '.join(p.get('topics') or [])
+            + ' ' + ' '.join((pp.get('title') or '').lower()
+                             for pp in (p.get('papers') or [])))
     hits = [(zh, en) for kws, zh, en in TOPICS if any(k in text for k in kws)]
     if hits: return hits
     return [FIELD_FALLBACK[f] for f in (p.get('fields') or []) if f in FIELD_FALLBACK] \
         or [('集成电路', 'Integrated Circuits')]
 
-ADJ = ['精微', '灵犀', '玄妙', '清远', '妙手', '潜心', '锋锐', '沉稳', '灵动', '精工']
+ADJ = ['精微', '灵犀', '玄妙', '清远', '妙手', '潜心', '锋锐', '沉稳', '灵动', '精工',
+       '匠心', '明澈', '致远', '笃行', '探微', '观澜', '逐光', '驭波', '凝神', '专精',
+       '厚积', '天工', '云章', '星槎', '沧海', '松风', '竹影', '泉石', '霜刃', '玉衡']
 
 def generate(p, used_zh, used_en):
     rank = rank_of[p['id']]
     if p['name'] in FORCED:
         zh, en = FORCED[p['name']]
+        used_zh.add(zh); used_en.add(en)
         basis = (f"规则生成（青年学者指定扩围）：战力第{rank}，"
                  f"{(p.get('bio_zh') or '')[:40]}…称号按青年层取少侠/新锐。")
         return zh, en, basis
@@ -161,27 +191,35 @@ def generate(p, used_zh, used_en):
     seed = int(hashlib.md5(p['name'].encode()).hexdigest(), 16)
     suffixes = [pool[(seed + i) % len(pool)] for i in range(len(pool))]
     ADJ_EN = ['Precise', 'Insightful', 'Profound', 'Far-Reaching', 'Dexterous',
-              'Dedicated', 'Sharp', 'Steady', 'Agile', 'Refined']
-    cands = []
-    for t_zh, t_en in topics[:3]:
-        for suf in suffixes:
-            if ish: cands.append((f"{ish}{t_zh}{suf}", t_en, suf, inst_en))
-            cands.append((f"{t_zh}{suf}", t_en, suf, ''))
-            a = seed % len(ADJ)
-            cands.append((f"{ADJ[a]}{t_zh}{suf}", t_en, suf, ADJ_EN[a]))
-            if ish:
-                a2 = (seed + 3) % len(ADJ)
-                cands.append((f"{ish}{ADJ[a2]}{t_zh}{suf}", t_en, suf, f"{inst_en}, {ADJ_EN[a2]}"))
-            a3, a4 = (seed + 5) % len(ADJ), (seed + 7) % len(ADJ)
-            cands.append((f"{ADJ[a3]}{ADJ[a4]}{t_zh}{suf}", t_en, suf, f"{ADJ_EN[a3]} {ADJ_EN[a4]}"))
-            for k in range(len(ADJ)):
-                cands.append((f"{ADJ[k]}{t_zh}{suf}", t_en, suf, ADJ_EN[k]))
-            for k in range(len(ADJ)):
-                for m in range(len(ADJ)):
-                    if k != m:
-                        cands.append((f"{ADJ[k]}{ADJ[m]}{t_zh}{suf}", t_en, suf,
-                                      f"{ADJ_EN[k]} {ADJ_EN[m]}"))
-    for zh, t_en, suf, tag in cands:
+              'Dedicated', 'Sharp', 'Steady', 'Agile', 'Refined',
+              'Craftsmanlike', 'Lucid', 'Aspiring', 'Steadfast', 'Inquisitive',
+              'Wave-Watching', 'Light-Chasing', 'Wave-Riding', 'Focused', 'Specialist',
+              'Accumulating', 'Heavenly-Craft', 'Cloud-Scroll', 'Star-Raft', 'Vast-Sea',
+              'Pine-Wind', 'Bamboo-Shadow', 'Spring-Stone', 'Frost-Blade', 'Jade-Balance']
+    def cands():
+        rot = [(seed + k) % len(ADJ) for k in range(len(ADJ))]
+        for t_zh, t_en in topics[:3]:
+            for suf in suffixes:
+                if ish: yield (f"{ish}{t_zh}{suf}", t_en, suf, inst_en)
+                yield (f"{t_zh}{suf}", t_en, suf, '')
+                for a in rot:
+                    yield (f"{ADJ[a]}{t_zh}{suf}", t_en, suf, ADJ_EN[a])
+                if ish:
+                    for a in rot:
+                        yield (f"{ish}{ADJ[a]}{t_zh}{suf}", t_en, suf,
+                               f"{inst_en}, {ADJ_EN[a]}")
+                for a in rot:
+                    for b in rot:
+                        if a != b:
+                            yield (f"{ADJ[a]}{ADJ[b]}{t_zh}{suf}", t_en, suf,
+                                   f"{ADJ_EN[a]} {ADJ_EN[b]}")
+                for a in rot:
+                    for b in rot:
+                        for c in rot:
+                            if len({a, b, c}) == 3:
+                                yield (f"{ADJ[a]}{ADJ[b]}{ADJ[c]}{t_zh}{suf}", t_en, suf,
+                                       f"{ADJ_EN[a]} {ADJ_EN[b]} {ADJ_EN[c]}")
+    for zh, t_en, suf, tag in cands():
         en = f"{SUFFIX_EN[suf]} of {t_en}" + (f" ({tag})" if tag else '')
         if inst_en and en in used_en and inst_en not in en: en = f"{en} ({inst_en})"
         if zh not in used_zh and en not in used_en:
@@ -193,22 +231,31 @@ def generate(p, used_zh, used_en):
             return zh, en, basis
     raise RuntimeError(f"no unique nickname for {p['name']}")
 
-# preserve manual rows
+# preserve all existing rows verbatim (first 504 never renamed)
 path = os.path.join(ROOT, 'data/nicknames.csv')
 manual, manual_names = [], set()
 if os.path.exists(path):
     for r in csv.DictReader(open(path, encoding='utf-8')):
-        if r.get('name') and not (r.get('basis') or '').startswith('规则生成'):
+        if r.get('name'):
             manual.append(r); manual_names.add(r['name'])
 used_zh = {r['nickname_zh'] for r in manual}
 used_en = {r['nickname_en'] for r in manual}
 
-selected = [p for p in ranked[:500] if p['name'] not in manual_names]
+endpoints = set()
+for e in g['advisor_edges']:
+    endpoints.add(e['advisor']); endpoints.add(e['student'])
+selected = [p for p in ranked
+            if p['name'] not in manual_names
+            and (p.get('paper_count', 0) >= 2 or p.get('bio_zh')
+                 or p['id'] in endpoints)]
 for name in FORCED:
     if name not in manual_names and all(p['name'] != name for p in selected):
         selected.append(next(p for p in persons if p['name'] == name))
 rows = list(manual)
-for p in sorted(selected, key=lambda p: rank_of[p['id']]):
+seen_names = set(manual_names)
+for p in sorted(selected, key=lambda p: (p['name'] not in FORCED, rank_of[p['id']])):
+    if p['name'] in seen_names: continue  # same-name nodes share one row
+    seen_names.add(p['name'])
     zh, en, basis = generate(p, used_zh, used_en)
     rows.append({'name': p['name'], 'nickname_zh': zh, 'nickname_en': en, 'basis': basis})
 with open(path, 'w', encoding='utf-8', newline='') as f:

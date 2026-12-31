@@ -774,10 +774,14 @@ def cmd_build():
         with open(_np, encoding="utf-8", newline="") as _f:
             for _r in csv.DictReader(_f):
                 if _r.get("name"):
-                    _nick[canon_name_key(_r["name"])] = {
+                    _nick[norm_name(_r["name"])] = {
                         "nickname_zh": (_r.get("nickname_zh") or "").strip() or None,
                         "nickname_en": (_r.get("nickname_en") or "").strip() or None,
                         "nickname_basis": (_r.get("basis") or "").strip() or None}
+                    _nick.setdefault(canon_name_key(_r["name"]), {
+                        "nickname_zh": (_r.get("nickname_zh") or "").strip() or None,
+                        "nickname_en": (_r.get("nickname_en") or "").strip() or None,
+                        "nickname_basis": (_r.get("basis") or "").strip() or None})
     for _p in persons:
         _n = _nick.get(norm_name(_p["name"]))
         if _n:
