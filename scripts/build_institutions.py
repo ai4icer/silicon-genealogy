@@ -2,187 +2,1008 @@
 """Institution boards -> site/inst-data.js (rerunnable).
 
 Attribution: one primary institution per scholar to avoid double counting.
-Priority: (1) current-role institution named in bio (zh/en, role word nearby,
-not 曾任/degree), (2) first paper-affiliation institution, normalized.
-Uncertain variants are NOT merged. Coverage disclosed in meta.
+Priority: (0) affiliation_audit.csv current affiliation (evidence-backed;
+deceased/retired-with-no-current-post excluded), (1) current-role institution
+named in bio (zh/en; occurrence-level past/degree guards, explicit
+现任/转任/起任/后任 transitions win, part-time 兼职/adjunct is last resort),
+(2) strict generic bio extraction for institutions outside CANON,
+(3) paper-affiliation institution, normalized, (4) clean raw affiliation
+segment. Uncertain/ambiguous variants are NOT merged (e.g. bare
+"Institute of Microelectronics", "University of California" with no campus,
+"Institute of Science" with no Tokyo). Degree institutions are never counted
+as current role. Coverage disclosed in meta.
 Metrics are in-library only; not an institution quality ranking.
 """
-import json, collections, re, os, html
+import json, collections, re, os, html, csv, unicodedata
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 g = json.load(open(os.path.join(ROOT, 'data/graph.json')))
 persons = {p['id']: p for p in g['persons']}
 TOP = set("ISSCC VLSI IEDM CICC ESSCIRC A-SSCC RFIC ISCAS DAC ICCAD DATE ASP-DAC "
           "JSSC TCAS-I TCAS-II TMTT TCAD TED TVLSI".split())
 
-# canonical: (en, zh, [affiliation substrings], [bio aliases zh/en])
+# CANON entries: (en, zh, extra affiliation substrings, extra bio aliases).
+# en is always an affiliation substring; zh+en are always bio aliases.
+# Affiliation substrings match case/accent/punctuation-insensitively;
+# single-word or short substrings require word boundaries (Intel !=
+# Intelligence); "=x" requires an exact comma segment; "re:x" is a regex
+# on the unescaped, case-folded string. Longest match wins.
 CANON = [
- ("Tsinghua University","清华大学",["Tsinghua University","BNRist"],["清华大学","Tsinghua University"]),
- ("Fudan University","复旦大学",["Fudan University"],["复旦大学","Fudan University"]),
- ("Peking University","北京大学",["Peking University"],["北京大学","Peking University"]),
- ("University of Electronic Science and Technology of China","电子科技大学",
-  ["University of Electronic Science and Technology of China"],["电子科技大学","UESTC"]),
- ("Xidian University","西安电子科技大学",["Xidian University"],["西安电子科技大学","Xidian University"]),
- ("Shanghai Jiao Tong University","上海交通大学",["Shanghai Jiao Tong University"],["上海交通大学","Shanghai Jiao Tong"]),
- ("Zhejiang University","浙江大学",["Zhejiang University"],["浙江大学","Zhejiang University"]),
- ("University of Science and Technology of China","中国科学技术大学",
-  ["University of Science and Technology of China"],["中国科学技术大学","University of Science and Technology of China"]),
- ("Harbin Institute of Technology","哈尔滨工业大学",[],["哈尔滨工业大学","Harbin Institute of Technology"]),
- ("Southeast University","东南大学",[],["东南大学","Southeast University"]),
- ("Beijing University of Technology","北京工业大学",["Beijing University of Technology"],["北京工业大学"]),
- ("Northwestern Polytechnical University","西北工业大学",["Northwestern Polytechnical University"],["西北工业大学"]),
- ("East China Normal University","华东师范大学",["East China Normal University"],["华东师范大学"]),
- ("Guangdong University of Technology","广东工业大学",["Guangdong University of Technology"],["广东工业大学"]),
- ("Southern University of Science and Technology","南方科技大学",["Southern University of Science and Technology"],["南方科技大学","SUSTech"]),
- ("ShanghaiTech University","上海科技大学",["ShanghaiTech University","Shanghaitech University"],["上海科技大学","ShanghaiTech"]),
- ("Nanjing University of Science and Technology","南京理工大学",["Nanjing University of Science and Technology"],["南京理工大学"]),
- ("Westlake University","西湖大学",["Westlake University"],["西湖大学","Westlake University"]),
+ # ---- China ----
+ ("Tsinghua University","清华大学",["BNRist"],[]),
+ ("Peking University","北京大学",[],[]),
+ ("Fudan University","复旦大学",[],[]),
+ ("Shanghai Jiao Tong University","上海交通大学",[],["上海交通大学","Shanghai Jiao Tong"]),
+ ("Zhejiang University","浙江大学",[],[]),
+ ("University of Science and Technology of China","中国科学技术大学",[],[]),
+ ("University of Electronic Science and Technology of China","电子科技大学",["UESTC"],["UESTC"]),
+ ("Xidian University","西安电子科技大学",[],[]),
+ ("Hangzhou Dianzi University","杭州电子科技大学",[],[]),
+ ("Guilin University of Electronic Technology","桂林电子科技大学",[],[]),
+ ("Harbin Institute of Technology","哈尔滨工业大学",["HIT"],["HIT","哈工大"]),
+ ("Harbin Engineering University","哈尔滨工程大学",[],[]),
+ ("Southeast University","东南大学",[],[]),
+ ("Nanjing University","南京大学",[],[]),
+ ("Nanjing University of Science and Technology","南京理工大学",[],[]),
+ ("Nanjing University of Aeronautics and Astronautics","南京航空航天大学",[],[]),
+ ("Nanjing University of Posts and Telecommunications","南京邮电大学",[],[]),
+ ("Beijing Institute of Technology","北京理工大学",[],[]),
+ ("Beijing University of Technology","北京工业大学",[],[]),
+ ("Beijing Jiaotong University","北京交通大学",[],[]),
+ ("Beihang University","北京航空航天大学",[],["北航"]),
+ ("Tianjin University","天津大学",[],[]),
+ ("Huazhong University of Science and Technology","华中科技大学",[],[]),
+ ("Wuhan University","武汉大学",[],[]),
+ ("Sun Yat-sen University","中山大学",[],[]),
+ ("South China University of Technology","华南理工大学",[],[]),
+ ("Shenzhen University","深圳大学",[],[]),
+ ("Southern University of Science and Technology","南方科技大学",["SUSTech"],["SUSTech","南科大"]),
+ ("ShanghaiTech University","上海科技大学",["Shanghaitech University"],["ShanghaiTech","上科大"]),
+ ("Westlake University","西湖大学",[],[]),
+ ("East China Normal University","华东师范大学",[],[]),
+ ("Guangdong University of Technology","广东工业大学",[],[]),
+ ("Guangdong Technion - Israel Institute of Technology","广东以色列理工学院",
+  ["Guangdong Technion"],["广东以色列理工","Guangdong Technion"]),
+ ("Northwestern Polytechnical University","西北工业大学",[],[]),
+ ("Xi'an Jiaotong University","西安交通大学",["Xian Jiaotong University"],[]),
+ ("Dalian University of Technology","大连理工大学",[],[]),
+ ("Jilin University","吉林大学",[],[]),
+ ("Shandong University","山东大学",[],[]),
+ ("Xiamen University","厦门大学",[],[]),
+ ("Hunan University","湖南大学",[],[]),
+ ("Chongqing University","重庆大学",[],[]),
+ ("Sichuan University","四川大学",[],[]),
+ ("National University of Defense Technology","国防科技大学",[],[]),
  ("Institute of Microelectronics, Chinese Academy of Sciences","中科院微电子研究所",
-  ["Institute of Microelectronics of the Chinese Academy of Sciences"],["中国科学院微电子研究所","中科院微电子所"]),
+  ["Institute of Microelectronics of the Chinese Academy of Sciences",
+   "Institute of Microelectronics, Chinese Academy of Sciences"],
+  ["中国科学院微电子研究所","中科院微电子所","中国科学院微电子所"]),
  ("Institute of Semiconductors, Chinese Academy of Sciences","中科院半导体研究所",
-  ["Institute of Semiconductors, Chinese Academy of Sciences"],["中国科学院半导体研究所","中科院半导体所"]),
- ("University of Macau","澳门大学",["University of Macau"],["澳门大学","University of Macau"]),
+  ["Institute of Semiconductors of the Chinese Academy of Sciences"],
+  ["中国科学院半导体研究所","中科院半导体所","中国科学院半导体所"]),
+ ("Institute of Computing Technology, Chinese Academy of Sciences","中科院计算技术研究所",
+  ["Institute of Computing Technology of the Chinese Academy of Sciences"],
+  ["中国科学院计算技术研究所","中科院计算所"]),
+ ("Institute of Automation, Chinese Academy of Sciences","中科院自动化研究所",
+  ["Institute of Automation of the Chinese Academy of Sciences"],
+  ["中国科学院自动化研究所","中科院自动化所"]),
+ # ---- Hong Kong / Macau / Taiwan ----
+ ("University of Hong Kong","香港大学",["HKU"],["HKU"]),
+ ("Chinese University of Hong Kong","香港中文大学",["CUHK"],["CUHK","港中文"]),
  ("Hong Kong University of Science and Technology (Guangzhou)","香港科技大学（广州）",
-  ["Hong Kong University of Science and Technology (Guangzhou)"],["香港科技大学（广州）","HKUST (Guangzhou)"]),
- ("Hong Kong University of Science and Technology","香港科技大学",
-  ["Hong Kong University of Science and Technology","HKUST"],["香港科技大学","HKUST"]),
- ("National Taiwan University","国立台湾大学",["National Taiwan University"],["国立台湾大学","台湾大学","National Taiwan University"]),
- ("National Tsing Hua University","清华大学（台湾）",["National Tsing Hua University"],["National Tsing Hua"]),
- ("National Chiao Tung University","交通大学（台湾）",
-  ["National Chiao Tung University","National Chiao-Tung University"],["National Chiao"]),
- ("University of Tokyo","东京大学",["University of Tokyo"],["东京大学","University of Tokyo"]),
- # Tokyo Institute of Technology merged into Institute of Science Tokyo (2024 rename)
+  [],["HKUST (Guangzhou)","港科大（广州）"]),
+ ("Hong Kong University of Science and Technology","香港科技大学",["HKUST"],["HKUST","港科大"]),
+ ("City University of Hong Kong","香港城市大学",[],["港城大"]),
+ ("Hong Kong Polytechnic University","香港理工大学",[],["港理工"]),
+ ("Hong Kong Baptist University","香港浸会大学",["HKBU"],["HKBU"]),
+ ("University of Macau","澳门大学",[],[]),
+ ("Macau University of Science and Technology","澳门科技大学",[],[]),
+ ("Macao Polytechnic University","澳门理工大学",["Macau Polytechnic University"],[]),
+ ("National Taiwan University","国立台湾大学",[],["台湾大学"]),
+ ("National Tsing Hua University","清华大学（台湾）",[],["国立清华大学","National Tsing Hua"]),
+ ("National Yang Ming Chiao Tung University","阳明交通大学",
+  ["National Chiao Tung University","National Chiao-Tung University"],
+  ["国立阳明交通大学","国立交通大学","National Chiao Tung","NYCU"]),
+ ("National Cheng Kung University","国立成功大学",[],["成功大学"]),
+ ("National Central University","国立中央大学",[],[]),
+ ("National Sun Yat-sen University","台湾中山大学",[],["国立中山大学"]),
+ ("National Chung Cheng University","国立中正大学",[],["中正大学"]),
+ ("National Taipei University","国立台北大学",[],["台北大学"]),
+ ("National Chung Hsing University","国立中兴大学",[],["台湾中兴大学","中兴大学"]),
+ ("Tamkang University","淡江大学",[],[]),
+ ("Tunghai University","东海大学",[],["台湾东海大学"]),
+ ("Chung-Hua University","中华大学",[],[]),
+ ("Industrial Technology Research Institute","台湾工业技术研究院",["ITRI"],["工业技术研究院","ITRI","工研院"]),
+ # ---- Japan / Korea / Singapore / India ----
+ ("University of Tokyo","东京大学",["The University of Tokyo"],[]),
+ # Tokyo Institute of Technology merged into Institute of Science Tokyo (2024)
  ("Institute of Science Tokyo","东京科学大学",
-  ["Institute of Science Tokyo","Institute of Science","Tokyo Institute of Technology"],
-  ["东京科学大学","Institute of Science Tokyo","东京工业大学","Tokyo Institute of Technology"]),
- ("Keio University","庆应义塾大学",["Keio University"],["庆应义塾大学","Keio University"]),
- ("KAIST","KAIST",["Korea Advanced Institute of Science and Technology","KAIST"],["KAIST"]),
- ("Seoul National University","首尔大学",["Seoul National University"],["首尔大学","Seoul National University"]),
- ("Sungkyunkwan University","成均馆大学",["Sungkyunkwan University"],["成均馆大学","Sungkyunkwan"]),
- ("POSTECH","浦项科技大学",["POSTECH","Pohang University of Science and Technology"],["浦项科技大学","POSTECH"]),
- ("UNIST","蔚山科学技术院",["Ulsan National Institute of Science and Technology"],["蔚山科学技术院","UNIST"]),
- ("Hanyang University","汉阳大学",["Hanyang University"],["汉阳大学","Hanyang University"]),
- ("Yonsei University","延世大学",["Yonsei University"],["延世大学","Yonsei University"]),
- ("Hongik University","弘益大学",["Hongik University"],["弘益大学","Hongik University"]),
- ("Kyung Hee University","庆熙大学",["Kyung Hee University"],["庆熙大学","Kyung Hee"]),
- ("Politecnico di Milano","米兰理工大学",["Politecnico di Milano","Politecnico Di Milano"],["米兰理工大学","Politecnico di Milano"]),
- ("University of Padova","帕多瓦大学",["University of Padova","University of Padua"],["帕多瓦大学","University of Padova","University of Padua"]),
- ("Delft University of Technology","代尔夫特理工大学",
-  ["Delft University of Technology","TU Delft"],["代尔夫特理工大学","Delft University of Technology","TU Delft"]),
- ("ETH Zürich","苏黎世联邦理工学院",["ETH Z","ETH Zurich"],["苏黎世联邦理工学院","ETH Zürich","ETH Zurich"]),
- ("KU Leuven","鲁汶大学",["KU Leuven"],["鲁汶大学","KU Leuven"]),
- ("imec","imec",["imec","Imc, Heverlee","Holst Centre"],["imec"]),
- ("University College Dublin","都柏林大学学院",["University College Dublin"],["都柏林大学","University College Dublin"]),
- ("Johannes Kepler University Linz","林茨大学",["Johannes Kepler University"],["林茨大学","Johannes Kepler"]),
- ("King's College London","伦敦国王学院",["King's College London","King&#x2019;s College London"],["伦敦国王学院","King's College London"]),
- ("University of Bordeaux","波尔多大学",["Univ. Bordeaux"],["波尔多大学","University of Bordeaux"]),
- ("TU Berlin","柏林工业大学",["Technische Universitaet Berlin"],["柏林工业大学","TU Berlin"]),
- ("University of Pavia","帕维亚大学",[],["帕维亚大学","University of Pavia"]),
- ("UC Berkeley","加州大学伯克利分校",["University of California, Berkeley"],["加州大学伯克利分校","UC Berkeley","University of California, Berkeley"]),
- ("UCLA","加州大学洛杉矶分校",
-  ["University of California at Los Angeles","University of California at Los Angles",
-   "University of California, Los Angeles","Los Angeles Los Angeles"],
-  ["加州大学洛杉矶分校","UCLA"]),
- ("UC San Diego","加州大学圣迭戈分校",["University of California, San Diego"],["加州大学圣迭戈分校","UC San Diego"]),
- ("UC Santa Barbara","加州大学圣塔芭芭拉分校",["University of California, Santa Babara"],["UC Santa Barbara"]),
- ("University of Illinois Urbana-Champaign","伊利诺伊大学厄巴纳-香槟分校",
-  ["University of Illinois"],["伊利诺伊大学","University of Illinois"]),
- ("University of Michigan","密歇根大学",["University of Michigan"],["密歇根大学","University of Michigan"]),
- ("MIT","麻省理工学院",["Massachusetts Institute of Technology"],["麻省理工学院","MIT"]),
- ("Columbia University","哥伦比亚大学",["Columbia University"],["哥伦比亚大学","Columbia University"]),
- ("University of Washington","华盛顿大学",["University of Washington","Univ. of Washington"],["华盛顿大学","University of Washington"]),
- ("University of British Columbia","英属哥伦比亚大学",["University of British Columbia"],["英属哥伦比亚大学","University of British Columbia"]),
- ("University of Virginia","弗吉尼亚大学",["University of Virginia"],["弗吉尼亚大学","University of Virginia"]),
- ("University of Southern California","南加州大学",["University of Southern California"],["南加州大学","University of Southern California"]),
- ("Carleton University","卡尔顿大学",["Carleton University"],["卡尔顿大学","Carleton University"]),
- ("Oregon State University","俄勒冈州立大学",["Oregon State University"],["俄勒冈州立大学","Oregon State University"]),
- ("Texas A&M University","德州农工大学",["Texas A&M University"],["德州农工大学","Texas A&M"]),
- ("University of Idaho","爱达荷大学",["University of Idaho"],["爱达荷大学","University of Idaho"]),
- ("University of Vermont","佛蒙特大学",["University of Vermont"],["佛蒙特大学","University of Vermont"]),
- ("University of Waterloo","滑铁卢大学",["University of Waterloo"],["滑铁卢大学","University of Waterloo"]),
- ("New Jersey Institute of Technology","新泽西理工学院",["New Jersey Institute of Technology"],["新泽西理工学院"]),
- ("IIT Madras","印度理工学院马德拉斯分校",["IIT Madras"],["IIT Madras"]),
- ("Nanyang Technological University","南洋理工大学",["Nanyang Technological University"],["南洋理工大学","Nanyang Technological"]),
- ("University of Toronto","多伦多大学",[],["多伦多大学","University of Toronto"]),
- ("Georgia Tech","佐治亚理工学院",[],["佐治亚理工学院","Georgia Tech","Georgia Institute of Technology"]),
- ("Stanford University","斯坦福大学",[],["斯坦福大学","Stanford University"]),
- ("Princeton University","普林斯顿大学",[],["普林斯顿大学","Princeton University"]),
- ("Cornell University","康奈尔大学",[],["康奈尔大学","Cornell University"]),
- ("University of Minnesota","明尼苏达大学",[],["明尼苏达大学","University of Minnesota"]),
- ("University of Texas at Austin","德州大学奥斯汀分校",[],["德州大学奥斯汀","University of Texas at Austin","UT Austin"]),
- ("University of Texas at Dallas","德州大学达拉斯分校",[],["德州大学达拉斯","University of Texas at Dallas","UT Dallas"]),
- ("Virginia Tech","弗吉尼亚理工大学",[],["弗吉尼亚理工大学","Virginia Tech"]),
- ("Carnegie Mellon University","卡内基梅隆大学",[],["卡内基梅隆大学","Carnegie Mellon"]),
- ("Purdue University","普渡大学",[],["普渡大学","Purdue University"]),
- ("Arizona State University","亚利桑那州立大学",[],["亚利桑那州立大学","Arizona State University"]),
- ("Samsung","三星",["Samsung"],["三星","Samsung"]),
- ("Intel","英特尔",["Intel"],["英特尔","Intel"]),
- ("Broadcom","博通",["Broadcom"],["博通","Broadcom"]),
- ("Ericsson","爱立信",["Ericsson"],["爱立信","Ericsson"]),
- ("MediaTek","联发科",["MediaTek"],["联发科","MediaTek"]),
- ("TSMC","台积电",["TSMC"],["台积电","TSMC"]),
- ("Texas Instruments","德州仪器",["Texas Instruments"],["德州仪器","Texas Instruments"]),
- ("IBM","IBM",["IBM"],["IBM"]),
- ("Analog Devices","亚德诺半导体",["Analog Devices"],["亚德诺","Analog Devices"]),
- ("Marvell","美满电子",["Marvell"],["美满电子","Marvell"]),
- ("Qualcomm","高通",["Qualcomm"],["高通","Qualcomm"]),
- ("NXP","恩智浦",["NXP"],["恩智浦","NXP"]),
- ("Infineon","英飞凌",["Infineon"],["英飞凌","Infineon"]),
- ("STMicroelectronics","意法半导体",["STMicroelectronics"],["意法半导体","STMicroelectronics"]),
- ("Sony","索尼",["Sony"],["索尼","Sony"]),
- ("Toshiba","东芝",["Toshiba"],["东芝","Toshiba"]),
- ("SK hynix","SK海力士",["SK Hynix"],["SK海力士","SK hynix","SK Hynix"]),
- ("Bosch","博世",["Bosch"],["博世","Bosch"]),
- ("Apple","苹果",["Apple Inc."],["苹果公司","Apple"]),
+  ["Tokyo Institute of Technology","Science Tokyo"],
+  ["东京工业大学","Tokyo Institute of Technology","Science Tokyo"]),
+ ("Kyoto University","京都大学",[],[]),
+ ("Osaka University","大阪大学",[],[]),
+ ("Nagoya University","名古屋大学",[],[]),
+ ("Kyushu University","九州大学",[],[]),
+ ("Hokkaido University","北海道大学",[],[]),
+ ("Waseda University","早稻田大学",[],[]),
+ ("Keio University","庆应义塾大学",[],[]),
+ ("Hiroshima University","广岛大学",[],[]),
+ ("Osaka Institute of Technology","大阪工业大学",[],[]),
+ ("National Institute of Advanced Industrial Science and Technology","日本产业技术综合研究所",
+  ["AIST"],["产业技术综合研究所","AIST","产综研"]),
+ ("RIKEN","理化学研究所",[],["理研"]),
+ ("Semiconductor Technology Academic Research Center","STARC",
+  ["Semiconductor Technology Academic Research Center (STARC)"],["STARC"]),
+ ("KAIST","KAIST",["Korea Advanced Institute of Science and Technology"],
+  ["韩国科学技术院","Korea Advanced Institute of Science and Technology"]),
+ ("Seoul National University","首尔大学",[],["首尔国立大学"]),
+ ("Sungkyunkwan University","成均馆大学",[],["韩国成均馆大学"]),
+ ("POSTECH","浦项科技大学",["Pohang University of Science and Technology"],
+  ["Pohang University of Science and Technology"]),
+ ("UNIST","蔚山科学技术院",["Ulsan National Institute of Science and Technology"],
+  ["Ulsan National Institute of Science and Technology"]),
+ ("Hanyang University","汉阳大学",[],[]),
+ ("Yonsei University","延世大学",[],[]),
+ ("Korea University","高丽大学",[],[]),
+ ("Sogang University","西江大学",[],[]),
+ ("Hongik University","弘益大学",[],[]),
+ ("Kyung Hee University","庆熙大学",[],[]),
+ ("Kwangwoon University","光云大学",[],["韩国光云大学"]),
+ ("Chung-Ang University","韩国中央大学",[],[]),
+ ("Kyungpook National University","庆北大学",[],[]),
+ ("Chungbuk National University","忠北大学",[],[]),
+ ("Ajou University","亚洲大学（韩国）",[],[]),
+ ("Handong Global University","韩东全球大学",[],[]),
  ("ETRI","韩国电子通信研究院",
-  ["Electronics and Telecommnications Research Institute","Electronics and Telecommunications Research Institute"],
-  ["韩国电子通信研究院","ETRI"]),
+  ["Electronics and Telecommnications Research Institute",
+   "Electronics and Telecommunications Research Institute"],[]),
+ ("Korea Institute of Science and Technology","韩国科学技术研究院",["KIST"],["KIST"]),
+ ("Korea Aerospace Research Institute","韩国航空宇宙研究院",[],[]),
+ ("National University of Singapore","新加坡国立大学",[],["NUS"]),
+ ("Nanyang Technological University","南洋理工大学",[],["新加坡南洋理工大学"]),
+ ("Singapore University of Technology and Design","新加坡科技设计大学",["SUTD"],["SUTD"]),
+ ("Institute of Microelectronics, A*STAR","新加坡微电子研究院",
+  ["Agency for Science, Technology and Research"],[]),
+ ("IIT Madras","印度理工学院马德拉斯分校",
+  ["Indian Institute of Technology Madras"],["Indian Institute of Technology Madras"]),
+ ("IIT Bombay","印度理工学院孟买分校",["Indian Institute of Technology Bombay"],
+  ["Indian Institute of Technology Bombay"]),
+ ("IIT Delhi","印度理工学院德里分校",["Indian Institute of Technology Delhi"],
+  ["Indian Institute of Technology Delhi"]),
+ ("Indian Institute of Science","印度科学研究所",["IISc"],["IISc"]),
+ # ---- Europe ----
+ ("Politecnico di Milano","米兰理工大学",[],[]),
+ ("Politecnico di Torino","都灵理工大学",[],[]),
+ ("University of Padova","帕多瓦大学",["University of Padua"],["University of Padua"]),
+ ("University of Pavia","帕维亚大学",[],[]),
+ ("University of Bologna","博洛尼亚大学",[],[]),
+ ("University of Perugia","佩鲁贾大学",[],["意大利佩鲁贾大学"]),
+ ("University of Catania","卡塔尼亚大学",[],[]),
+ ("Istituto Italiano di Tecnologia","意大利技术研究院",
+  ["Italian Institute of Technology"],["意大利理工学院","Italian Institute of Technology"]),
+ ("Delft University of Technology","代尔夫特理工大学",["TU Delft","Kavli Institute of Nanoscience"],
+  ["TU Delft"]),
+ ("University of Twente","特温特大学",[],["特文特大学"]),
+ ("TU Eindhoven","埃因霍温理工大学",["Eindhoven University of Technology"],
+  ["Eindhoven University of Technology"]),
+ ("ETH Zürich","苏黎世联邦理工学院",["ETH Zurich","=ETH"],["ETH Zurich","ETH"]),
+ ("EPFL","洛桑联邦理工学院",
+  ["Ecole Polytechnique Federale de Lausanne"],
+  ["École Polytechnique Fédérale de Lausanne"]),
+ ("KU Leuven","鲁汶大学",[],[]),
+ ("Vrije Universiteit Brussel","布鲁塞尔自由大学",["VUB"],["VUB"]),
+ ("Ghent University","根特大学",[],[]),
+ ("imec","imec",["=Imc","Holst Centre"],[]),
+ ("University College Dublin","都柏林大学学院",[],["都柏林大学"]),
+ ("Johannes Kepler University Linz","林茨大学",["Johannes Kepler University"],["Johannes Kepler"]),
+ ("TU Wien","维也纳工业大学",["Vienna University of Technology"],["Vienna University of Technology"]),
+ ("TU Graz","格拉茨工业大学",["Graz University of Technology"],["Graz University of Technology"]),
+ ("Institute of Science and Technology Austria","奥地利科学技术研究所",["ISTA"],["ISTA"]),
+ ("RWTH Aachen University","亚琛工业大学",["RWTH Aachen"],["RWTH Aachen"]),
+ ("Technical University of Munich","慕尼黑工业大学",
+  ["Technische Universitaet Muenchen","TUM"],["Technische Universität München","TUM"]),
+ ("TU Dresden","德累斯顿工业大学",["Technische Universitaet Dresden","Dresden University of Technology"],
+  ["Technische Universität Dresden"]),
+ ("University of Stuttgart","斯图加特大学",[],[]),
+ ("Ruhr University Bochum","波鸿鲁尔大学",[],[]),
+ ("TU Braunschweig","布伦瑞克工业大学",["Technische Universitaet Braunschweig"],
+  ["Technische Universität Braunschweig"]),
+ ("TU Berlin","柏林工业大学",
+  ["Technische Universitaet Berlin","Technische Universitat Berlin"],
+  ["Technische Universität Berlin"]),
+ ("University of the Bundeswehr Munich","慕尼黑联邦国防军大学",
+  ["University of the Armed Forces Munich"],["慕尼黑联邦国防大学"]),
+ ("FAU Erlangen-Nürnberg","埃尔朗根-纽伦堡大学",
+  ["Friedrich-Alexander-Universitaet","University of Erlangen"],
+  ["Friedrich-Alexander-Universität","University of Erlangen-Nuremberg"]),
+ ("IHP","IHP",["Leibniz Institute for High Performance Microelectronics"],
+  ["莱布尼茨高性能微电子研究所"]),
+ ("Fraunhofer Institute","弗劳恩霍夫研究所",["Fraunhofer"],["Fraunhofer","弗劳恩霍夫"]),
+ ("King's College London","伦敦国王学院",[],[]),
+ ("Imperial College London","帝国理工学院",[],[]),
+ ("University of Cambridge","剑桥大学",[],[]),
+ ("University of Oxford","牛津大学",[],[]),
+ ("University of Edinburgh","爱丁堡大学",[],[]),
+ ("University of Manchester","曼彻斯特大学",[],[]),
+ ("University of Bordeaux","波尔多大学",["Univ. Bordeaux","Universite de Bordeaux"],[]),
+ ("Lund University","隆德大学",[],["瑞典隆德大学"]),
+ ("KTH Royal Institute of Technology","瑞典皇家理工学院",["KTH"],["KTH"]),
+ ("Chalmers University of Technology","查尔姆斯理工大学",[],[]),
+ ("Uppsala University","乌普萨拉大学",[],[]),
+ ("Aalto University","阿尔托大学",[],["芬兰阿尔托大学"]),
+ ("Technical University of Denmark","丹麦技术大学",["DTU"],["DTU"]),
+ ("CEA-Leti","CEA-Leti",["CEA Leti"],[]),
+ ("Tyndall National Institute","廷德尔国家研究所",["Tyndall"],["Tyndall"]),
+ ("VTT","VTT",["VTT Technical Research Centre"],[]),
+ ("CSEM","CSEM",[],[]),
+ # ---- North America ----
+ ("MIT","麻省理工学院",["Massachusetts Institute of Technology"],
+  ["Massachusetts Institute of Technology"]),
+ ("Harvard University","哈佛大学",[],["Harvard"]),
+ ("Yale University","耶鲁大学",[],["Yale"]),
+ ("Princeton University","普林斯顿大学",[],["Princeton"]),
+ ("Columbia University","哥伦比亚大学",[],[]),
+ ("Cornell University","康奈尔大学",[],["Cornell"]),
+ ("Brown University","布朗大学",[],[]),
+ ("Dartmouth College","达特茅斯学院",[],[]),
+ ("University of Pennsylvania","宾夕法尼亚大学",[],["UPenn"]),
+ ("Pennsylvania State University","宾夕法尼亚州立大学",["Penn State"],["Penn State"]),
+ ("Carnegie Mellon University","卡内基梅隆大学",["CMU"],["CMU"]),
+ ("University of Pittsburgh","匹兹堡大学",[],[]),
+ ("New York University","纽约大学",["NYU"],["NYU"]),
+ ("Rensselaer Polytechnic Institute","伦斯勒理工学院",["RPI"],["RPI"]),
+ ("Rochester Institute of Technology","罗切斯特理工学院",[],[]),
+ ("University of Rochester","罗切斯特大学",[],[]),
+ ("Syracuse University","雪城大学",[],[]),
+ ("Rutgers University","罗格斯大学",[],[]),
+ ("New Jersey Institute of Technology","新泽西理工学院",[],[]),
+ ("Stevens Institute of Technology","史蒂文斯理工学院",[],[]),
+ ("Illinois Institute of Technology","伊利诺伊理工学院",[],[]),
+ ("University of Maryland, College Park","马里兰大学帕克分校",
+  ["University of Maryland"],["马里兰大学","University of Maryland"]),
+ ("Johns Hopkins University","约翰斯·霍普金斯大学",[],["霍普金斯大学","Johns Hopkins"]),
+ ("George Mason University","乔治梅森大学",[],[]),
+ ("Virginia Tech","弗吉尼亚理工大学",
+  ["Virginia Polytechnic Institute"],["弗吉尼亚理工学院","Virginia Polytechnic Institute"]),
+ ("University of Virginia","弗吉尼亚大学",[],[]),
+ ("Duke University","杜克大学",[],[]),
+ ("North Carolina State University","北卡罗来纳州立大学",["NC State"],["NC State"]),
+ ("University of North Carolina at Chapel Hill","北卡罗来纳大学教堂山分校",[],[]),
+ ("Georgia Tech","佐治亚理工学院",["Georgia Institute of Technology"],
+  ["Georgia Institute of Technology"]),
+ ("University of Florida","佛罗里达大学",[],[]),
+ ("University of Central Florida","中佛罗里达大学",[],[]),
+ ("University of Miami","迈阿密大学",[],[]),
+ ("Auburn University","奥本大学",[],[]),
+ ("University of Tennessee","田纳西大学",[],[]),
+ ("Vanderbilt University","范德堡大学",[],[]),
+ ("Clemson University","克莱姆森大学",[],[]),
+ ("University of Cincinnati","辛辛那提大学",[],[]),
+ ("Ohio State University","俄亥俄州立大学",["The Ohio State University"],[]),
+ ("Case Western Reserve University","凯斯西储大学",[],[]),
+ ("University of Michigan","密歇根大学",[],[]),
+ ("Michigan State University","密歇根州立大学",[],[]),
+ ("Wayne State University","韦恩州立大学",[],[]),
+ ("University of Wisconsin-Madison","威斯康星大学麦迪逊分校",
+  ["University of Wisconsin - Madison","University of Wisconsin, Madison"],[]),
+ ("University of Minnesota","明尼苏达大学",[],[]),
+ ("University of Illinois Urbana-Champaign","伊利诺伊大学厄巴纳-香槟分校",
+  ["University of Illinois at Urbana-Champaign","=University of Illinois","UIUC"],
+  ["伊利诺伊大学厄巴纳-香槟分校","伊利诺伊大学香槟分校","UIUC"]),
+ ("University of Illinois Chicago","伊利诺伊大学芝加哥分校",
+  ["University of Illinois at Chicago","UIC"],["UIC"]),
+ ("University of Chicago","芝加哥大学",[],[]),
+ ("Northwestern University","西北大学（美国）",[],[]),
+ ("Northeastern University","美国东北大学",[],[]),
+ ("Purdue University","普渡大学",[],[]),
+ ("University of Notre Dame","圣母大学",[],[]),
+ ("Iowa State University","爱荷华州立大学",[],[]),
+ ("University of Iowa","爱荷华大学",[],[]),
+ ("Washington University in St. Louis","圣路易斯华盛顿大学",
+  ["Washington University in St Louis"],[]),
+ ("University of Missouri","密苏里大学",[],[]),
+ ("Texas A&M University","德州农工大学",[],["得克萨斯农工大学","德克萨斯农工大学"]),
+ ("University of Texas at Austin","德州大学奥斯汀分校",
+  ["University of Texas, Austin","UT Austin"],
+  ["得克萨斯大学奥斯汀分校","德克萨斯大学奥斯汀分校","德州大学奥斯汀","UT Austin"]),
+ ("University of Texas at Dallas","德州大学达拉斯分校",
+  ["University of Texas, Dallas","UT Dallas"],
+  ["得克萨斯大学达拉斯分校","德克萨斯大学达拉斯分校","德州大学达拉斯","UT Dallas"]),
+ ("Texas Tech University","德州理工大学",[],[]),
+ ("University of Houston","休斯顿大学",[],[]),
+ ("Rice University","莱斯大学",[],[]),
+ ("Southern Methodist University","南卫理公会大学",[],[]),
+ ("University of Colorado Boulder","科罗拉多大学博尔德分校",["CU Boulder"],["CU Boulder"]),
+ ("Colorado State University","科罗拉多州立大学",[],[]),
+ ("University of Utah","犹他大学",[],[]),
+ ("Arizona State University","亚利桑那州立大学",[],[]),
+ ("University of Arizona","亚利桑那大学",[],[]),
+ ("University of New Mexico","新墨西哥大学",[],[]),
+ ("Brigham Young University","杨百翰大学",[],[]),
+ ("UC Berkeley","加州大学伯克利分校",
+  ["re:university of california[^;]*berkeley","University of California Berkeley"],
+  ["University of California, Berkeley","University of California Berkeley"]),
+ ("UCLA","加州大学洛杉矶分校",
+  ["re:university of california[^;]*los angeles","University of California at Los Angles"],
+  ["University of California, Los Angeles","University of California at Los Angeles"]),
+ ("UC San Diego","加州大学圣迭戈分校",
+  ["re:university of california[^;]*san diego","UCSD"],
+  ["加州大学圣地亚哥分校","University of California, San Diego","UCSD"]),
+ ("UC Santa Barbara","加州大学圣塔芭芭拉分校",
+  ["re:university of california[^;]*(santa barbara|santa babara)","UCSB"],
+  ["University of California, Santa Barbara","UCSB"]),
+ ("UC Irvine","加州大学欧文分校",
+  ["re:university of california[^;]*irvine","UCI"],
+  ["University of California, Irvine","UCI"]),
+ ("UC Riverside","加州大学河滨分校",
+  ["re:university of california[^;]*riverside","UCR"],
+  ["University of California, Riverside","UCR"]),
+ ("UC Davis","加州大学戴维斯分校",
+  ["re:university of california[^;]*davis"],
+  ["University of California, Davis"]),
+ ("UC Santa Cruz","加州大学圣克鲁兹分校",
+  ["re:university of california[^;]*santa cruz","UCSC"],
+  ["University of California, Santa Cruz","UCSC"]),
+ ("UC San Francisco","加州大学旧金山分校",
+  ["re:university of california[^;]*san francisco","UCSF"],
+  ["University of California, San Francisco","UCSF"]),
+ ("Caltech","加州理工学院",["California Institute of Technology"],
+  ["California Institute of Technology"]),
+ ("Stanford University","斯坦福大学",[],["Stanford"]),
+ ("University of Southern California","南加州大学",[],[]),
+ ("San Jose State University","圣何塞州立大学",[],[]),
+ ("Santa Clara University","圣克拉拉大学",[],[]),
+ ("University of Washington","华盛顿大学",["Univ. of Washington"],[]),
+ ("Washington State University","华盛顿州立大学",[],[]),
+ ("Oregon State University","俄勒冈州立大学",[],[]),
+ ("University of Oregon","俄勒冈大学",[],[]),
+ ("University of Idaho","爱达荷大学",[],[]),
+ ("University of Vermont","佛蒙特大学",[],[]),
+ ("University of Hawai'i at Manoa","夏威夷大学马诺阿分校",
+  ["University of Hawaii at Manoa"],["夏威夷大学","University of Hawaii at Manoa"]),
+ ("University of Toronto","多伦多大学",[],[]),
+ ("University of Waterloo","滑铁卢大学",[],[]),
+ ("University of British Columbia","英属哥伦比亚大学",[],["不列颠哥伦比亚大学"]),
+ ("Carleton University","卡尔顿大学",[],[]),
+ ("McGill University","麦吉尔大学",[],[]),
+ ("Polytechnique Montréal","蒙特利尔综合理工学院",["Polytechnique Montreal"],[]),
+ ("Ecole de technologie superieure","蒙特利尔高等技术学院（ÉTS）",
+  ["École de technologie supérieure"],["École de technologie supérieure","ÉTS"]),
+ ("Northwest Nazarene University","西北拿撒勒大学",[],[]),
+ ("University of Alberta","阿尔伯塔大学",[],[]),
+ ("Toronto Metropolitan University","多伦多都会大学",["Ryerson University"],["Ryerson University"]),
+ ("McMaster University","麦克马斯特大学",[],[]),
+ ("Queen's University","女王大学",[],[]),
+ ("Western University","西安大略大学",["University of Western Ontario"],[]),
+ ("University of Ottawa","渥太华大学",[],[]),
+ ("University of Calgary","卡尔加里大学",[],[]),
+ ("Concordia University","康考迪亚大学",[],[]),
+ ("Simon Fraser University","西蒙弗雷泽大学",[],[]),
+ ("La Trobe University","拉筹伯大学",[],[]),
+ ("American University in Cairo","开罗美国大学",[],[]),
+ ("King Abdulaziz City for Science and Technology","沙特阿卜杜勒阿齐兹国王科技城",
+  ["KACST"],["KACST"]),
+ ("Pyeongtaek University","平泽大学",[],[]),
+ ("Ferdowsi University of Mashhad","马什哈德菲尔多西大学",[],[]),
+ ("San Diego State University","圣迭戈州立大学",[],[]),
+ ("Karlsruhe University of Applied Sciences","卡尔斯鲁厄应用科学大学",[],[]),
+ ("Ulm University","乌尔姆大学",[],[]),
+ ("Jet Propulsion Laboratory","美国喷气推进实验室",["JPL"],["喷气推进实验室","JPL"]),
+ # ---- companies / labs ----
+ ("Samsung","三星",[],["三星电子","三星半导体"]),
+ ("SK hynix","SK海力士",["SK Hynix"],["SK Hynix"]),
+ ("LG","LG",["LG Electronics"],[]),
+ ("Hyundai","现代",[],["现代汽车","现代集团"]),
+ ("Intel","英特尔",[],[]),
+ ("AMD","AMD",[],["超威半导体"]),
+ ("NVIDIA","英伟达",[],["Nvidia"]),
+ ("Apple","苹果",["Apple Inc."],["苹果公司"]),
+ ("Google","谷歌",[],[]),
+ ("Microsoft","微软",[],[]),
+ ("Amazon","亚马逊",[],[]),
+ ("Meta","Meta",[],[]),
+ ("IBM","IBM",[],[]),
+ ("Broadcom","博通",[],[]),
+ ("Qualcomm","高通",[],[]),
+ ("Marvell","美满电子",[],["迈威尔"]),
+ ("MediaTek","联发科",[],[]),
+ ("Realtek","瑞昱",[],["瑞昱半导体"]),
+ ("Novatek","联咏",[],[]),
+ ("Himax","奇景光电",[],["奇景"]),
+ ("Richtek","立锜",[],[]),
+ ("Global Unichip","创意电子",[],[]),
+ ("Alchip","世芯电子",[],["世芯"]),
+ ("Faraday Technology","智原科技",[],["智原"]),
+ ("eMemory","力旺电子",[],["力旺"]),
+ ("TSMC","台积电",[],[]),
+ ("UMC","联华电子",[],["联电"]),
+ ("SMIC","中芯国际",[],[]),
+ ("HiSilicon","海思半导体",[],["华为海思","海思"]),
+ ("Huawei","华为",[],[]),
+ ("ZTE","中兴通讯",[],["中兴"]),
+ ("Xiaomi","小米",[],[]),
+ ("Alibaba","阿里巴巴",[],[]),
+ ("Tencent","腾讯",[],[]),
+ ("Baidu","百度",[],[]),
+ ("ByteDance","字节跳动",[],[]),
+ ("Unisoc","紫光展锐",[],["展锐"]),
+ ("Rockchip","瑞芯微",[],[]),
+ ("Allwinner","全志科技",[],["全志"]),
+ ("Amlogic","晶晨半导体",[],["晶晨"]),
+ ("Espressif","乐鑫科技",[],["乐鑫"]),
+ ("GigaDevice","兆易创新",[],[]),
+ ("Montage Technology","澜起科技",["Montage"],["澜起"]),
+ ("Actions Semiconductor","炬芯科技",["Actions"],["炬芯"]),
+ ("Innogrit","英韧科技",[],[]),
+ ("VeriSilicon","芯原股份",[],["芯原"]),
+ ("Cambricon","寒武纪",[],[]),
+ ("Horizon Robotics","地平线",[],[]),
+ ("Black Sesame Technologies","黑芝麻智能",["Black Sesame"],["黑芝麻"]),
+ ("Telink","泰凌微电子",[],["泰凌微"]),
+ ("Goodix","汇顶科技",[],["汇顶"]),
+ ("BES Technic","恒玄科技",[],["恒玄"]),
+ ("Beken","博通集成",[],[]),
+ ("SG Micro","圣邦微电子",[],["圣邦"]),
+ ("3PEAK","思瑞浦",[],[]),
+ ("Novosense","纳芯微",[],[]),
+ ("Southchip","南芯科技",[],[]),
+ ("Yutai Microelectronics","裕太微电子",[],["裕太微"]),
+ ("Texas Instruments","德州仪器",[],[]),
+ ("Analog Devices","亚德诺半导体",[],["亚德诺"]),
+ ("Microchip Technology","微芯科技",["Microchip"],["Microchip"]),
+ ("onsemi","安森美",[],[]),
+ ("Wolfspeed","Wolfspeed",[],[]),
+ ("Qorvo","Qorvo",[],[]),
+ ("Skyworks","Skyworks",[],[]),
+ ("Cirrus Logic","Cirrus Logic",[],[]),
+ ("Maxim Integrated","美信集成",[],["美信"]),
+ ("Xilinx","赛灵思",[],[]),
+ ("Altera","Altera",[],[]),
+ ("Lattice Semiconductor","莱迪思",["Lattice"],["Lattice"]),
+ ("Rambus","Rambus",[],[]),
+ ("Arm","Arm",["ARM"],["ARM","安谋"]),
+ ("Imagination Technologies","Imagination",["Imagination"],[]),
+ ("CEVA","CEVA",[],[]),
+ ("SiFive","SiFive",[],[]),
+ ("Andes Technology","晶心科技",[],["晶心"]),
+ ("Nuclei System Technology","芯来科技",["Nuclei"],["芯来"]),
+ ("StarFive","赛昉科技",[],["赛昉"]),
+ ("Synopsys","新思科技",[],[]),
+ ("Cadence","楷登电子",[],[]),
+ ("Siemens","西门子",[],[]),
+ ("Keysight Technologies","是德科技",["Keysight"],["Keysight"]),
+ ("Rohde & Schwarz","罗德与施瓦茨",[],[]),
+ ("NXP","恩智浦",[],["NXP Semiconductors"]),
+ ("Infineon","英飞凌",[],["Infineon Technologies","Infineon Technoloaies"]),
+ ("STMicroelectronics","意法半导体",[],[]),
+ ("Bosch","博世",["Robert Bosch"],[]),
+ ("Continental","大陆集团",[],[]),
+ ("Valeo","法雷奥",[],[]),
+ ("Ericsson","爱立信",[],[]),
+ ("Nokia","诺基亚",[],[]),
+ ("Bell Labs","贝尔实验室",["Nokia Bell Labs"],[]),
+ ("Philips","飞利浦",[],[]),
+ ("ASML","阿斯麦",[],[]),
+ ("Sony","索尼",[],[]),
+ ("Toshiba","东芝",[],[]),
+ ("Panasonic","松下",[],[]),
+ ("Murata","村田",[],["村田制作所"]),
+ ("TDK","TDK",[],[]),
+ ("Renesas","瑞萨",[],["瑞萨电子"]),
+ ("Rohm","罗姆",["Rohm Semiconductor"],["罗姆半导体"]),
+ ("NEC","NEC",[],[]),
+ ("Fujitsu","富士通",[],[]),
+ ("Hitachi","日立",[],[]),
+ ("Canon","佳能",[],[]),
+ ("Nikon","尼康",[],[]),
+ ("Kyocera","京瓷",[],[]),
+ ("Advantest","爱德万测试",[],[]),
+ ("Tokyo Electron","东京电子",[],[]),
+ ("KLA","KLA",[],[]),
+ ("Lam Research","泛林集团",[],["泛林"]),
+ ("Applied Materials","应用材料",[],[]),
+ ("Micron","美光",[],["美光科技"]),
+ ("Kioxia","铠侠",[],[]),
+ ("Denso","电装",[],[]),
+ ("Toyota","丰田",[],[]),
+ ("Tesla","特斯拉",[],[]),
+ ("Boeing","波音",[],[]),
+ ("Lockheed Martin","洛克希德·马丁",[],[]),
+ ("Cisco","思科",[],[]),
+ ("Syntiant","Syntiant",[],[]),
+ ("Movellus","Movellus",[],[]),
+ ("SiTime","SiTime",[],[]),
+ ("Alphawave Semiconductor","Alphawave",["Alphawave Semi"],["Alphawave Semi"]),
+ ("Silicon Creations","Silicon Creations",[],[]),
+ ("True Circuits","True Circuits",[],[]),
+ ("Aeonsemi","Aeonsemi",[],[]),
+ ("Ethernovia","Ethernovia",[],[]),
+ ("AttoTude","AttoTude",[],[]),
+ ("TalkingHeads Wireless","TalkingHeads Wireless",[],[]),
+ ("Volt Harbor","Volt Harbor",[],[]),
+ ("Vishay","威世",[],[]),
+ ("Bourns","伯恩斯",[],[]),
+ ("Amphenol","安费诺",[],[]),
+ ("Molex","莫仕",[],[]),
+ ("Yageo","国巨",[],[]),
+ ("QuTech","QuTech",[],[]),
+ ("ONE Semiconductor","ONE Semiconductor",[],[]),
+ ("ABOV Semiconductor","ABOV Semiconductor",[],[]),
+ ("XINYI Information Technology","XINYI Information Technology",[],[]),
+ ("Guizhou Zhenhua Fengguang Semiconductor","贵州振华风光半导体",[],[]),
+ ("Danube Integrated Circuit Engineering","Danube Integrated Circuit Engineering",[],[]),
+ ("Joywell Semiconductor","Joywell Semiconductor",[],[]),
+ ("Hanwha Phasor","Hanwha Phasor",[],[]),
+ ("Nplanic","Nplanic",[],[]),
+ ("MultiPhy","MultiPhy",[],[]),
+ ("Point2 Technology","Point2 Technology",[],[]),
+ ("Ubilinx Technology","Ubilinx Technology",[],[]),
+ ("MaxLinear","MaxLinear",[],[]),
+ ("Speedlink Technology","Speedlink Technology",[],[]),
+ ("Qualitas Semiconductor","Qualitas Semiconductor",[],[]),
+ ("ICsense","ICsense",[],[]),
+ ("Kunrui Electronics","坤锐电子",[],["上海坤锐电子"]),
+ ("Cambridge Terahertz","Cambridge Terahertz",[],[]),
+ ("DGIST","大邱庆北科学技术院",[],[]),
+ ("Asahi Kasei Microdevices","旭化成微电子",[],[]),
+ ("Universite du Quebec a Montreal","魁北克大学蒙特利尔分校",
+  ["Université du Québec à Montréal","UQAM"],["UQAM"]),
+ ("Silicon Labs","芯科科技",["Silicon Laboratories"],["Silicon Laboratories"]),
+ ("Cooper Union","库珀联盟学院",[],[]),
+ ("Freescale Semiconductor","飞思卡尔半导体",["Freescale"],["Freescale"]),
+ ("Forschungszentrum Julich","于利希研究中心",
+  ["Forschungszentrum Jülich","Juelich Research Centre"],
+  ["Jülich Research Centre"]),
+ ("Raytheon","雷神公司",["Raytheon Technologies"],[]),
+ ("EchoICs","EchoICs",[],[]),
+ ("MinDCet","MinDCet",[],[]),
+ ("DJI","大疆",[],[]),
+ ("CATL","宁德时代",[],[]),
+ ("BYD","比亚迪",[],[]),
+ ("Hikvision","海康威视",[],[]),
+ ("iFlytek","科大讯飞",[],[]),
+ ("SenseTime","商汤科技",[],["商汤"]),
 ]
-ROLE = re.compile(r'教授|副教授|助理教授|研究员|副研究员|讲师|导师|任职|研究者|研究人员|'
-                  r'Professor|professor|researcher|Researcher|faculty|chair|Chair|院士')
+CANON = [(en, zh, list(dict.fromkeys([en] + subs)),
+          list(dict.fromkeys([a for a in [zh, en] + aliases if a])))
+         for en, zh, subs, aliases in CANON]
+zh_of = {en: zh for en, zh, _, _ in CANON}
+
+def fold(s):
+    s = unicodedata.normalize('NFKD', html.unescape(s or ''))
+    s = ''.join(c for c in s if not unicodedata.combining(c)).casefold()
+    return re.sub(r'[^a-z0-9\u4e00-\u9fff]+', ' ', s).strip()
+
+def fold_raw(s):
+    s = unicodedata.normalize('NFKD', html.unescape(s or ''))
+    return ''.join(c for c in s if not unicodedata.combining(c)).casefold()
+
+# precompiled affiliation matchers: (en, kind, pattern, specificity)
+SUB_MATCHERS = []
+for en, zh, subs, _ in CANON:
+    for sub in subs:
+        if sub.startswith('re:'):
+            SUB_MATCHERS.append((en, 're', re.compile(sub[3:]), 60))
+        elif sub.startswith('='):
+            SUB_MATCHERS.append((en, 'exact', fold(sub[1:]), 80))
+        else:
+            f = fold(sub)
+            if ' ' not in f or len(f) <= 8:
+                SUB_MATCHERS.append((en, 'word',
+                    re.compile(r'(?<![a-z0-9])' + re.escape(f) + r'(?![a-z0-9])'), len(f)))
+            else:
+                SUB_MATCHERS.append((en, 'sub', f, len(f)))
+
 def norm_affil(s):
-    s = html.unescape(s)
-    for en, zh, subs, _ in CANON:
-        if any(x in s for x in subs):
-            return en
-    return None  # uncertain / dept-only: do not merge, keep raw below if clean
-def bio_inst(p):
-    text = (p.get('bio_zh') or '') + ' ' + (p.get('bio_en') or '')
+    """Canonical institution for an affiliation string, or None if uncertain."""
+    if not s:
+        return None
+    folded, raw = fold(s), fold_raw(s)
+    segments = [fold(x) for x in re.split(r'[,;]', html.unescape(s))]
     best = None
-    for en, zh, _, aliases in CANON:
-        for a in aliases:
+    for en, kind, pat, spec in SUB_MATCHERS:
+        hit = (pat.search(raw) if kind == 're' else
+               pat in segments if kind == 'exact' else
+               pat.search(folded) if kind == 'word' else
+               pat in folded)
+        if hit and (best is None or spec > best[0]):
+            best = (spec, en)
+    return best[1] if best else None
+
+AMBIGUOUS_RAW = {
+    'institute of microelectronics', 'institute of science',
+    'university of california', 'university of illinois',
+    'university of texas', 'university of wisconsin',
+    'university of colorado', 'institute of technology',
+    'university of technology', 'polytechnic university',
+    'national university', 'technical university', 'university',
+    'institute', 'college', 'laboratory', 'research center',
+    'research centre', 'semiconductor', 'electronics', 'technologies',
+}
+DEPT_SEG = re.compile(
+    r'^(department|dept|school|college|faculty|division|graduate|'
+    r'state key|key laboratory|state-key|dipartimento|information and|'
+    r'electrical|electronic|computer|member|fellow|student|senior member)\b', re.I)
+INST_SEG = re.compile(
+    r'\b(university|institute|college|polytechnic|technion|academy|'
+    r'laboratories|laboratory|labs|research center|research centre|'
+    r'semiconductor|technologies|electronics|systems|corporation|'
+    r'company|inc|ltd|gmbh|group|centre|center)\b', re.I)
+
+def clean_raw_affil(s):
+    """Clean single-institution segment from an affiliation string, or None."""
+    raw = html.unescape(s or '').strip()
+    for seg in re.split(r'[,;]', raw):
+        seg = seg.strip(' .')
+        if not seg or DEPT_SEG.search(seg) or not INST_SEG.search(seg):
+            continue
+        if fold(seg) in AMBIGUOUS_RAW or len(seg) < 4:
+            continue
+        # strip leading lab/center prefixes inside the segment
+        seg = re.sub(r'^(state key laboratory|key laboratory|laboratory|'
+                     r'center|centre|division|department|dept\.?|school|'
+                     r'college|faculty|graduate institute|institute of '
+                     r'[a-z ]+?)( of| for)?\s+', '', seg, flags=re.I) \
+            if ',' not in seg and 'University' in seg else seg
+        return seg
+    return None
+
+# ---- bio matching ----
+ROLE_AFTER = re.compile(
+    r'博士生导师|硕士生导师|研究生导师|教授|副教授|助理教授|讲师|教师|研究员|'
+    r'副研究员|助理研究员|研究者|研究人员|工程师|科学家|博士后|主任|院长|副院长|'
+    r'校长|副校长|系主任|所长|副所长|负责人|创始人|总裁|副总裁|总经理|董事长|'
+    r'首席|党委书记|党委副书记|主管|'
+    r'\b[Pp]rofessor\b|\b[Rr]esearcher\b|\b[Ss]cientist\b|\b[Ee]ngineer\b|'
+    r'\bfaculty\b|\b[Dd]irector\b|\b[Dd]ean\b|\b[Cc]hair\b|\b[Ff]ounder\b|'
+    r'\b[Mm]anager\b|\b[Pp]resident\b|\bCEO\b|\bCTO\b|\bVP\b|'
+    r'\bpostdoctoral\b|\bpostdoc\b|\b[Ff]ellow\b')
+ROLE_BEFORE = re.compile(
+    r'任职于|任教于|就职于|供职于|工作于|隶属于|隶属|加入|现任|现为|转任|起任|'
+    r'后任|后转|转入|转至|后于|任职|任教|兼职|兼任|'
+    r'\b[Pp]rofessor\b|\b[Rr]esearcher\b|\b[Ss]cientist\b|\b[Ee]ngineer\b|'
+    r'\bfaculty\b|\b[Dd]irector\b|\b[Dd]ean\b|\b[Cc]hair\b|\b[Ff]ounder\b|'
+    r'\b[Mm]anager\b|\b[Pp]resident\b|\bjoined\b|\bjoining\b|\bCEO\b|\bCTO\b')
+EXPLICIT_BEFORE = re.compile(r'现任|现为|转任|起任|后任|后转|转入|转至|后于|加入|任职于|任教于|就职于|供职于|目前任职')
+PAST_BEFORE = re.compile(
+    r'曾任职于|曾任职|曾任|曾在|曾为|曾经|曾就职|曾隶属|曾加入|此前|之前|原任|'
+    r'前任|离开|生前|早期在|'
+    r'\bformerly\b|\bpreviously\b|\bformer\b|\bwas a\b|\bwas an\b|\bwas at\b|'
+    r'\bleft\b|\bworked\b', re.I)
+DEGREE_AFTER = re.compile(
+    r'硕士生(?!导师)|博士生(?!导师)|研究生(?!导师)|硕士|博士(?!后)|学士|本科|毕业生|校友|在读|学生|'
+    r'学位|毕业|'
+    r'\bPh\.?D\.?\b|\bM\.?S\.?\b|\bB\.?S\.?\b|\balumnus\b|\balumna\b|'
+    r'\bgraduate\b|\bstudent\b', re.I)
+DEGREE_BEFORE = re.compile(
+    r'毕业于|就读于|'
+    r'\bdegree from\b|\bPh\.?D\.? from\b|\bgraduated from\b|'
+    r'\balumnus of\b|\balumna of\b|\bstudent at\b', re.I)
+PART_TIME = re.compile(r'兼职|兼任|缩减聘任|客座|荣誉教授|名誉教授|访问教授|\badjunct\b|\bpart-time\b|\bvisiting professor\b', re.I)
+
+ALIAS_PATTERNS = []  # (en, alias, compiled-or-None for zh substring)
+for en, zh, _, aliases in CANON:
+    for a in aliases:
+        if re.search(r'[\u4e00-\u9fff]', a):
+            ALIAS_PATTERNS.append((en, a, None))
+        else:
+            flags = re.I if a == a.lower() else 0
+            ALIAS_PATTERNS.append((en, a, re.compile(
+                r'(?<![A-Za-z0-9])' + re.escape(a) + r'(?![A-Za-z0-9])', flags)))
+
+def alias_occurrences(text):
+    occ = []
+    for en, a, pat in ALIAS_PATTERNS:
+        if pat is None:
             i = text.find(a)
-            if i < 0: continue
-            window = text[max(0, i-6):i+len(a)+40]
-            if '曾任' in window or '曾在' in window or '曾为' in window: continue
-            seg = text[i:i+len(a)+40]
-            m = ROLE.search(seg)
-            # degree/alumnus mentions (e.g. 硕士（2021年，导师X）) are not current role
-            if m and re.search(r'硕士|博士|毕业生|校友|博士生|MPhil|Ph\.?D', seg[:m.start()]):
+            while i >= 0:
+                occ.append((i, i + len(a), en, a))
+                i = text.find(a, i + 1)
+        else:
+            for m in pat.finditer(text):
+                occ.append((m.start(), m.end(), en, a))
+    # drop occurrences strictly contained in a longer different-institution
+    # occurrence (国立清华大学 > 清华大学, 西安电子科技大学 > 电子科技大学)
+    occ.sort(key=lambda x: (x[0], -(x[1] - x[0])))
+    keep = []
+    for o in occ:
+        if any(k[2] != o[2] and k[0] <= o[0] and o[1] <= k[1]
+               and (k[1] - k[0]) > (o[1] - o[0]) for k in occ):
+            continue
+        keep.append(o)
+    return keep
+
+EMPLOY_ROLE = re.compile(
+    r'教授|研究员|工程师|科学家|教师|讲师|博士后|总监|经理|总裁|副总裁|总经理|'
+    r'创始人|负责人|副主任|研究者|研究人员')
+def _tainted_institutions(text, occ=None):
+    """Institutions named only as a past employer in this language's bio
+    (曾任X教授/曾加入X/自X退休/formerly at X). A past admin title alone
+    (曾任X院长) does not taint: the person may still be faculty there.
+    An explicit current marker for the same institution rescues it."""
+    tainted, rescued = set(), set()
+    for start, end, en, alias in (occ if occ is not None else alias_occurrences(text)):
+        before = text[max(0, start - 64):start]
+        before_close = text[max(0, start - 16):start]
+        after = text[end:end + 28]
+        if re.search(r'现任|现为|转任|起任|后任|任职于|任教于|就职于|供职于|'
+                     r'(?<!曾)加入', before_close):
+            rescued.add(en)
+        if re.search(r'曾任职于|曾任职|曾在|曾为|曾加入|曾就职|曾隶属|此前任|'
+                     r'此前为|此前在', before_close):
+            tainted.add(en)
+        elif '曾任' in before_close and EMPLOY_ROLE.search(after[:24]):
+            tainted.add(en)
+        elif '自' in before_close[-4:] and '退休' in after[:8]:
+            tainted.add(en)
+        elif re.search(r'兼职|兼任', after[:10]) and \
+                re.search(r'（至\s*20\d\d|\(至\s*20\d\d', after[:24]):
+            tainted.add(en)
+        elif re.search(r'\bformerly\b|\bpreviously\b', before, re.I) and \
+                not re.search(r'\bnow\b', before, re.I):
+            # formerly earlier in the same clause, alias is its object
+            clause = re.split(r'[。；;]', before)[-1]
+            if re.search(r'\bformerly\b|\bpreviously\b', clause, re.I) and \
+                    len(clause) <= 72:
+                tainted.add(en)
+    return tainted - rescued
+
+def bio_inst(bio_zh, bio_en, occ_zh=None, occ_en=None, tainted=None):
+    text = (bio_zh or '') + ' ' + (bio_en or '')
+    if not text.strip():
+        return None
+    if occ_zh is None:
+        occ_zh = alias_occurrences(bio_zh or '')
+    if occ_en is None:
+        occ_en = alias_occurrences(bio_en or '')
+    if tainted is None:
+        tainted = _tainted_institutions(bio_zh or '', occ_zh) | \
+            _tainted_institutions(bio_en or '', occ_en)
+    offset = len(bio_zh or '') + 1
+    occurrences = occ_zh + [(a + offset, b + offset, en, al)
+                             for a, b, en, al in occ_en]
+    cands = []  # (tier, position-key, en)
+    for start, end, en, alias in occurrences:
+        if en in tainted:
+            continue
+        before = text[max(0, start - 96):start]
+        before_close = text[max(0, start - 14):start]
+        after = text[end:end + 48]
+        after_clause = re.split(r'[。；;]', after)[0]
+        before_clause = re.split(r'[。；;]', before)[-1]
+        # clause-level past guard: 曾任/formerly earlier in the clause
+        # taints this mention unless an explicit current marker follows it
+        past = list(PAST_BEFORE.finditer(before_clause))
+        if past:
+            tail = before_clause[past[-1].end():]
+            if not EXPLICIT_BEFORE.search(tail) and len(tail) <= 56:
                 continue
-            if m:
-                cand = (i, -len(a), en)
-                if best is None or cand < best: best = cand
-    return best[2] if best else None
+        # sponsored chair title ("Texas Instruments Professor ... at
+        # Texas A&M") is not employment at the sponsor
+        if re.match(r'\s+(Professor|Chair Professor|Distinguished Professor)'
+                    r'\b[^.;]{0,64}\bat\b', after_clause):
+            continue
+        if re.search(r'前教授|前任', after_clause[:8]) or \
+                re.search(r'（至\s*20\d\d|\(至\s*20\d\d', after_clause[:24]):
+            continue
+        if '自' in before_close[-4:] and '退休' in after_clause[:8]:
+            continue
+        if re.search(r'访学|访问学者|访问教授|visiting (scholar|professor|'
+                     r'researcher)', before_clause[-32:] + after_clause[:14],
+                     re.I):
+            continue
+        # degree guard: degree token right after the institution, or
+        # 毕业于/degree-from right before it; a role word before the
+        # degree token (X大学教授，Y大学博士) still qualifies X.
+        deg = DEGREE_AFTER.search(after_clause[:20])
+        role_after = ROLE_AFTER.search(after_clause)
+        if deg and not (role_after and role_after.start() < deg.start()):
+            continue
+        if DEGREE_BEFORE.search(before_clause[-40:]) and not EXPLICIT_BEFORE.search(before_close):
+            continue
+        explicit = bool(EXPLICIT_BEFORE.search(before_clause[-16:]))
+        role = explicit or bool(role_after) or bool(ROLE_BEFORE.search(before_clause[-56:]))
+        if not role and re.search(r'(在|于)\s*$', before_close) and \
+                re.search(r'从事|领导|主持|负责|任', after_clause[:28]):
+            role = True
+        if not role:
+            continue
+        if re.search(r'\bIEEE\b', before_clause[-12:]) and alias.lower() == 'fellow':
+            continue
+        part_time = bool(PART_TIME.search(before_clause[-32:] + after_clause[:14]))
+        tier = 2 if part_time else 0 if explicit else 1
+        # explicit transitions: the latest one is current; otherwise the
+        # earliest current-role mention is the primary institution
+        pos = -start if tier == 0 else start
+        cands.append((tier, pos, -len(alias), en))
+    if not cands:
+        return None
+    cands.sort()
+    return cands[0][0], cands[0][3]
+
+# ---- strict generic bio extraction (institutions outside CANON) ----
+ZH_AMBIGUOUS = {
+    '加州大学','得克萨斯大学','德克萨斯大学','伊利诺伊大学','威斯康星大学',
+    '科罗拉多大学','亚洲大学','中央大学','东北大学','西北大学','交通大学',
+    '科技大学','理工大学','工业大学','师范大学','医科大学','农业大学',
+    '财经大学','政法大学','外国语大学','民族大学','体育大学','传媒大学',
+    '中国科学院','大学','学院','研究所','研究院','实验室','公司','集团',
+    '微电子研究所','集成电路研究所','电子研究所','信息研究所',
+    '国家重点实验室','重点实验室','工程实验室','联合实验室',
+}
+ZH_DEPT = re.compile(
+    r'(集成电路|电子工程|微电子|信息|工程|工|理|医|商|法|文|外国语|数学|物理|'
+    r'化学|生物|材料|机械|电气|计算机|软件|自动化|通信|光电|航空|航天|能源|'
+    r'环境|土木|建筑|管理|经济|金融|统计|数据|人工智能|网络|微纳电子|电子科学与技术|'
+    r'电气工程与计算机科学|电机工程|电子与信息|信息科学与工程|集成电路与系统)学院$')
+ZH_ROLE = (r'(?:教授|教师|研究员|工程师|科学家|主任|院长|校长|负责人|博士后|'
+           r'讲师|总监|经理|总裁|创始人|从事|领导|主持|负责)')
+ZH_GENERIC = [
+    re.compile(r'(?:现任|现为|转任|起任|后任|任职于|任教于|就职于|供职于|加入|'
+               r'隶属于|隶属)([\u4e00-\u9fff]{2,16}?(?:大学|学院|研究所|研究院|'
+               r'公司|集团|实验室|中心))(?=[^，。；]{0,24}?' + ZH_ROLE + r')'),
+    re.compile(r'(?:^|[，。；])([\u4e00-\u9fff]{2,16}?(?:大学|学院|研究所|研究院|'
+               r'公司|集团))[^，。；]{0,24}?' + ZH_ROLE),
+    re.compile(r'在([\u4e00-\u9fff]{2,16}?(?:大学|学院|研究所|研究院|公司|集团|'
+               r'实验室))(?:从事|任|领导|主持|负责)'),
+    re.compile(r'(?:后任职|任职于|就职于|供职于|加入|现任|后任)'
+               r'([\u4e00-\u9fff]{2,10}?)(?=模拟|数字|射频|芯片|电路|研发|设计|'
+               r'技术|工程|产品|担任|从事|负责|副总经理|总经理|总监|经理|工程师|'
+               r'科学家|负责人|总裁|副总裁|创始人|董事长|主管|主任|[，。；、])'),
+    re.compile(r'(?:创立|创办|创建)([\u4e00-\u9fff]{2,12}?(?:公司|微电子|科技|'
+               r'半导体|电子))'),
+]
+EN_GENERIC = [
+    re.compile(r'\b(?:[Pp]rofessor|[Rr]esearcher|[Ss]cientist|[Ee]ngineer|'
+               r'faculty|[Dd]irector|[Dd]ean|[Cc]hair|[Ff]ounder|[Mm]anager|'
+               r'[Pp]resident|CEO|CTO)\b[^.;]{0,40}?\bat (?:the )?'
+               r'([A-Z][A-Za-z&.\'-]+(?: [A-Z][A-Za-z&.\'-]+){0,5} '
+               r'(?:University|Institute|College|Laboratories|Labs|'
+               r'Corporation|Company|GmbH|Inc\.?))\b'),
+    re.compile(r'\b(?:joined|joining) (?:the )?'
+               r'([A-Z][A-Za-z&.\'-]+(?: [A-Z][A-Za-z&.\'-]+){0,5} '
+               r'(?:University|Institute|College|Laboratories|Labs|'
+               r'Corporation|Company|GmbH|Inc\.?))\b'),
+]
+ALIAS_TO_EN = {}
+for en, zh, _, aliases in CANON:
+    for a in aliases:
+        ALIAS_TO_EN.setdefault(a, en)
+        ALIAS_TO_EN.setdefault(fold(a), en)
+
+def _past_tainted(text, pos):
+    before = re.split(r'[。；;]', text[max(0, pos - 96):pos])[-1]
+    past = list(PAST_BEFORE.finditer(before))
+    if '曾' in before[-6:] or '此前' in before[-8:]:
+        return True
+    return bool(past and not EXPLICIT_BEFORE.search(before[past[-1].end():])
+                and len(before[past[-1].end():]) <= 56)
+
+def generic_bio_inst(text, tainted=frozenset()):
+    for pat in ZH_GENERIC:
+        for m in pat.finditer(text):
+            raw_name = m.group(1)
+            if re.search(r'曾|此前|前任|历任|离开|学位|毕业|导师|硕士|博士|（|）|\d',
+                         raw_name):
+                continue
+            name = raw_name
+            for sep in ('为', '是'):
+                if sep in name and len(name.split(sep)[-1]) >= 4:
+                    name = name.split(sep)[-1]
+            name = re.sub(r'^(现|后|任|在|于|加入|隶属|任职于|任教于)+', '', name)
+            if name in ZH_AMBIGUOUS or ZH_DEPT.search(name) or len(name) < 4:
+                continue
+            if _past_tainted(text, m.start()):
+                continue
+            if re.search(r'博士生(?!导师)|硕士生(?!导师)|学生|'
+                         r'（至\s*20\d\d|已退休|退休',
+                         text[m.end(1):m.end(1) + 24]):
+                continue
+            en = ALIAS_TO_EN.get(name)
+            if not en:  # captured name contains a known alias (三星电子华城公司)
+                hits = [(len(a), e) for a, e in ALIAS_TO_EN.items()
+                        if len(a) >= 4 and a in name]
+                if hits:
+                    en = max(hits)[1]
+            if en and en in tainted:
+                continue
+            return (en, zh_of[en]) if en else (name, name)
+    for pat in EN_GENERIC:
+        for m in pat.finditer(text):
+            name = m.group(1).strip()
+            if fold(name) in AMBIGUOUS_RAW or re.search(
+                    r'Department|School of|College of|Faculty of|Graduate', name):
+                continue
+            if _past_tainted(text, m.start()):
+                continue
+            before = text[max(0, m.start() - 24):m.start()]
+            if DEGREE_BEFORE.search(before):
+                continue
+            en = ALIAS_TO_EN.get(name) or ALIAS_TO_EN.get(fold(name))
+            if en and en in tainted:
+                continue
+            return (en, zh_of[en]) if en else (name, '')
+    return None
+
+# ---- affiliation audit overrides (evidence-backed current affiliation) ----
+AUDIT_NAME_MAP = {'Michiel Steyaert': 'Michiel S. J. Steyaert'}
+AUDIT_OVERRIDE = {  # dual appointments: academic/primary post
+    'Ru Huang': 'Southeast University',
+    'Ming Liu': 'Fudan University',
+    'Asad A. Abidi': 'UCLA',
+    'Gabor Temes': 'Oregon State University',
+    'Anthony Chan Carusone': 'Qualcomm',
+    'Junfa Mao': 'Guangdong Technion - Israel Institute of Technology',
+    'Eric Brewer': 'UC Berkeley',
+}
+audit = {}
+audit_path = os.path.join(ROOT, 'data/affiliation_audit.csv')
+if os.path.exists(audit_path):
+    for row in csv.DictReader(open(audit_path)):
+        name = AUDIT_NAME_MAP.get(row['name'], row['name'])
+        cur = (row.get('current_affiliation') or '').strip()
+        if re.match(r'(Deceased|已逝世|Retired)\b', cur) or cur.startswith('已逝世'):
+            audit[name] = None  # no current institution
+        elif name in AUDIT_OVERRIDE:
+            audit[name] = AUDIT_OVERRIDE[name]
+        else:
+            occ = alias_occurrences(cur)
+            audit[name] = (sorted(occ, key=lambda x: (x[0], -(x[1] - x[0])))[0][2]
+                           if occ else norm_affil(cur))
+
+# bios.csv fallback for graph persons whose bio was not merged into graph
+bios_csv = {}
+bios_path = os.path.join(ROOT, 'data/bios.csv')
+if os.path.exists(bios_path):
+    for row in csv.DictReader(open(bios_path)):
+        bios_csv[row['name']] = row
 
 primary, source = {}, {}
+extra_zh = {}
+audit_excluded = deceased_excluded = 0
 for pid, p in persons.items():
-    b = bio_inst(p)
-    if b:
-        primary[pid], source[pid] = b, 'bio'
+    name = p['name']
+    if name in audit:
+        if audit[name]:
+            primary[pid], source[pid] = audit[name], 'audit'
+        else:
+            audit_excluded += 1
         continue
-    for s in p.get('institutions') or []:
+    bio_zh = p.get('bio_zh') or (bios_csv.get(name) or {}).get('bio_zh') or ''
+    bio_en = p.get('bio_en') or (bios_csv.get(name) or {}).get('bio_en') or ''
+    if re.search(r'逝世|去世|已故', bio_zh):
+        deceased_excluded += 1
+        continue
+    text = bio_zh + ' ' + bio_en
+    occ_zh = alias_occurrences(bio_zh)
+    occ_en = alias_occurrences(bio_en)
+    tainted = _tainted_institutions(bio_zh, occ_zh) | \
+        _tainted_institutions(bio_en, occ_en)
+    b = bio_inst(bio_zh, bio_en, occ_zh, occ_en, tainted)
+    if b and b[0] <= 1:
+        primary[pid], source[pid] = b[1], 'bio'
+        continue
+    gen = generic_bio_inst(text, tainted)
+    if not gen and b:
+        primary[pid], source[pid] = b[1], 'bio'
+        continue
+    if gen:
+        primary[pid], source[pid] = gen[0], 'bio-generic'
+        if gen[1]:
+            extra_zh[gen[0]] = gen[1]
+        continue
+    affils = p.get('institutions') or []
+    for s in affils:
         n = norm_affil(s)
         if n:
             primary[pid], source[pid] = n, 'affiliation'
             break
-        # clean raw single-institution strings only (no dept/lab prefixes)
-        raw = html.unescape(s).strip()
-        if not re.search(r'Department|Dept\.|Institute of|Laboratory|School of|College of|'
-                         r'Key Laboratory|State Key|Center for|Division|Graduate|Member|Fellow|Student', raw):
-            primary[pid], source[pid] = raw.split(',')[0].strip(), 'affiliation-raw'
-            break
+    else:
+        for s in affils:
+            raw = clean_raw_affil(s)
+            if raw:
+                primary[pid], source[pid] = raw, 'affiliation-raw'
+                break
 
-zh_of = {en: zh for en, zh, _, _ in CANON}
 students = collections.Counter(e['advisor'] for e in g['advisor_edges'])
 members = collections.defaultdict(list)
 for pid, inst in primary.items():
@@ -194,13 +1015,17 @@ for r in g['papers']:
     if r.get('venue') in TOP:
         paper_authors.append((r.get('doi') or r['title'], r.get('year') or 0, r['authors']))
 
+person_papers = collections.defaultdict(set)
+person_recent = collections.defaultdict(set)
+for doi, yr, auth in paper_authors:
+    for a in auth:
+        person_papers[a].add(doi)
+        if 2021 <= yr <= 2026:
+            person_recent[a].add(doi)
+
 def metrics(pids):
-    s = set(pids)
-    dois, recent = set(), set()
-    for doi, yr, auth in paper_authors:
-        if s.intersection(auth):
-            dois.add(doi)
-            if 2021 <= yr <= 2026: recent.add(doi)
+    dois = set().union(*(person_papers[i] for i in pids)) if pids else set()
+    recent = set().union(*(person_recent[i] for i in pids)) if pids else set()
     hs = [(persons[i].get('h_index') or {}).get('h') for i in pids]
     hs = [h for h in hs if h]
     return {
@@ -218,7 +1043,7 @@ for inst, pids in members.items():
     for f in FIELDS:
         sub = [i for i in pids if f in (persons[i].get('fields') or [])]
         if sub: by_field[f] = metrics(sub)
-    insts.append({'name': inst, 'name_zh': zh_of.get(inst, ''),
+    insts.append({'name': inst, 'name_zh': zh_of.get(inst, extra_zh.get(inst, '')),
                   'members': sorted(pids, key=lambda i: -(persons[i].get('weighted') or {}).get('score', 0)),
                   'm': metrics(pids), 'by_field': by_field})
 insts.sort(key=lambda x: -x['m']['power'])
@@ -231,7 +1056,13 @@ meta = {'persons': len(g['persons']), 'covered': len(primary),
         'coverage_pct': round(100 * len(primary) / len(g['persons']), 1),
         'institutions': len(insts),
         'by_source': dict(collections.Counter(source.values())),
-        'method': 'one primary institution per scholar: bio current-role first, else paper affiliation (normalized); uncertain variants not merged'}
+        'canon_entries': len(CANON),
+        'audit_excluded': audit_excluded,
+        'deceased_excluded': deceased_excluded,
+        'method': 'one primary institution per scholar: affiliation audit '
+                  '(deceased/retired excluded) first, else bio current role '
+                  '(past/degree mentions excluded, uncertain variants not '
+                  'merged), else paper affiliation (normalized)'}
 out = {'meta': meta, 'institutions': insts, 'members': mem}
 open(os.path.join(ROOT, 'site/inst-data.js'), 'w').write(
     'window.INST=' + json.dumps(out, ensure_ascii=False) + ';\n')

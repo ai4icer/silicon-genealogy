@@ -280,7 +280,7 @@ function drawCard(){
   const top = collaborators(center).slice(0,8);
   const bio = lang==="zh" ? (p.bio_zh||p.bio_en) : (p.bio_en||p.bio_zh);
   document.getElementById("card").innerHTML = `
-    <h2>${esc(disp(p))}</h2>
+    <h2>${p.nickname_zh?esc(lang==="zh"?p.nickname_zh:(p.nickname_en||p.nickname_zh))+" · ":""}${esc(disp(p))}</h2>${p.nickname_zh?`<div class="sub">${lang==="zh"?"诨号为本站趣味拟号，非本人称号":"Nickname coined by this site for fun; not an official title"}${p.nickname_basis?" · "+esc(p.nickname_basis):""}</div>`:""}
     <div class="sub">${esc((p.institutions||[]).join(" · "))}</div>
     ${p.fields&&p.fields.length?`<div>`+p.fields.map(x=>`<span class="chip">${esc(x.toUpperCase())}</span>`).join("")+`</div>`:""}
     ${bio?`<p class="bio">${esc(bio)}${p.bio_evidence_url?` <a href="${esc(p.bio_evidence_url)}" target="_blank" rel="noopener">[${t.source}]</a>`:""}</p>`:""}

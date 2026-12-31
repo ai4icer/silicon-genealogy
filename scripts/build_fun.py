@@ -72,8 +72,8 @@ def calc(n,stack):
     return desc[n],depth[n]
 for n in list(kids): calc(n,set())
 students={n:len(set(kids.get(n,[]))) for n in persons}
-def nm(p): return {'id':p['id'],'name':p['name'],'name_zh':p.get('name_zh'),'name_zh_type':p.get('name_zh_type'),'inst':(p.get('institutions') or [''])[0]}
-def board(items): return [dict(nm(persons[i]),value=v,detail=d) for i,v,d in items[:20]]
+def nm(p): return {'id':p['id'],'name':p['name'],'name_zh':p.get('name_zh'),'name_zh_type':p.get('name_zh_type'),'inst':(p.get('institutions') or [''])[0],'nickname_zh':p.get('nickname_zh'),'nickname_en':p.get('nickname_en')}
+def board(items,n=20): return [dict(nm(persons[i]),value=v,detail=d) for i,v,d in items[:n]]
 # 战力: 100*(0.5*log-norm weighted +0.3*log-norm h +0.2*log-norm students); missing h=0 disclosed
 maxw=max((p.get('weighted') or {}).get('score',0) for p in G['persons']) or 1
 maxh=max((p.get('h_index') or {}).get('h',0) for p in G['persons']) or 1
@@ -97,7 +97,7 @@ for n in cand:
     d=bfs(n); vals=[v for k,v in d.items() if k!=n]
     six.append((n,round(sum(vals)/len(vals),3),f"到全图平均{sum(vals)/len(vals):.2f}步 · 最远{max(vals)}步"))
 six.sort(key=lambda x:x[1])
-out={'stats':stats,'boards':{'power':board(power),'taoli':board(taoli),'kaishan':board(kaishan),'hub':board(hub),'six':board(six)},
+out={'stats':stats,'boards':{'power':board(power,30),'taoli':board(taoli),'kaishan':board(kaishan),'hub':board(hub),'six':board(six)},
  'formula':'战力=100×[0.5·ln(1+加权分)/ln(1+max) + 0.3·ln(1+h)/ln(1+max) + 0.2·ln(1+学生数)/ln(1+max)]，无h记录按0计'}
 open(os.path.join(ROOT,'site/fun-data.js'),'w').write('window.FUN='+json.dumps(out,ensure_ascii=False)+';\n')
 print(json.dumps(stats,ensure_ascii=False))

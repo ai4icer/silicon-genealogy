@@ -768,6 +768,20 @@ def cmd_build():
     name_zh_count = load_name_zh(persons)
     load_field_tags(persons)
     hindex_records, hindex_nodes = load_hindex(persons)
+    _nick = {}
+    _np = ROOT / "data/nicknames.csv"
+    if _np.exists():
+        with open(_np, encoding="utf-8", newline="") as _f:
+            for _r in csv.DictReader(_f):
+                if _r.get("name"):
+                    _nick[canon_name_key(_r["name"])] = {
+                        "nickname_zh": (_r.get("nickname_zh") or "").strip() or None,
+                        "nickname_en": (_r.get("nickname_en") or "").strip() or None,
+                        "nickname_basis": (_r.get("basis") or "").strip() or None}
+    for _p in persons:
+        _n = _nick.get(norm_name(_p["name"]))
+        if _n:
+            _p.update(_n)
     field_counts = dict(Counter(f for p in persons for f in p.get("fields") or []))
     graph = {"persons": persons, "coauthor_edges": edges, "papers": papers,
              "advisor_edges": advisor_edges}
@@ -789,7 +803,7 @@ def cmd_build():
                      "retr_checked_date": retr_stats["checked_date"]},
             "persons": [{k: p.get(k) for k in ("id", "name", "name_zh", "name_zh_type", "fields", "institutions", "topics",
              "bio_zh", "bio_en", "bio_evidence_url", "venue_tier", "weighted", "h_index",
-             "paper_count", "first_year", "last_year", "papers")} for p in persons],
+             "paper_count", "first_year", "last_year", "papers", "nickname_zh", "nickname_en", "nickname_basis")} for p in persons],
             "edges": [{"source": e["source"], "target": e["target"], "weight": e["weight"]}
                       for e in edges],
             "advisor_edges": advisor_edges}

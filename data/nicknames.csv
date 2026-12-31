@@ -1,0 +1,33 @@
+name,nickname_zh,nickname_en,basis
+Rui P. Martins,南海数模宗师,Grandmaster of South Sea Mixed-Signal,执掌澳门大学数模混合VLSI与数据转换收发，威镇南海学界。
+Pui-In Mak,锁相射频侠客,Chivalrous Knight of RF & PLL,深耕澳门大学射频与锁相环领域，潜心精研高频信号之锁。
+H.-S. Philip Wong,纳碳存算宗师,Grandmaster of Nano-Carbon Memory,立足斯坦福钻研纳米器件、碳电子与存储，门下英才济济。
+Shen-Iuan Liu,桃李满门宗师,Grandmaster of a Hundred Pupils,执教台大精于模拟锁相环与ADC，门墙桃李逾百六十五众。
+Gabriel Rebeiz,太赫相控剑客,Swordsman of Terahertz Phased Array,镇守UCSD纵横毫米波、相控阵与太赫兹，高频波束指哪打哪。
+Chenming Hu,鳍模开山神算,Master Calculator of FinFET & BSIM,源出伯克利奠定FinFET与BSIM模型根基，器件建模一代宗师。
+Robert Bogdan Staszewski,全数锁频隐侠,Reclusive Knight of All-Digital PLL,坐镇UCD专攻数字射频与全数字锁相环，以数字驭高频于无形。
+David Z. Pan,智芯算图神捕,Sharp Tracker of EDA & AI Co-Design,驻守UT Austin贯通EDA与AI芯片协同，算力版图尽在掌握。
+Anantha P. Chandrakasan,聚能微光宗师,Grandmaster of Low-Power Energy Harvesting,立足MIT深耕低功耗与能量收集，引百川微光汇成高引丰碑。
+Kenichi Okada,东瀛太赫神机,Divine Mechanism of East Sea Terahertz,执教东京科学精研毫米波太赫兹收发与数字PLL，高频机巧冠绝东瀛。
+Behzad Razavi,射频秘籍宗师,Grandmaster of RF & Analog Tomes,坐镇UCLA以模拟射频与经典教材泽被后学，堪称学林秘籍宗师。
+Kofi A. A. Makinwa,灵犀感测妙手,Adept Hand of Smart Sensor Interfaces,耕耘TU Delft专攻传感器接口与智能传感器，毫厘感知洞若观火。
+Ali Niknejad,毫米波澜侠客,Knight of Millimeter-Wave Waves,立足伯克利深耕毫米波无线架构，驾驭高频电波如履平地。
+Andrew B. Kahng,开源算道巨擘,Colossus of Open EDA & OpenROAD,执教UCSD领衔EDA与OpenROAD开源生态，广开算道泽被群雄。
+Nan Sun,模数精微神手,Precise Hand of Data Converters & ADC,立足清华潜心数据转换器与ADC设计，毫厘数模转换精妙入微。
+Pavan Kumar Hanumolu,高能有线剑客,Swordsman of Energy-Efficient Wireline,驻守UIUC专攻高能效模拟与有线通信，高速链路兼顾能效锋芒。
+Manos M. Tentzeris,柔天射频奇侠,Maverick Knight of Flexible RF & Antennas,执教佐治亚理工融汇天线、柔性电子与射频，柔韧锋芒自成一派。
+Salvatore Levantino,锁频合成巧匠,Artisan of Digital PLL & DTC Synthesis,坐镇米兰理工精研数字PLL与DTC频率合成，频谱合成巧夺天工。
+Wenhua Chen,线性功放神机,Divine Engine of Linearized RF PA,立足清华主攻射频功放线性化与毫米波，大功率与高线性兼得。
+Baoyong Chi,雷达射频豪侠,Heroic Knight of RF Radar & Millimeter-Wave,执教清华纵横射频毫米波与雷达系统，远察秋毫尽显豪气。
+Hua Wang,太赫功放巨擘,Colossus of Terahertz Power Amplifiers,立足ETH攀登毫米波太赫兹与功放巅峰，高频大功率功力深厚。
+Sung Kyu Lim,三维封装神工,Master Craftsman of 3D IC & Packaging EDA,执教佐治亚理工深耕3D IC、先进封装与EDA，立体堆叠巧布乾坤。
+Jason Cong,桃李算图盟主,Alliance Chief of EDA & Lineage,坐镇UCLA领衔EDA与FPGA，门下后代逾百八十位居谱系之首。
+Eric Pop,二维存算奇侠,Maverick Knight of 2D Nano-Memory,立足斯坦福探索纳米器件与二维材料存储，薄如蝉翼却藏万钧之力。
+Zhihua Wang,低耗射频宗师,Grandmaster of Low-Power RF Transceivers,执教清华深耕射频收发与低功耗无线，精打细算守望无线低耗。
+Luca Benini,智算低耗巨擘,Colossus of Low-Power Digital & AI,驻守ETH引领低功耗数字与AI加速，高引声望与算力能效俱佳。
+Georges Gielen,智拟感测宗师,Grandmaster of Analog EDA & Sensors,执教KU Leuven贯通模拟设计自动化与传感器，以智驭拟化繁为简。
+Michael P. Flynn,模数转换名宿,Veteran Master of ADC & Data Converters,深耕密歇根钻研ADC与数据转换器，数模转换功底沉稳厚重。
+Patrick Reynaert,毫米收发神剑,Divine Sword of Millimeter-Wave Transceivers,立足KU Leuven精研毫米波功放与收发机，高频收发锋锐精准。
+Andrea L. Lacaita,锁频感测名宿,Renowned Elder of PLL & Sensor Systems,坐镇米兰理工深耕频率合成、锁相环与传感器，频锁感测底蕴深厚。
+James Kerr Roberge,五代开山祖师,Founding Patriarch of Five Generations,位列开山榜首，传续五代、门下后代逾百一十一众，谱系根基深厚。
+Donald O. Pederson,仿真开山祖师,Founding Patriarch of Circuit Simulation & SPICE,SPICE之父与开山榜首，传续五代奠定电路仿真根基，泽被千秋。

@@ -166,7 +166,7 @@ function renderInst(){
    .sort((a,b)=>b[1][instBoard]-a[1][instBoard]).slice(0,30);
  const meta=D.meta;
  const note=zh
-  ?`口径：库内覆盖，非机构质量排名。每位学者只归一个主机构（简介现职优先，其次论文署名机构，中英文/缩写已归一，存疑不并；东京工业大学已并入东京科学大学）。有机构归属学者 ${meta.covered.toLocaleString()}/${meta.persons.toLocaleString()}（覆盖率 ${meta.coverage_pct}%），无机构学者不计，覆盖偏向简介/署名齐全的圈子，横比须谨慎。论文按 DOI 去重、只计顶会顶刊口径；h 合计只加有公开记录者并标注人数。每榜 Top 30，点击机构展开学者列表。`
+  ?`口径：库内覆盖，非机构质量排名。每位学者只归一个主机构（单位核查记录优先，其次简介现职、论文署名机构；逝世/退休无现职者不归属，中英文/缩写已归一，存疑不并；东京工业大学已并入东京科学大学）。有机构归属学者 ${meta.covered.toLocaleString()}/${meta.persons.toLocaleString()}（覆盖率 ${meta.coverage_pct}%），无机构学者不计，覆盖偏向简介/署名齐全的圈子，横比须谨慎。论文按 DOI 去重、只计顶会顶刊口径；h 合计只加有公开记录者并标注人数。每榜 Top 30，点击机构展开学者列表。`
   :`Method: in-library coverage, not an institution quality ranking. Each scholar counts toward one primary institution (current role in bio first, else paper affiliation; zh/en/abbreviation variants normalized, uncertain ones not merged; Tokyo Institute of Technology merged into Institute of Science Tokyo). ${meta.covered.toLocaleString()}/${meta.persons.toLocaleString()} scholars have an institution (${meta.coverage_pct}% coverage); others are excluded, so coverage favors well-documented circles — compare with care. Papers are DOI-deduplicated top-venue only; h sum covers recorded members only, with count shown. Top 30 per board; click an institution for its scholars.`;
  document.getElementById("inst").innerHTML=
   `<h2>${zh?"🏛️ 机构榜":"🏛️ Institution boards"} <span class="muted">${meta.institutions} ${zh?"个机构":"institutions"}</span></h2>`
@@ -213,11 +213,11 @@ render();renderInst();
  const el=document.getElementById("fun");
  if(!el||!F.boards.power)return;
  el.innerHTML=`<h2>趣味榜 Fun boards（中性好玩，非质量排名）</h2>`
-  +`<p class="note">库内覆盖口径：只计图内论文与带证据师承边，不是全生涯记录，更不是人品分。${esc(F.formula||"")}</p>`
+  +`<p class="note">库内覆盖口径：只计图内论文与带证据师承边，不是全生涯记录，更不是人品分。诨号为本站趣味拟号（天地高手榜式），非本人称号。${esc(F.formula||"")}</p>`
   +`<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px">`
   +defs.map(([k,zh,en,note])=>`<div><h3 style="margin:8px 0 2px">${zh} <span class="muted">${en}</span></h3>`
     +`<p class="muted" style="margin:0 0 6px;line-height:1.6">${esc(note)}</p><table>`
-    +(F.boards[k]||[]).map((x,i)=>`<tr><td>${i+1}</td><td><a href="index.html?person=${encodeURIComponent(x.id)}">${esc(x.name_zh?x.name_zh+" ("+x.name+")":x.name)}</a><div class="muted">${esc(x.detail||"")}</div></td><td class="w">${x.value}</td></tr>`).join("")
+    +(F.boards[k]||[]).map((x,i)=>`<tr><td>${i+1}</td><td><a href="index.html?person=${encodeURIComponent(x.id)}">${esc((x.nickname_zh?x.nickname_zh+" · ":"")+(x.name_zh?x.name_zh+" ("+x.name+")":x.name))}</a><div class="muted">${esc(x.detail||"")}</div></td><td class="w">${x.value}</td></tr>`).join("")
     +`</table></div>`).join("")
   +`</div><p class="note">六度实测：平均最短路径 ${F.stats.avg_path} 步，${F.stats.le6_pct}% 的两人组合 ≤6 步（师承+合作图，${F.stats.sample_sources} 源点精确 BFS 抽样）。详见<a href="tree.html#six">族谱页「IC圈有多小」</a>。</p>`;
 })();
