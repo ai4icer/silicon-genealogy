@@ -5,9 +5,12 @@
 data/corresponding.csv（doi,corr_openalex_ids,corr_names,source；
 source=OpenAlex work URL，NR=OpenAlex 无此 DOI 或未采集）。
 断点续跑：已匹配行跳过；遇 429 立即硬停（共享 IP 预算），已采部分落盘。
-用法: python3 scripts/collect_corresponding.py && python3 scripts/build_graph.py build
+可选 OPENALEX_API_KEY 环境变量：有则带 api_key 参数走自有预算；
+key 只从环境读取，不进仓库/日志（日志只报有无），无 key 行为不变。
+用法: OPENALEX_API_KEY=... python3 scripts/collect_corresponding.py
+      && python3 scripts/build_graph.py build
 """
-import csv, json, sys, time, urllib.parse, urllib.request, urllib.error
+import csv, json, os, sys, time, urllib.parse, urllib.request, urllib.error
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -27,14 +30,18 @@ def main():
                 if not (r.get("source") or "").startswith("NR"):
                     done[r["doi"]] = r
     todo = [d for d in dois if d not in done]
-    print(f"dois={len(dois)} done={len(done)} todo={len(todo)}")
+    api_key = os.environ.get("OPENALEX_API_KEY", "").strip()
+    print(f"dois={len(dois)} done={len(done)} todo={len(todo)} "
+          f"api_key={'set' if api_key else 'unset'}")
     stopped = False
     for i in range(0, len(todo), 50):
         batch = todo[i:i + 50]
-        url = "https://api.openalex.org/works?" + urllib.parse.urlencode(
-            {"filter": "doi:" + "|".join(batch),
-             "select": "id,doi,authorships", "per-page": 50,
-             "mailto": "ai4icer@users.noreply.github.com"})
+        params = {"filter": "doi:" + "|".join(batch),
+                  "select": "id,doi,authorships", "per-page": 50,
+                  "mailto": "ai4icer@users.noreply.github.com"}
+        if api_key:
+            params["api_key"] = api_key
+        url = "https://api.openalex.org/works?" + urllib.parse.urlencode(params)
         req = urllib.request.Request(url, headers={
             "User-Agent": "silicon-genealogy/1.0 (mailto:ai4icer@users.noreply.github.com)"})
         try:
