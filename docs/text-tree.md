@@ -1,6 +1,6 @@
 # 芯谱 Silicon Genealogy — 师承文本树
 
-已证实师承边 3255 条（每条证据见 data/advisor_edges.csv）。
+已证实师承边 3378 条（每条证据见 data/advisor_edges.csv）。
 缩进表示导师→学生；非 phd 关系显式标注。
 [顶会X/顶刊Y] 为本库入图论文内的顶会顶刊计数（口径见 docs/data-model.md），非全生涯发表记录。
 
@@ -43,7 +43,7 @@ Akira Matsuzawa [顶会14/顶刊5] — Institute of Science Tokyo 荣休教授�
 Al-Thaddeus Avestruz — Volt Harbor 总裁、首席执行官兼联合创始人，此前为密歇根大学电气工程与计算机科学助理教授（2016 年加入），研究高…
   - Xiaofan Cui (University of Michigan 2022)
   - Xin Zan (University of Michigan 2022)
-Alberto L. Sangiovanni-Vincentelli — 加州大学伯克利分校 EECS 系教授、Edgar L. and Harold H. Buttner 讲席教授，研究设计工具与方…
+Alberto L. Sangiovanni-Vincentelli [顶会0/顶刊1] — 加州大学伯克利分校 EECS 系教授、Edgar L. and Harold H. Buttner 讲席教授，研究设计工具与方…
   - Ekachai Lelarasmee (University of California, Berkeley 1982)
   - V. Visvanathan (University of California, Berkeley 1982)
   - William T. Nye (University of California, Berkeley 1983)
@@ -153,10 +153,10 @@ Amir Mortazawi — 密歇根大学教授、辐射实验室主任，研究射频/
   - Fatemeh Akbar (University of Michigan 2018)
 祝安定 (Anding Zhu) [顶会7/顶刊48] — 香港中文大学电子工程教授，曾任都柏林大学学院全职教授，研究高频非线性建模、射频功放与 MMIC，图内代表方向为电荷共享锁定 P…
   - Ciaran Wilson (University College Dublin 2020)
-  - Yue Li [顶会1/顶刊9] (University College Dublin 2020)
+  - Yue Li [顶会1/顶刊9] — 与 Anding Zhu 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括数字预失真与线性化、功率放大器、模… (University College Dublin 2020)
   - Gianluca Fontanesi (University College Dublin 2021)
-  - Xiaoyu Wang [顶会0/顶刊10] (University College Dublin 2021)
-  - Chenhao Chu [顶会1/顶刊7] (University College Dublin 2022)
+  - Xiaoyu Wang [顶会0/顶刊10] — 与 Anding Zhu 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括功率放大器、模拟放大与比较器电路、… (University College Dublin 2021)
+  - Chenhao Chu [顶会1/顶刊7] — 与 Anding Zhu 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括模拟放大与比较器电路、功率放大器、… (University College Dublin 2022)
   - Enis Kobal [顶会1/顶刊3] (University College Dublin 2022)
   - Samaneh Sadeghi-Marasht (University College Dublin 2022)
   - Tugce Kobal [顶会0/顶刊2] (University College Dublin 2022)
@@ -194,7 +194,7 @@ Andrew B. Kahng [顶会19/顶刊12] — 加州大学圣迭戈分校计算机科�
     - George Viamontes (University of Michigan)
     - Hector J. Garcia (University of Michigan)
     - Jarrod Roy (University of Michigan)
-    - Jin Hu [顶会7/顶刊19] (University of Michigan)
+    - Jin Hu [顶会7/顶刊19] — 与 Zhangming Zhu 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括雷达与感知、振荡器与频率基准… (University of Michigan)
     - Kai-hui Chang (University of Michigan)
     - Myung-Chul Kim (University of Michigan)
     - Saurabh Adya (University of Michigan)
@@ -236,7 +236,7 @@ Andrew B. Kahng [顶会19/顶刊12] — 加州大学圣迭戈分校计算机科�
 Andrzej Strojwas
   - Frank Liu [顶会2/顶刊0] (Carnegie Mellon University 1999) [co-advised]
   - Davide Pandini (Carnegie Mellon University 2001) [co-advised]
-Anne-Johan Annema [顶会0/顶刊3] — 特温特大学集成电路设计组教授，研究模拟/射频集成电路与开关模式功率放大器等无线前端电路。
+Anne-Johan Annema [顶会1/顶刊3] — 特温特大学集成电路设计组教授，研究模拟/射频集成电路与开关模式功率放大器等无线前端电路。
   - A. Ghahremani (University of Twente 2020) [co-advised]
 Anthony Grbic
   - Cody Scarborough (University of Michigan 2022)
@@ -244,7 +244,7 @@ Antonio Liscidini [顶会3/顶刊1] — 多伦多大学电气与计算机工程�
   - Gurjeet Singh (University of Pavia) [co-advised]
   - Xhulio Selmani (University of Pavia) [co-advised]
 Asad M. Madni — UCLA ECE 杰出兼职教授与杰出科学家，领导智能微传感器与系统及 MEMS GyroChip 的开发，早期从事射频与微波系…
-  - 张妍 (Yan Zhang) [顶会2/顶刊0] — 加州大学洛杉矶分校电气工程博士，研究宽带毫米波感知的基带与本振技术，代表方向为级联PLL、亚采样PLL与毫米波频率合成。 (University of California, Los Angeles 2020) [co-advised]
+  - 张妍 (Yan Zhang) [顶会2/顶刊1] — 加州大学洛杉矶分校电气工程博士，研究宽带毫米波感知的基带与本振技术，代表方向为级联PLL、亚采样PLL与毫米波频率合成。 (University of California, Los Angeles 2020) [co-advised]
 Asif I. Khan — 佐治亚理工学院电气与计算机工程系副教授，研究面向先进存储、逻辑与 AI 硬件的半导体材料与器件，重点为铁电与氧化物材料，并完成…
   - Anthony Gaskell (Georgia Institute of Technology 2020) [ms]
   - Sarah Lynch (Georgia Institute of Technology 2022)
@@ -266,6 +266,20 @@ Aydin Karsilayan
   - Jason Wardlaw (Texas A&M University 2011)
 Azad Naeemi — 佐治亚理工学院 ECE 教授，研究纳米尺度器件与互连及材料—器件—电路—系统跨层集成。
   - Da Eun Shim (Georgia Institute of Technology 2023) [co-advised]
+Azita Emami [顶会5/顶刊7] — 加州理工学院Andrew and Peggy Cherng电气工程与医学工程教授、Sensing to Intelligenc…
+  - Juhwan Yoo (California Institute of Technology 2012)
+  - Matthew Loh Rui Yan (California Institute of Technology 2013)
+  - Meisam Honarvar Nazari (California Institute of Technology 2013)
+  - Mayank Raj [顶会1/顶刊1] (California Institute of Technology 2015)
+  - Saman Saeedi [顶会1/顶刊0] (California Institute of Technology 2016)
+  - Manuel Alejandro Monge Osorio (California Institute of Technology 2017) [co-advised]
+  - Kuan-Chang Chen [顶会0/顶刊2] (California Institute of Technology 2022)
+  - Arian Hashemi Talkhooncheh [顶会1/顶刊2] (California Institute of Technology 2023)
+  - Saransh Sharma [顶会3/顶刊3] — 与 Jaehong Jung（Massachusetts Institute of Technology (MIT), Cam… (California Institute of Technology 2023)
+  - Benyamin Allahgholizadeh Haghi (California Institute of Technology 2024)
+  - Fatemeh Aghlmand [顶会0/顶刊1] (California Institute of Technology 2024)
+  - Shawn JiaXiang Sheng (California Institute of Technology 2026)
+  - Steven Patrick Bulfer (California Institute of Technology 2026)
 池保勇 (Baoyong Chi) [顶会90/顶刊44] — 清华大学集成电路学院教授，研究面向通信与雷达的射频/毫米波集成电路及射频微系统。
   - 董盛男 (Dong Shengnan) — 清华大学硕士（2021年，导师池保勇），学位论文方向为CMOS毫米波相控阵。 (Tsinghua University 2021) [ms]
   - 魏禹珲 (Wei Yuhui) — 清华大学硕士（2021年，导师池保勇），学位论文方向为C波段FMCW雷达发射机。 (Tsinghua University 2021) [ms]
@@ -279,7 +293,7 @@ Azad Naeemi — 佐治亚理工学院 ECE 教授，研究纳米尺度器件与�
   - 高展 (Gao Zhan) — 清华大学硕士（2025年，导师池保勇），学位论文方向为K波段多波束相控阵发射机。 (Tsinghua University 2025) [ms]
   - Yaqian Sun [顶会3/顶刊4] — 图内归属为 Tsinghua University 的论文作者（现职头衔未核），研究收发机、雷达与感知、锁相环与时钟生成等方向。 (Tsinghua University 2025)
 夏彬 (Bin Xia) — 图内记录显示其学生学位机构为 Shanghai Jiao Tong University，领域为射频（rf），图内学生数 1。
-  - 张妍 (Yan Zhang) [顶会2/顶刊0] — 加州大学洛杉矶分校电气工程博士，研究宽带毫米波感知的基带与本振技术，代表方向为级联PLL、亚采样PLL与毫米波频率合成。 (Shanghai Jiao Tong University 2025) [co-advised]
+  - 张妍 (Yan Zhang) [顶会2/顶刊1] — 加州大学洛杉矶分校电气工程博士，研究宽带毫米波感知的基带与本振技术，代表方向为级联PLL、亚采样PLL与毫米波频率合成。 (Shanghai Jiao Tong University 2025) [co-advised]
 张波 (Bo Zhang) [顶会4/顶刊4] — 电子科技大学教授、博士生导师，集成电路研究中心主任，长期研究新型功率半导体技术，带领功率集成技术实验室开展功率器件与功率集成电…
   - 钱慧珍 (Huizhen Jenny Qian) [顶会1/顶刊2] — 电子科技大学集成电路研究中心研究者，研究混合信号宽带发射机与毫米波相控阵波束赋形，方向含亚采样锁相环与波形整形毫米波振荡器。 (University of Electronic Science and Technology of China) [co-advised]
   - 陈万军 (Wanjun Chen) (University of Electronic Science and Technology of China)
@@ -344,8 +358,8 @@ Bram Nauta [顶会10/顶刊32] — 特文特大学集成电路设计教授，以
 C. P. Wong — 佐治亚理工学院校董教授，研究聚合物材料、电子封装与互连及纳米功能材料。
   - Lara J. Martin (Georgia Institute of Technology 2008) [co-advised]
 俞捷 (C. Patrick Yue) [顶会12/顶刊14] — 香港科技大学电气与计算机工程系教授，研究光无线物理层电路与系统、高速有线通信 SoC 及毫米波通信与传感。
-  - 路延 (Yan Lu) [顶会2/顶刊5] — 清华大学电子工程系长聘教授、兴华讲席教授，研究功率转换器、电源管理芯片、无线能量传输与能量采集。 (Hong Kong University of Science and Technology 2013)
-  - 潘权 (Quan Pan) [顶会6/顶刊7] (Hong Kong University of Science and Technology 2014)
+  - 路延 (Yan Lu) [顶会6/顶刊8] — 清华大学电子工程系长聘教授、兴华讲席教授，研究功率转换器、电源管理芯片、无线能量传输与能量采集。 (Hong Kong University of Science and Technology 2013)
+  - 潘权 (Quan Pan) [顶会6/顶刊7] — 与 Fuzhan Chen 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。图内论文署名机构包括 Southern Un… (Hong Kong University of Science and Technology 2014)
   - 贾海昆 (Haikun Jia) [顶会85/顶刊35] — 清华大学集成电路学院副教授、博士生导师，研究硅基毫米波与太赫兹集成电路及高速串行接口，方向含太赫兹信号源、毫米波收发阵列与FM… (Hong Kong University of Science and Technology 2016)
   - Yipeng Wang [顶会1/顶刊0] (Hong Kong University of Science and Technology 2016)
   - Duona Luo (Hong Kong University of Science and Technology 2018)
@@ -380,8 +394,8 @@ Carlo Samori [顶会33/顶刊26] — 米兰理工大学电气工程全职教授�
 余超 (Chao Yu) [顶会0/顶刊5] — 东南大学信息科学与工程学院教授，研究数字预失真、高效率功率放大器设计与大规模 MIMO 阵列系统。
   - 陆倩云 (Qianyun Lu) (Southeast University) [ms]
 陳知行 (Chi Hang Chan) — 澳门大学模拟与混合信号 VLSI 国家重点实验室副教授，研究模拟/混合信号 CMOS 集成电路、高速 Nyquist ADC …
-  - 张红帅 (Hongshuai Zhang) [顶会4/顶刊4] (University of Macau 2023)
-  - Kai Xing [顶会3/顶刊3] (University of Macau 2023)
+  - 张红帅 (Hongshuai Zhang) [顶会4/顶刊4] — 与 Yan Zhu 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。图内论文署名机构包括 University of E… (University of Macau 2023)
+  - Kai Xing [顶会3/顶刊3] — 与 Rui P. Martins 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括模数转换器、滤波、混频与倍… (University of Macau 2023)
   - Zihao Zheng [顶会2/顶刊3] (University of Macau 2023) [co-advised]
   - Lai Wei [顶会1/顶刊2] (University of Macau 2024) [co-advised]
   - Zixuan Xu [顶会1/顶刊1] (University of Macau 2024) [co-advised]
@@ -427,7 +441,7 @@ Christian Enz [顶会3/顶刊0]
   - Chunmin Zhang (École Polytechnique Fédérale de Lausanne 2021)
   - Francesco Chicco (École Polytechnique Fédérale de Lausanne 2021)
   - Sammy Cerida (École Polytechnique Fédérale de Lausanne 2023)
-  - Hung-Chi Han [顶会4/顶刊1] (École Polytechnique Fédérale de Lausanne 2024) [co-advised]
+  - Hung-Chi Han [顶会4/顶刊1] — Rhonexum 联合创始人兼 CTO，研究低温电子学与先进 MOSFET 技术的低温表征建模，方向包括面向量子技术的接口电子… (École Polytechnique Fédérale de Lausanne 2024) [co-advised]
 Cindy Finelli
   - Caroline Crockett (University of Michigan 2022) [co-advised]
 Clark Nguyen — 加州大学伯克利分校电气工程与计算机科学系教授、Berkeley 传感器与执行器中心联合主任，研究 MEMS、集成微机械信号处理…
@@ -524,10 +538,10 @@ Daryl Egbert Hooper — 拉筹伯大学教授（1930–1985），1975 年创立�
       - Lucas Calderin (University of California, Berkeley 2017)
       - Andrew Townley (University of California, Berkeley 2018)
       - NaiChung Kuo (University of California, Berkeley 2018)
-      - Sashank Krishnamurthy [顶会1/顶刊2] (University of California, Berkeley 2020)
+      - Sashank Krishnamurthy [顶会1/顶刊3] (University of California, Berkeley 2020)
       - Yi-An Li (University of California, Berkeley 2020)
       - Luya Zhang [顶会2/顶刊1] (University of California, Berkeley 2021)
-      - Nima Baniasadi [顶会4/顶刊1] (University of California, Berkeley 2021)
+      - Nima Baniasadi [顶会4/顶刊1] — 与 Ali M. Niknejad 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发前端、半导体器件… (University of California, Berkeley 2021)
       - Emily Naviasky [顶会2/顶刊1] (University of California, Berkeley 2022) [co-advised]
       - Hossein Najafiaghdam [顶会1/顶刊0] (University of California, Berkeley 2022)
       - Matthew Anderson (University of California, Berkeley 2022) [co-advised]
@@ -630,8 +644,10 @@ David A. Hodges — 曾任加州大学伯克利分校电气工程与计算机科
     - Tony Kao (University of Toronto) [ms]
     - Victor Kozlov (University of Toronto) [ms]
     - Yue Yin [顶会2/顶刊0] (University of Toronto) [ms]
+David B. Rutledge
+  - Aydin Babakhani [顶会2/顶刊3] — 曾任加州大学洛杉矶分校电气与计算机工程副教授并主持集成传感实验室，研究毫米波与太赫兹集成传感、片上天线和无线同步芯片。 (California Institute of Technology 2008) [co-advised]
 David Blaauw — 密歇根大学电气工程与计算机科学系 Kensall D. Wise 学院教授，研究低功耗计算系统，涵盖低功耗射频、模拟混合信号与…
-  - Yoonmyung Lee [顶会4/顶刊1] (University of Michigan 2012)
+  - Yoonmyung Lee [顶会4/顶刊1] — 成均馆大学半导体系统工程系教授，研究超低功耗模拟/数字电路、能量采集与电源管理，方向包括毫米级传感器平台与机器学习加速器。 (University of Michigan 2012)
   - In Hee Lee (University of Michigan 2014)
   - Taekwang Jang — Taekwang Jang 是苏黎世联邦理工学院模拟与混合信号电路副教授，研究微型计算机系统的混合模拟-数字电路与超低功耗电路。 (University of Michigan 2017)
     - Alessandro Novello [顶会2/顶刊2] (ETH Zurich 2024)
@@ -674,7 +690,7 @@ Donald O. Pederson — UC Berkeley 电气工程教授，曾任电子研究实验
           - Saurabh Uday Kulkarni (University of California, San Diego 2017) [ms]
           - Alexander Chuan Sun (University of California, San Diego 2018)
           - Rui Tang — UCSD 2022 年博士（导师 Yu-Hwa Lo、共同导师 Drew Hall），研究无相机成像流式细胞术与 AI 细胞分… (UC San Diego 2022) [co-advised]
-          - Corentin Pochet [顶会4/顶刊4] (University of California, San Diego 2024)
+          - Corentin Pochet [顶会4/顶刊4] — Apple 慕尼黑模拟设计工程师（公开作者简介口径），研究低功耗模拟前端与时间型模数转换器，方向包括物联网、可穿戴与生物医学应… (University of California, San Diego 2024)
           - Tyler Hack — UCSD 2026 年博士（导师 Drew Hall），研究超低功耗自主传感系统、可穿戴生物传感与唤醒接收机。 (UC San Diego 2026)
         - Nasrin Jaffari (Stanford University 2011) [co-advised]
         - Yoonyoung Chun (Stanford University 2011) [co-advised]
@@ -710,7 +726,7 @@ Donald O. Pederson — UC Berkeley 电气工程教授，曾任电子研究实验
         - Stephen Weinreich [顶会0/顶刊1] (Stanford University 2022)
         - Vlad Kesler (Stanford University 2022) [co-advised]
         - Gift Nyikayaramba (Stanford University 2023)
-        - Massimo Giordano [顶会1/顶刊1] (Stanford University 2023)
+        - Massimo Giordano [顶会2/顶刊2] (Stanford University 2023)
         - 陆倩云 (Qianyun Lu) (Stanford University 2023)
       - Xuesong Jiang (University of California, Berkeley 2003)
       - Vladimir P. Petkov (University of California, Berkeley 2004)
@@ -729,7 +745,7 @@ Donald O. Pederson — UC Berkeley 电气工程教授，曾任电子研究实验
       - Hao-Yen Tang (University of California, Berkeley 2016)
       - Burak Eminoglu (University of California, Berkeley 2017)
       - Efthymios Papageorgiou (University of California, Berkeley 2019)
-    - Jieh-Tsorng Wu (Stanford University 1988)
+    - Jieh-Tsorng Wu [顶会0/顶刊1] (Stanford University 1988)
     - 毕查德·拉扎维（译） (Behzad Razavi) [顶会22/顶刊15] — 加州大学洛杉矶分校电气与计算机工程系教授，研究模拟、射频与混合信号集成电路，方向包括射频收发机、锁相系统与频率合成器、模数与数… (Stanford University 1992)
       - Joung Won Park [顶会0/顶刊1] (University of California, Los Angeles 2013)
       - Seyedeh Sedigheh Hashemi (University of California, Los Angeles 2013)
@@ -787,7 +803,7 @@ Douglas J. Hamilton — 道格拉斯·J·汉密尔顿（1930–2024）曾任亚�
       - Giorgos Efthivoulidis (National Technical University of Athens 1998)
       - Shanthi Pavan [顶会7/顶刊20] — 印度理工学院马德拉斯分校电气工程系 NT Alexander 讲席教授，研究高速模拟电路与连续时间数据转换器。 (Columbia University 1999)
       - Dandan Li (Columbia University 2000)
-      - Nagendra Krishnapura [顶会0/顶刊3] — Nagendra Krishnapura 为印度理工学院马德拉斯分校电气工程系教授，从事模拟、混合信号与 RF 集成电路，代表… (Columbia University 2000)
+      - Nagendra Krishnapura [顶会4/顶刊11] — Nagendra Krishnapura 为印度理工学院马德拉斯分校电气工程系教授，从事模拟、混合信号与 RF 集成电路，代表… (Columbia University 2000)
       - George Palaskas (Columbia University 2002)
       - Sanjeev Ranganathan (Columbia University 2004)
       - Glenn Cowan (Columbia University 2005)
@@ -951,7 +967,7 @@ Eric Pop [顶会7/顶刊5] — 斯坦福大学电气工程系教授（兼材料�
 Euisik Yoon [顶会3/顶刊1] — 密歇根大学电气工程与计算机科学 William G. Dow 学院教授，MEMS 先驱研究者，工作涵盖集成传感器、RF MEM…
   - Jaehyuk Choi (University of Michigan 2013)
   - Yu-Chih Chen (University of Michigan 2014)
-  - Sung-Yun Park [顶会3/顶刊1] (University of Michigan 2016)
+  - Sung-Yun Park [顶会3/顶刊1] — 与 Euisik Yoon 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发前端、传感器接口与读出、… (University of Michigan 2016)
 Fabio Sebastiano [顶会21/顶刊13] — 代尔夫特理工大学副教授，研究低温电子接口与量子计算、全集成频率基准及智能传感器电子接口。
   - Ugur Sonmez (Delft University of Technology 2020) [co-advised]
   - L.A. Enthoven (Delft University of Technology 2026) [co-advised]
@@ -982,7 +998,7 @@ Francesco Svelto [顶会3/顶刊3] — 帕维亚大学教授、帕维亚大学�
     - Owen Jong (Virginia Tech 2019) [ms]
     - Junjie Feng (Virginia Polytechnic Institute and State University 2020)
     - Virginia Li (Virginia Tech 2021)
-    - Ahmed Nabih (Virginia Tech 2023)
+    - Ahmed Nabih — 与 Qiang Li 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括电源转换与稳压、无线通信电路、数字 S… (Virginia Tech 2023)
     - Feiyang Zhu (Virginia Tech 2023)
     - Yizhi Ruan (Virginia Tech 2023) [ms]
     - Tianlong Yuan (Virginia Tech 2025)
@@ -1035,7 +1051,7 @@ Gabriel Rebeiz [顶会17/顶刊43] — 加州大学圣迭戈分校电气与计�
   - Jeremy Muldavin (University of Michigan 2001)
   - Guan-Leng Tan (University of Michigan 2002)
   - Jad Rizk (University of Michigan 2003)
-  - Kamran Entesari [顶会3/顶刊4] — Kamran Entesari 是德州农工大学电气与计算机工程系教授、Texas Instruments Engineerin… (University of Michigan 2006)
+  - Kamran Entesari [顶会4/顶刊9] — Kamran Entesari 是德州农工大学电气与计算机工程系教授、Texas Instruments Engineerin… (University of Michigan 2006)
     - Mohamed El-Nozahi (Texas A&M University 2010) [co-advised]
     - Ahmed Helmy (Texas A&M University)
   - Jason W. May (University of California, San Diego 2009)
@@ -1143,7 +1159,7 @@ H.-S. Philip Wong [顶会33/顶刊12] — 斯坦福大学电气工程系教授�
   - Soogine Chong (Stanford University 2012)
   - Xiangyu Chen (Stanford University 2012)
   - Jason Parker (Stanford University 2013)
-  - Shimeng Yu [顶会3/顶刊4] (Stanford University 2013)
+  - Shimeng Yu [顶会3/顶刊4] — 佐治亚理工学院 ECE 系教授、Dean's Professorship 持有者，研究半导体器件与节能计算集成电路，代表方向包… (Stanford University 2013)
   - Yi Wu (Stanford University 2013)
   - Yun Chen (Stanford University 2013)
   - Hong-Yu Chen (Stanford University 2014)
@@ -1169,7 +1185,7 @@ H.-S. Philip Wong [顶会33/顶刊12] — 斯坦福大学电气工程系教授�
   - Alvin Universe Tang (Stanford University 2021)
   - Haitong Li [顶会2/顶刊2] (Stanford University 2022) [co-advised]
   - Maryann Tung (Stanford University 2022)
-  - Shengjun Qin [顶会2/顶刊2] (Stanford University 2022)
+  - Shengjun Qin [顶会2/顶刊2] — 与 H.-S. Philip Wong 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括半导体器件与存储。 (Stanford University 2022)
   - Weier Wan [顶会0/顶刊1] (Stanford University 2022) [co-advised]
   - Xin Zheng [顶会0/顶刊1] (Stanford University 2022)
   - Zhouchangwan Yu (Stanford University 2022)
@@ -1211,7 +1227,7 @@ Harish Krishnaswamy [顶会12/顶刊12] — Harish Krishnaswamy 为哥伦比亚�
   - Jahnavi Sharma [顶会1/顶刊0] (Columbia University 2017)
   - Tolga Dinc [顶会1/顶刊1] — Tolga Dinc 获哥伦比亚大学博士学位，此后在德州仪器达拉斯从事射频/毫米波工程。研究包括毫米波雷达传感器高效硅功率放大… (Columbia University 2017)
   - Negar Reiskarimian [顶会3/顶刊4] — MIT 电气工程助理教授，哥伦比亚大学 CoSMIC 实验室博士（2019，导师 Harish Krishnaswamy），研… (Columbia University 2019)
-  - Aravind Nagulu [顶会3/顶刊7] — Northeastern University ECE 助理教授（2025 年加入 Oakland 校区），研究射频/毫米波集… (Columbia University 2022)
+  - Aravind Nagulu [顶会5/顶刊11] — Northeastern University ECE 助理教授（2025 年加入 Oakland 校区），研究射频/毫米波集… (Columbia University 2022)
 Helmut Bölcskei — 苏黎世联邦理工学院（ETH Zurich）信息技术与电气工程系数学信息科学教授（2002年起任职于 ETH），研究机器学习理论…
   - Christoph Studer [顶会1/顶刊0] — 苏黎世联邦理工学院集成信息处理教授、SwissChips 主任，研究大规模 MIMO 无线通信的信号处理算法与 VLSI 实现… (ETH Zurich 2009) [co-advised]
     - Oscar Castañeda — 苏黎世联邦理工学院集成信息处理组博士后（博士导师 Christoph Studer），研究大规模 MIMO 无线通信集成电路。 (ETH Zurich)
@@ -1332,7 +1348,7 @@ James F. Buckwalter — 加州大学圣巴巴拉分校电气与计算机工程�
   - James Dalton (University of California, Santa Barbara 2022) [ms]
   - Jeff Chien (University of California, Santa Barbara 2022)
   - Luis Valenzuela (University of California, Santa Barbara 2022)
-  - Wonho Lee (University of California, Santa Barbara 2022) [postdoc]
+  - Wonho Lee [顶会0/顶刊1] (University of California, Santa Barbara 2022) [postdoc]
   - Andrea Arias (University of California, Santa Barbara 2023)
   - Rohit Reddy Karnaty (University of California, Santa Barbara 2023)
   - Everett O'Malley (University of California, Santa Barbara 2024)
@@ -1353,9 +1369,14 @@ James Kerr Roberge — MIT 电气工程教授（1967年起任教，1976年晋升
     - Ali Hajimiri [顶会6/顶刊10] — 加州理工学院 Bren 教授（电气工程与医学工程）、空间太阳能项目联合主任，研究毫米波/太赫兹硅基集成电路、CMOS 功率放大… (Stanford University 1999)
       - Donhee Ham [顶会1/顶刊0] (California Institute of Technology 2002)
       - Hui Wu (California Institute of Technology 2003)
+      - Hossein Hashemi [顶会2/顶刊0] (California Institute of Technology 2004)
       - Roberto Aparicio Joo (California Institute of Technology 2004)
+      - Christopher John White (California Institute of Technology 2005)
+      - Behnam Analui (California Institute of Technology 2006)
       - James Franklin Buckwalter (California Institute of Technology 2006)
       - Xiang Guan (California Institute of Technology 2006)
+      - Abbas Komijani (California Institute of Technology 2007)
+      - Arun Sridhar Natarajan (California Institute of Technology 2007)
       - Ehsan Afshari [顶会9/顶刊14] — 密歇根大学电气工程与计算机科学教授、UNIC 实验室主任，研究毫米波与太赫兹电子学及低噪声集成电路，面向通信、传感与生物医学应… (California Institute of Technology 2007)
         - Georgios Lilis (Cornell University 2008)
         - Omeed Momeni [顶会6/顶刊6] — 加州大学戴维斯分校电气与计算机工程教授兼研究生副系主任，研究太赫兹与毫米波集成电路及系统、相控阵、功率放大器与信号源。 (Cornell University 2011)
@@ -1365,7 +1386,7 @@ James Kerr Roberge — MIT 电气工程教授（1967年起任教，1976年晋升
         - Hamidreza Aghasi [顶会1/顶刊2] (University of Michigan 2017)
         - Somayyeh Khiabani
         - Ali Mostajeran [顶会1/顶刊0]
-        - Chen Jiang [顶会1/顶刊0] (University of Michigan 2018)
+        - Chen Jiang [顶会1/顶刊3] (University of Michigan 2018)
         - Vahnood Pourahmad
         - Samir Nooshabadi [顶会3/顶刊4] — 加州理工学院电气工程系博士研究生（Hajimiri 组），研究微波至光学集成收发机、雷达阵列相位噪声与传感通信硅系统。 (University of Michigan 2019) [ms]
         - Farzad Khoeini [顶会3/顶刊3] — 与 Ehsan Afshari 等合作的论文作者（图内合著聚类，现职机构与头衔未核），研究收发机、雷达与感知、光电传感与成像等… (University of Michigan 2022)
@@ -1374,7 +1395,7 @@ James Kerr Roberge — MIT 电气工程教授（1967年起任教，1976年晋升
         - Morteza Tavakoli Taba [顶会4/顶刊6] — 密歇根大学博士，现任Apple高级工程师，研究亚太赫兹雷达与收发机。 (University of Michigan 2023)
         - Zainulabideen Khalifa [顶会0/顶刊2] (University of Michigan 2023)
         - Bahareh Hadidian [顶会2/顶刊3] (University of Michigan 2024)
-        - Morteza Fayazi [顶会3/顶刊5] (University of Michigan 2024) [co-advised]
+        - Morteza Fayazi [顶会3/顶刊6] — 与 Ronald Dreslinski 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括数字 SoC 与处理… (University of Michigan 2024) [co-advised]
         - Aditya Varma Muppala [顶会0/顶刊2] (University of Michigan 2025)
         - Aysu Akbari (University of Michigan 2026) [ms]
         - Hamad Alotaibi [顶会0/顶刊1] (University of Michigan 2026)
@@ -1396,8 +1417,9 @@ James Kerr Roberge — MIT 电气工程教授（1967年起任教，1976年晋升
         - Huy Thong Nguyen — 射频集成电路研究者，佐治亚理工学院硕士（2019，导师 Hua Wang），研究毫米波 CMOS Doherty 辐射器与线性… (Georgia Institute of Technology 2019) [ms]
         - Tso-Wei Li [顶会0/顶刊1] (Georgia Institute of Technology 2020)
         - Basem Abdelaziz Abdelmagid [顶会9/顶刊7] — 苏黎世联邦理工学院博士研究生（Hua Wang 的 IDEAS 课题组），研究毫米波/亚太赫兹波束赋形、Doherty 功率放… (ETH Zurich 2026)
-        - Min-Yu Huang [顶会2/顶刊4] (Georgia Institute of Technology)
+        - Min-Yu Huang [顶会2/顶刊4] — 与 Hua Wang 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发前端、滤波、混频与倍频等射频前… (Georgia Institute of Technology)
         - Song Hu (Georgia Institute of Technology)
+      - Yu-Jiu Wang (California Institute of Technology 2009)
       - Edward A. Keehr (California Institute of Technology 2011)
       - Florian Bohn [顶会0/顶刊1] (California Institute of Technology 2012)
       - Kaushik Sengupta [顶会11/顶刊9] — 普林斯顿大学电气与计算机工程学院教授、IEEE Fellow，研究面向智能感知与通信的新型片上架构，方向包括毫米波/太赫兹集成… (California Institute of Technology 2013)
@@ -1409,18 +1431,83 @@ James Kerr Roberge — MIT 电气工程教授（1967年起任教，1976年晋升
         - Jesus Maldonado [顶会1/顶刊0] (Princeton University) [postdoc]
         - Lingyu Hong — 普林斯顿大学电气工程博士，后加入苹果公司，研究光子学与电子学交叉的片上实验室系统，面向生物医学应用。 (Princeton University)
         - Suresh Venkatesh [顶会4/顶刊4] — 北卡罗来纳州立大学电气与计算机工程教师，曾在普林斯顿 Sengupta 实验室做博士后（2018-2022），研究电磁学、超材… (Princeton University) [postdoc]
-        - Tushar Sharma [顶会0/顶刊5] (Princeton University) [postdoc]
+        - Tushar Sharma [顶会0/顶刊5] — Renesas-TCS 联合创新中心负责人、印度理工学院孟买分校访问教授（公开简介口径），研究射频/毫米波发射机与宽带高功率 … (Princeton University) [postdoc]
         - Xiaolong Huang (Princeton University) [postdoc]
         - Xinyu Zhou [顶会1/顶刊4] (Princeton University) [postdoc]
       - Steven Michael Bowers (California Institute of Technology 2014)
       - Alex Hao-Yu Pai (California Institute of Technology 2015)
       - Kaushik Dasgupta (California Institute of Technology 2015)
       - Amirreza Safaripour Tabbalvandani (California Institute of Technology 2017)
+      - Constantine Sideris (California Institute of Technology 2017)
       - Behrooz Abiri [顶会0/顶刊1] (California Institute of Technology 2018)
       - Brian Daffern Hong (California Institute of Technology 2019)
+      - Aroutin Khachaturian (California Institute of Technology 2021)
+      - Matan Gal-Katziri [顶会2/顶刊2] (California Institute of Technology 2021)
+      - Seyed Mohammadreza Fatemi (California Institute of Technology 2021)
+      - Austin Covey Fikes (California Institute of Technology 2022)
+      - David Elliott Williams (California Institute of Technology 2022)
       - Parham Porsandeh Khial [顶会1/顶刊2] (California Institute of Technology 2022)
+      - Craig Edward Ives (California Institute of Technology 2024)
+      - Ailec Wu (California Institute of Technology 2026)
+      - Alex Eben Ayling (California Institute of Technology 2026)
+      - Baris Volkan Gurses (California Institute of Technology 2026)
+      - Oren Simon Mizrahi (California Institute of Technology 2026)
+      - Samir Vahdat Nooshabadi (California Institute of Technology 2026)
 拉贝艾（译） (Jan M. Rabaey) [顶会3/顶刊1] — 加州大学伯克利分校荣休教授、Berkeley 无线研究中心与 Ubiquitous SwarmLab 创始主任，研究先进无线系…
+  - Wook Koh (University of California, Berkeley 1990)
+  - Miodrag M. Potkonjak (University of California, Berkeley 1991)
+  - Chi-Min Chu (University of California, Berkeley 1992)
+  - Devereaux C. Chen (University of California, Berkeley 1992)
+  - Phu D. Hoang (University of California, Berkeley 1992)
+  - Seungjun Lee (University of California, Berkeley 1993)
+  - Paul E. Landman (University of California, Berkeley 1994)
+  - Alfred K.-W. Yeung (University of California, Berkeley 1995)
+  - Lisa M. Guerra (University of California, Berkeley 1996)
+  - My T. T. Le (University of California, Berkeley 1996)
+  - Ole Bentz (University of California, Berkeley 1997)
+  - Renu Mehra (University of California, Berkeley 1997)
+  - Sean Huang [顶会1/顶刊1] (University of California, Berkeley 1997)
+  - David B. Lidsky (University of California, Berkeley 1998)
+  - Varghese George (University of California, Berkeley 2000)
+  - Arthur Abnous (University of California, Berkeley 2001)
+  - Marlene Wan (University of California, Berkeley 2001)
+  - Konstantinos Sarrigeorgidis (University of California, Berkeley 2002)
+  - Suet-Fei Li (University of California, Berkeley 2003)
+  - Hui Zhang [顶会1/顶刊0] (University of California, Berkeley 2004)
+  - Lizhi C. Zhong (University of California, Berkeley 2004)
+  - Marcy J. Ammer (University of California, Berkeley 2004)
+  - Brian P. Otis [顶会6/顶刊1] — 曾任华盛顿大学电气工程方向教职，后在Verily工作，研究无线传感与生物电子的模拟射频集成电路及频率时间基准，含FBAR谐振器… (University of California, Berkeley 2005)
+  - En-Yi Lin (University of California, Berkeley 2005)
+  - Rahul C. Shah (University of California, Berkeley 2005)
+  - Michael Alan Sheets (University of California, Berkeley 2006)
+  - Roy Allen Sutton (University of California, Berkeley 2006)
+  - Tufan Coskun Karalar (University of California, Berkeley 2006)
+  - Yuen Hui Chee (University of California, Berkeley 2006)
+  - Huifang Qin (University of California, Berkeley 2007)
+  - Jana Van Greunen (University of California, Berkeley 2007)
+  - Nathan Pletcher (University of California, Berkeley 2008)
   - Yanmei Li (University of California, Berkeley 2008) [co-advised]
+  - Simone Gambini (University of California, Berkeley 2009)
+  - Louis Poblete Alarcon (University of California, Berkeley 2010)
+  - Michael Mark (University of California, Berkeley 2011)
+  - Stanley Yuan-Shih Chen (University of California, Berkeley 2012)
+  - Tsung-Te Liu (University of California, Berkeley 2012)
+  - Jesse Aaron Richmond (University of California, Berkeley 2013)
+  - Rikky Muller [顶会11/顶刊2] — 加州大学伯克利分校电气工程与计算机科学系副教授、Berkeley 无线研究中心联合主任，研究植入式医疗器件及面向神经应用的低功… (University of California, Berkeley 2013)
+    - Andy Zhou (University of California, Berkeley 2021) [co-advised]
+    - Mohammad Meraj Ghanbari [顶会3/顶刊1] — 与 Rikky Muller 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括神经接口与生物医学电路、相控阵… (University of California, Berkeley 2022)
+    - Ryan Kaveh [顶会3/顶刊0] (University of California, Berkeley 2022)
+    - Sina Faraji Alamouti [顶会5/顶刊1] — 与 Rikky Muller 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发前端、数字 SoC 与… (University of California, Berkeley 2022)
+    - Adelson Chua [顶会2/顶刊1] (University of California, Berkeley 2023)
+    - Cem Yalcin [顶会4/顶刊1] — 与 Rikky Muller 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括神经接口与生物医学电路、射频收… (University of California, Berkeley 2023)
+    - Justin Doong [顶会2/顶刊0] (University of California, Berkeley 2024)
+    - Aviral Pandey [顶会5/顶刊0] (University of California, Berkeley 2025)
+    - Biqi Rebekah Zhao [顶会1/顶刊0] (University of California, Berkeley 2025) [co-advised]
+  - Yuhui David Chen (University of California, Berkeley 2013)
+  - Daniel Yeager (University of California, Berkeley 2014)
+  - Wenting Zhou (University of California, Berkeley 2014)
+  - Will Biederman (University of California, Berkeley 2014)
+  - Ping-Chen Huang (University of California, Berkeley 2015)
   - Nam-Seog Kim [顶会3/顶刊3] — 忠北大学电气与计算机工程学院研究者，曾与三星电子相关联，研究全数字锁相环与低功耗无线调制，代表工作为面向低功耗蓝牙的 ADPL… (University of California, Berkeley 2016)
   - Christopher Sutardja [顶会1/顶刊1] (University of California, Berkeley 2017)
   - Wen Li (University of California, Berkeley 2017)
@@ -1461,12 +1548,12 @@ James Kerr Roberge — MIT 电气工程教授（1967年起任教，1976年晋升
     - Jae-seok Yang (The University of Texas at Austin 2011)
     - Wooyoung Jang (The University of Texas at Austin 2011)
     - Yongchan (James) Ban (The University of Texas at Austin 2011)
-    - Boyang Zhang (The University of Texas at Austin 2012) [ms]
+    - Boyang Zhang [顶会1/顶刊0] (The University of Texas at Austin 2012) [ms]
     - Wen (Rein) Zhang (The University of Texas at Austin 2012) [ms]
     - Jagmohan Singh (The University of Texas at Austin 2013) [ms]
     - Samuel Ward (The University of Texas at Austin 2013)
     - Yang Li [顶会2/顶刊1] — 复旦大学倪熔华研究员课题组研究者，研究分数N采样锁相环与宽带VCO，代表方向为变斜率采样鉴相器量化误差抵消与互补DTC。 (The University of Texas at Austin 2013) [ms]
-    - Bei Yu [顶会7/顶刊6] — 香港中文大学计算机科学与工程系教授，研究机器学习驱动的EDA。 (The University of Texas at Austin 2014)
+    - Bei Yu [顶会23/顶刊24] — 香港中文大学计算机科学与工程系教授，研究机器学习驱动的EDA。 (The University of Texas at Austin 2014)
     - Jhih-Rong (Jerrica) Gao (The University of Texas at Austin 2014)
     - Jiwoo Pak (The University of Texas at Austin 2014)
     - Yilin Zhang (The University of Texas at Austin 2014)
@@ -1475,7 +1562,7 @@ James Kerr Roberge — MIT 电气工程教授（1967年起任教，1976年晋升
     - Derong Liu (The University of Texas at Austin 2018)
     - Jiaojiao Ou (The University of Texas at Austin 2018)
     - Meng Li [顶会0/顶刊1] (The University of Texas at Austin 2018)
-    - Yibo Lin [顶会6/顶刊6] — Yibo Lin 是北京大学集成电路学院副教授，研究 VLSI CAD/EDA、物理设计、机器学习辅助 CAD 与 GPU/F… (The University of Texas at Austin 2018)
+    - Yibo Lin [顶会7/顶刊6] — Yibo Lin 是北京大学集成电路学院副教授，研究 VLSI CAD/EDA、物理设计、机器学习辅助 CAD 与 GPU/F… (The University of Texas at Austin 2018)
     - Biying Xu [顶会0/顶刊1] (The University of Texas at Austin 2019)
     - Joydeep Mitra (The University of Texas at Austin 2019)
     - Shounak Dhar [顶会0/顶刊1] (The University of Texas at Austin 2019)
@@ -1487,7 +1574,7 @@ James Kerr Roberge — MIT 电气工程教授（1967年起任教，1976年晋升
     - Miguel Francisco Gandara [顶会0/顶刊2] (The University of Texas at Austin 2021) [co-advised]
     - Sungjin Hong [顶会0/顶刊1] (The University of Texas at Austin 2021) [co-advised]
     - Yunfei Sun (The University of Texas at Austin 2021) [ms]
-    - Keren Zhu [顶会11/顶刊3] — 香港中文大学计算机科学与工程系研究助理教授，研究机器学习驱动的EDA与模拟电路设计自动化。 (The University of Texas at Austin 2022)
+    - Keren Zhu [顶会13/顶刊4] — 香港中文大学计算机科学与工程系研究助理教授，研究机器学习驱动的EDA与模拟电路设计自动化。 (The University of Texas at Austin 2022)
     - Ki Yong Kim [顶会1/顶刊1] (The University of Texas at Austin 2022) [co-advised]
     - Mingjie Liu [顶会12/顶刊5] — 隶属得克萨斯大学奥斯汀分校电气与计算机工程系（论文署名单位），研究 MAGICAL 模拟/混合信号版图自动综合与光子存内神经计… (The University of Texas at Austin 2022)
     - 施为 (Wei Shi) [顶会5/顶刊2] — 与 Nan Sun（Tsinghua University） 等合作的论文作者（图内合著聚类，现职机构与头衔未核），研究模数转… (The University of Texas at Austin 2022) [co-advised]
@@ -1522,20 +1609,20 @@ James Kerr Roberge — MIT 电气工程教授（1967年起任教，1976年晋升
     - Michael Healy (Georgia Institute of Technology 2010)
     - Dae Hyun Kim (Georgia Institute of Technology 2012)
     - Krit Athikulwongse (Georgia Institute of Technology 2012)
-    - 赵鑫 (Xin Zhao) [顶会2/顶刊3] (Georgia Institute of Technology 2012)
+    - 赵鑫 (Xin Zhao) [顶会2/顶刊3] — 与 Zhangming Zhu 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括模数转换器、存算一体与 AI… (Georgia Institute of Technology 2012)
     - Young Joon Lee (Georgia Institute of Technology 2013)
     - Mohit Pathak (Georgia Institute of Technology 2014) [ms]
     - Moongon Jung (Georgia Institute of Technology 2014)
     - Neela Lohith (Georgia Institute of Technology 2014) [ms]
     - Shreepad Panth (Georgia Institute of Technology 2015)
     - Taigon Song (Georgia Institute of Technology 2015)
-    - Yarui Peng (Georgia Institute of Technology 2016)
+    - Yarui Peng [顶会1/顶刊0] (Georgia Institute of Technology 2016)
     - Sandeep Samal (Georgia Institute of Technology 2017)
     - Bon Woong Ku (Georgia Institute of Technology 2018)
     - Kyungwook Chang [顶会0/顶刊4] (Georgia Institute of Technology 2018)
     - Rakesh Perumal (Georgia Institute of Technology 2018) [ms]
     - Anthony Agnesina [顶会1/顶刊4] (Georgia Institute of Technology 2022)
-    - Jinwoo Kim [顶会2/顶刊3] (Georgia Institute of Technology 2022)
+    - Jinwoo Kim [顶会2/顶刊3] — 与 Sung Kyu Lim 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括功率放大器、神经接口与生物医学… (Georgia Institute of Technology 2022)
     - Sai Pentapati [顶会0/顶刊6] — 与 Sung Kyu Lim 等合作的论文作者（图内合著聚类，现职机构与头衔未核），研究EDA 与 FPGA 设计自动化、数字… (Georgia Institute of Technology 2022)
     - Da Eun Shim (Georgia Institute of Technology 2023) [co-advised]
     - Gauthaman Murali [顶会2/顶刊4] — 与 Sung Kyu Lim 等合作的论文作者（图内合著聚类，现职机构与头衔未核），研究存算一体与存储、AI 加速与处理器等方… (Georgia Institute of Technology 2023)
@@ -1579,7 +1666,7 @@ James Kerr Roberge — MIT 电气工程教授（1967年起任教，1976年晋升
   - Guoling Han (University of California, Los Angeles 2006)
   - Kenton Sze (University of California, Los Angeles 2006)
   - Min Xie (University of California, Los Angeles 2006)
-  - 张妍 (Yan Zhang) [顶会2/顶刊0] — 加州大学洛杉矶分校电气工程博士，研究宽带毫米波感知的基带与本振技术，代表方向为级联PLL、亚采样PLL与毫米波频率合成。 (University of California, Los Angeles 2006)
+  - 张妍 (Yan Zhang) [顶会2/顶刊1] — 加州大学洛杉矶分校电气工程博士，研究宽带毫米波感知的基带与本振技术，代表方向为级联PLL、亚采样PLL与毫米波频率合成。 (University of California, Los Angeles 2006)
   - Yiping Fan (University of California, Los Angeles 2006)
   - Yizhou Lin (University of California, Los Angeles 2006)
   - Zhiru Zhang [顶会3/顶刊0] (University of California, Los Angeles 2006)
@@ -1730,15 +1817,15 @@ John D. Cressler [顶会0/顶刊17] — 佐治亚理工学院 ECE 系 Regents �
   - Adrian Ildefonso [顶会0/顶刊1] (Georgia Institute of Technology 2020)
   - Yunyi Gong [顶会0/顶刊1] (Georgia Institute of Technology 2020)
   - Cliff Cheon (Georgia Institute of Technology 2021)
-  - Milad Frounchi [顶会0/顶刊5] (Georgia Institute of Technology 2021)
+  - Milad Frounchi [顶会0/顶刊5] — 与 John D. Cressler 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括半导体器件与存储、毫米… (Georgia Institute of Technology 2021)
   - Victor Ying (Georgia Institute of Technology 2021)
   - George Tzintzarov (Georgia Institute of Technology 2022)
   - Patrick Goley (Georgia Institute of Technology 2022)
   - Sunil Rao (Georgia Institute of Technology 2022)
-  - Arya Moradinia [顶会0/顶刊1] (Georgia Institute of Technology 2023)
+  - Arya Moradinia [顶会0/顶刊1] — 与 John D. Cressler 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括滤波、混频与倍频等射频… (Georgia Institute of Technology 2023)
   - Jeff Teng (Georgia Institute of Technology 2023)
   - Mike Lee (Georgia Institute of Technology 2023)
-  - Sanghoon Lee [顶会3/顶刊2] (Georgia Institute of Technology 2023)
+  - Sanghoon Lee [顶会3/顶刊2] — 与 Youngcheol Chae 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括振荡器与频率基准、模数转… (Georgia Institute of Technology 2023)
 John Long — 滑铁卢大学电气与计算机工程系教授（曾任代尔夫特理工大学电子研究实验室主任），研究高速有线及高频、低功耗移动收发电路，面向集成无…
   - S.T. Lim (Delft University of Technology 2010)
   - Jawad Hussain Qureshi (Delft University of Technology 2012)
@@ -1899,11 +1986,11 @@ Joy Laskar — AttoTude 联合创始人兼 CTO，曾任佐治亚理工学院 Sch
   - Kwan-Woo Kim (Georgia Institute of Technology 2009)
   - Padmanava Sen (Georgia Institute of Technology)
 毛军发 (Junfa Mao) — 中国科学院院士、广东以色列理工学院校长（2026年6月起）、深圳大学讲席教授，此前任深圳大学校长（2021年12月至2026年…
-  - 张妍 (Yan Zhang) [顶会2/顶刊0] — 加州大学洛杉矶分校电气工程博士，研究宽带毫米波感知的基带与本振技术，代表方向为级联PLL、亚采样PLL与毫米波频率合成。 (Shanghai Jiao Tong University 2025) [co-advised]
+  - 张妍 (Yan Zhang) [顶会2/顶刊1] — 加州大学洛杉矶分校电气工程博士，研究宽带毫米波感知的基带与本振技术，代表方向为级联PLL、亚采样PLL与毫米波频率合成。 (Shanghai Jiao Tong University 2025) [co-advised]
 肖君军 (Junjun Xiao) — 哈尔滨工业大学（深圳）电子与信息工程学院教授，电子科学与技术博士生导师，研究微纳光子学与智能光信息处理。
   - 张强 (Qiang Zhang (HIT)) — 哈尔滨工业大学电子科学与技术博士，导师肖君军，学位论文入选第二十一届优秀博士学位论文（2019）。 (Harbin Institute of Technology 2019)
 任俊彦 (Junyan Ren) [顶会18/顶刊15] — 复旦大学微电子学院教授、博士生导师，研究射频与数模混合集成电路设计，包括高性能数据转换器与毫米波/太赫兹集成电路。
-  - 陈诚 (Cheng Chen) [顶会5/顶刊0] (Fudan University 2005)
+  - 陈诚 (Cheng Chen) [顶会5/顶刊0] — 与 Guoxing Wang 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机、神经接口与生物医学… (Fudan University 2005)
   - 吴新华 (Xinhua Wu) — 吴新华，复旦大学信息科学与工程学院硕士（2005年），导师任俊彦，论文为 1000Base-T 判决反馈译码器设计与实现，研究… (Fudan University 2005) [ms]
   - 陆雯青 (Wenqing Lu) (Fudan University 2011) [co-advised]
   - 程龙 (Long Cheng) (Fudan University 2013)
@@ -1979,7 +2066,7 @@ Kunle Olukotun — 斯坦福大学电气工程与计算机科学系 Cadence Desi
   - Brian David Carlstrom (Stanford University 2008) [co-advised]
   - Woongki Baek (Stanford University 2010) [co-advised]
   - Chris De Sa (Stanford University 2017) [co-advised]
-  - Olivia Hsu [顶会1/顶刊1] (Stanford University 2026) [co-advised]
+  - Olivia Hsu [顶会2/顶刊2] (Stanford University 2026) [co-advised]
   - Nathan Bronson (Stanford University)
 Kurt Keutzer [顶会1/顶刊0]
   - Pinhong Chen (University of California, Berkeley 2003)
@@ -2143,7 +2230,7 @@ Manos M. Tentzeris [顶会0/顶刊13] — 佐治亚理工学院 ECE 系教授、
   - Jo Bito (Georgia Institute of Technology 2017)
   - John Kimionis (Georgia Institute of Technology 2017)
   - Wenjing Su (Georgia Institute of Technology 2018)
-  - Jimmy G. D. Hester [顶会0/顶刊4] (Georgia Institute of Technology 2019)
+  - Jimmy G. D. Hester [顶会0/顶刊4] — 佐治亚理工学院 ATHENA 实验室高级实验室顾问、Atheraxon 联合创始人兼 CTO（公开报道口径），研究能量采集、无… (Georgia Institute of Technology 2019)
   - Syed Abdullah Nauroze (Georgia Institute of Technology 2019)
   - Bijan Tehrani (Georgia Institute of Technology 2020)
   - Ryan Bahr (Georgia Institute of Technology 2020)
@@ -2160,7 +2247,7 @@ Manos M. Tentzeris [顶会0/顶刊13] — 佐治亚理工学院 ECE 系教授、
   - Kexin Hu [顶会0/顶刊4] — 佐治亚理工学院电气与计算机工程研究者，研究柔性电子天线、相控阵与毫米波无源识别和能量收集系统。 (Georgia Institute of Technology 2024)
 Mark A. Horowitz — 斯坦福大学电气工程教授，2023年起任电气工程系主任。研究结合计算机辅助设计工具、电路设计与系统架构从事高性能数字系统、早期R…
   - Bharadwaj S. Amrutur (Stanford University 1999) [co-advised]
-Mark Horowitz — 斯坦福大学电气工程系 Fortinet Founders 讲席教授、Yahoo! Founders 教授兼计算机科学教授，研究…
+Mark Horowitz [顶会5/顶刊3] — 斯坦福大学电气工程系 Fortinet Founders 讲席教授、Yahoo! Founders 教授兼计算机科学教授，研究…
   - Kun-Yung Chang (Stanford University 1999)
   - Daniel K. Weinlader (Stanford University 2001)
   - William F. Ellersick (Stanford University 2001)
@@ -2190,7 +2277,7 @@ Mark Horowitz — 斯坦福大学电气工程系 Fortinet Founders 讲席教授�
     - Richard Lin (University of California, Berkeley 2021) [co-advised]
     - Zhongkai Wang [顶会6/顶刊3] — 加州大学伯克利分校研究者，研究混合亚采样PLL、生成器式设计与高速发射机。 (University of California, Berkeley 2021)
     - Emily Naviasky [顶会2/顶刊1] (University of California, Berkeley 2022) [co-advised]
-    - Ayan Biswas [顶会5/顶刊1] (University of California, Berkeley 2023) [co-advised]
+    - Ayan Biswas [顶会5/顶刊1] — 与 Elad Alon 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括锁相环与时钟生成、射频收发前端、高速… (University of California, Berkeley 2023) [co-advised]
     - Meng Wei [顶会3/顶刊0] (University of California, Berkeley 2023) [co-advised]
     - Paul Kwon [顶会2/顶刊1] (University of California, Berkeley 2023) [co-advised]
     - Yi-Hsuan Shih (University of California, Berkeley 2025) [co-advised]
@@ -2210,10 +2297,10 @@ Mark Horowitz — 斯坦福大学电气工程系 Fortinet Founders 讲席教授�
   - 韩松 (Song Han) [顶会4/顶刊0] (Stanford University 2017) [co-advised]
   - Steven Herbst (Stanford University 2021)
   - Sung-Jin Kim [顶会4/顶刊1] — 图内记录显示其研究锁相环电路，方向含Bang-Bang锁相环、数字锁相环与全数字锁相环，图内共收录5篇相关论文。 (Stanford University 2021)
-  - Keyi Zhang (Stanford University 2022)
-  - Ankita Nayak (Stanford University 2023)
+  - Keyi Zhang [顶会2/顶刊2] (Stanford University 2022)
+  - Ankita Nayak [顶会2/顶刊1] (Stanford University 2023)
   - Daniel Stanley (Stanford University 2023)
-  - Qiaoyi Liu (Stanford University 2023)
+  - Qiaoyi Liu [顶会2/顶刊3] (Stanford University 2023)
 伦德斯特姆（译） (Mark Lundstrom) — 普渡大学电气与计算机工程系 Don and Carol Scifres 杰出教授，研究半导体器件物理、载流子输运、计算电子学及…
   - Zhibin Ren (Purdue University 2001)
   - Sayed Hasan (Purdue University 2006) [co-advised]
@@ -2240,21 +2327,21 @@ Mark Horowitz — 斯坦福大学电气工程系 Fortinet Founders 讲席教授�
   - Pei-Ci Wu (University of Illinois at Urbana-Champaign 2015)
   - Zigang Xiao (University of Illinois at Urbana-Champaign 2015)
   - Sven Choden Konigsmark (University of Illinois at Urbana-Champaign 2017) [co-advised]
-  - Tsung-Wei Huang (University of Illinois at Urbana-Champaign 2017)
+  - Tsung-Wei Huang [顶会4/顶刊2] (University of Illinois at Urbana-Champaign 2017)
   - Daifeng Guo (University of Illinois at Urbana-Champaign 2019)
   - Chun-Xun Lin (University of Illinois at Urbana-Champaign 2020)
   - Chih-Shin Wang (University of Illinois at Urbana-Champaign 2023) [ms]
   - Guannan Guo (University of Illinois at Urbana-Champaign 2023) [co-advised]
   - Tin-Yin Lai (University of Illinois at Urbana-Champaign 2023)
-  - Chen Bai [顶会0/顶刊1] (The Chinese University of Hong Kong 2024) [co-advised]
+  - Chen Bai [顶会2/顶刊3] (The Chinese University of Hong Kong 2024) [co-advised]
   - Ruiqi Tian (University of Texas at Austin)
 Maryam Saeedifard — 佐治亚理工学院ECE教授，持Ken Byers讲席教授职衔。研究聚焦电力电子及其在电力与交通系统中的应用，包括功率变换器与电机…
   - Zexian Zeng (Georgia Institute of Technology 2026)
-张懋中 (Mau-Chung Frank Chang) [顶会8/顶刊3] — 加州大学洛杉矶分校 Wintek 讲席兼杰出教授，研究高速半导体器件与集成电路（射频/混合信号通信、雷达与成像），并推动 Al…
+张懋中 (Mau-Chung Frank Chang) [顶会18/顶刊8] — 加州大学洛杉矶分校 Wintek 讲席兼杰出教授，研究高速半导体器件与集成电路（射频/混合信号通信、雷达与成像），并推动 Al…
   - David Patrick Murphy (University of California, Los Angeles 2012) [co-advised]
   - Frank Hsiao (University of California, Los Angeles 2013)
   - Hao Wu [顶会5/顶刊4] — Broadcom Irvine 研究者，研究三环 bang-bang PLL。 (University of California, Los Angeles 2014)
-  - 管延城 (Yen-Cheng Kuan) [顶会3/顶刊1] — 管延城为阳明交通大学半导体科技国际学院副教授，研究5G及毫米波通信与雷达的信号处理电路系统，并从事深度学习边缘计算与生物医学电… (University of California, Los Angeles 2014)
+  - 管延城 (Yen-Cheng Kuan) [顶会7/顶刊8] — 管延城为阳明交通大学半导体科技国际学院副教授，研究5G及毫米波通信与雷达的信号处理电路系统，并从事深度学习边缘计算与生物医学电… (University of California, Los Angeles 2014)
   - Boyu Hu [顶会1/顶刊1] — Boyu Hu 在加州大学洛杉矶分校获得电气工程博士学位，研究高速低功耗数据接口、压缩感知ADC、高速DAC/有线发射机及环形… (University of California, Los Angeles 2016)
   - Yu-Hsiu Wu (University of California, Los Angeles 2016)
   - Yuan Du (University of California, Los Angeles 2016)
@@ -2262,8 +2349,8 @@ Maryam Saeedifard — 佐治亚理工学院ECE教授，持Ken Byers讲席教授�
   - 陳兆人 (Zuow-Zun Chen) [顶会3/顶刊1] — 图内记录显示其研究数字锁相环、亚采样锁相环与频率合成电路，图内收录其 2015 至 2017 年间 4 篇论文，未记录所属机构。 (University of California, Los Angeles 2017)
   - Chien-Heng Wong [顶会1/顶刊2] — Chien-Heng Wong 为加州大学洛杉矶分校电气与计算机工程博士（2018，导师 Mau-Chung Frank Ch… (University of California, Los Angeles 2018)
   - 王肖 (Xiao Wang) [顶会0/顶刊1] (University of California, Los Angeles 2018)
-  - Jieqiong Du (University of California, Los Angeles 2020)
-  - 张妍 (Yan Zhang) [顶会2/顶刊0] — 加州大学洛杉矶分校电气工程博士，研究宽带毫米波感知的基带与本振技术，代表方向为级联PLL、亚采样PLL与毫米波频率合成。 (University of California, Los Angeles 2020) [co-advised]
+  - Jieqiong Du [顶会2/顶刊2] (University of California, Los Angeles 2020)
+  - 张妍 (Yan Zhang) [顶会2/顶刊1] — 加州大学洛杉矶分校电气工程博士，研究宽带毫米波感知的基带与本振技术，代表方向为级联PLL、亚采样PLL与毫米波频率合成。 (University of California, Los Angeles 2020) [co-advised]
   - Weikang Qiao (University of California, Los Angeles 2022) [co-advised]
 Maysam Ghovanloo — 曾任佐治亚理工学院 ECE 教授，后任 Silicon Creations 高级设计工程师，研究植入式微电子器件、集成电路/微…
   - Hyung-Min Lee (Georgia Institute of Technology 2014)
@@ -2345,7 +2432,7 @@ Michael P. Flynn [顶会26/顶刊18] — 密歇根大学电气与计算机工程
     - Yudong Zhang [顶会2/顶刊2] (Columbia University 2021)
     - Zhaowen Wang [顶会4/顶刊3] — 与 Peter R. Kinget 等合作的论文作者（图内合著聚类，现职机构与头衔未核），研究收发机、锁相环与时钟生成、压控振… (Columbia University 2022)
   - Raf Roovers (KU Leuven 1996)
-  - Wim Dehaene [顶会7/顶刊5] — 鲁汶大学（KU Leuven）教授，研究超低功耗模拟/数字集成电路与传感器接口，代表方向含注入锁定时钟参考与bang-bang… (KU Leuven 1996) [co-advised]
+  - Wim Dehaene [顶会16/顶刊15] — 鲁汶大学（KU Leuven）教授，研究超低功耗模拟/数字集成电路与传感器接口，代表方向含注入锁定时钟参考与bang-bang… (KU Leuven 1996) [co-advised]
     - Marian Verhelst [顶会32/顶刊23] — KU Leuven MICAS 教授、imec 研究主任，研究嵌入式机器学习、AI 硬件加速器与低功耗边缘处理；2008 年获… (KU Leuven 2008)
       - Bert Moons [顶会1/顶刊1] — KU Leuven MICAS 博士（2018，导师 Marian Verhelst），博士论文研究常开神经网络处理的嵌入式深… (KU Leuven 2018)
       - Jaro De Roose [顶会1/顶刊1] (KU Leuven 2023)
@@ -2378,7 +2465,7 @@ Michael P. Flynn [顶会26/顶刊18] — 密歇根大学电气与计算机工程
   - Koen Uyttenhove (KU Leuven 2003)
   - Peter Vancorenland (KU Leuven 2003)
   - Tim Piessens (KU Leuven 2003)
-  - Paul Leroux [顶会1/顶刊0] — KU Leuven ESAT 教授、ADVISE 实验室创始人，1999/2004 年在 KU Leuven 获硕士/博士，研… (KU Leuven 2004)
+  - Paul Leroux [顶会1/顶刊1] — KU Leuven ESAT 教授、ADVISE 实验室创始人，1999/2004 年在 KU Leuven 获硕士/博士，研… (KU Leuven 2004)
   - Vesselin Vassilev (KU Leuven 2004)
   - João Ramos (KU Leuven 2005)
   - Jürgen Deveugele (KU Leuven 2005)
@@ -2414,7 +2501,7 @@ Michael P. Flynn [顶会26/顶刊18] — 密歇根大学电气与计算机工程
   - Koen Cornelissens (KU Leuven 2010)
   - Mike Wens — MinDCet 联合创始人兼 CEO，2010 年在 KU Leuven MICAS 获博士（导师 Michiel Steya… (KU Leuven 2010)
   - Christophe De Roover (KU Leuven 2011)
-  - Filip Tavernier [顶会2/顶刊1] — KU Leuven ESAT-MICAS 副教授（2020 年起，2015–2020 助理教授），2005/2011 年在 K… (KU Leuven 2011)
+  - Filip Tavernier [顶会10/顶刊11] — KU Leuven ESAT-MICAS 副教授（2020 年起，2015–2020 助理教授），2005/2011 年在 K… (KU Leuven 2011)
   - Jorg Daniels (KU Leuven 2011) [co-advised]
   - 李连鸣 (Lianming Li) [顶会1/顶刊5] — 东南大学研究人员，研究嵌套锁相环与FMCW调制/啁啾产生，代表方向为毫米波频率合成与低噪声本振。 (KU Leuven 2011) [co-advised]
   - Pieter Palmers (KU Leuven 2011)
@@ -2437,7 +2524,7 @@ Michael P. Flynn [顶会26/顶刊18] — 密歇根大学电气与计算机工程
   - Nicolas Butzen (KU Leuven 2018)
   - Saurabh Agarwal (KU Leuven 2018)
   - Wouter Diels (KU Leuven 2020) [co-advised]
-  - Athanasios Ramkaj [顶会3/顶刊1] — KU Leuven ESAT-MICAS 博士（2021），论文研究深缩放 CMOS 中多 GHz 带宽、功耗高效的 Nyqu… (KU Leuven 2021) [co-advised]
+  - Athanasios Ramkaj [顶会4/顶刊2] — KU Leuven ESAT-MICAS 博士（2021），论文研究深缩放 CMOS 中多 GHz 带宽、功耗高效的 Nyqu… (KU Leuven 2021) [co-advised]
   - Elly De Pelecijn — KU Leuven 博士（2021，导师 Michiel Steyaert），论文研究面向市电待机转换器的全集成高压功率转换。 (KU Leuven 2021)
   - Ruben Windey (KU Leuven 2025) [co-advised]
 Mina Rais-Zadeh [顶会0/顶刊1] — 任美国喷气推进实验室（JPL）组主管，领导先进微型仪器开发，此前任密歇根大学电气工程与计算机科学副教授。研究聚焦面向空间与恶劣…
@@ -2485,7 +2572,7 @@ Muhammad Ashraful Alam — 普渡大学 Jai N. Gupta 讲席教授，研究半导
   - Sourabh Dongaonkar (Purdue University 2013)
   - Ankit Jain (Purdue University 2014)
   - Sambit Palit (Purdue University 2014)
-闫娜 (Na Yan) [顶会24/顶刊23] — 复旦大学微电子学院教授、博士生导师，研究高能效射频芯片、物联网超低功耗混合信号电路与毫米波雷达；早期从事低功耗无源UHF RF…
+闫娜 (Na Yan) [顶会24/顶刊24] — 复旦大学微电子学院教授、博士生导师，研究高能效射频芯片、物联网超低功耗混合信号电路与毫米波雷达；早期从事低功耗无源UHF RF…
   - 许建飞 (Jianfei Xu) — 复旦大学博士，导师闫娜，研究24GHz FMCW雷达射频前端，提出浮空屏蔽分布式金属电容阵列实现高线性度频率扫描信号源。 (Fudan University)
   - 顾俊杰 (Junjie Gu) [顶会10/顶刊7] — 隶属复旦大学专用集成电路与系统国家重点实验室（论文署名单位），研究 60 GHz 与 Doherty CMOS 功率放大器。 (Fudan University)
   - Shujiang Ji [顶会1/顶刊2] — 复旦大学微电子学院/集成芯片与系统全国重点实验室研究者，研究亚采样锁相环，代表工作为变压器耦合双模VCO的7.9–14.3GH… (Fudan University) [co-advised]
@@ -2495,7 +2582,7 @@ Nan Marie Jokerst — Nan Marie Jokerst 是杜克大学电气与计算机工程�
 孙楠 (Nan Sun) [顶会54/顶刊34] — 清华大学教授（此前为得克萨斯大学奥斯汀分校副教授），研究集成电路设计、模拟与混合信号电路及数据转换器。
   - Long Chen [顶会3/顶刊6] — 研究平衡射频前端、正交耦合器阻抗变换与Wilkinson功分器匹配方法。 (The University of Texas at Austin 2016)
   - Haoyu Zhuang [顶会2/顶刊2] (Xidian University 2017) [co-advised]
-  - Dengquan Li [顶会10/顶刊16] (Xidian University 2018) [co-advised]
+  - Dengquan Li [顶会10/顶刊16] — 与 Zhangming Zhu 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括模数转换器、模拟放大与比较器… (Xidian University 2018) [co-advised]
   - 刘佳欣 (Jiaxin Liu) (University of Electronic Science and Technology of China 2018) [co-advised]
   - Shaolan Li [顶会1/顶刊2] — 佐治亚理工学院电气与计算机工程助理教授，研究模拟/混合信号/RF集成电路、高性能数据转换器与超低功耗传感器接口，包括VCO型A… (The University of Texas at Austin 2018)
   - 沈林晓 (Linxiao Shen) [顶会3/顶刊5] — 沈林晓为北京大学教授，领导SHEN LAB，研究模拟、混合信号与射频集成电路、高性能传感器模拟前端与ADC，包括VCO型混合P… (The University of Texas at Austin 2019)
@@ -2517,7 +2604,7 @@ Noboru Ishihara [顶会5/顶刊1] — Noboru Ishihara 任职于东京工业大�
 Pavan Kumar Hanumolu [顶会37/顶刊25] — 伊利诺伊大学厄巴纳-香槟分校电气与计算机工程系教授，研究高能效集成电路，涵盖模拟/数字信号处理、传感器接口、有线通信与功率变换。
   - Amr Elshazly [顶会10/顶刊7] — 曾任职于 Intel（希尔斯伯勒），从事 SoC 与处理器低功耗模拟锁相环和时钟电路设计，代表方向包括宽范围低抖动模拟 PLL… (Oregon State University 2012)
   - Brian LeRoy Young (Oregon State University 2013)
-  - Saurabh Saxena [顶会5/顶刊4] — 印度理工学院马德拉斯分校电气工程系助理教授，伊利诺伊大学厄巴纳-香槟分校博士，研究 ΔΣ 调制器、高速有线接口与时钟电路，方向… (University of Illinois at Urbana-Champaign 2015)
+  - Saurabh Saxena [顶会5/顶刊5] — 印度理工学院马德拉斯分校电气工程系助理教授，伊利诺伊大学厄巴纳-香槟分校博士，研究 ΔΣ 调制器、高速有线接口与时钟电路，方向… (University of Illinois at Urbana-Champaign 2015)
   - Tejasvi Anand [顶会6/顶刊3] — 曾任俄勒冈州立大学助理教授，博士毕业于伊利诺伊大学，研究有线通信与频率合成器电路，强调高能效的时钟生成与串行链路设计。 (University of Illinois at Urbana-Champaign 2015)
   - Ahmed Elkholy [顶会11/顶刊7] — 曾在伊利诺伊大学厄巴纳-香槟分校从事博士后研究，后加入 Broadcom，研究数字锁相环与注入锁定时钟倍频等低抖动时钟电路。 (University of Illinois at Urbana-Champaign 2016)
   - Dong Joon Lee — UIUC 2016 年硕士（导师 Hanumolu）。 (University of Illinois Urbana-Champaign 2016) [ms]
@@ -2584,7 +2671,7 @@ Peter Asbeck — 加州大学圣地亚哥分校荣休教授，化合物半导体
 菲利普 E. 艾伦（译） (Phillip E. Allen) — Phillip E. Allen 是佐治亚理工学院电气与计算机工程系荣休教授，著有《CMOS Analog Circuit D…
   - Nuttapong Srirattana (Georgia Institute of Technology 2005) [co-advised]
 Piet Wambacq [顶会16/顶刊10] — imec Fellow 兼布鲁塞尔自由大学教授，研究面向无线应用的模拟、射频与毫米波集成电路设计。
-  - Julien Ryckaert [顶会5/顶刊1] (Vrije Universiteit Brussel 2007) [co-advised]
+  - Julien Ryckaert [顶会5/顶刊3] (Vrije Universiteit Brussel 2007) [co-advised]
   - Sehoon Park [顶会3/顶刊3] — 与 Jan Craninckx（imec, Leuven） 等合作的论文作者（图内合著聚类，现职机构与头衔未核），研究收发机、… (Vrije Universiteit Brussel 2022) [co-advised]
   - Zhiwei Zong [顶会1/顶刊1] — imec鲁汶研究者，研究RF/毫米波5G电路，包括28nm快速锁定bang-bang DPLL。 (Vrije Universiteit Brussel 2022)
   - Pratap Tumkur Renukaswamy [顶会3/顶刊3] — imec（鲁汶）研究员，研究混合信号频率合成与ADC，博士研究聚焦FMCW雷达频率合成，并著有锁相环调制与FMCW雷达专著。 (Vrije Universiteit Brussel 2023) [co-advised]
@@ -2636,16 +2723,6 @@ Reza Lotfi — Reza Lotfi 是马什哈德菲尔多西大学副教授、代尔夫
   - Yao Liu [顶会0/顶刊1] (Delft University of Technology 2017) [co-advised]
 Richard Brown [顶会1/顶刊0] — Richard Brown 曾任犹他大学工程学院院长，研究固态化学传感器与高性能低功耗微系统，包括高速微处理器与低功耗植入式电…
   - Matthew R. Guthaus (University of Michigan 2006) [co-advised]
-Rikky Muller [顶会11/顶刊2] — 加州大学伯克利分校电气工程与计算机科学系副教授、Berkeley 无线研究中心联合主任，研究植入式医疗器件及面向神经应用的低功…
-  - Andy Zhou (University of California, Berkeley 2021) [co-advised]
-  - Mohammad Meraj Ghanbari [顶会3/顶刊1] (University of California, Berkeley 2022)
-  - Ryan Kaveh [顶会3/顶刊0] (University of California, Berkeley 2022)
-  - Sina Faraji Alamouti [顶会5/顶刊1] (University of California, Berkeley 2022)
-  - Adelson Chua [顶会2/顶刊1] (University of California, Berkeley 2023)
-  - Cem Yalcin [顶会4/顶刊1] (University of California, Berkeley 2023)
-  - Justin Doong [顶会2/顶刊0] (University of California, Berkeley 2024)
-  - Aviral Pandey [顶会5/顶刊0] (University of California, Berkeley 2025)
-  - Biqi Rebekah Zhao [顶会1/顶刊0] (University of California, Berkeley 2025) [co-advised]
 Rob Rutenbar — 匹兹堡大学研究高级副校长，曾任卡内基梅隆大学 ECE 系教授与伊利诺伊大学厄巴纳-香槟分校计算机科学系主任，研究模拟与混合信号…
   - Dorothy Setliff (Carnegie Mellon University 1989)
   - Erik Carlson (Carnegie Mellon University 1989)
@@ -2905,8 +2982,8 @@ Robert Weigel [顶会5/顶刊1] — Robert Weigel 是埃尔朗根-纽伦堡大�
 Rolando Burgos — 弗吉尼亚理工大学 ECE 教授，研究多相多电平模块化功率变换、电网电力电子、高功率密度变换器与交直流电力系统稳定性。
   - Sungjae Ohn (Virginia Tech 2019) [co-advised]
   - Keyao Sun (Virginia Tech 2021) [co-advised]
-Ronald Dreslinski [顶会3/顶刊6] — Ronald Dreslinski 是密歇根大学副教授，研究节能处理器架构、数据移动瓶颈、软硬件协同设计与 CAD/EDA 工…
-  - Morteza Fayazi [顶会3/顶刊5] (University of Michigan 2024) [co-advised]
+Ronald Dreslinski [顶会4/顶刊7] — Ronald Dreslinski 是密歇根大学副教授，研究节能处理器架构、数据移动瓶颈、软硬件协同设计与 CAD/EDA 工…
+  - Morteza Fayazi [顶会3/顶刊6] — 与 Ronald Dreslinski 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括数字 SoC 与处理… (University of Michigan 2024) [co-advised]
 Ronan van der Zee [顶会1/顶刊1] — 特温特大学集成电路设计组副教授，研究射频接收机与混频器优先型接收机等无线前端电路。
   - Stef van Zanten [顶会1/顶刊3] (University of Twente 2025) [co-advised]
 罗嵘 (Rong Luo) — Rong Luo 是清华大学电子系教师，指导非易失处理器与自供能体域传感网节点相关团队研究。
@@ -2916,13 +2993,13 @@ Ronan van der Zee [顶会1/顶刊1] — 特温特大学集成电路设计组副�
 黄如 (Ru Huang) [顶会1/顶刊1] — 中国科学院院士，国家发展和改革委员会党组成员、副主任（兼职），东南大学党委副书记；曾任北京大学教授，2022至2025年任东南…
   - 蔡溥阳 (Puyang Cai) (Peking University 2024)
   - 符芷源 (Zhiyuan Fu) (Peking University 2024)
-马许愿（译） (Rui P. Martins) [顶会105/顶刊146] — 澳门大学电气与计算机工程系讲席教授、微电子研究院院长，模拟与混合信号 VLSI 国家重点实验室创始主任，研究模拟与混合信号 V…
+马许愿（译） (Rui P. Martins) [顶会120/顶刊159] — 澳门大学电气与计算机工程系讲席教授、微电子研究院院长，模拟与混合信号 VLSI 国家重点实验室创始主任，研究模拟与混合信号 V…
   - 譚錦榮 (Kam-Weng Tam) (University of Macau 2000) [co-advised]
   - 張毅 (Cheong Ngai) (University of Macau 2001)
   - Ben Seng-Pan U — 澳门大学教授、模拟与混合信号超大规模集成电路国家重点实验室副主任，研究模拟电路与高能效数据转换器。 (University of Macau 2002)
     - 麦沛然 (Pui-In Mak) [顶会82/顶刊137] — 澳门大学讲座教授、模拟与混合信号 VLSI 国家重点实验室主任，研究射频/模拟/混合信号 CMOS 集成电路及面向无线、生物医… (University of Macau 2006) [co-advised]
       - 林福堅 (Fujian Lin) (University of Macau 2014) [co-advised]
-      - Ka-Fai Un [顶会10/顶刊25] — 澳门大学模拟与混合信号超大规模集成电路国家重点实验室助理教授（论文作者简介载其自2018年任职）。研究兴趣包括模拟人工智能电路… (University of Macau 2014) [co-advised]
+      - Ka-Fai Un [顶会10/顶刊26] — 澳门大学模拟与混合信号超大规模集成电路国家重点实验室助理教授（论文作者简介载其自2018年任职）。研究兴趣包括模拟人工智能电路… (University of Macau 2014) [co-advised]
         - Feifei Chen [顶会1/顶刊1] (University of Macau 2022) [co-advised]
       - 林志成 (Zhicheng Lin) [顶会0/顶刊1] (University of Macau 2014) [co-advised]
       - 嚴祖樹 (Zushu Yan) (University of Macau 2014) [co-advised]
@@ -2937,7 +3014,7 @@ Ronan van der Zee [顶会1/顶刊1] — 特温特大学集成电路设计组副�
   - Vai Mang I (University of Macau 2002) [co-advised]
   - 麦沛然 (Pui-In Mak) [顶会82/顶刊137] — 澳门大学讲座教授、模拟与混合信号 VLSI 国家重点实验室主任，研究射频/模拟/混合信号 CMOS 集成电路及面向无线、生物医… (University of Macau 2006)
     - 林福堅 (Fujian Lin) (University of Macau 2014) [co-advised]
-    - Ka-Fai Un [顶会10/顶刊25] — 澳门大学模拟与混合信号超大规模集成电路国家重点实验室助理教授（论文作者简介载其自2018年任职）。研究兴趣包括模拟人工智能电路… (University of Macau 2014) [co-advised]
+    - Ka-Fai Un [顶会10/顶刊26] — 澳门大学模拟与混合信号超大规模集成电路国家重点实验室助理教授（论文作者简介载其自2018年任职）。研究兴趣包括模拟人工智能电路… (University of Macau 2014) [co-advised]
       - Feifei Chen [顶会1/顶刊1] (University of Macau 2022) [co-advised]
     - 林志成 (Zhicheng Lin) [顶会0/顶刊1] (University of Macau 2014) [co-advised]
     - 嚴祖樹 (Zushu Yan) (University of Macau 2014) [co-advised]
@@ -2949,13 +3026,13 @@ Ronan van der Zee [顶会1/顶刊1] — 特温特大学集成电路设计组副�
     - 赵潇腾 (Xiaoteng Zhao) [顶会15/顶刊17] — 图内归属为 Key Laboratory of Analog Integrated Circuits and Systems … (University of Macau 2021) [co-advised]
     - 杨尊松 (Zunsong Yang) [顶会9/顶刊6] — 中国科学院微电子研究所研究员、未来通信芯片课题组长，曾任东京大学特任研究员，研究面向 5G/6G 的硅基频率综合器与收发机。 (University of Macau 2021) [co-advised]
     - Feifei Chen [顶会1/顶刊1] (University of Macau 2022)
-  - 冼世榮 (Sai-Weng Sin) [顶会4/顶刊6] — 澳门大学教授、微电子研究院学术副院长，研究高性能数据转换器、面向人工智能的模拟集成电路、电源管理与模拟/混合信号集成电路。 (University of Macau 2008)
+  - 冼世榮 (Sai-Weng Sin) [顶会24/顶刊25] — 澳门大学教授、微电子研究院学术副院长，研究高性能数据转换器、面向人工智能的模拟集成电路、电源管理与模拟/混合信号集成电路。 (University of Macau 2008)
   - Sio-Weng Ting (University of Macau 2008) [co-advised]
   - 蔡偉華 (Wai-Wa Choi) (University of Macau 2008)
   - 魏和功 (He-Gong Wei) (University of Macau 2011) [co-advised]
   - 诸嫣 (Yan Zhu) [顶会41/顶刊30] — 澳门大学副教授，研究模拟与混合信号 CMOS 集成电路，包括射频直采 ADC、毫米波 ADC 与相位 ADC。 (University of Macau 2011) [co-advised]
-    - 张红帅 (Hongshuai Zhang) [顶会4/顶刊4] (University of Macau 2023) [co-advised]
-    - Kai Xing [顶会3/顶刊3] (University of Macau 2023) [co-advised]
+    - 张红帅 (Hongshuai Zhang) [顶会4/顶刊4] — 与 Yan Zhu 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。图内论文署名机构包括 University of E… (University of Macau 2023) [co-advised]
+    - Kai Xing [顶会3/顶刊3] — 与 Rui P. Martins 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括模数转换器、滤波、混频与倍… (University of Macau 2023) [co-advised]
     - Zihao Zheng [顶会2/顶刊3] (University of Macau 2023)
     - Lai Wei [顶会1/顶刊2] (University of Macau 2024)
     - Zixuan Xu [顶会1/顶刊1] (University of Macau 2024)
@@ -2965,7 +3042,7 @@ Ronan van der Zee [顶会1/顶刊1] — 特温特大学集成电路设计组副�
     - Xianghui Pan [顶会3/顶刊2] (University of Macau 2026)
   - U-Fat Chio (University of Macau 2012) [co-advised]
   - 林福堅 (Fujian Lin) (University of Macau 2014) [co-advised]
-  - Ka-Fai Un [顶会10/顶刊25] — 澳门大学模拟与混合信号超大规模集成电路国家重点实验室助理教授（论文作者简介载其自2018年任职）。研究兴趣包括模拟人工智能电路… (University of Macau 2014) [co-advised]
+  - Ka-Fai Un [顶会10/顶刊26] — 澳门大学模拟与混合信号超大规模集成电路国家重点实验室助理教授（论文作者简介载其自2018年任职）。研究兴趣包括模拟人工智能电路… (University of Macau 2014) [co-advised]
     - Feifei Chen [顶会1/顶刊1] (University of Macau 2022) [co-advised]
   - 林志成 (Zhicheng Lin) [顶会0/顶刊1] (University of Macau 2014) [co-advised]
   - 嚴祖樹 (Zushu Yan) (University of Macau 2014) [co-advised]
@@ -3007,7 +3084,7 @@ Salvatore Levantino [顶会44/顶刊31] — 米兰理工大学研究者，研究
   - Simone Zaffin [顶会1/顶刊1] (Politecnico di Milano 2026)
 Sandeep Pradhan
   - Mohsen Heidari (University of Michigan 2019)
-Sebastian Hoyos [顶会6/顶刊4] — Sebastian Hoyos 是得克萨斯 A&M 大学电气与计算机工程教授，研究无线与有线通信、RF/模拟/混合信号/数字联…
+Sebastian Hoyos [顶会6/顶刊6] — Sebastian Hoyos 是得克萨斯 A&M 大学电气与计算机工程教授，研究无线与有线通信、RF/模拟/混合信号/数字联…
   - Ehab Ahmed Sobhy Abdel Ghany (Texas A&M University 2012)
   - Ramy Ahmed Saad (Texas A&M University 2012)
   - Zhuizhuan Yu (Texas A&M University)
@@ -3049,7 +3126,7 @@ Shan X. Wang [顶会2/顶刊0] — Stanford 教授，Drew Hall 博士导师（�
     - Saurabh Uday Kulkarni (University of California, San Diego 2017) [ms]
     - Alexander Chuan Sun (University of California, San Diego 2018)
     - Rui Tang — UCSD 2022 年博士（导师 Yu-Hwa Lo、共同导师 Drew Hall），研究无相机成像流式细胞术与 AI 细胞分… (UC San Diego 2022) [co-advised]
-    - Corentin Pochet [顶会4/顶刊4] (University of California, San Diego 2024)
+    - Corentin Pochet [顶会4/顶刊4] — Apple 慕尼黑模拟设计工程师（公开作者简介口径），研究低功耗模拟前端与时间型模数转换器，方向包括物联网、可穿戴与生物医学应… (University of California, San Diego 2024)
     - Tyler Hack — UCSD 2026 年博士（导师 Drew Hall），研究超低功耗自主传感系统、可穿戴生物传感与唤醒接收机。 (UC San Diego 2026)
 劉深淵 (Shen-Iuan Liu) [顶会21/顶刊41] — Shen-Iuan Liu 是国立台湾大学电机工程学系教授，指导电子电路实验室，研究 ADC、PLL/DLL 与时钟/数据恢复…
   - 鄭為全 (Wei-Chan Jan) — 国立台湾大学硕士（1997年，导师刘深渊），学位论文研究全数字锁相回路。 (National Taiwan University 1997) [ms]
@@ -3222,7 +3299,7 @@ Shan X. Wang [顶会2/顶刊0] — Stanford 教授，Drew Hall 博士导师（�
 Sherif H. K. Embabi
   - Jinseok Koh (Texas A&M University 2000) [co-advised]
   - Wei Zhuo (Texas A&M University 2000)
-  - Lei Wang [顶会0/顶刊5] (Texas A&M University 2001)
+  - Lei Wang [顶会0/顶刊5] — 与 Zhangming Zhu 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。图内论文署名机构包括 XINYI Inf… (Texas A&M University 2001)
   - Mohamed Abdel Hakam Ibrahim Mostafa (Texas A&M University 2001)
   - Mostafa Abdelhakam Ibrahim Elmala (Texas A&M University 2002)
 Shreyas Sen [顶会21/顶刊11] — 普渡大学电气与计算机工程教授、SPARC 实验室主任，研究人体通信、硬件安全与低功耗无线/传感集成电路，2026 年升任正教授。
@@ -3316,12 +3393,12 @@ Tomás Palacios [顶会11/顶刊7] — MIT 电气工程与计算机科学系 Cla
   - Min Sun (Massachusetts Institute of Technology 2017)
   - Sameer Joglekar (Massachusetts Institute of Technology 2017)
   - Xu Zhang [顶会0/顶刊1] (Massachusetts Institute of Technology 2017) [co-advised]
-  - Yuhao Zhang [顶会5/顶刊3] (Massachusetts Institute of Technology 2017)
+  - Yuhao Zhang [顶会5/顶刊3] — 与 Qiang Li 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发前端、高速串行与光互连、半导体… (Massachusetts Institute of Technology 2017)
   - Charles Edward Mackin (Massachusetts Institute of Technology 2018)
   - Daniel Piedra (Massachusetts Institute of Technology 2018)
   - Ahmad Zubair (Massachusetts Institute of Technology 2019)
   - Yuxuan Lin (Massachusetts Institute of Technology 2020)
-  - Nadim Chowdhury [顶会4/顶刊2] (Massachusetts Institute of Technology 2022)
+  - Nadim Chowdhury [顶会4/顶刊2] — 与 Tomás Palacios 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括半导体器件与存储。 (Massachusetts Institute of Technology 2022)
   - Elaine McVay (Massachusetts Institute of Technology 2023)
   - Mantian Xue (Massachusetts Institute of Technology 2023)
   - Mengyang Yuan [顶会2/顶刊3] (Massachusetts Institute of Technology 2023)
@@ -3331,6 +3408,54 @@ Tomás Palacios [顶会11/顶刊7] — MIT 电气工程与计算机科学系 Cla
   - Jiadi Zhu [顶会3/顶刊0] (Massachusetts Institute of Technology 2025)
   - John Niroula [顶会3/顶刊2] (Massachusetts Institute of Technology 2025)
   - Joshua Perozek (Massachusetts Institute of Technology 2025)
+Tsu-Jae King Liu [顶会1/顶刊6] — Tsu-Jae King Liu 是美国国家工程院院长、加州大学伯克利分校 EECS 杰出荣休教授，研究先进材料、制造工艺与集…
+  - Andrea E. Franke (University of California, Berkeley 2000)
+  - Yeh-Jiun Tung (University of California, Berkeley 2001)
+  - Xuejue Huang (University of California, Berkeley 2002)
+  - Min She (University of California, Berkeley 2003)
+  - Qing Ji (University of California, Berkeley 2003)
+  - Gang Liu [顶会0/顶刊1] (University of California, Berkeley 2006)
+  - Hiu Yung Wong (University of California, Berkeley 2006)
+  - Kyoungsub Shin (University of California, Berkeley 2006)
+  - Marie-Ange Naida Eyoum (University of California, Berkeley 2006)
+  - Sriram Balasubramanian (University of California, Berkeley 2006)
+  - Carrie Wing-Zin Low (University of California, Berkeley 2007)
+  - Daniel Albert Good (University of California, Berkeley 2007)
+  - Varadarajan Vidya (University of California, Berkeley 2007)
+  - Alvaro Padilla (University of California, Berkeley 2008)
+  - Andrew Evert Carlson (University of California, Berkeley 2008)
+  - Blake Ching-Yu Lin (University of California, Berkeley 2008)
+  - Joanna Lai (University of California, Berkeley 2008)
+  - Pankaj Kalra (University of California, Berkeley 2008)
+  - Hei Kam (University of California, Berkeley 2009)
+  - Reinaldo Vega (University of California, Berkeley 2010)
+  - Xin Sun (University of California, Berkeley 2010)
+  - Changhwan Shin (University of California, Berkeley 2011)
+  - Jaeseok Jeon (University of California, Berkeley 2011)
+  - Byron Ho (University of California, Berkeley 2012)
+  - MIN CHO (University of California, Berkeley 2012)
+  - Nuo Xu [顶会1/顶刊1] (University of California, Berkeley 2012)
+  - Rhesa Nathanael (University of California, Berkeley 2012)
+  - Sung Hwan Kim (University of California, Berkeley 2012)
+  - Zachery Jacobson (University of California, Berkeley 2012)
+  - Eung Seok Park (University of California, Berkeley 2013)
+  - WookHyun Kwon (University of California, Berkeley 2013)
+  - I-Ru Chen (University of California, Berkeley 2014)
+  - Jack Yaung (University of California, Berkeley 2014)
+  - Nattapol Damrongplasit (University of California, Berkeley 2014)
+  - Yenhao Chen (University of California, Berkeley 2015)
+  - Chuang Qian (University of California, Berkeley 2016)
+  - Peng Zheng (University of California, Berkeley 2016)
+  - Thomas Rembert (University of California, Berkeley 2019)
+  - Xi Zhang (University of California, Berkeley 2019)
+  - Alice Ye (University of California, Berkeley 2020)
+  - Benjamin Osoba (University of California, Berkeley 2020)
+  - Fei Ding [顶会0/顶刊1] (University of California, Berkeley 2020)
+  - Urmita Sikder [顶会0/顶刊2] (University of California, Berkeley 2021)
+  - Xiaoer Hu [顶会1/顶刊0] (University of California, Berkeley 2022)
+  - Tsegereda Esatu (University of California, Berkeley 2023)
+  - Lars Tatum (University of California, Berkeley 2025)
+  - Dasom Lee [顶会0/顶刊1] (University of California, Berkeley 2026)
 林宗賢 (Tsung-Hsien Lin) [顶会11/顶刊2] — Tsung-Hsien Lin 是国立台湾大学教授，指导先进模拟/射频/混合信号集成电路研究，方向包括传感器读出、PLL/DL…
   - 林君豫 (Chun-Yu Lin) [顶会4/顶刊0] — 曾隶属台湾大学，参与超低功耗分数N锁相环研究，代表工作为169nA、32.768kHz分数N PLL；图内还涉及亚采样与注入锁… (National Taiwan University 2022)
 Ugur Cilingiroglu
@@ -3359,7 +3484,7 @@ Vladimir Stojanovic [顶会7/顶刊5] — 加州大学伯克利分校 EECS 系�
   - Pavan Bhargava [顶会4/顶刊2] — 与 Vladimir Stojanovic 等合作的论文作者（图内合著聚类，现职机构与头衔未核），研究收发机、雷达与感知、传感… (University of California, Berkeley 2021)
   - Kourosh Hakhamaneshi [顶会0/顶刊1] (University of California, Berkeley 2022) [co-advised]
   - Sidney Buchbinder [顶会4/顶刊2] — 与 Vladimir Stojanovic 等合作的论文作者（图内合著聚类，现职机构与头衔未核），研究收发机、雷达与感知、传感… (University of California, Berkeley 2022)
-  - Ayan Biswas [顶会5/顶刊1] (University of California, Berkeley 2023) [co-advised]
+  - Ayan Biswas [顶会5/顶刊1] — 与 Elad Alon 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括锁相环与时钟生成、射频收发前端、高速… (University of California, Berkeley 2023) [co-advised]
   - Dan Fritchman (University of California, Berkeley 2023)
   - Paul Kwon [顶会2/顶刊1] (University of California, Berkeley 2023) [co-advised]
   - Ruocheng Wang [顶会1/顶刊0] (University of California, Berkeley 2023)
@@ -3406,7 +3531,7 @@ Wei Hong [顶会0/顶刊3]
   - 李舒阳 (Li Shuyang) (Tsinghua University 2025)
 喻文健 (Wenjian Yu) — 清华大学计算机科学与技术系教授，研究集成电路与系统计算机辅助设计、数值算法与软件，代表方向为 VLSI 互连寄生参数提取。
   - 李漓 (Li Li) [顶会3/顶刊0] (Tsinghua University 2004) [co-advised]
-  - 尹航 (Hang Yin) [顶会0/顶刊5] (Tsinghua University 2005) [co-advised]
+  - 尹航 (Hang Yin) [顶会0/顶刊5] — 与 Anding Zhu 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括数字预失真与线性化、功率放大器、模… (Tsinghua University 2005) [co-advised]
   - 刘红 (Hong Liu) (Tsinghua University 2005) [co-advised]
   - 魏洪川 (Hongchuan Wei) (Tsinghua University 2005) [co-advised]
   - 严昌浩 (Changhao Yan) [顶会0/顶刊3] (Tsinghua University 2006) [co-advised]
@@ -3546,10 +3671,10 @@ Yoshio Nishi — 斯坦福大学电气工程系研究教授（荣休），研究
   - 迟旭 (Chi Xu) — 电子科技大学2023届硕士（导师吴韵秋），学位论文《FinFET器件温度特性及其建模研究》获校优秀硕士学位论文。 (University of Electronic Science and Technology of China 2023) [ms]
   - 刘依玟 (Liu Yiwen) — 电子科技大学2026届硕士（导师吴韵秋），学位论文《三维集成射频元件模型研究》获校优秀硕士学位论文。 (University of Electronic Science and Technology of China 2026) [ms]
 Yves Rolain — Yves Rolain 是布鲁塞尔自由大学 ELEC 系荣休教授，研究微波测量与建模、应用数字信号处理以及参数估计与系统辨识。
-  - Julien Ryckaert [顶会5/顶刊1] (Vrije Universiteit Brussel 2007)
+  - Julien Ryckaert [顶会5/顶刊3] (Vrije Universiteit Brussel 2007)
 王泽毅 (Zeyi Wang) — 清华大学计算机科学与技术系教授（EDA 实验室），研究数值方法与并行计算在 VLSI CAD 中的应用，包括电路分析、器件仿真…
   - 李漓 (Li Li) [顶会3/顶刊0] (Tsinghua University 2004) [co-advised]
-  - 尹航 (Hang Yin) [顶会0/顶刊5] (Tsinghua University 2005) [co-advised]
+  - 尹航 (Hang Yin) [顶会0/顶刊5] — 与 Anding Zhu 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括数字预失真与线性化、功率放大器、模… (Tsinghua University 2005) [co-advised]
   - 刘红 (Hong Liu) (Tsinghua University 2005) [co-advised]
   - 魏洪川 (Hongchuan Wei) (Tsinghua University 2005) [co-advised]
   - 严昌浩 (Changhao Yan) [顶会0/顶刊3] (Tsinghua University 2006) [co-advised]
@@ -3565,9 +3690,9 @@ Yves Rolain — Yves Rolain 是布鲁塞尔自由大学 ELEC 系荣休教授，�
   - 曹文飞 (Cao Wenfei) (Xidian University 2025)
   - 常军 (Chang Jun) (Xidian University 2025)
   - 刘诺 (Liu Nuo) (Xidian University 2025)
-  - 王凌 (Ling Wang) [顶会5/顶刊7] (Xidian University)
-  - 吴强 (Qiang Wu) [顶会0/顶刊5] (Xidian University)
-  - 赵鑫 (Xin Zhao) [顶会2/顶刊3] (Xidian University)
+  - 王凌 (Ling Wang) [顶会5/顶刊7] — 与 Zhangming Zhu 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括传感器接口与读出、模拟放大与… (Xidian University)
+  - 吴强 (Qiang Wu) [顶会0/顶刊5] — 与 Zhangming Zhu 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括电源转换与稳压、EDA 与电… (Xidian University)
+  - 赵鑫 (Xin Zhao) [顶会2/顶刊3] — 与 Zhangming Zhu 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括模数转换器、存算一体与 AI… (Xidian University)
 唐长文 (Zhangwen Tang) [顶会3/顶刊0] — Zhangwen Tang 是复旦大学微电子学院正教授，研究面向宽带收发机与数字电视调谐器应用的 CMOS 混合信号与射频电路。
   - 杨振宇 (Zhenyu Yang) — 复旦大学硕士（2007年，唐长文与闵昊共同指导），学位论文研究频率综合器相位噪声分析与全差分电荷泵设计，面向电视调谐器分数分频… (Fudan University 2007) [co-advised]
   - 卢磊 (Lei Lu) [顶会2/顶刊0] (Fudan University) [co-advised]

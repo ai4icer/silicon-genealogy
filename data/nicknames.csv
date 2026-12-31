@@ -6789,3 +6789,464 @@ Xiaohua Fan,云章沉稳集成电路新锐,Rising Star of Integrated Circuits (C
 Yung-Chung Lo,驭波玉衡集成电路新秀,Rising Talent of Integrated Circuits (Wave-Riding Jade-Balance),规则生成：战力第11359（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
 Zhijiang He,灵动松风集成电路新秀,Rising Talent of Integrated Circuits (Agile Pine-Wind),规则生成：战力第11388（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
 Zhuizhuan Yu,逐光玉衡集成电路新锐,Rising Star of Integrated Circuits (Light-Chasing Jade-Balance),规则生成：战力第11399（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Rongliang Fu,云章清远智能计算新锐,Rising Star of Intelligent Computing (Cloud-Scroll Far-Reaching),规则生成：战力第413（34.8），智能计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Xinjian Liu,玄妙植入可穿戴少侠,Young Knight of Implantable & Wearable (Profound),规则生成：战力第456（32.5），植入可穿戴方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Nilesh Pandey,灵犀潜心低温量子新锐,Rising Star of Cryogenic & Quantum (Insightful Dedicated),规则生成：战力第460（32.4），低温量子方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Siyuan Liang,霜刃锋锐时钟时序新锐,Rising Star of Clocking (Frost-Blade Sharp),规则生成：战力第462（32.4），时钟时序方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Xing Huang,云章可靠性少侠,Young Knight of Reliability (Cloud-Scroll),规则生成：战力第519（30.5），可靠性方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Kareem Rashed,厚积雷达射频新锐,Rising Star of RF Radar (Accumulating),规则生成：战力第530（30.1），雷达射频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jinseok Park,清远天线射频新锐,Rising Star of Antennas (Far-Reaching),规则生成：战力第544（29.9），天线射频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Seungchan Lee,凝神天线射频新秀,Rising Talent of Antennas (Focused),规则生成：战力第563（29.5），天线射频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Kartik Prabhu,明澈致远加速计算新秀,Rising Talent of Accelerators (Lucid Aspiring),规则生成：战力第579（29.1），加速计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Akiyoshi Tanaka,精微植入可穿戴新锐,Rising Star of Implantable & Wearable (Precise),规则生成：战力第581（29.0），植入可穿戴方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Shengjie Wang,专精混频前端新锐,Rising Star of Mixers (Specialist),规则生成：战力第592（28.9），混频前端方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Shubham Kumar,云章可靠性新秀,Rising Talent of Reliability (Cloud-Scroll),规则生成：战力第601（28.8），可靠性方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Kawon Han,灵动凝神算图设计新秀,Rising Talent of EDA (Agile Focused),规则生成：战力第610（28.7），算图设计方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jongho Yoo,匠心混频前端少侠,Young Knight of Mixers (Craftsmanlike),规则生成：战力第617（28.6），混频前端方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Hongjiang Chen,驭波云章锁相合成新秀,Rising Talent of PLL & Frequency Synthesis (Wave-Riding Cloud-Scroll),规则生成：战力第643（28.3），锁相合成方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jia Zhou,泉石逐光器件物理少侠,Young Knight of Devices (Spring-Stone Light-Chasing),规则生成：战力第645（28.3），器件物理方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Seonjeong Park,灵动混频前端新锐,Rising Star of Mixers (Agile),规则生成：战力第660（28.2），混频前端方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Eun-Taek Sung,驭波星槎射频滤波新秀,Rising Talent of RF Filters (Wave-Riding Star-Raft),规则生成：战力第678（28.0），射频滤波方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jiangbo Chen,精工雷达射频少侠,Young Knight of RF Radar (Refined),规则生成：战力第688（27.9），雷达射频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ulf Schlichtmann,灵犀可靠性新秀,Rising Talent of Reliability (Insightful),规则生成：战力第694（27.9），可靠性方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zhenghong Chen,霜刃植入可穿戴新秀,Rising Talent of Implantable & Wearable (Frost-Blade),规则生成：战力第697（27.9），植入可穿戴方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Aswin Undavalli,沉稳雷达射频新锐,Rising Star of RF Radar (Steady),规则生成：战力第707（27.7），雷达射频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Mohammad Ghaedi Bardeh,玄妙妙手射频接收新秀,Rising Talent of RF Receivers (Profound Dexterous),规则生成：战力第711（27.7），射频接收方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Omar Faruqe,妙手植入可穿戴新锐,Rising Star of Implantable & Wearable (Dexterous),规则生成：战力第712（27.7），植入可穿戴方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Tuur Van Daele,精工星槎集成电路少侠,Young Knight of Integrated Circuits (Refined Star-Raft),规则生成：战力第762（27.4），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jaehun Lee,沉稳毫米波少侠,Young Knight of Millimeter-Wave (Steady),规则生成：战力第777（27.2），毫米波方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Kalhan Koul,泉石明澈智能计算少侠,Young Knight of Intelligent Computing (Spring-Stone Lucid),规则生成：战力第778（27.2），智能计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Anirban Kar,沧海松风低温量子少侠,Young Knight of Cryogenic & Quantum (Vast-Sea Pine-Wind),规则生成：战力第786（27.1），低温量子方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jonas Pelgrims,星槎松风锁相合成新秀,Rising Talent of PLL & Frequency Synthesis (Star-Raft Pine-Wind),规则生成：战力第846（26.7），锁相合成方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yuekai Liu,精工笃行射频收发少侠,Young Knight of RF Transceivers (Refined Steadfast),规则生成：战力第853（26.7），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Kathleen Feng,明澈笃行加速计算新秀,Rising Talent of Accelerators (Lucid Steadfast),规则生成：战力第860（26.6），加速计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Swetaki Chatterjee,天工玉衡时钟时序少侠,Young Knight of Clocking (Heavenly-Craft Jade-Balance),规则生成：战力第867（26.6），时钟时序方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Bram Veraverbeke,探微驭波模数转换新秀,Rising Talent of Data Converters (Inquisitive Wave-Riding),规则生成：战力第876（26.5），模数转换方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Oluwaseyi Akinwande,明澈云章智能计算新秀,Rising Talent of Intelligent Computing (Lucid Cloud-Scroll),规则生成：战力第887（26.5），智能计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ran Zhang,灵犀明澈算图设计新锐,Rising Star of EDA (Insightful Lucid),规则生成：战力第910（26.4），算图设计方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Hai Yu,观澜星槎电压基准少侠,Young Knight of Voltage References (Wave-Watching Star-Raft),规则生成：战力第953（26.1），电压基准方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Hongduo Liu,驭波霜刃模拟电路新秀,Rising Talent of Analog Circuits (Wave-Riding Frost-Blade),规则生成：战力第964（26.0），模拟电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Wen-Liang Zeng,锋锐精工模数转换少侠,Young Knight of Data Converters (Sharp Refined),规则生成：战力第978（26.0），模数转换方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Alex Carsello,竹影匠心智能计算新秀,Rising Talent of Intelligent Computing (Bamboo-Shadow Craftsmanlike),规则生成：战力第991（25.8），智能计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Hussam Amrouch,竹影玉衡低温量子新秀,Rising Talent of Cryogenic & Quantum (Bamboo-Shadow Jade-Balance),规则生成：战力第1040（25.6），低温量子方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Shivendra Singh Parihar,天工星槎低温量子少侠,Young Knight of Cryogenic & Quantum (Heavenly-Craft Star-Raft),规则生成：战力第1046（25.6），低温量子方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Shourya Gupta,探微光伏能量新秀,Rising Talent of Photovoltaics (Inquisitive),规则生成：战力第1146（25.0），光伏能量方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Xinyu Qin,泉石灵犀模数转换少侠,Young Knight of Data Converters (Spring-Stone Insightful),规则生成：战力第1148（25.0），模数转换方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Mohammad Sajid Nazir,妙手灵动低温量子新锐,Rising Star of Cryogenic & Quantum (Dexterous Agile),规则生成：战力第1160（24.9），低温量子方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Anjana Dissanayake,凝神天线射频新锐,Rising Star of Antennas (Focused),规则生成：战力第1169（24.8），天线射频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jierui Fu,匠心探微射频接收新锐,Rising Star of RF Receivers (Craftsmanlike Inquisitive),规则生成：战力第1194（24.7），射频接收方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Mir Mohammad Shayoub,灵动精工低温量子新秀,Rising Talent of Cryogenic & Quantum (Agile Refined),规则生成：战力第1199（24.7），低温量子方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Haoyu Li,沉稳观澜射频收发新锐,Rising Star of RF Transceivers (Steady Wave-Watching),规则生成：战力第1208（24.6），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Wei Xuan,明澈加速计算新锐,Rising Star of Accelerators (Lucid),规则生成：战力第1213（24.6），加速计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Xuan Ding,精工凝神电压基准少侠,Young Knight of Voltage References (Refined Focused),规则生成：战力第1247（24.4），电压基准方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Clara Nieto Taladriz,致远驭波时钟时序少侠,Young Knight of Clocking (Aspiring Wave-Riding),规则生成：战力第1260（24.2），时钟时序方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Serhat Erdogan,驭波潜心智能计算新秀,Rising Talent of Intelligent Computing (Wave-Riding Dedicated),规则生成：战力第1299（24.1），智能计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Shivendra Kumar Singh,泉石玉衡低温量子少侠,Young Knight of Cryogenic & Quantum (Spring-Stone Jade-Balance),规则生成：战力第1300（24.1），低温量子方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Raghvendra Dangi,霜刃精微低温量子新锐,Rising Star of Cryogenic & Quantum (Frost-Blade Precise),规则生成：战力第1337（23.9），低温量子方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Shanyi Li,沧海精微时钟时序少侠,Young Knight of Clocking (Vast-Sea Precise),规则生成：战力第1338（23.9），时钟时序方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Xiaofan Jia,笃行射频功放少侠,Young Knight of RF Power Amplifiers (Steadfast),规则生成：战力第1343（23.9），射频功放方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Mengchu Li,竹影可靠性少侠,Young Knight of Reliability (Bamboo-Shadow),规则生成：战力第1349（23.8），可靠性方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Seunghun Wang,凝神沧海射频滤波少侠,Young Knight of RF Filters (Focused Vast-Sea),规则生成：战力第1363（23.7），射频滤波方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Shousheng Han,精工沧海集成电路少侠,Young Knight of Integrated Circuits (Refined Vast-Sea),规则生成：战力第1433（23.5），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Sajjad Sabbaghi,星槎妙手电压基准新秀,Rising Talent of Voltage References (Star-Raft Dexterous),规则生成：战力第1450（23.4），电压基准方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jun Feng,逐光灵犀电压基准新锐,Rising Star of Voltage References (Light-Chasing Insightful),规则生成：战力第1464（23.3），电压基准方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Amin Aghighi,精工毫米波新秀,Rising Talent of Millimeter-Wave (Refined),规则生成：战力第1479（23.2），毫米波方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Shulin Zhao,精微妙手模数转换少侠,Young Knight of Data Converters (Precise Dexterous),规则生成：战力第1493（23.2），模数转换方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Shuo Li,光伏能量新锐,Rising Star of Photovoltaics,规则生成：战力第1494（23.2），光伏能量方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yuchen Mei,明澈星槎智能计算新秀,Rising Talent of Intelligent Computing (Lucid Star-Raft),规则生成：战力第1497（23.2），智能计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Dong-Jun Shin,驭波松风射频收发新秀,Rising Talent of RF Transceivers (Wave-Riding Pine-Wind),规则生成：战力第1501（23.1），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Haoyu Gong,沧海霜刃射频滤波少侠,Young Knight of RF Filters (Vast-Sea Frost-Blade),规则生成：战力第1503（23.1），射频滤波方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Musaib Rafiq,致远探微加速计算少侠,Young Knight of Accelerators (Aspiring Inquisitive),规则生成：战力第1510（23.1），加速计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Chao-Jen Tien,专精天线射频新秀,Rising Talent of Antennas (Specialist),规则生成：战力第1527（22.9），天线射频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+R. S. Ashwin Kumar,竹影玉衡射频滤波新秀,Rising Talent of RF Filters (Bamboo-Shadow Jade-Balance),规则生成：战力第1537（22.9），射频滤波方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zahra Mohseni,沧海清远电压基准少侠,Young Knight of Voltage References (Vast-Sea Far-Reaching),规则生成：战力第1546（22.9），电压基准方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Hui Nie,沧海玉衡射频滤波少侠,Young Knight of RF Filters (Vast-Sea Jade-Balance),规则生成：战力第1552（22.8），射频滤波方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yushen Zhang,明澈可靠性新锐,Rising Star of Reliability (Lucid),规则生成：战力第1567（22.8），可靠性方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jiabing Liu,精工射频发射新秀,Rising Talent of RF Transmitters (Refined),规则生成：战力第1578（22.7），射频发射方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Rishika Agarwala,灵动凝神电压基准新秀,Rising Talent of Voltage References (Agile Focused),规则生成：战力第1609（22.5），电压基准方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jackson Melchert,驭波凝神加速计算新秀,Rising Talent of Accelerators (Wave-Riding Focused),规则生成：战力第1618（22.4），加速计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zhongyao Zhu,清远潜心宽禁带少侠,Young Knight of Wide-Bandgap (Far-Reaching Dedicated),规则生成：战力第1622（22.4），宽禁带方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Arnaud Van Mieghem,妙手振荡锁频新秀,Rising Talent of Oscillators (Dexterous),规则生成：战力第1630（22.3），振荡锁频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Hikmet Çeliker,玉衡驭波器件物理新秀,Rising Talent of Devices (Jade-Balance Wave-Riding),规则生成：战力第1645（22.3），器件物理方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Maxime Feyerick,玉衡致远算图设计新秀,Rising Talent of EDA (Jade-Balance Aspiring),规则生成：战力第1665（22.3），算图设计方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Navid Naseh,凝神专精射频接收少侠,Young Knight of RF Receivers (Focused Specialist),规则生成：战力第1670（22.3），射频接收方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Shantanu Chakrabartty,星槎雷达射频新锐,Rising Star of RF Radar (Star-Raft),规则生成：战力第1683（22.3），雷达射频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yichen Jin,逐光厚积射频收发新锐,Rising Star of RF Transceivers (Light-Chasing Accumulating),规则生成：战力第1736（22.1），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Hailong Yao,竹影混频前端新锐,Rising Star of Mixers (Bamboo-Shadow),规则生成：战力第1744（22.0），混频前端方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Min Li,凝神厚积射频接收少侠,Young Knight of RF Receivers (Focused Accumulating),规则生成：战力第1747（22.0），射频接收方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Shui Jiang,竹影清远时钟时序新秀,Rising Talent of Clocking (Bamboo-Shadow Far-Reaching),规则生成：战力第1750（22.0），时钟时序方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Keshari Nandan,精微灵犀宽禁带少侠,Young Knight of Wide-Bandgap (Precise Insightful),规则生成：战力第1762（21.9），宽禁带方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Mohit Kumar Gupta,观澜存储电路少侠,Young Knight of Memory Circuits (Wave-Watching),规则生成：战力第1765（21.9），存储电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Osama Waqar Bhatti,灵犀致远智能计算新锐,Rising Star of Intelligent Computing (Insightful Aspiring),规则生成：战力第1768（21.9），智能计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jingxiang Wang,致远观澜锁相合成少侠,Young Knight of PLL & Frequency Synthesis (Aspiring Wave-Watching),规则生成：战力第1785（21.7），锁相合成方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Tsun-Ming Tseng,妙手可靠性少侠,Young Knight of Reliability (Dexterous),规则生成：战力第1793（21.7），可靠性方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yuhang Peng,云章沧海射频滤波新锐,Rising Star of RF Filters (Cloud-Scroll Vast-Sea),规则生成：战力第1819（21.6），射频滤波方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Boxun Yan,沉稳天线射频新秀,Rising Talent of Antennas (Steady),规则生成：战力第1821（21.5），天线射频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jhih-Wei Chen,星槎竹影低温量子新秀,Rising Talent of Cryogenic & Quantum (Star-Raft Bamboo-Shadow),规则生成：战力第1826（21.5），低温量子方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Gyuha Lee,精微天线射频新秀,Rising Talent of Antennas (Precise),规则生成：战力第1889（21.3），天线射频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Rulin Huang,探微观澜射频接收新秀,Rising Talent of RF Receivers (Inquisitive Wave-Watching),规则生成：战力第1894（21.3），射频接收方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Wan Luan Lee,妙手沉稳时钟时序新锐,Rising Star of Clocking (Dexterous Steady),规则生成：战力第1895（21.3），时钟时序方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Chi-Seng Lam,致远加速计算新锐,Rising Star of Accelerators (Aspiring),规则生成：战力第1900（21.2），加速计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Aditya Narayanan,印度理工锁相合成新秀,Rising Talent of PLL & Frequency Synthesis (IIT Madras),规则生成：战力第1953（20.9），锁相合成方向，印度理工学院马德拉斯分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Neha Bajpai,星槎射频功放少侠,Young Knight of RF Power Amplifiers (Star-Raft),规则生成：战力第1992（20.9），射频功放方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Quanyong Li,霜刃雷达射频新锐,Rising Star of RF Radar (Frost-Blade),规则生成：战力第1997（20.9），雷达射频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Sumanth Kamineni,厚积天工射频接收新秀,Rising Talent of RF Receivers (Accumulating Heavenly-Craft),规则生成：战力第2005（20.9），射频接收方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Maxwell Strange,灵动匠心加速计算新秀,Rising Talent of Accelerators (Agile Craftsmanlike),规则生成：战力第2036（20.7），加速计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Haotian Zhao,沧海玄妙智能计算少侠,Young Knight of Intelligent Computing (Vast-Sea Profound),规则生成：战力第2057（20.6），智能计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Tinghuan Chen,云章匠心电压基准新锐,Rising Star of Voltage References (Cloud-Scroll Craftsmanlike),规则生成：战力第2078（20.6），电压基准方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yi Liu,港科大锁相合成新锐,Rising Star of PLL & Frequency Synthesis (Hong Kong University of Science and Technology),规则生成：战力第2084（20.6），锁相合成方向，香港科技大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zijiang Zhang,精工观澜射频接收少侠,Young Knight of RF Receivers (Refined Wave-Watching),规则生成：战力第2106（20.5），射频接收方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Henry L. Bishop,玄妙天线射频少侠,Young Knight of Antennas (Profound),规则生成：战力第2122（20.4），天线射频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Lachlan Cuskelly,观澜妙手器件物理少侠,Young Knight of Devices (Wave-Watching Dexterous),规则生成：战力第2130（20.4），器件物理方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Suprio Bhattacharya,厚积霜刃电压基准新秀,Rising Talent of Voltage References (Accumulating Frost-Blade),规则生成：战力第2138（20.4），电压基准方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zhensheng Li,星槎泉石射频滤波新秀,Rising Talent of RF Filters (Star-Raft Spring-Stone),规则生成：战力第2149（20.4），射频滤波方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jeffrey Yu,天工加速计算新锐,Rising Star of Accelerators (Heavenly-Craft),规则生成：战力第2152（20.3），加速计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Tian-Li Wu,厚积星槎低温量子新秀,Rising Talent of Cryogenic & Quantum (Accumulating Star-Raft),规则生成：战力第2155（20.3），低温量子方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zhouhua Xie,玉衡明澈智能计算新秀,Rising Talent of Intelligent Computing (Jade-Balance Lucid),规则生成：战力第2157（20.3），智能计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Bing Lan,观澜专精射频滤波少侠,Young Knight of RF Filters (Wave-Watching Specialist),规则生成：战力第2159（20.2），射频滤波方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Simon Thomann,专精天工低温量子新锐,Rising Star of Cryogenic & Quantum (Specialist Heavenly-Craft),规则生成：战力第2163（20.2），低温量子方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Caolei Pan,探微玄妙集成电路新秀,Rising Talent of Integrated Circuits (Inquisitive Profound),规则生成：战力第2167（20.1），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Siting Liu,厚积沧海时钟时序新秀,Rising Talent of Clocking (Accumulating Vast-Sea),规则生成：战力第2182（20.1），时钟时序方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Su Zheng,玉衡精工电压基准新秀,Rising Talent of Voltage References (Jade-Balance Refined),规则生成：战力第2183（20.1），电压基准方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yapeng Li,星槎玄妙算图设计新秀,Rising Talent of EDA (Star-Raft Profound),规则生成：战力第2188（20.1），算图设计方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Christopher Torng,松风竹影加速计算新锐,Rising Star of Accelerators (Pine-Wind Bamboo-Shadow),规则生成：战力第2199（20.0），加速计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Hao Geng,潜心笃行电压基准新秀,Rising Talent of Voltage References (Dedicated Steadfast),规则生成：战力第2227（19.9），电压基准方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Kai Bartolone,逐光驭波加速计算新锐,Rising Star of Accelerators (Light-Chasing Wave-Riding),规则生成：战力第2239（19.9），加速计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Siyuan Xu,探微竹影电压基准新秀,Rising Talent of Voltage References (Inquisitive Bamboo-Shadow),规则生成：战力第2258（19.9），电压基准方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Taeyoung Kong,泉石霜刃加速计算少侠,Young Knight of Accelerators (Spring-Stone Frost-Blade),规则生成：战力第2260（19.9），加速计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Hyoungkyu Jin,妙手明澈射频收发新锐,Rising Star of RF Transceivers (Dexterous Lucid),规则生成：战力第2286（19.8），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Natalie B. Ownby,星槎植入可穿戴新锐,Rising Star of Implantable & Wearable (Star-Raft),规则生成：战力第2305（19.8），植入可穿戴方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Shan He,精微玄妙电源管理少侠,Young Knight of Power Management (Precise Profound),规则生成：战力第2313（19.8），电源管理方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Weiqing Ji,探微混频前端新秀,Rising Talent of Mixers (Inquisitive),规则生成：战力第2323（19.8），混频前端方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yeonseung Kim,泉石驭波器件物理少侠,Young Knight of Devices (Spring-Stone Wave-Riding),规则生成：战力第2330（19.8），器件物理方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zongyuan Li,明澈驭波射频收发新秀,Rising Talent of RF Transceivers (Lucid Wave-Riding),规则生成：战力第2335（19.8），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zixian Ma,松风致远器件物理新锐,Rising Star of Devices (Pine-Wind Aspiring),规则生成：战力第2367（19.6），器件物理方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Gaopeng Chen,专精星槎射频接收新锐,Rising Star of RF Receivers (Specialist Star-Raft),规则生成：战力第2391（19.4），射频接收方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Xiaokang Qi,厚积云章射频接收新秀,Rising Talent of RF Receivers (Accumulating Cloud-Scroll),规则生成：战力第2398（19.4），射频接收方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Linsheng Zhang,精微清远射频接收少侠,Young Knight of RF Receivers (Precise Far-Reaching),规则生成：战力第2458（19.1），射频接收方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Genggeng Liu,霜刃可靠性少侠,Young Knight of Reliability (Frost-Blade),规则生成：战力第2463（19.0），可靠性方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Stefan Cosemans,潜心观澜智能计算新秀,Rising Talent of Intelligent Computing (Dedicated Wave-Watching),规则生成：战力第2472（19.0），智能计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jingying Zhou,逐光厚积射频接收新锐,Rising Star of RF Receivers (Light-Chasing Accumulating),规则生成：战力第2487（18.9），射频接收方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Junwei Huang,潜心逐光集成电路新秀,Rising Talent of Integrated Circuits (Dedicated Light-Chasing),规则生成：战力第2490（18.9），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Robert Wille,笃行探微低温量子新锐,Rising Star of Cryogenic & Quantum (Steadfast Inquisitive),规则生成：战力第2493（18.9），低温量子方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Mohamad Mahdi Rajaei Rizi,逐光天工射频接收新锐,Rising Star of RF Receivers (Light-Chasing Heavenly-Craft),规则生成：战力第2522（18.8），射频接收方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Qiang Xu,云章妙手算图设计新锐,Rising Star of EDA (Cloud-Scroll Dexterous),规则生成：战力第2525（18.8），算图设计方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Gedeon Nyengele,沧海竹影加速计算少侠,Young Knight of Accelerators (Vast-Sea Bamboo-Shadow),规则生成：战力第2555（18.6），加速计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Wenzhong Guo,驭波竹影算图设计新秀,Rising Talent of EDA (Wave-Riding Bamboo-Shadow),规则生成：战力第2584（18.6），算图设计方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Fatemeh Aghlmand,锋锐观澜电压基准少侠,Young Knight of Voltage References (Sharp Wave-Watching),规则生成：战力第2639（18.5），电压基准方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ilgwon Kim,星槎玉衡射频收发新秀,Rising Talent of RF Transceivers (Star-Raft Jade-Balance),规则生成：战力第2659（18.5），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jelle H. T. Bakker,锋锐逐光电压基准少侠,Young Knight of Voltage References (Sharp Light-Chasing),规则生成：战力第2666（18.5），电压基准方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Kaize Zhang,灵动逐光射频收发新秀,Rising Talent of RF Transceivers (Agile Light-Chasing),规则生成：战力第2689（18.5），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Shuo Ren,专精星槎宽禁带新锐,Rising Star of Wide-Bandgap (Specialist Star-Raft),规则生成：战力第2752（18.5），宽禁带方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Thomas Bos,明澈超声成像少侠,Young Knight of Ultrasound Imaging (Lucid),规则生成：战力第2762（18.5），超声成像方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yunshi Li,驭波振荡锁频少侠,Young Knight of Oscillators (Wave-Riding),规则生成：战力第2799（18.5），振荡锁频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zhibang Song,厚积妙手集成电路新秀,Rising Talent of Integrated Circuits (Accumulating Dexterous),规则生成：战力第2806（18.5），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Hanbin Ma,沧海精工算图设计少侠,Young Knight of EDA (Vast-Sea Refined),规则生成：战力第2814（18.4），算图设计方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Braden E. Desman,沧海植入可穿戴新锐,Rising Star of Implantable & Wearable (Vast-Sea),规则生成：战力第2842（18.1），植入可穿戴方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Gye-Tae Gil,逐光射频发射新秀,Rising Talent of RF Transmitters (Light-Chasing),规则生成：战力第2848（18.1），射频发射方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Mingyu Lee,泉石精工射频收发少侠,Young Knight of RF Transceivers (Spring-Stone Refined),规则生成：战力第2856（18.1），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Mutee ur Rehman,逐光天工射频收发新锐,Rising Star of RF Transceivers (Light-Chasing Heavenly-Craft),规则生成：战力第2857（18.1），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Chenghan Wang,妙手锋锐宽禁带新锐,Rising Star of Wide-Bandgap (Dexterous Sharp),规则生成：战力第2906（17.8），宽禁带方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Hyungrock Oh,致远存储电路新秀,Rising Talent of Memory Circuits (Aspiring),规则生成：战力第2920（17.8），存储电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Pragya Kushwaha,潜心锋锐低温量子新秀,Rising Talent of Cryogenic & Quantum (Dedicated Sharp),规则生成：战力第2952（17.8），低温量子方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Shuoyang Yuan,灵动雷达射频新锐,Rising Star of RF Radar (Agile),规则生成：战力第2963（17.8），雷达射频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Soumya Gupta,专精星槎射频滤波新锐,Rising Star of RF Filters (Specialist Star-Raft),规则生成：战力第2966（17.8），射频滤波方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yaohui Han,观澜沧海电压基准少侠,Young Knight of Voltage References (Wave-Watching Vast-Sea),规则生成：战力第2985（17.8），电压基准方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yifan Wang,竹影明澈智能计算新秀,Rising Talent of Intelligent Computing (Bamboo-Shadow Lucid),规则生成：战力第2988（17.8），智能计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zepeng Li,妙手可靠性新秀,Rising Talent of Reliability (Dexterous),规则生成：战力第2992（17.8），可靠性方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Amol Gaidhane,玉衡精微低温量子新秀,Rising Talent of Cryogenic & Quantum (Jade-Balance Precise),规则生成：战力第3000（17.5），低温量子方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+He Tang,明澈凝神射频收发新秀,Rising Talent of RF Transceivers (Lucid Focused),规则生成：战力第3009（17.5），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+James Thomas,凝神云章射频收发少侠,Young Knight of RF Transceivers (Focused Cloud-Scroll),规则生成：战力第3012（17.5），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jingwen Xu,竹影雷达射频新秀,Rising Talent of RF Radar (Bamboo-Shadow),规则生成：战力第3014（17.5），雷达射频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Junying Huang,玄妙明澈智能计算新秀,Rising Talent of Intelligent Computing (Profound Lucid),规则生成：战力第3019（17.5），智能计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Libo Shen,霜刃沉稳智能计算新锐,Rising Star of Intelligent Computing (Frost-Blade Steady),规则生成：战力第3020（17.5），智能计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Michael Oduoza,灵动云章智能计算新秀,Rising Talent of Intelligent Computing (Agile Cloud-Scroll),规则生成：战力第3022（17.5），智能计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Qi Xu,致远星槎算图设计少侠,Young Knight of EDA (Aspiring Star-Raft),规则生成：战力第3029（17.5），算图设计方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Sai Gautham Ravipati,驭波锋锐智能计算新秀,Rising Talent of Intelligent Computing (Wave-Riding Sharp),规则生成：战力第3032（17.5），智能计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Sheikh Aamir Ahsan,匠心笃行低温量子新锐,Rising Star of Cryogenic & Quantum (Craftsmanlike Steadfast),规则生成：战力第3034（17.5），低温量子方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Xizhu Peng,潜心灵动射频收发新秀,Rising Talent of RF Transceivers (Dedicated Agile),规则生成：战力第3041（17.5），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Divya Duvvuri,清远天线射频少侠,Young Knight of Antennas (Far-Reaching),规则生成：战力第3071（17.4），天线射频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Junseuk Suh,锋锐射频发射新秀,Rising Talent of RF Transmitters (Sharp),规则生成：战力第3089（17.4），射频发射方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Lakshmi Narasimha Vijay Kumar,玄妙明澈射频收发新秀,Rising Talent of RF Transceivers (Profound Lucid),规则生成：战力第3092（17.4），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Liang Qiu,匠心混频前端新锐,Rising Star of Mixers (Craftsmanlike),规则生成：战力第3093（17.4），混频前端方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Qianyi Dong,观澜混频前端新秀,Rising Talent of Mixers (Wave-Watching),规则生成：战力第3108（17.4），混频前端方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Rares Bodnar,专精精微电压基准新锐,Rising Star of Voltage References (Specialist Precise),规则生成：战力第3109（17.4），电压基准方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Bo Yuan,玉衡笃行算图设计新秀,Rising Talent of EDA (Jade-Balance Steadfast),规则生成：战力第3139（17.3），算图设计方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Bo Wun Cheng,锋锐专精智能计算少侠,Young Knight of Intelligent Computing (Sharp Specialist),规则生成：战力第3159（17.0），智能计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Charles D. Hess,潜心植入可穿戴少侠,Young Knight of Implantable & Wearable (Dedicated),规则生成：战力第3165（17.0），植入可穿戴方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jinhua Wang,玄妙植入可穿戴新锐,Rising Star of Implantable & Wearable (Profound),规则生成：战力第3192（17.0），植入可穿戴方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Paramita Banerjee,驭波天工模数转换新秀,Rising Talent of Data Converters (Wave-Riding Heavenly-Craft),规则生成：战力第3212（17.0），模数转换方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Sai-Wang Tam,玄妙射频发射少侠,Young Knight of RF Transmitters (Profound),规则生成：战力第3221（17.0），射频发射方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Wim Sijbers,竹影植入可穿戴新锐,Rising Star of Implantable & Wearable (Bamboo-Shadow),规则生成：战力第3234（17.0），植入可穿戴方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Kai-Yuan Chao,凝神可靠性新秀,Rising Talent of Reliability (Focused),规则生成：战力第3265（16.8），可靠性方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Shubham Sahay,妙手潜心加速计算新锐,Rising Star of Accelerators (Dexterous Dedicated),规则生成：战力第3271（16.8），加速计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Amit Agarwal,清远厚积器件物理少侠,Young Knight of Devices (Far-Reaching Accumulating),规则生成：战力第3277（16.7），器件物理方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ching-Wen Chiang,天工松风射频接收少侠,Young Knight of RF Receivers (Heavenly-Craft Pine-Wind),规则生成：战力第3279（16.7），射频接收方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zhiwen Yu,玄妙可靠性新锐,Rising Star of Reliability (Profound),规则生成：战力第3289（16.7），可靠性方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zhongrui Wang,逐光凝神加速计算新锐,Rising Star of Accelerators (Light-Chasing Focused),规则生成：战力第3290（16.7），加速计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zihao Xuan,霜刃玉衡加速计算新锐,Rising Star of Accelerators (Frost-Blade Jade-Balance),规则生成：战力第3291（16.7），加速计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Gabriele Manganaro,明澈沧海器件物理新秀,Rising Talent of Devices (Lucid Vast-Sea),规则生成：战力第3294（16.6），器件物理方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Mohit Gupta,妙手致远射频收发新锐,Rising Star of RF Transceivers (Dexterous Aspiring),规则生成：战力第3298（16.6），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Katheryn A. Flynn,松风灵动模拟电路新锐,Rising Star of Analog Circuits (Pine-Wind Agile),规则生成：战力第3322（16.5），模拟电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Shea Smith,妙手笃行锁相合成新锐,Rising Star of PLL & Frequency Synthesis (Dexterous Steadfast),规则生成：战力第3332（16.5），锁相合成方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Siddharth Thakur,逐光天工宽禁带新锐,Rising Star of Wide-Bandgap (Light-Chasing Heavenly-Craft),规则生成：战力第3335（16.5），宽禁带方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Taylor Barton,天工竹影锁相合成少侠,Young Knight of PLL & Frequency Synthesis (Heavenly-Craft Bamboo-Shadow),规则生成：战力第3339（16.5），锁相合成方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Huayang Cai,匠心星槎算图设计新锐,Rising Star of EDA (Craftsmanlike Star-Raft),规则生成：战力第3348（16.4），算图设计方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Amit Ranjan Trivedi,驭波泉石算图设计新秀,Rising Talent of EDA (Wave-Riding Spring-Stone),规则生成：战力第3422（16.1），算图设计方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Haram Park,精工探微射频收发少侠,Young Knight of RF Transceivers (Refined Inquisitive),规则生成：战力第3428（16.1），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Hyunji Koo,专精射频发射少侠,Young Knight of RF Transmitters (Specialist),规则生成：战力第3429（16.1），射频发射方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jinhyeok Park,玄妙雷达射频新秀,Rising Talent of RF Radar (Profound),规则生成：战力第3433（16.1），雷达射频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jörg Henkel,精微灵动算图设计少侠,Young Knight of EDA (Precise Agile),规则生成：战力第3438（16.1），算图设计方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Peidi Chen,妙手锋锐射频接收新锐,Rising Star of RF Receivers (Dexterous Sharp),规则生成：战力第3444（16.1），射频接收方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Taehyeon Kim,笃行逐光射频接收新锐,Rising Star of RF Receivers (Steadfast Light-Chasing),规则生成：战力第3453（16.1），射频接收方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Wentao Zhou,清远天工器件物理少侠,Young Knight of Devices (Far-Reaching Heavenly-Craft),规则生成：战力第3458（16.1），器件物理方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yen-Hsiang Wang,精工匠心低温量子少侠,Young Knight of Cryogenic & Quantum (Refined Craftsmanlike),规则生成：战力第3460（16.1），低温量子方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yuexiaozhou Yuan,探微逐光射频接收新秀,Rising Talent of RF Receivers (Inquisitive Light-Chasing),规则生成：战力第3463（16.1），射频接收方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Boyang Wang,泉石匠心射频收发少侠,Young Knight of RF Transceivers (Spring-Stone Craftsmanlike),规则生成：战力第3503（16.0），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Dasom Lee,专精云章低温量子新锐,Rising Star of Cryogenic & Quantum (Specialist Cloud-Scroll),规则生成：战力第3532（16.0），低温量子方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ji-Seon Paek,专精毫米波少侠,Young Knight of Millimeter-Wave (Specialist),规则生成：战力第3613（16.0），毫米波方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Pieter Weckx,逐光存储电路少侠,Young Knight of Memory Circuits (Light-Chasing),规则生成：战力第3730（16.0），存储电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Saman Saeedi,明澈探微锁相合成新秀,Rising Talent of PLL & Frequency Synthesis (Lucid Inquisitive),规则生成：战力第3760（16.0），锁相合成方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Youlin Pan,匠心星槎模拟电路新锐,Rising Star of Analog Circuits (Craftsmanlike Star-Raft),规则生成：战力第3866（16.0），模拟电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zachary Colter,凝神精微智能计算少侠,Young Knight of Intelligent Computing (Focused Precise),规则生成：战力第3878（16.0），智能计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Gabriel Virbila,泉石毫米波新锐,Rising Star of Millimeter-Wave (Spring-Stone),规则生成：战力第3916（15.7），毫米波方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Kimihiko Imura,霜刃致远器件物理新锐,Rising Star of Devices (Frost-Blade Aspiring),规则生成：战力第3923（15.7），器件物理方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Nugaira Gahan Mim,云章明澈电压基准新锐,Rising Star of Voltage References (Cloud-Scroll Lucid),规则生成：战力第3926（15.7），电压基准方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Weike Wang,灵动沧海器件物理新秀,Rising Talent of Devices (Agile Vast-Sea),规则生成：战力第3931（15.7），器件物理方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Christian Kubicka,玄妙锋锐模数转换新秀,Rising Talent of Data Converters (Profound Sharp),规则生成：战力第3949（15.5），模数转换方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Daehyun Lee,清远植入可穿戴新锐,Rising Star of Implantable & Wearable (Far-Reaching),规则生成：战力第3951（15.5），植入可穿戴方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Marcel J. M. Pelgrom,灵动专精电压基准新秀,Rising Talent of Voltage References (Agile Specialist),规则生成：战力第3965（15.5），电压基准方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Shizhan Mo,沉稳匠心射频滤波新锐,Rising Star of RF Filters (Steady Craftsmanlike),规则生成：战力第3981（15.5），射频滤波方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zixiao Wang,玄妙致远智能计算新秀,Rising Talent of Intelligent Computing (Profound Aspiring),规则生成：战力第4002（15.5），智能计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Bin Guo,清远可靠性新锐,Rising Star of Reliability (Far-Reaching),规则生成：战力第4007（15.3），可靠性方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Dongdong Liu,玄妙精工射频滤波新秀,Rising Talent of RF Filters (Profound Refined),规则生成：战力第4009（15.3），射频滤波方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Kai Ni,竹影灵动射频收发新秀,Rising Talent of RF Transceivers (Bamboo-Shadow Agile),规则生成：战力第4012（15.3），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Lang Feng,松风泉石加速计算新锐,Rising Star of Accelerators (Pine-Wind Spring-Stone),规则生成：战力第4013（15.3），加速计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Mingxuan Yuan,明澈竹影模拟电路新秀,Rising Talent of Analog Circuits (Lucid Bamboo-Shadow),规则生成：战力第4015（15.3），模拟电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ning Lin,驭波专精加速计算新秀,Rising Talent of Accelerators (Wave-Riding Specialist),规则生成：战力第4017（15.3），加速计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Qizhou Yang,沧海雷达射频新锐,Rising Star of RF Radar (Vast-Sea),规则生成：战力第4018（15.3），雷达射频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Rongmei Chen,灵动探微时钟时序新秀,Rising Talent of Clocking (Agile Inquisitive),规则生成：战力第4021（15.3），时钟时序方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Weihua Sheng,锋锐可靠性新秀,Rising Talent of Reliability (Sharp),规则生成：战力第4027（15.3），可靠性方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yu Huang,潜心驭波算图设计新秀,Rising Talent of EDA (Dedicated Wave-Riding),规则生成：战力第4030（15.3），算图设计方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yuzhong Jiao,驭波厚积加速计算新秀,Rising Talent of Accelerators (Wave-Riding Accumulating),规则生成：战力第4031（15.3），加速计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Akhilesh Balasingam,精工明澈加速计算少侠,Young Knight of Accelerators (Refined Lucid),规则生成：战力第4046（15.0），加速计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Fahim Foysal,精微植入可穿戴新秀,Rising Talent of Implantable & Wearable (Precise),规则生成：战力第4078（15.0），植入可穿戴方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Francisco Cardenas Beltran,玉衡射频发射新锐,Rising Star of RF Transmitters (Jade-Balance),规则生成：战力第4081（15.0），射频发射方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Idan Lotan,驭波凝神射频接收新秀,Rising Talent of RF Receivers (Wave-Riding Focused),规则生成：战力第4101（15.0），射频接收方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Shiuh-Hua Wood Chiang,精微灵犀锁相合成少侠,Young Knight of PLL & Frequency Synthesis (Precise Insightful),规则生成：战力第4183（15.0），锁相合成方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Xingzhuo Guo,霜刃混频前端少侠,Young Knight of Mixers (Frost-Blade),规则生成：战力第4217（15.0），混频前端方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Leonard F. Register,云章竹影低温量子新锐,Rising Star of Cryogenic & Quantum (Cloud-Scroll Bamboo-Shadow),规则生成：战力第4257（14.7），低温量子方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Sanjay K. Banerjee,星槎泉石低温量子新秀,Rising Talent of Cryogenic & Quantum (Star-Raft Spring-Stone),规则生成：战力第4268（14.7），低温量子方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Wenyan Zhao,探微雷达射频新秀,Rising Talent of RF Radar (Inquisitive),规则生成：战力第4273（14.7），雷达射频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yutao Peng,灵犀致远射频收发新锐,Rising Star of RF Transceivers (Insightful Aspiring),规则生成：战力第4280（14.7），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zhiqiang Jia,玉衡探微算图设计新秀,Rising Talent of EDA (Jade-Balance Inquisitive),规则生成：战力第4284（14.7），算图设计方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Dian-Lun Lin,云章潜心算图设计新锐,Rising Star of EDA (Cloud-Scroll Dedicated),规则生成：战力第4295（14.6），算图设计方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Om Prakash,厚积松风射频收发新秀,Rising Talent of RF Transceivers (Accumulating Pine-Wind),规则生成：战力第4317（14.6），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Xinhong Xie,沉稳灵动射频接收新锐,Rising Star of RF Receivers (Steady Agile),规则生成：战力第4337（14.6），射频接收方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yiliang Guo,霜刃灵动智能计算新锐,Rising Star of Intelligent Computing (Frost-Blade Agile),规则生成：战力第4340（14.6），智能计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Shuang Song,泉石植入可穿戴新锐,Rising Star of Implantable & Wearable (Spring-Stone),规则生成：战力第4358（14.4），植入可穿戴方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Adel Nasiri,探微清远集成电路新秀,Rising Talent of Integrated Circuits (Inquisitive Far-Reaching),规则生成：战力第4373（14.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Brandon D’Agostino,玉衡沉稳射频收发新秀,Rising Talent of RF Transceivers (Jade-Balance Steady),规则生成：战力第4402（14.0），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Fabian Peddinghaus,锋锐灵动加速计算少侠,Young Knight of Accelerators (Sharp Agile),规则生成：战力第4433（14.0），加速计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Fredrik Kjolstad,灵犀玄妙加速计算新锐,Rising Star of Accelerators (Insightful Profound),规则生成：战力第4439（14.0），加速计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Huifeng Ke,天工星槎加速计算少侠,Young Knight of Accelerators (Heavenly-Craft Star-Raft),规则生成：战力第4460（14.0），加速计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jayashree Adivarahan,妙手锋锐加速计算新锐,Rising Star of Accelerators (Dexterous Sharp),规则生成：战力第4477（14.0），加速计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jeff Setter,驭波竹影射频收发新秀,Rising Talent of RF Transceivers (Wave-Riding Bamboo-Shadow),规则生成：战力第4479（14.0），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Kavya Sreedhar,驭波泉石射频收发新秀,Rising Talent of RF Transceivers (Wave-Riding Spring-Stone),规则生成：战力第4500（14.0），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Nikhil Bhagdikar,霜刃精微射频收发新锐,Rising Star of RF Transceivers (Frost-Blade Precise),规则生成：战力第4536（14.0），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Nobuyuki Yoshikawa,灵动匠心低温量子新秀,Rising Talent of Cryogenic & Quantum (Agile Craftsmanlike),规则生成：战力第4540（14.0），低温量子方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Peixin Han,星槎潜心电压基准新秀,Rising Talent of Voltage References (Star-Raft Dedicated),规则生成：战力第4545（14.0），电压基准方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Pranil Joshi,凝神星槎射频收发少侠,Young Knight of RF Transceivers (Focused Star-Raft),规则生成：战力第4555（14.0），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Reza Mounesi,霜刃灵动集成电路新锐,Rising Star of Integrated Circuits (Frost-Blade Agile),规则生成：战力第4565（14.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ritvik Sharma,致远观澜加速计算少侠,Young Knight of Accelerators (Aspiring Wave-Watching),规则生成：战力第4568（14.0），加速计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Stephen Richardson,灵犀笃行射频收发新锐,Rising Star of RF Transceivers (Insightful Steadfast),规则生成：战力第4590（14.0），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Thierry Tambe,星槎松风模数转换新秀,Rising Talent of Data Converters (Star-Raft Pine-Wind),规则生成：战力第4595（14.0），模数转换方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Thorgund Nemec,专精沧海射频收发新锐,Rising Star of RF Transceivers (Specialist Vast-Sea),规则生成：战力第4596（14.0），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Tianling Ren,精工松风集成电路少侠,Young Knight of Integrated Circuits (Refined Pine-Wind),规则生成：战力第4598（14.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Travis N. Blalock,星槎天线射频少侠,Young Knight of Antennas (Star-Raft),规则生成：战力第4606（14.0），天线射频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Wansik Kim,泉石射频发射新锐,Rising Star of RF Transmitters (Spring-Stone),规则生成：战力第4613（14.0），射频发射方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Xiaoming Wu,竹影精工集成电路新秀,Rising Talent of Integrated Circuits (Bamboo-Shadow Refined),规则生成：战力第4623（14.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Xuanyu He,探微驭波射频接收新秀,Rising Talent of RF Receivers (Inquisitive Wave-Riding),规则生成：战力第4628（14.0），射频接收方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yanghyo Kim,沉稳光伏能量新锐,Rising Star of Photovoltaics (Steady),规则生成：战力第4633（14.0），光伏能量方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yaobin Zhang,专精厚积天线射频新锐,Rising Star of Antennas (Specialist Accumulating),规则生成：战力第4635（14.0），天线射频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yonatan Urman,专精厚积加速计算新锐,Rising Star of Accelerators (Specialist Accumulating),规则生成：战力第4642（14.0），加速计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zhongdong Qi,星槎玄妙模拟电路新秀,Rising Talent of Analog Circuits (Star-Raft Profound),规则生成：战力第4658（14.0），模拟电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Mengmeng Wang,驭波专精低温量子新秀,Rising Talent of Cryogenic & Quantum (Wave-Riding Specialist),规则生成：战力第4893（13.8），低温量子方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Nicole Wils,厚积玄妙模拟电路新秀,Rising Talent of Analog Circuits (Accumulating Profound),规则生成：战力第4915（13.8），模拟电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Xuepu Wu,云章振荡锁频少侠,Young Knight of Oscillators (Cloud-Scroll),规则生成：战力第5065（13.8），振荡锁频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Dongping Wang,灵犀致远算图设计新锐,Rising Star of EDA (Insightful Aspiring),规则生成：战力第5153（13.3），算图设计方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Fernando Garcia-Redondo,逐光存储电路新秀,Rising Talent of Memory Circuits (Light-Chasing),规则生成：战力第5156（13.3），存储电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Arokia Nathan,致远云章射频收发少侠,Young Knight of RF Transceivers (Aspiring Cloud-Scroll),规则生成：战力第5172（13.2），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Chenchang Zhan,天工清远集成电路少侠,Young Knight of Integrated Circuits (Heavenly-Craft Far-Reaching),规则生成：战力第5175（13.2），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Praveen Dwivedi,专精灵犀电压基准新锐,Rising Star of Voltage References (Specialist Insightful),规则生成：战力第5211（13.2），电压基准方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Bilal Chehab,霜刃存储电路少侠,Young Knight of Memory Circuits (Frost-Blade),规则生成：战力第5244（12.7），存储电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Chiung-Yuan Lin,匠心泉石器件物理新锐,Rising Star of Devices (Craftsmanlike Spring-Stone),规则生成：战力第5257（12.7），器件物理方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Daquan Huang,云章精微器件物理新锐,Rising Star of Devices (Cloud-Scroll Precise),规则生成：战力第5266（12.7），器件物理方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Doyoung Jang,探微存储电路少侠,Young Knight of Memory Circuits (Inquisitive),规则生成：战力第5272（12.7），存储电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Gangjun Xiao,沧海玉衡模数转换少侠,Young Knight of Data Converters (Vast-Sea Jade-Balance),规则生成：战力第5280（12.7），模数转换方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Geert Hellings,探微专精时钟时序新秀,Rising Talent of Clocking (Inquisitive Specialist),规则生成：战力第5283（12.7），时钟时序方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Guangliang Zhang,观澜云章算图设计少侠,Young Knight of EDA (Wave-Watching Cloud-Scroll),规则生成：战力第5288（12.7），算图设计方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Hudson Gasvoda,沧海匠心算图设计少侠,Young Knight of EDA (Vast-Sea Craftsmanlike),规则生成：战力第5300（12.7），算图设计方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Hui-Ling Zhen,致远凝神模拟电路少侠,Young Knight of Analog Circuits (Aspiring Focused),规则生成：战力第5301（12.7），模拟电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Hyeonwon Song,明澈专精射频收发新秀,Rising Talent of RF Transceivers (Lucid Specialist),规则生成：战力第5304（12.7），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ismail Emre Araci,凝神玉衡算图设计少侠,Young Knight of EDA (Focused Jade-Balance),规则生成：战力第5308（12.7），算图设计方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jingjun Chen,致远凝神电压基准少侠,Young Knight of Voltage References (Aspiring Focused),规则生成：战力第5322（12.7），电压基准方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Kuei-Ann Wen,玉衡清远射频接收新秀,Rising Talent of RF Receivers (Jade-Balance Far-Reaching),规则生成：战力第5334（12.7），射频接收方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Lihao Yin,驭波玉衡模拟电路新秀,Rising Talent of Analog Circuits (Wave-Riding Jade-Balance),规则生成：战力第5338（12.7），模拟电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Lu Wang,松风玄妙算图设计新锐,Rising Star of EDA (Pine-Wind Profound),规则生成：战力第5341（12.7），算图设计方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Luhong Liang,泉石玉衡加速计算少侠,Young Knight of Accelerators (Spring-Stone Jade-Balance),规则生成：战力第5343（12.7），加速计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Maolin Zhang,灵犀笃行算图设计新锐,Rising Star of EDA (Insightful Steadfast),规则生成：战力第5345（12.7），算图设计方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Marie Garcia Bardon,泉石存储电路新秀,Rising Talent of Memory Circuits (Spring-Stone),规则生成：战力第5348（12.7），存储电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Mark J.W. Rodwell,天工天线射频新秀,Rising Talent of Antennas (Heavenly-Craft),规则生成：战力第5350（12.7），天线射频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Mohanalingam Kathaperumal,云章天线射频新秀,Rising Talent of Antennas (Cloud-Scroll),规则生成：战力第5357（12.7），天线射频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Pieter Schuddinck,专精存储电路新秀,Rising Talent of Memory Circuits (Specialist),规则生成：战力第5365（12.7），存储电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Praveen Pal,精工匠心宽禁带少侠,Young Knight of Wide-Bandgap (Refined Craftsmanlike),规则生成：战力第5366（12.7），宽禁带方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Qingshan Li,锋锐逐光算图设计少侠,Young Knight of EDA (Sharp Light-Chasing),规则生成：战力第5369（12.7），算图设计方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Rana Altay,霜刃锋锐算图设计新锐,Rising Star of EDA (Frost-Blade Sharp),规则生成：战力第5372（12.7），算图设计方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Seunghyun Jang,清远混频前端新秀,Rising Talent of Mixers (Far-Reaching),规则生成：战力第5387（12.7），混频前端方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Somnath Bhowmick,精工竹影器件物理少侠,Young Knight of Devices (Refined Bamboo-Shadow),规则生成：战力第5397（12.7），器件物理方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Song Chen,笃行凝神时钟时序新锐,Rising Star of Clocking (Steadfast Focused),规则生成：战力第5398（12.7），时钟时序方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Tiancheng Yu,妙手锋锐射频滤波新锐,Rising Star of RF Filters (Dexterous Sharp),规则生成：战力第5405（12.7），射频滤波方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yi-Hua Chung,精微精工算图设计少侠,Young Knight of EDA (Precise Refined),规则生成：战力第5428（12.7），算图设计方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yuyang Ye,专精玄妙电压基准新锐,Rising Star of Voltage References (Specialist Profound),规则生成：战力第5436（12.7），电压基准方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zhengyuan Shi,逐光松风算图设计新锐,Rising Star of EDA (Light-Chasing Pine-Wind),规则生成：战力第5441（12.7），算图设计方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ziyang Zheng,笃行竹影算图设计新锐,Rising Star of EDA (Steadfast Bamboo-Shadow),规则生成：战力第5445（12.7），算图设计方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Eric Huang,星槎雷达射频少侠,Young Knight of RF Radar (Star-Raft),规则生成：战力第5447（12.6），雷达射频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Gwanghyeon Jeong,泉石明澈射频收发少侠,Young Knight of RF Transceivers (Spring-Stone Lucid),规则生成：战力第5455（12.4），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Paul R. Genssler,探微可靠性新锐,Rising Star of Reliability (Inquisitive),规则生成：战力第5466（12.4），可靠性方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Goutam Chattopadhyay,竹影光伏能量新秀,Rising Talent of Photovoltaics (Bamboo-Shadow),规则生成：战力第5523（11.8），光伏能量方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Huilong Zhang,潜心专精器件物理新秀,Rising Talent of Devices (Dedicated Specialist),规则生成：战力第5528（11.8），器件物理方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jae-Sung Rieh,竹影泉石锁相合成新秀,Rising Talent of PLL & Frequency Synthesis (Bamboo-Shadow Spring-Stone),规则生成：战力第5531（11.8），锁相合成方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jun Chen,明澈松风器件物理新秀,Rising Talent of Devices (Lucid Pine-Wind),规则生成：战力第5540（11.8），器件物理方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jun Z. Huang,玄妙凝神器件物理新秀,Rising Talent of Devices (Profound Focused),规则生成：战力第5542（11.8），器件物理方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Kailong Zhao,灵犀混频前端新锐,Rising Star of Mixers (Insightful),规则生成：战力第5544（11.8），混频前端方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Mario Konijnenburg,imec植入可穿戴新锐,Rising Star of Implantable & Wearable (imec),规则生成：战力第5557（11.8），植入可穿戴方向，imec；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Md. Fahim Foysal,探微妙手集成电路新秀,Rising Talent of Integrated Circuits (Inquisitive Dexterous),规则生成：战力第5560（11.8），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Mehmet Kaynak,致远星槎射频收发少侠,Young Knight of RF Transceivers (Aspiring Star-Raft),规则生成：战力第5563（11.8），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ningjie Wei,灵动匠心射频接收新秀,Rising Talent of RF Receivers (Agile Craftsmanlike),规则生成：战力第5571（11.8），射频接收方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Rupert Lu,星槎妙手智能计算新秀,Rising Talent of Intelligent Computing (Star-Raft Dexterous),规则生成：战力第5581（11.8），智能计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Samit Hasan,精微观澜集成电路少侠,Young Knight of Integrated Circuits (Precise Wave-Watching),规则生成：战力第5583（11.8），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Shouan Pan,明澈混频前端新锐,Rising Star of Mixers (Lucid),规则生成：战力第5591（11.8），混频前端方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Soumya Bose,沉稳凝神电压基准新锐,Rising Star of Voltage References (Steady Focused),规则生成：战力第5593（11.8），电压基准方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Subin Lim,云章霜刃射频收发新锐,Rising Star of RF Transceivers (Cloud-Scroll Frost-Blade),规则生成：战力第5594（11.8），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Wonseob Lee,锋锐明澈射频收发少侠,Young Knight of RF Transceivers (Sharp Lucid),规则生成：战力第5604（11.8），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Xiaoguang Liu,竹影雷达射频新锐,Rising Star of RF Radar (Bamboo-Shadow),规则生成：战力第5610（11.8），雷达射频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zhaosheng Liu,清远云章器件物理少侠,Young Knight of Devices (Far-Reaching Cloud-Scroll),规则生成：战力第5630（11.8），器件物理方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Fei Ding,凝神存储电路新锐,Rising Star of Memory Circuits (Focused),规则生成：战力第5735（11.6），存储电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zhiding Liang,探微逐光低温量子新秀,Rising Talent of Cryogenic & Quantum (Inquisitive Light-Chasing),规则生成：战力第6083（10.9），低温量子方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Brianna McColm,锋锐精工加速计算少侠,Young Knight of Accelerators (Sharp Refined),规则生成：战力第6164（10.7），加速计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Gang Liu,灵动明澈射频接收新秀,Rising Talent of RF Receivers (Agile Lucid),规则生成：战力第6310（10.7），射频接收方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jiangmin Gu,明澈振荡锁频新秀,Rising Talent of Oscillators (Lucid),规则生成：战力第6428（10.7），振荡锁频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jusung Kim,驭波星槎锁相合成新秀,Rising Talent of PLL & Frequency Synthesis (Wave-Riding Star-Raft),规则生成：战力第6464（10.7），锁相合成方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Olivia Chen,灵犀锋锐低温量子新锐,Rising Star of Cryogenic & Quantum (Insightful Sharp),规则生成：战力第6636（10.7），低温量子方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Siddhant Gupta,沉稳灵动加速计算新锐,Rising Star of Accelerators (Steady Agile),规则生成：战力第6770（10.7），加速计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Xingyu Ni,天工沧海加速计算少侠,Young Knight of Accelerators (Heavenly-Craft Vast-Sea),规则生成：战力第6904（10.7），加速计算方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yirong Kan,星槎霜刃低温量子新秀,Rising Talent of Cryogenic & Quantum (Star-Raft Frost-Blade),规则生成：战力第6930（10.7），低温量子方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Hui Zhang,松风笃行器件物理新锐,Rising Star of Devices (Pine-Wind Steadfast),规则生成：战力第7774（8.7），器件物理方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yukai Chen,泉石存算一体新锐,Rising Star of Memory & Computing (Spring-Stone),规则生成：战力第8786（8.7），存算一体方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zipeng Li,灵犀探微算图设计新锐,Rising Star of EDA (Insightful Inquisitive),规则生成：战力第8909（7.9），算图设计方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jaeseok Jeon,云章灵犀器件物理新锐,Rising Star of Devices (Cloud-Scroll Insightful),规则生成：战力第9182（7.1），器件物理方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+David B. Rutledge,观澜竹影集成电路少侠,Young Knight of Integrated Circuits (Wave-Watching Bamboo-Shadow),规则生成：战力第9996（2.7），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Abbas Komijani,清远竹影集成电路少侠,Young Knight of Integrated Circuits (Far-Reaching Bamboo-Shadow),规则生成：战力第10030（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ailec Wu,凝神清远集成电路少侠,Young Knight of Integrated Circuits (Focused Far-Reaching),规则生成：战力第10066（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Alex Eben Ayling,精工竹影集成电路少侠,Young Knight of Integrated Circuits (Refined Bamboo-Shadow),规则生成：战力第10083（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Alfred K.-W. Yeung,匠心竹影集成电路新锐,Rising Star of Integrated Circuits (Craftsmanlike Bamboo-Shadow),规则生成：战力第10096（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Alice Ye,灵动竹影集成电路新秀,Rising Talent of Integrated Circuits (Agile Bamboo-Shadow),规则生成：战力第10099（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Alvaro Padilla,妙手星槎集成电路新锐,Rising Star of Integrated Circuits (Dexterous Star-Raft),规则生成：战力第10109（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Andrea E. Franke,天工妙手集成电路少侠,Young Knight of Integrated Circuits (Heavenly-Craft Dexterous),规则生成：战力第10135（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Andrew Evert Carlson,锋锐专精集成电路少侠,Young Knight of Integrated Circuits (Sharp Specialist),规则生成：战力第10141（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Aroutin Khachaturian,沧海明澈集成电路少侠,Young Knight of Integrated Circuits (Vast-Sea Lucid),规则生成：战力第10187（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Arthur Abnous,松风明澈集成电路新锐,Rising Star of Integrated Circuits (Pine-Wind Lucid),规则生成：战力第10189（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Arun Sridhar Natarajan,泉石专精集成电路少侠,Young Knight of Integrated Circuits (Spring-Stone Specialist),规则生成：战力第10192（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Austin Covey Fikes,专精匠心集成电路新锐,Rising Star of Integrated Circuits (Specialist Craftsmanlike),规则生成：战力第10205（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Baris Volkan Gurses,妙手沧海集成电路新锐,Rising Star of Integrated Circuits (Dexterous Vast-Sea),规则生成：战力第10224（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Behnam Analui,驭波精微集成电路新秀,Rising Talent of Integrated Circuits (Wave-Riding Precise),规则生成：战力第10228（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Benjamin Osoba,探微潜心集成电路新秀,Rising Talent of Integrated Circuits (Inquisitive Dedicated),规则生成：战力第10233（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Benyamin Allahgholizadeh Haghi,探微锋锐集成电路新秀,Rising Talent of Integrated Circuits (Inquisitive Sharp),规则生成：战力第10236（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Blake Ching-Yu Lin,灵动泉石集成电路新秀,Rising Talent of Integrated Circuits (Agile Spring-Stone),规则生成：战力第10256（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Byron Ho,灵动霜刃集成电路新秀,Rising Talent of Integrated Circuits (Agile Frost-Blade),规则生成：战力第10290（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Carrie Wing-Zin Low,厚积潜心集成电路新秀,Rising Talent of Integrated Circuits (Accumulating Dedicated),规则生成：战力第10298（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Changhwan Shin,星槎匠心集成电路新秀,Rising Talent of Integrated Circuits (Star-Raft Craftsmanlike),规则生成：战力第10310（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Chi-Min Chu,潜心驭波集成电路新秀,Rising Talent of Integrated Circuits (Dedicated Wave-Riding),规则生成：战力第10347（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Christopher John White,专精明澈集成电路新锐,Rising Star of Integrated Circuits (Specialist Lucid),规则生成：战力第10385（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Chuang Qian,妙手松风集成电路新锐,Rising Star of Integrated Circuits (Dexterous Pine-Wind),规则生成：战力第10392（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Constantine Sideris,精微逐光集成电路少侠,Young Knight of Integrated Circuits (Precise Light-Chasing),规则生成：战力第10425（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Craig Edward Ives,致远精微集成电路少侠,Young Knight of Integrated Circuits (Aspiring Precise),规则生成：战力第10427（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Daniel Albert Good,灵动玉衡集成电路新秀,Rising Talent of Integrated Circuits (Agile Jade-Balance),规则生成：战力第10445（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Daniel Yeager,霜刃精工集成电路新锐,Rising Star of Integrated Circuits (Frost-Blade Refined),规则生成：战力第10457（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+David B. Lidsky,沉稳云章集成电路新锐,Rising Star of Integrated Circuits (Steady Cloud-Scroll),规则生成：战力第10465（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+David Elliott Williams,泉石厚积集成电路少侠,Young Knight of Integrated Circuits (Spring-Stone Accumulating),规则生成：战力第10472（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Devereaux C. Chen,专精致远集成电路新锐,Rising Star of Integrated Circuits (Specialist Aspiring),规则生成：战力第10504（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+En-Yi Lin,精工泉石集成电路少侠,Young Knight of Integrated Circuits (Refined Spring-Stone),规则生成：战力第10565（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Eung Seok Park,锋锐厚积集成电路少侠,Young Knight of Integrated Circuits (Sharp Accumulating),规则生成：战力第10582（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Hei Kam,妙手竹影集成电路新锐,Rising Star of Integrated Circuits (Dexterous Bamboo-Shadow),规则生成：战力第10709（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Hiu Yung Wong,云章灵动集成电路新锐,Rising Star of Integrated Circuits (Cloud-Scroll Agile),规则生成：战力第10727（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Huifang Qin,驭波灵犀集成电路新秀,Rising Talent of Integrated Circuits (Wave-Riding Insightful),规则生成：战力第10758（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+I-Ru Chen,沉稳星槎集成电路新锐,Rising Star of Integrated Circuits (Steady Star-Raft),规则生成：战力第10777（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jack Yaung,明澈松风集成电路新秀,Rising Talent of Integrated Circuits (Lucid Pine-Wind),规则生成：战力第10798（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jana Van Greunen,精工霜刃集成电路少侠,Young Knight of Integrated Circuits (Refined Frost-Blade),规则生成：战力第10831（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jesse Aaron Richmond,沉稳沧海集成电路新锐,Rising Star of Integrated Circuits (Steady Vast-Sea),规则生成：战力第10862（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Joanna Lai,霜刃匠心集成电路新锐,Rising Star of Integrated Circuits (Frost-Blade Craftsmanlike),规则生成：战力第10911（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Juhwan Yoo,精微驭波集成电路少侠,Young Knight of Integrated Circuits (Precise Wave-Riding),规则生成：战力第10968（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Konstantinos Sarrigeorgidis,沧海致远集成电路少侠,Young Knight of Integrated Circuits (Vast-Sea Aspiring),规则生成：战力第11058（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Kyoungsub Shin,致远灵犀集成电路少侠,Young Knight of Integrated Circuits (Aspiring Insightful),规则生成：战力第11085（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Lars Tatum,探微沉稳集成电路新秀,Rising Talent of Integrated Circuits (Inquisitive Steady),规则生成：战力第11096（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Lisa M. Guerra,精微凝神集成电路少侠,Young Knight of Integrated Circuits (Precise Focused),规则生成：战力第11129（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Lizhi C. Zhong,观澜泉石集成电路少侠,Young Knight of Integrated Circuits (Wave-Watching Spring-Stone),规则生成：战力第11135（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Louis Poblete Alarcon,星槎明澈集成电路新秀,Rising Talent of Integrated Circuits (Star-Raft Lucid),规则生成：战力第11143（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+MIN CHO,厚积锋锐集成电路新秀,Rising Talent of Integrated Circuits (Accumulating Sharp),规则生成：战力第11157（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Manuel Alejandro Monge Osorio,沉稳松风集成电路新锐,Rising Star of Integrated Circuits (Steady Pine-Wind),规则生成：战力第11175（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Marcy J. Ammer,竹影匠心集成电路新秀,Rising Talent of Integrated Circuits (Bamboo-Shadow Craftsmanlike),规则生成：战力第11184（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Marie-Ange Naida Eyoum,明澈竹影集成电路新秀,Rising Talent of Integrated Circuits (Lucid Bamboo-Shadow),规则生成：战力第11189（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Marlene Wan,泉石天工集成电路少侠,Young Knight of Integrated Circuits (Spring-Stone Heavenly-Craft),规则生成：战力第11199（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Matthew Loh Rui Yan,沧海笃行集成电路少侠,Young Knight of Integrated Circuits (Vast-Sea Steadfast),规则生成：战力第11211（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Meisam Honarvar Nazari,妙手泉石集成电路新锐,Rising Star of Integrated Circuits (Dexterous Spring-Stone),规则生成：战力第11237（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Michael Alan Sheets,驭波玄妙集成电路新秀,Rising Talent of Integrated Circuits (Wave-Riding Profound),规则生成：战力第11244（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Michael Mark,探微灵动集成电路新秀,Rising Talent of Integrated Circuits (Inquisitive Agile),规则生成：战力第11255（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Min She,泉石云章集成电路少侠,Young Knight of Integrated Circuits (Spring-Stone Cloud-Scroll),规则生成：战力第11275（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Miodrag M. Potkonjak,致远玄妙集成电路少侠,Young Knight of Integrated Circuits (Aspiring Profound),规则生成：战力第11295（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+My T. T. Le,玉衡锋锐集成电路新秀,Rising Talent of Integrated Circuits (Jade-Balance Sharp),规则生成：战力第11332（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Nathan Pletcher,妙手霜刃集成电路新锐,Rising Star of Integrated Circuits (Dexterous Frost-Blade),规则生成：战力第11356（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Nattapol Damrongplasit,笃行专精集成电路新锐,Rising Star of Integrated Circuits (Steadfast Specialist),规则生成：战力第11358（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ole Bentz,专精笃行集成电路新锐,Rising Star of Integrated Circuits (Specialist Steadfast),规则生成：战力第11402（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Oren Simon Mizrahi,玉衡沉稳集成电路新秀,Rising Talent of Integrated Circuits (Jade-Balance Steady),规则生成：战力第11407（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Pankaj Kalra,厚积沉稳集成电路新秀,Rising Talent of Integrated Circuits (Accumulating Steady),规则生成：战力第11419（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Paul E. Landman,匠心泉石集成电路新锐,Rising Star of Integrated Circuits (Craftsmanlike Spring-Stone),规则生成：战力第11435（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Peng Zheng,霜刃明澈集成电路新锐,Rising Star of Integrated Circuits (Frost-Blade Lucid),规则生成：战力第11450（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Phu D. Hoang,驭波清远集成电路新秀,Rising Talent of Integrated Circuits (Wave-Riding Far-Reaching),规则生成：战力第11463（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ping-Chen Huang,沧海探微集成电路少侠,Young Knight of Integrated Circuits (Vast-Sea Inquisitive),规则生成：战力第11470（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Qing Ji,玉衡灵动集成电路新秀,Rising Talent of Integrated Circuits (Jade-Balance Agile),规则生成：战力第11494（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Rahul C. Shah,专精探微集成电路新锐,Rising Star of Integrated Circuits (Specialist Inquisitive),规则生成：战力第11508（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Reinaldo Vega,清远泉石集成电路少侠,Young Knight of Integrated Circuits (Far-Reaching Spring-Stone),规则生成：战力第11533（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Renu Mehra,精微专精集成电路少侠,Young Knight of Integrated Circuits (Precise Specialist),规则生成：战力第11535（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Rhesa Nathanael,明澈泉石集成电路新秀,Rising Talent of Integrated Circuits (Lucid Spring-Stone),规则生成：战力第11540（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Roy Allen Sutton,致远清远集成电路少侠,Young Knight of Integrated Circuits (Aspiring Far-Reaching),规则生成：战力第11581（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Samir Vahdat Nooshabadi,沧海观澜集成电路少侠,Young Knight of Integrated Circuits (Vast-Sea Wave-Watching),规则生成：战力第11619（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Seungjun Lee,精工玉衡集成电路少侠,Young Knight of Integrated Circuits (Refined Jade-Balance),规则生成：战力第11679（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Seyed Mohammadreza Fatemi,玄妙观澜集成电路新秀,Rising Talent of Integrated Circuits (Profound Wave-Watching),规则生成：战力第11682（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Shawn JiaXiang Sheng,竹影明澈集成电路新秀,Rising Talent of Integrated Circuits (Bamboo-Shadow Lucid),规则生成：战力第11699（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Simone Gambini,天工潜心集成电路少侠,Young Knight of Integrated Circuits (Heavenly-Craft Dedicated),规则生成：战力第11737（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Sriram Balasubramanian,泉石星槎集成电路少侠,Young Knight of Integrated Circuits (Spring-Stone Star-Raft),规则生成：战力第11756（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Stanley Yuan-Shih Chen,妙手玉衡集成电路新锐,Rising Star of Integrated Circuits (Dexterous Jade-Balance),规则生成：战力第11762（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Steven Patrick Bulfer,精微厚积集成电路少侠,Young Knight of Integrated Circuits (Precise Accumulating),规则生成：战力第11777（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Suet-Fei Li,探微精工集成电路新秀,Rising Talent of Integrated Circuits (Inquisitive Refined),规则生成：战力第11787（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Sung Hwan Kim,探微匠心集成电路新秀,Rising Talent of Integrated Circuits (Inquisitive Craftsmanlike),规则生成：战力第11795（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Thomas Rembert,专精观澜集成电路新锐,Rising Star of Integrated Circuits (Specialist Wave-Watching),规则生成：战力第11848（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Tsegereda Esatu,匠心霜刃集成电路新锐,Rising Star of Integrated Circuits (Craftsmanlike Frost-Blade),规则生成：战力第11890（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Tsung-Te Liu,致远妙手集成电路少侠,Young Knight of Integrated Circuits (Aspiring Dexterous),规则生成：战力第11893（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Tufan Coskun Karalar,逐光精微集成电路新锐,Rising Star of Integrated Circuits (Light-Chasing Precise),规则生成：战力第11896（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Varadarajan Vidya,逐光灵犀集成电路新锐,Rising Star of Integrated Circuits (Light-Chasing Insightful),规则生成：战力第11923（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Varghese George,泉石沧海集成电路少侠,Young Knight of Integrated Circuits (Spring-Stone Vast-Sea),规则生成：战力第11924（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Wenting Zhou,驭波妙手集成电路新秀,Rising Talent of Integrated Circuits (Wave-Riding Dexterous),规则生成：战力第11979（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Will Biederman,厚积灵动集成电路新秀,Rising Talent of Integrated Circuits (Accumulating Agile),规则生成：战力第11981（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Wook Koh,玉衡精工集成电路新秀,Rising Talent of Integrated Circuits (Jade-Balance Refined),规则生成：战力第11997（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+WookHyun Kwon,明澈霜刃集成电路新秀,Rising Talent of Integrated Circuits (Lucid Frost-Blade),规则生成：战力第11998（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Xi Zhang,灵动精微集成电路新秀,Rising Talent of Integrated Circuits (Agile Precise),规则生成：战力第12009（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Xin Sun,竹影致远集成电路新秀,Rising Talent of Integrated Circuits (Bamboo-Shadow Aspiring),规则生成：战力第12026（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Xuejue Huang,探微明澈集成电路新秀,Rising Talent of Integrated Circuits (Inquisitive Lucid),规则生成：战力第12042（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yeh-Jiun Tung,潜心凝神集成电路新秀,Rising Talent of Integrated Circuits (Dedicated Focused),规则生成：战力第12074（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yenhao Chen,云章精工集成电路新锐,Rising Star of Integrated Circuits (Cloud-Scroll Refined),规则生成：战力第12078（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yu-Jiu Wang,玄妙逐光集成电路新秀,Rising Talent of Integrated Circuits (Profound Light-Chasing),规则生成：战力第12124（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yuen Hui Chee,妙手精微集成电路新锐,Rising Star of Integrated Circuits (Dexterous Precise),规则生成：战力第12142（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yuhui David Chen,精工精微集成电路少侠,Young Knight of Integrated Circuits (Refined Precise),规则生成：战力第12144（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zachery Jacobson,泉石松风集成电路少侠,Young Knight of Integrated Circuits (Spring-Stone Pine-Wind),规则生成：战力第12164（0.0），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
