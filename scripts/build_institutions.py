@@ -309,7 +309,7 @@ CANON = [
  ("Washington University in St. Louis","圣路易斯华盛顿大学",
   ["Washington University in St Louis"],[]),
  ("University of Missouri","密苏里大学",[],[]),
- ("Texas A&M University","德州农工大学",[],["得克萨斯农工大学","德克萨斯农工大学"]),
+ ("Texas A&M University","德州农工大学",[],["得克萨斯农工大学","德克萨斯农工大学","Texas A&M"]),
  ("University of Texas at Austin","德州大学奥斯汀分校",
   ["University of Texas, Austin","UT Austin"],
   ["得克萨斯大学奥斯汀分校","德克萨斯大学奥斯汀分校","德州大学奥斯汀","UT Austin"]),
@@ -433,7 +433,7 @@ CANON = [
  ("Tencent","腾讯",[],[]),
  ("Baidu","百度",[],[]),
  ("ByteDance","字节跳动",[],[]),
- ("Unisoc","紫光展锐",[],["展锐"]),
+ ("Unisoc","紫光展锐",["Spreadtrum"],["展锐","展讯","Spreadtrum"]),
  ("Rockchip","瑞芯微",[],[]),
  ("Allwinner","全志科技",[],["全志"]),
  ("Amlogic","晶晨半导体",[],["晶晨"]),
@@ -455,7 +455,7 @@ CANON = [
  ("Novosense","纳芯微",[],[]),
  ("Southchip","南芯科技",[],[]),
  ("Yutai Microelectronics","裕太微电子",[],["裕太微"]),
- ("Texas Instruments","德州仪器",[],[]),
+ ("Texas Instruments","德州仪器",[],["TI"]),
  ("Analog Devices","亚德诺半导体",[],["亚德诺"]),
  ("Microchip Technology","微芯科技",["Microchip"],["Microchip"]),
  ("onsemi","安森美",[],[]),
@@ -581,6 +581,20 @@ CANON = [
   ["GIST"],["GIST"]),
  ("National ASIC System Engineering Research Center",
   "国家专用集成电路系统工程技术研究中心",[],[]),
+ # ---- expand14确证小扩围 ----
+ ("National Kaohsiung Normal University","国立高雄师范大学",[],[]),
+ # National Kaohsiung First Univ. of Sci. & Tech. merged into NKUST (2018)
+ ("National Kaohsiung University of Science and Technology","高雄科技大学",
+  ["National Kaohsiung First University of Science and Technology"],
+  ["国立高雄第一科技大学",
+   "National Kaohsiung First University of Science and Technology"]),
+ ("Air Force Research Laboratory","美国空军研究实验室",["AFRL"],["AFRL"]),
+ ("MoSys","MoSys",[],[]),
+ ("Sana Semiconductors","Sana Semiconductors",[],[]),
+ ("AnokiWave","AnokiWave",[],[]),
+ ("National Semiconductor","National Semiconductor",[],[]),
+ ("Kawasaki Microelectronics America","Kawasaki Microelectronics America",
+  [],[]),
 ]
 CANON = [(en, zh, list(dict.fromkeys([en] + subs)),
           list(dict.fromkeys([a for a in [zh, en] + aliases if a])))
@@ -671,7 +685,7 @@ ROLE_AFTER = re.compile(
     r'博士生导师|硕士生导师|研究生导师|教授|副教授|助理教授|讲师|教师|研究员|'
     r'副研究员|助理研究员|研究者|研究人员|工程师|科学家|博士后|主任|院长|副院长|'
     r'校长|副校长|系主任|所长|副所长|负责人|创始人|总裁|副总裁|总经理|董事长|'
-    r'首席|党委书记|党委副书记|主管|课题组成员|组成员|实验室成员|架构师|'
+    r'首席|党委书记|党委副书记|主管|课题组成员|组成员|实验室成员|架构师|协调人|'
     r'\b[Pp]rofessor\b|\b[Rr]esearcher\b|\b[Ss]cientist\b|\b[Ee]ngineer\b|'
     r'\bfaculty\b|\b[Dd]irector\b|\b[Dd]ean\b|\b[Cc]hair\b|\b[Ff]ounder\b|'
     r'\b[Mm]anager\b|\b[Pp]resident\b|\bCEO\b|\bCTO\b|\bVP\b|'
@@ -691,7 +705,7 @@ PAST_BEFORE = re.compile(
     r'\bformerly\b|\bpreviously\b|\bformer\b|\bwas a\b|\bwas an\b|\bwas at\b|'
     r'\bleft\b|\bworked\b', re.I)
 DEGREE_AFTER = re.compile(
-    r'硕士生(?!导师)|博士生(?!导师)|研究生(?!导师)|硕士(?!生导师)|博士(?!后|生导师)|学士|本科|毕业生|校友|在读|学生|'
+    r'硕士生(?!导师)|博士生(?!导师)|研究生(?!导师)|硕士(?!生导师|研究|论文|期间)|博士(?!后|生导师|研究|论文|期间)|学士|本科|毕业生|校友|在读|学生|'
     r'学位|毕业|'
     r'\bPh\.?D\.?\b|\bM\.?S\.?\b|\bB\.?S\.?\b|\balumnus\b|\balumna\b|'
     r'\bgraduate\b|\bstudent\b', re.I)
@@ -868,7 +882,18 @@ def bio_inst(bio_zh, bio_en, occ_zh=None, occ_en=None, tainted=None):
                 not student_current and \
                 not EXPLICIT_BEFORE.search(before_close):
             continue
-        explicit = bool(EXPLICIT_BEFORE.search(before_clause[-16:]))
+        # "（后 X）" = later at X (bare 后 elsewhere is too ambiguous)
+        explicit = bool(EXPLICIT_BEFORE.search(before_clause[-16:])) or \
+            bool(re.search(r'[（(]后\s*$', before_close))
+        # zh sponsored chair ("Texas A&M 大学 ECE 系 TI 模拟工程讲席教授",
+        # "National Semiconductor 杰出教授" at UC Berkeley): the sponsor
+        # named right before 讲席/杰出教授, with the employing university
+        # earlier in the clause, is not the employer
+        if not explicit and \
+                re.search(r'讲席教授|杰出教授', after_clause[:28]) and \
+                re.search(r'大学|学院|系', before_clause[-32:]) and \
+                not re.search(r'大学|学院|University|College', alias):
+            continue
         # role ... at X with a department in between ("director of the
         # Institute ... at FAU Erlangen", "Researcher in the Department
         # ... at Burapha University"); degree words in between disqualify
@@ -885,6 +910,11 @@ def bio_inst(bio_zh, bio_en, occ_zh=None, occ_en=None, tainted=None):
         role = explicit or student_current or bool(role_at) or \
             bool(role_after) or bool(ROLE_BEFORE.search(before_clause[-56:]))
         if not role and re.search(r'博士后在\s*$', before_close):
+            role = True
+        # "列其单位为X" = listed affiliation; a dated listing ("IMS 2020
+        # ...单位为X", superseded by a later one) does not count
+        if not role and re.search(r'单位为\s*$', before_close) and \
+                not re.search(r'20\d\d', before_clause[-24:]):
             role = True
         # 在X研究 counts only when 研究 directly follows the institution
         # (or its lab/center suffix); "收录于X机构典藏，研究方向…" is a
@@ -924,8 +954,8 @@ ZH_DEPT = re.compile(
     r'化学|生物|材料|机械|电气|计算机|软件|自动化|通信|光电|航空|航天|能源|'
     r'环境|土木|建筑|管理|经济|金融|统计|数据|人工智能|网络|微纳电子|电子科学与技术|'
     r'电气工程与计算机科学|电机工程|电子与信息|信息科学与工程|集成电路与系统)学院$')
-ZH_ROLE = (r'(?:教授|教师|研究员|工程师|科学家|主任|院长|校长|负责人|博士后|'
-           r'讲师|总监|经理|总裁|创始人|从事|领导|主持|负责)')
+ZH_ROLE = (r'(?:教授|教师|研究员|研究人员|研究者|工程师|科学家|主任|院长|校长|'
+           r'负责人|博士后|讲师|总监|经理|总裁|创始人|从事|领导|主持|负责)')
 ZH_GENERIC = [
     re.compile(r'(?:现任|现为|转任|起任|后任|任职于|任教于|就职于|供职于|加入|'
                r'隶属于|隶属)([\u4e00-\u9fff]{2,16}?(?:大学|学院|研究所|研究院|'
@@ -946,11 +976,11 @@ EN_GENERIC = [
                r'faculty|[Dd]irector|[Dd]ean|[Cc]hair|[Ff]ounder|[Mm]anager|'
                r'[Pp]resident|CEO|CTO)\b[^.;]{0,40}?\bat (?:the )?'
                r'([A-Z][A-Za-z&.\'-]+(?: [A-Z][A-Za-z&.\'-]+){0,5} '
-               r'(?:University|Institute|College|Laboratories|Labs|'
+               r'(?:University|Institute|College|Laboratories|Laboratory|Labs|Semiconductors|Semiconductor|'
                r'Corporation|Company|GmbH|Inc\.?))\b'),
     re.compile(r'\b(?:joined|joining) (?:the )?'
                r'([A-Z][A-Za-z&.\'-]+(?: [A-Z][A-Za-z&.\'-]+){0,5} '
-               r'(?:University|Institute|College|Laboratories|Labs|'
+               r'(?:University|Institute|College|Laboratories|Laboratory|Labs|Semiconductors|Semiconductor|'
                r'Corporation|Company|GmbH|Inc\.?))\b'),
 ]
 ALIAS_TO_EN = {}
