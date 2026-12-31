@@ -102,11 +102,11 @@ h1{letter-spacing:.02em}
   <p class="tag">祖师在上、世代分层、学生按毕业年份时序排列；悬停一位学者，整条血脉（祖先链+子孙链）点亮；点击姓名以他为根重绘族谱。
   <span id="edgeCount"></span></p>
   <div class="stats" id="stats"></div>
+  <p class="page-purpose">本页是<b>师承树</b>：祖师在上的世代全景，还能查两人是否同源、IC 圈六度有多小。想以某人为中心看合作者去「谱系图」，想看榜单去「排名」。<br><span class="meta">The Tree: generational panorama, common-ancestor finder and six-degrees measurement.</span></p>
   <nav class="nav">
     <a href="index.html">谱系图 / Graph</a>
-    <a href="tree.html" class="on">族谱 / Tree</a>
+    <a href="tree.html" class="on">师承树 / Tree</a>
     <a href="rankings.html">排名 / Rankings</a>
-    <a href="rankings.html#fun">趣味榜 / Fun boards</a>
   </nav>
 </header>
 <div id="boot"><div class="boot-in"><div class="boot-t">正在载入谱系数据… Loading genealogy data…</div><div class="skl" style="width:62%"></div><div class="skl" style="width:88%"></div><div class="skl" style="width:45%"></div></div></div>
@@ -187,7 +187,7 @@ document.getElementById("stats").innerHTML=
    [endpoints.size,"族谱内学者 Scholars"],[maxGen+1,"世代层数 Generations"]]
   .map(([n,l])=>`<div class="stat"><b data-count="${n}">${n.toLocaleString()}</b><span>${l}</span></div>`).join("");
 Motion.countStats(document.getElementById("stats"));
-document.getElementById("ruler").innerHTML="<span>世代标尺 Generation ruler：</span>"+
+document.getElementById("ruler").innerHTML="<span>图例 · 世代标尺 Legend：</span>"+
   [...genCounts.entries()].sort((a,b)=>a[0]-b[0]).map(([g,n])=>`<span class="g">第${g}代 G${g} · ${n}</span>`).join("");
 
 // ---- six degrees panel ----
@@ -311,7 +311,7 @@ function nodeHTML(id,depth,edge,hlId,isRoot){
     +`<a class="prof" href="index.html?person=${encodeURIComponent(id)}">人物卡</a>`;
   if(edge&&edge.degree_year)h+=`<span class="chip year">${edge.degree_year} 毕业</span>`;
   if(inst)h+=`<span class="meta">${esc(inst)}</span>`;
-  if(edge&&edge.relation_type&&edge.relation_type!=="phd")h+=`<span class="chip">${esc(edge.relation_type)}</span>`;
+  if(edge&&edge.relation_type&&edge.relation_type!=="phd")h+=`<span class="chip rel">${esc(edge.relation_type)}</span>`;
   if(kids.length)h+=`<span class="meta">学生 ${kids.length} · 后代 ${descCount(id)}</span>`;
   if(edge&&edge.evidence_url)h+=`<a class="ev" href="${esc(edge.evidence_url)}" target="_blank" rel="noopener">[证据]</a>`;
   h+="</div>";
