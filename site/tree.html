@@ -94,15 +94,32 @@ h1{letter-spacing:.02em}
 #tree .card:nth-child(n+4){animation-delay:.18s}
 .result{transition:background var(--dur-fast) var(--ease)}
 @media(max-width:640px){header{padding-top:26px}}
+
+.focus-hero{padding:20px 22px}
+.focus-bar input{font-size:18px;padding:14px 16px;border-width:1.5px}
+.focus-bar input:focus{outline:2px solid var(--accent);outline-offset:1px}
+.examples{display:flex;gap:8px;flex-wrap:wrap;align-items:center;color:var(--muted);font-size:13px;margin-top:4px}
+.examples .ex{padding:5px 13px;border-radius:999px;font-size:13px}
+.examples .browse{margin-left:auto;border-style:dashed}
+.toolbar{margin:0 0 10px}
+.center-card{border:2px solid var(--accent)}
+.row.center{background:var(--hl);border-color:var(--blood);padding:12px 14px}
+.row.center .name{font-size:19px}
+.chip.rel-self{background:var(--accent);color:#fff;font-weight:700}
+.anc-label{color:var(--muted);font-size:12px}
+.sibs{margin-top:10px;font-size:13px;color:var(--muted);line-height:2}
+.sibs .name{font-size:13px;font-weight:600}
+@media(max-width:640px){.focus-bar{flex-direction:column}.focus-bar input,.focus-bar button{width:100%}
+ .examples .browse{margin-left:0}.crumb{line-height:1.9}}
 </style>
 </head>
 <body>
 <header>
   <h1>芯谱族谱 <span class="en">Silicon Genealogy — Family Tree</span></h1>
-  <p class="tag">祖师在上、世代分层、学生按毕业年份时序排列；悬停一位学者，整条血脉（祖先链+子孙链）点亮；点击姓名以他为根重绘族谱。
+  <p class="tag">输入一位学者的名字，族谱就围绕他展开：祖师在上、本人居中、学生徒孙在下（按毕业年份时序）；悬停点亮整条血脉，点击姓名换中心。
   <span id="edgeCount"></span></p>
   <div class="stats" id="stats"></div>
-  <p class="page-purpose">本页是<b>师承树</b>：祖师在上的世代全景，还能查两人是否同源、IC 圈六度有多小。想以某人为中心看合作者去「谱系图」，想看榜单去「排名」。<br><span class="meta">The Tree: generational panorama, common-ancestor finder and six-degrees measurement.</span></p>
+  <p class="page-purpose">本页是<b>师承树</b>：输入名字围绕他展开祖师与学生，还能查两人是否同源、IC 圈六度有多小。想以某人为中心看合作者去「谱系图」，想看榜单去「排名」。<br><span class="meta">The Tree: center on any scholar, plus common-ancestor finder and six-degrees measurement.</span></p>
   <nav class="nav">
     <a href="index.html">谱系图 / Graph</a>
     <a href="tree.html" class="on">师承树 / Tree</a>
@@ -111,6 +128,31 @@ h1{letter-spacing:.02em}
 </header>
 <div id="boot"><div class="boot-in"><div class="boot-t">正在载入谱系数据… Loading genealogy data…</div><div class="skl" style="width:62%"></div><div class="skl" style="width:88%"></div><div class="skl" style="width:45%"></div></div></div>
 <main>
+  <section class="card focus-hero">
+    <h2>输入名字，围绕他展开 <span class="meta">Center the tree on a scholar</span></h2>
+    <p class="note">上方是他的祖师链，中间是本人，下方是学生、徒孙；点任一姓名即可换他为中心。</p>
+    <div class="bar focus-bar">
+      <input id="search" autocomplete="off" placeholder="输入学者名字（中/英文），如 王志华 / Razavi">
+      <button id="randomFocusBtn">🎲 换一位</button>
+    </div>
+    <div class="examples">试试：
+      <button class="ex" data-example="王志华">王志华</button>
+      <button class="ex" data-example="Behzad Razavi">Razavi</button>
+      <button class="ex" data-example="Peter Kinget">Kinget</button>
+      <button class="ex" data-example="池保勇">池保勇</button>
+      <button class="ex browse" id="browseBtn">浏览全部源头谱系 →</button>
+    </div>
+    <div id="results"></div>
+  </section>
+  <div class="bar toolbar">
+    <button id="expandBtn">展开两层</button>
+    <button id="collapseBtn">全部折叠</button>
+    <button id="resetBtn" hidden>← 回到聚焦视图</button>
+  </div>
+  <div class="ruler" id="ruler"></div>
+  <div id="focus"></div>
+  <div id="tree"></div>
+  <div class="pager" id="pager"></div>
   <section class="card reveal-io" id="kin">
     <h2>我俩同源吗？ <span class="meta">Same lineage?</span></h2>
     <p class="note">选两位学者，找最近共同祖师与各自上溯代数，路径逐代点亮；无共同祖师时如实显示，并给出师承+合作图的最短联系路径（六度）。</p>
@@ -131,18 +173,6 @@ h1{letter-spacing:.02em}
     <div class="bar"><button id="randBtn">🎲 随机两人，看几步相连</button></div>
     <div id="randOut"></div>
   </section>
-
-  <div class="bar">
-    <input id="search" autocomplete="off" placeholder="搜索学者定位（中/英文名），如 王志华 / Razavi">
-    <button id="expandBtn">展开两层</button>
-    <button id="collapseBtn">全部折叠</button>
-    <button id="resetBtn" hidden>回到完整族谱</button>
-  </div>
-  <div id="results"></div>
-  <div class="ruler" id="ruler"></div>
-  <div id="focus"></div>
-  <div id="tree"></div>
-  <div class="pager" id="pager"></div>
 </main>
 <footer>精选实质分支，非排名、非完整名单；争议先隐藏后核查。文本版见仓库 docs/text-tree.md；更正通道见 docs/contributing.md。数据 CC BY 4.0。</footer>
 <script src="motion.js"></script>
@@ -298,15 +328,21 @@ document.getElementById("randBtn").onclick=()=>{
 const PAGE=25, KID_PAGE=50;
 let page=0, focusId=null;
 const expanded=new Set(), kidShown=new Map();
+const REL=["本人","学生","徒孙","曾徒孙"];
+function relLabel(d){return REL[d]||("第"+d+"代后代")}
 function nodeHTML(id,depth,edge,hlId,isRoot){
   const p=byId.get(id)||{name:id};
   const kids=kidsOf.get(id)||[];
   const open=expanded.has(id);
   const zh=p.name_zh?`${esc(p.name_zh)}${p.name_zh_type==="transliteration"?"（译）":""} <span class="en">(${esc(p.name)})</span>`:esc(p.name);
   const inst=(edge&&edge.degree_institution)||(p.institutions||[])[0]||"";
-  let h=`<div class="node${isRoot?" root":""}"><div class="row${id===hlId?" hl":""}" id="row-${esc(id)}" data-id="${esc(id)}">`
+  const isCenter=focusId&&id===focusId;
+  const chip=focusId
+    ?`<span class="chip gen${isCenter?" rel-self":""}">${relLabel(depth)}</span>`
+    :`<span class="chip gen">第${depth}代</span>`;
+  let h=`<div class="node${isRoot?" root":""}"><div class="row${id===hlId?" hl":""}${isCenter?" center":""}" id="row-${esc(id)}" data-id="${esc(id)}">`
     +`<button class="tgl${kids.length?"":" leaf"}" data-tgl="${esc(id)}" aria-label="toggle">${open?"−":"+"}</button>`
-    +`<span class="chip gen">第${depth}代</span>`
+    +chip
     +`<button class="name" data-focus="${esc(id)}" title="以他为根重绘族谱">${zh}</button>`
     +`<a class="prof" href="index.html?person=${encodeURIComponent(id)}">人物卡</a>`;
   if(edge&&edge.degree_year)h+=`<span class="chip year">${edge.degree_year} 毕业</span>`;
@@ -335,16 +371,28 @@ function bloodline(id){
 function render(){
   const tree=document.getElementById("tree"), pager=document.getElementById("pager"),
         focus=document.getElementById("focus");
-  document.getElementById("resetBtn").hidden=!focusId;
+  document.getElementById("resetBtn").hidden=!!focusId;
+  document.getElementById("ruler").style.display=focusId?"none":"";
   if(focusId){
     const chain=[focusId]; let cur=focusId; const seen=new Set([cur]);
     while((advOf.get(cur)||[]).length){
       const e=advOf.get(cur)[0]; if(seen.has(e.advisor))break;
       chain.unshift(e.advisor); seen.add(e.advisor); cur=e.advisor;
     }
-    focus.innerHTML=`<div class="card"><div class="crumb">祖师链 Ancestors：`
-      +chain.map((id,i)=>i===chain.length-1?`<b>${esc(nameOf(id))}</b>`:`<button class="name" data-focus="${esc(id)}" style="font-size:14px">${esc(nameOf(id))}</button>`).join(" → ")
-      +`</div>${nodeHTML(focusId,gen.get(focusId)||0,null,focusId,true)}</div>`;
+    const ancLabel=i=>{const up=chain.length-1-i;return up===1?"导师":up===2?"师祖":"祖师"};
+    const sibSet=new Set();
+    for(const e of advOf.get(focusId)||[])
+      for(const k of kidsOf.get(e.advisor)||[])if(k.student!==focusId)sibSet.add(k.student);
+    const sibs=[...sibSet].slice(0,12);
+    focus.innerHTML=`<div class="card center-card">`
+      +(chain.length>1?`<div class="crumb">`+chain.slice(0,-1).map((id,i)=>
+          `<span class="anc-label">${ancLabel(i)}</span> <button class="name" data-focus="${esc(id)}" style="font-size:14px">${esc(nameOf(id))}</button>`).join(" → ")
+        +` →</div>`:`<div class="crumb"><span class="anc-label">谱系源头（库内无导师记录）</span></div>`)
+      +nodeHTML(focusId,0,null,focusId,true)
+      +(sibs.length?`<div class="sibs">同门（同导师）：`+sibs.map(id=>
+          `<button class="name" data-focus="${esc(id)}">${esc(nameOf(id))}</button>`).join(" · ")
+        +(sibSet.size>sibs.length?` 等 ${sibSet.size} 位`:"")+`</div>`:"")
+      +`</div>`;
     tree.innerHTML=""; pager.innerHTML="";
   }else{
     focus.innerHTML="";
@@ -366,11 +414,7 @@ function render(){
     const id=b.dataset.more;
     kidShown.set(id,(kidShown.get(id)||KID_PAGE)+KID_PAGE); render();
   });
-  document.querySelectorAll("[data-focus]").forEach(b=>b.onclick=()=>{
-    focusId=b.dataset.focus; expandDepth(focusId,2); render();
-    const row=document.getElementById("row-"+focusId);
-    if(row)row.scrollIntoView({block:"center",behavior:"smooth"});
-  });
+  document.querySelectorAll("[data-focus]").forEach(b=>b.onclick=()=>setFocus(b.dataset.focus,true));
   document.querySelectorAll(".row").forEach(r=>{
     r.addEventListener("mouseenter",()=>{
       const set=bloodline(r.dataset.id);
@@ -388,13 +432,39 @@ function expandDepth(id,d){
   if(d<0)return; expanded.add(id);
   for(const e of kidsOf.get(id)||[])expandDepth(e.student,d-1);
 }
+let lastFocus=null;
+function setFocus(id,scroll){
+  if(!byId.has(id))return;
+  focusId=id; lastFocus=id;
+  document.getElementById("search").value=nameOf(id);
+  document.getElementById("results").innerHTML="";
+  try{history.replaceState(null,"","?person="+encodeURIComponent(id))}catch(e){}
+  expandDepth(id,2); render();
+  if(scroll){const row=document.getElementById("row-"+id);
+    if(row)row.scrollIntoView({block:"center",behavior:Motion.reduced?"auto":"smooth"});}
+}
+function randomFocus(){
+  const pool=[...kidsOf.keys()].filter(id=>descCount(id)>=20&&(kidsOf.get(id)||[]).length>=3);
+  const pick=pool.length?pool[Math.floor(Math.random()*pool.length)]:roots[0];
+  if(pick)setFocus(pick,false);
+}
+document.getElementById("randomFocusBtn").onclick=randomFocus;
+document.getElementById("browseBtn").onclick=()=>{
+  focusId=null; page=0;
+  try{history.replaceState(null,"",location.pathname)}catch(e){}
+  render();
+  document.getElementById("tree").scrollIntoView({behavior:Motion.reduced?"auto":"smooth"});
+};
+document.querySelectorAll("[data-example]").forEach(b=>b.onclick=()=>{
+  const hit=resolve(b.dataset.example); if(hit)setFocus(hit.id,true);
+});
 document.getElementById("expandBtn").onclick=()=>{
   if(focusId)expandDepth(focusId,2);
   else roots.slice(page*PAGE,(page+1)*PAGE).forEach(r=>expandDepth(r,1));
   render();
 };
 document.getElementById("collapseBtn").onclick=()=>{expanded.clear();kidShown.clear();render()};
-document.getElementById("resetBtn").onclick=()=>{focusId=null;render()};
+document.getElementById("resetBtn").onclick=()=>{lastFocus?setFocus(lastFocus,true):randomFocus()};
 
 const searchEl=document.getElementById("search"), resultsEl=document.getElementById("results");
 searchEl.addEventListener("input",()=>{
@@ -404,17 +474,13 @@ searchEl.addEventListener("input",()=>{
     .sort((a,b)=>descCount(b.id)-descCount(a.id)).slice(0,8);
   resultsEl.innerHTML=hits.map((p,i)=>`<div class="result reveal" style="--i:${i}" data-id="${esc(p.id)}"><b>${esc(nameOf(p.id))}</b>`
     +(p.name_zh?` <span class="meta">(${esc(p.name)})</span>`:"")
-    +` <span class="chip gen">第${gen.get(p.id)??"—"}代</span>`
+    +((advOf.get(p.id)||[]).length?` <span class="meta">导师 ${esc(nameOf(advOf.get(p.id)[0].advisor))}</span>`:"")
     +` <span class="meta">学生 ${(kidsOf.get(p.id)||[]).length} · 后代 ${descCount(p.id)}</span></div>`).join("");
-  resultsEl.querySelectorAll(".result").forEach(r=>r.onclick=()=>{
-    focusId=r.dataset.id; resultsEl.innerHTML=""; searchEl.value=nameOf(focusId);
-    expandDepth(focusId,2); render();
-    const row=document.getElementById("row-"+focusId);
-    if(row)row.scrollIntoView({block:"center",behavior:"smooth"});
-  });
+  resultsEl.querySelectorAll(".result").forEach(r=>r.onclick=()=>setFocus(r.dataset.id,true));
 });
-if(roots.length)expandDepth(roots[0],1);
-render();
+const _qp=new URLSearchParams(location.search).get("person");
+if(_qp&&byId.has(_qp))setFocus(_qp,false);
+else randomFocus();
 }
 Motion.load(["graph-data.js","fun-data.js"],__init);
 </script>
