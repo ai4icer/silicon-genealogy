@@ -1,0 +1,5 @@
+title,venue,year,doi,authors,evidence_url,topic
+23.1 270-to-300GHz Double-Balanced Parametric Upconverter Using Asymmetric MOS Varactors and a Power-Splitting-Transformer Hybrid in 65nm CMOS,ISSCC,2021,10.1109/isscc42613.2021.9365953,Zhiyu Chen; Wooyeol Choi; O Kenneth,https://doi.org/10.1109/isscc42613.2021.9365953,power
+300-GHz Double-Balanced Up-Converter Using Asymmetric MOS Varactors in 65-nm CMOS,JSSC,2022,10.1109/jssc.2022.3171545,Zhiyu Chen; Wooyeol Choi; K. O Kenneth,https://doi.org/10.1109/jssc.2022.3171545,power
+380-GHz Third Harmonic Signal Generation Using Differentially Pumped Varactors in a CMOS Voltage Controlled Oscillator,TCAS-I,2025,10.1109/tcsi.2024.3519170,Zhe Chen; Hongcheng Dong; Zhiyu Chen; Wooyeol Choi; Ji-Xin Chen; Kenneth K. O; Wei Hong,https://doi.org/10.1109/tcsi.2024.3519170,VCO/oscillator
+Design and Analysis of a Coupled-Line-Based Load-Modulated Balanced Amplifier MMIC With Enhanced Bandwidth Performance,TCAS-I,2025,10.1109/tcsi.2024.3489555,Jingyuan Zhang; Weichen Zhao; Baoguo Yang; Xu Yan; Yongxin Guo,https://doi.org/10.1109/tcsi.2024.3489555,analog/mixed-signal
