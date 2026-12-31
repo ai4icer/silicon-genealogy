@@ -67,6 +67,9 @@ h1{letter-spacing:.02em}
 .panel-in{animation:fadeUp .5s var(--ease) both}
 #shortNote{text-align:center;color:var(--muted);font-size:13px;margin:10px auto 0;max-width:820px;line-height:1.7}
 #method .note{max-width:none}
+.msec{margin:0 0 14px}.msec h3{font-size:15px;margin:0 0 6px;color:var(--ink)}
+.msec ul{margin:0;padding-left:20px;color:var(--muted);font-size:14px;line-height:1.75}
+#weights{margin:4px 0 18px}
 @media(max-width:640px){#groups button{padding:8px 12px;font-size:13.5px}
   #groupbar{justify-content:flex-start}#groups{flex:1}}
 </style></head><body>
@@ -94,8 +97,9 @@ h1{letter-spacing:.02em}
 <section class="weights panel" id="inst" hidden></section>
 <section class="weights panel" id="fun" hidden></section>
 <section class="weights panel" id="method" hidden>
-<p class="note" id="note"></p>
+<div id="note"></div>
 <div id="weights"></div>
+<div id="note2"></div>
 </section>
 </main>
 <footer id="foot"></footer>
@@ -125,9 +129,9 @@ const BOARDS=[
 ];
 const WEIGHT_ROWS=[
  ["T1",10,"JSSC · ISSCC · Nature Electronics · IEDM"],
- ["T2",7,"VLSI · DAC · CICC · ESSCIRC · RFIC · IMS · TCAS-I · TMTT · TCAD · TED"],
- ["T3",5,"TCAS-II · SSCL · MWTL · EDL · TVLSI · TBioCAS · A-SSCC · ISCAS · ICCAD · DATE · JEDS"],
- ["T4",3,"TPEL · TIE · TVT · TWC · TCOM · TMC · TCSI · ASP-DAC · OJ-SSCS · Sensors"],
+ ["T2",7,"VLSI · DAC · CICC · ESSCIRC · A-SSCC · RFIC · TCAS-I · TMTT · TCAD · TED"],
+ ["T3",5,"TCAS-II · SSCL · MWTL · EDL · TVLSI · TBioCAS · IMS · TPEL · ICCAD · DATE · JEDS"],
+ ["T4",3,"ISCAS · TIE · TVT · TWC · TCOM · TMC · TCSI · ASP-DAC · OJ-SSCS · IEEE Sensors Journal"],
  ["T5",2,"其他 IEEE Transactions/Letters · 区域 CAS 会（APCCAS/MWSCAS 等）"],
  ["T6",1,"其他同行评议 venue"],
 ];
@@ -156,14 +160,68 @@ board=groupBoards[group]||"weighted";
 const T={
  zh:{short:"口径：库内覆盖计数与加权分，非全生涯记录、非学术质量排名；细节见「口径说明」组。",title:"芯谱排名板块",purpose:"本页是<b>排名</b>：顶会顶刊计数、加权分、h-index 等多榜单（库内覆盖口径）。想看某人的师承与合作去「谱系图」，想看世代全景去「师承树」。",field:"领域筛选",all:"全部领域",unlabeled:"未标注领域",
   stats:[[M.persons,"入图学者"],[M.papers,"入图论文"],[M.venue_tier_papers,"顶会顶刊论文"],[M.advisor_edges,"已证实师承边"]],
-  note:`口径：以下均为库内覆盖——计数与加权分只覆盖图内入图论文（${(M.papers||0).toLocaleString()} 篇，其中顶会顶刊 ${(M.venue_tier_papers||0).toLocaleString()} 篇），学生数只计已核带证据师承边。这不是全生涯发表记录，也不是学术质量排名；同名存疑者不另计。加权分按下方公开分档表计算（T1=10 … T6=1），权重为编辑判断、可复议；专题 Transactions（TPEL/TIE/TVT/TWC 等）分值低表示与 IC 设计核心的相关性低，不表示刊物质量低，跨方向比较请优先看分领域榜。h-index 逐人标注公开来源与采集日期，各数据库口径差异大、勿裸比。领域标签只标有证据者，未标注不等于无方向。角色系数（乘在 venue 权重上，多角色取最高不叠加）：通讯 1.0、一作 1.0、共同一作 0.8、共同通讯 0.8、第二作者 0.5、其他作者 0.3；共同一作/共同通讯标记在公开元数据中普遍缺失，未编造，按普通一作/通讯计。通讯作者来自 OpenAlex is_corresponding 公开标记：入图论文中 DOI 匹配 OpenAlex ${(M.corr_doi_matched||0).toLocaleString()} 篇、其中带通讯标记 ${(M.corr_with_flag||0).toLocaleString()} 篇（覆盖率 ${M.corr_papers?Math.round(1000*(M.corr_with_flag||0)/M.corr_papers)/10:0}%），无标记论文不拿末位冒充通讯、角色系数按作者顺序计，通讯榜因此为下限。官方撤稿/更正按 Crossref updated-by（含 Retraction Watch 数据与出版社声明）逐 DOI 核查（${M.retr_checked_date||"—"} 核查 ${(M.retr_checked||0).toLocaleString()} 篇：已撤稿 ${M.retr_retracted||0} 篇已从计数与加权分剔除、已更正 ${M.retr_corrected||0} 篇保留计数并在人物卡标注官方声明链接；不依据匿名评论、不标记争议作者）。每榜 Top 100，点击姓名跳回谱系图人物卡。`,
+  sections:[
+   ["① 覆盖范围",[
+    `计数与加权分只覆盖图内入图论文（${(M.papers||0).toLocaleString()} 篇，其中顶会顶刊 ${(M.venue_tier_papers||0).toLocaleString()} 篇），是库内覆盖口径。`,
+    "这不是全生涯发表记录，也不是学术质量排名。",
+    "同名存疑者不另计。"]],
+   ["② 加权分怎么算",[
+    "按下方公开分档表计算（T1=10 … T6=1），再乘作者角色系数（见下方角色系数表，多角色取最高不叠加）。",
+    "权重为编辑判断、可复议。",
+    "专题 Transactions（TIE/TVT/TWC 等）分值低表示与 IC 设计核心的相关性低，不表示刊物质量低；跨方向比较请优先看分领域榜。",
+    "共同一作/共同通讯标记在公开元数据中普遍缺失，未编造，按普通一作/通讯计。"]],
+   ["③ 通讯作者",[
+    `来自 OpenAlex is_corresponding 公开标记：入图论文中 DOI 匹配 OpenAlex ${(M.corr_doi_matched||0).toLocaleString()} 篇、其中带通讯标记 ${(M.corr_with_flag||0).toLocaleString()} 篇（覆盖率 ${M.corr_papers?Math.round(1000*(M.corr_with_flag||0)/M.corr_papers)/10:0}%）。`,
+    "无标记论文不拿末位冒充通讯，角色系数按作者顺序计。",
+    "通讯榜因此为下限。"]],
+   ["④ h-index",[
+    "逐人标注公开来源与采集日期。",
+    "各数据库口径差异大、勿裸比。"]],
+   ["⑤ 学生数与领域标签",[
+    "学生数只计已核带证据师承边。",
+    "领域标签只标有证据者，未标注不等于无方向。"]],
+   ["⑥ 诚信记录",[
+    `官方撤稿/更正按 Crossref updated-by（含 Retraction Watch 数据与出版社声明）逐 DOI 核查（${M.retr_checked_date||"—"} 核查 ${(M.retr_checked||0).toLocaleString()} 篇）。`,
+    `已撤稿 ${M.retr_retracted||0} 篇已从计数与加权分剔除；已更正 ${M.retr_corrected||0} 篇保留计数，并在人物卡标注官方声明链接。`,
+    "不依据匿名评论、不标记争议作者。"]],
+   ["⑦ 榜单规则",[
+    "每榜 Top 100。",
+    "点击姓名跳回谱系图人物卡。"]],
+  ],
   head:["#","学者","数值","明细（角色加权/近五年加权/一作通讯加权 · 顶会/顶刊/一作/通讯/近五年/学生 · h）","机构","领域","年份"],
   wTitle:"venue 分档权重表（依据与披露口径见仓库 docs/data-model.md）",
   wHead:["档","分","Venue"],
   foot:"芯谱 Silicon Genealogy · 数据随构建生成 · 中性呈现，不作人品评价"},
  en:{short:"In-library coverage counts and weighted scores — not a full record, not a quality ranking. Details under Method.",title:"Silicon Genealogy Rankings",purpose:"This page is <b>Rankings</b>: leaderboards by top-venue counts, weighted score and h-index (in-library coverage). For one scholar\u2019s lineage see Graph; for the generational panorama see Tree.",field:"Field",all:"All fields",unlabeled:"Unlabeled",
   stats:[[M.persons,"Scholars"],[M.papers,"Papers in library"],[M.venue_tier_papers,"Top-venue papers"],[M.advisor_edges,"Verified advisor edges"]],
-  note:`Method: all figures are in-library coverage. Counts and weighted scores cover only papers in this graph (${(M.papers||0).toLocaleString()} papers, ${(M.venue_tier_papers||0).toLocaleString()} of them top-venue); student counts cover only verified mentorship edges with evidence. This is not a full publication record and not a ranking of academic quality; ambiguous same-name attributions are not separately counted. Weighted score uses the public tier table below (T1=10 … T6=1); weights are editorial judgment, open to revision. Low weights for specialist Transactions (TPEL/TIE/TVT/TWC, etc.) reflect relevance to core IC design, not journal quality — compare within fields first. h-index values carry a public source and collection date per person; databases differ, do not compare bare numbers. Field tags are evidence-based only; unlabeled does not mean directionless. Role coefficients (multiply venue weight; highest role only, no stacking): corresponding 1.0, first 1.0, co-first 0.8, co-corresponding 0.8, second 0.5, other 0.3. Co-first/co-corresponding flags are largely absent from public metadata and are not fabricated; such authors count as ordinary first/corresponding. Corresponding authors come from OpenAlex is_corresponding: ${(M.corr_doi_matched||0).toLocaleString()} in-library papers matched by DOI, ${(M.corr_with_flag||0).toLocaleString()} with a corresponding flag (${M.corr_papers?Math.round(1000*(M.corr_with_flag||0)/M.corr_papers)/10:0}% coverage). Papers without a flag never use last author as a proxy; their role coefficient follows author order, so the corresponding board is a lower bound. Official retractions/corrections are checked per DOI via Crossref updated-by (including Retraction Watch data and publisher notices; checked ${M.retr_checked_date||"—"}, ${(M.retr_checked||0).toLocaleString()} papers: ${M.retr_retracted||0} retracted, excluded from counts and weighted scores; ${M.retr_corrected||0} corrected, kept and labelled with the official notice on profiles; anonymous comments are never used and no author is flagged as disputed). Top 100 per board; click a name to open the profile.`,
+  sections:[
+   ["1. Coverage",[
+    `Counts and weighted scores cover only papers in this graph (${(M.papers||0).toLocaleString()} papers, ${(M.venue_tier_papers||0).toLocaleString()} of them top-venue) — in-library coverage.`,
+    "This is not a full publication record and not a ranking of academic quality.",
+    "Ambiguous same-name attributions are not separately counted."]],
+   ["2. How the weighted score works",[
+    "Venue tier points from the public table below (T1=10 … T6=1), multiplied by the author-role coefficient (table below; highest role only, no stacking).",
+    "Weights are editorial judgment, open to revision.",
+    "Low weights for specialist Transactions (TIE/TVT/TWC, etc.) reflect relevance to core IC design, not journal quality — compare within fields first.",
+    "Co-first/co-corresponding flags are largely absent from public metadata and are not fabricated; such authors count as ordinary first/corresponding."]],
+   ["3. Corresponding authors",[
+    `From OpenAlex is_corresponding: ${(M.corr_doi_matched||0).toLocaleString()} in-library papers matched by DOI, ${(M.corr_with_flag||0).toLocaleString()} with a corresponding flag (${M.corr_papers?Math.round(1000*(M.corr_with_flag||0)/M.corr_papers)/10:0}% coverage).`,
+    "Papers without a flag never use last author as a proxy; their role coefficient follows author order.",
+    "The corresponding board is therefore a lower bound."]],
+   ["4. h-index",[
+    "Each value carries a public source and collection date per person.",
+    "Databases differ — do not compare bare numbers."]],
+   ["5. Students & field tags",[
+    "Student counts cover only verified mentorship edges with evidence.",
+    "Field tags are evidence-based only; unlabeled does not mean directionless."]],
+   ["6. Integrity records",[
+    `Official retractions/corrections are checked per DOI via Crossref updated-by (including Retraction Watch data and publisher notices; checked ${M.retr_checked_date||"—"}, ${(M.retr_checked||0).toLocaleString()} papers).`,
+    `${M.retr_retracted||0} retracted, excluded from counts and weighted scores; ${M.retr_corrected||0} corrected, kept and labelled with the official notice on profiles.`,
+    "Anonymous comments are never used and no author is flagged as disputed."]],
+   ["7. Board rules",[
+    "Top 100 per board.",
+    "Click a name to open the profile."]],
+  ],
   head:["#","Scholar","Value","Detail (role-W/recent-W/first-corr-W · conf/journal/first/corr/recent/students · h)","Institution","Fields","Years"],
   wTitle:"Venue weight tiers (rationale and disclosure: docs/data-model.md)",
   wHead:["Tier","Pts","Venues"],
@@ -177,7 +235,9 @@ function render(){
   `<div class="stat"><b data-count="${n||0}">${(n||0).toLocaleString()}</b><span>${l}</span></div>`).join("");
  if(!render._counted){render._counted=1;Motion.countStats(document.getElementById("stats"))}
  document.getElementById("purpose").innerHTML=t.purpose;
- document.getElementById("note").textContent=t.note;
+ const msec=([h,items])=>`<section class="msec"><h3>${esc(h)}</h3><ul>${items.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></section>`;
+ document.getElementById("note").innerHTML=t.sections.slice(0,2).map(msec).join("");
+ document.getElementById("note2").innerHTML=t.sections.slice(2).map(msec).join("");
  document.getElementById("shortNote").textContent=t.short;
  document.getElementById("fieldLabel").textContent=t.field;
  document.getElementById("foot").textContent=t.foot;

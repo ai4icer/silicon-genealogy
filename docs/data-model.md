@@ -71,9 +71,9 @@
 | 档 | 分 | Venue |
 |---|---|---|
 | T1 旗舰 | 10 | JSSC、ISSCC、Nature Electronics、IEDM |
-| T2 核心 | 7 | VLSI、DAC、CICC、ESSCIRC/ESSERC、RFIC、IMS、TCAS-I、TMTT、TCAD、TED |
-| T3 重要 | 5 | TCAS-II、SSCL、MWTL（原 MWCL）、EDL、TVLSI、TBioCAS、A-SSCC、ISCAS、ICCAD、DATE、JEDS |
-| T4 专题 | 3 | TPEL、TIE、TVT、TWC、TCOM、TMC、TCSI、ASP-DAC、OJ-SSCS、IEEE Sensors Journal |
+| T2 核心 | 7 | VLSI、DAC、CICC、ESSCIRC/ESSERC、A-SSCC、RFIC、TCAS-I、TMTT、TCAD、TED |
+| T3 重要 | 5 | TCAS-II、SSCL、MWTL（原 MWCL）、EDL、TVLSI、TBioCAS、IMS、TPEL、ICCAD、DATE、JEDS |
+| T4 专题 | 3 | ISCAS、TIE、TVT、TWC、TCOM、TMC、TCSI、ASP-DAC、OJ-SSCS、IEEE Sensors Journal |
 | T5 一般 | 2 | 其他 IEEE Transactions/Letters、区域 CAS 会（APCCAS、MWSCAS 等）、BCICTS 等专题会 |
 | T6 其他 | 1 | 其他同行评议期刊/会议（兜底，每篇入库论文都有分） |
 
@@ -90,7 +90,7 @@ A-SSCC/CICC/ISCAS 为 B）。档间比压到约 1.4 倍（考核口径顶级:
 高水平约 5:1，芯谱是申研导航不是考核），避免单篇旗舰碾压多年
 专题积累、也避免专题方向学者被系统性埋没。TCAS-II 为 Express
 Briefs 短文，故低于 TCAS-I 一档；DAC 于 2026-12-30 定版降一档（T1→T2=7），
-VLSI 保持 T2=7 不降；两者均与 ISSCC/JSSC 旗舰档拉开差距。
+VLSI 保持 T2=7 不降；两者均与 ISSCC/JSSC 旗舰档拉开差距。A-SSCC 于 2026-12-31 由 T3 升 T2=7，与 ESSCIRC 同档（亚洲/欧洲固态电路会议对等，清华分级两者同列 A 类）；同日 IMS 由 T2 降 T3=5（IMWS-AMP 标签不动、按原默认档）、ISCAS 由 T3 降 T4=3（顶会计数口径不变，只加权分变）、TPEL 由 T4 升 T3=5。Sensors 档位只含 IEEE Sensors Journal，MDPI 的 Sensors 不入此档。
 
 交叉锚点（2026-12-31 补）：清华大学集成电路学院重要会议评级
 （电子科学与技术、集成电路科学与工程两学科，2023 年修订）顶尖级
@@ -99,7 +99,7 @@ DATE、ISCAS 等，B 类含 ICCAD、ASP-DAC、MICRO、ASPLOS 等。与芯谱
 六档对照：旗舰与 A 类核心（VLSI/CICC/RFIC/A-SSCC/ESSCIRC）位置
 基本吻合，可作高校公开分级的交叉验证；分歧处芯谱不照搬——清华表
 为学院考核口径，ISCAS 列 A、MICRO/ASPLOS 列 B 属学科地盘划分，
-芯谱 ISCAS 置 T3、DAC 置 T2，与圈内实际声望一致（DAC 近年声望
+芯谱 ISCAS 置 T4、DAC 置 T2，与圈内实际声望一致（DAC 近年声望
 下行、ISCAS 为覆盖面广的学会旗舰而非硬通货）。高校分级只作锚点，
 不作赋分依据。
 

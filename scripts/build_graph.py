@@ -230,15 +230,15 @@ TOP_JOURNAL = ["JSSC", "TCAS-I", "TCAS-II", "TMTT", "TCAD", "TED", "TVLSI"]
 # 的相关性低，不表示刊物质量低。加权分 = 库内论文 Σ w(venue)。
 VENUE_TIERS = {
     "T1": (10, ["JSSC", "ISSCC", "Nature Electronics", "IEDM"]),
-    "T2": (7, ["VLSI", "DAC", "CICC", "ESSCIRC", "RFIC", "IMS", "TCAS-I", "TMTT", "TCAD", "TED"]),
-    "T3": (5, ["TCAS-II", "SSCL", "MWTL", "EDL", "TVLSI", "TBioCAS", "A-SSCC", "ISCAS", "ICCAD", "DATE", "JEDS"]),
-    "T4": (3, ["TPEL", "TIE", "TVT", "TWC", "TCOM", "TMC", "TCSI", "ASP-DAC", "OJ-SSCS", "Sensors"]),
+    "T2": (7, ["VLSI", "DAC", "CICC", "ESSCIRC", "A-SSCC", "RFIC", "TCAS-I", "TMTT", "TCAD", "TED"]),
+    "T3": (5, ["TCAS-II", "SSCL", "MWTL", "EDL", "TVLSI", "TBioCAS", "IMS", "TPEL", "ICCAD", "DATE", "JEDS"]),
+    "T4": (3, ["ISCAS", "TIE", "TVT", "TWC", "TCOM", "TMC", "TCSI", "ASP-DAC", "OJ-SSCS", "Sensors"]),
     # T5=2 其他 IEEE Transactions/Letters、区域 CAS 会（APCCAS/MWSCAS 等）
     # T6=1 其他同行评议 venue（兜底，每篇入库论文都有分）
 }
 VENUE_WEIGHT = {v: w for w, vs in VENUE_TIERS.values() for v in vs}
 VENUE_TIER_OF = {v: t for t, (w, vs) in VENUE_TIERS.items() for v in vs}
-# 已识别的专题 Transactions（T4 明列 + T5 兜底识别，供后续补论文入图）
+# 已识别的专题 Transactions（TPEL 现 T3，其余 T4 明列 + T5 兜底识别，供后续补论文入图）
 SPECIALIST_TRANS = ["TPEL", "TIE", "TVT", "TWC", "TCOM", "TSP", "TPDS", "TMC",
                     "TCSI", "TAES", "TAP", "TGRS", "TITS", "TSG", "TII", "TMECH",
                     "TNANO", "TUFFC", "TEMC", "TNET", "TIFS", "TKDE", "TSE"]
@@ -287,7 +287,7 @@ _VENUE_ALIASES = [
     (r"transactions on mobile computing|^tmc$", "TMC"),
     (r"transactions on computational social systems|^tcsi$|transactions on circuits and systems i.*regular papers", "TCSI"),
     (r"open journal of the solid-state circuits society|^oj-sscs$", "OJ-SSCS"),
-    (r"sensors journal|^sensors$", "Sensors"),
+    (r"ieee sensors journal|sensors journal", "Sensors"),  # 只含 IEEE Sensors Journal，MDPI Sensors 不入此档
     (r"transactions on communications|^tcom$", "TCOM"),
     (r"transactions on signal processing|^tsp$", "TSP"),
     (r"transactions on parallel and distributed systems|^tpds$", "TPDS"),
