@@ -170,6 +170,13 @@ CANON = [
  ("IIT Delhi","印度理工学院德里分校",["Indian Institute of Technology Delhi"],
   ["Indian Institute of Technology Delhi"]),
  ("Indian Institute of Science","印度科学研究所",["IISc"],["IISc"]),
+ ("IIT Kanpur","印度理工学院坎普尔分校",
+  ["Indian Institute of Technology Kanpur"],
+  ["Indian Institute of Technology Kanpur"]),
+ ("Universiti Malaya","马来亚大学",["University of Malaya"],
+  ["University of Malaya"]),
+ ("Burapha University","泰国东方大学",[],["泰国东方大学"]),
+ ("Vango Technologies","杭州万高科技",[],["万高科技"]),
  # ---- Europe ----
  ("Politecnico di Milano","米兰理工大学",[],[]),
  ("Politecnico di Torino","都灵理工大学",[],[]),
@@ -214,7 +221,8 @@ CANON = [
   ["University of the Armed Forces Munich"],["慕尼黑联邦国防大学"]),
  ("FAU Erlangen-Nürnberg","埃尔朗根-纽伦堡大学",
   ["Friedrich-Alexander-Universitaet","University of Erlangen"],
-  ["Friedrich-Alexander-Universität","University of Erlangen-Nuremberg"]),
+  ["Friedrich-Alexander-Universität","University of Erlangen-Nuremberg",
+   "FAU Erlangen"]),
  ("IHP","IHP",["Leibniz Institute for High Performance Microelectronics"],
   ["莱布尼茨高性能微电子研究所"]),
  ("Fraunhofer Institute","弗劳恩霍夫研究所",["Fraunhofer"],["Fraunhofer","弗劳恩霍夫"]),
@@ -652,7 +660,7 @@ ROLE_AFTER = re.compile(
     r'博士生导师|硕士生导师|研究生导师|教授|副教授|助理教授|讲师|教师|研究员|'
     r'副研究员|助理研究员|研究者|研究人员|工程师|科学家|博士后|主任|院长|副院长|'
     r'校长|副校长|系主任|所长|副所长|负责人|创始人|总裁|副总裁|总经理|董事长|'
-    r'首席|党委书记|党委副书记|主管|'
+    r'首席|党委书记|党委副书记|主管|课题组成员|组成员|实验室成员|架构师|'
     r'\b[Pp]rofessor\b|\b[Rr]esearcher\b|\b[Ss]cientist\b|\b[Ee]ngineer\b|'
     r'\bfaculty\b|\b[Dd]irector\b|\b[Dd]ean\b|\b[Cc]hair\b|\b[Ff]ounder\b|'
     r'\b[Mm]anager\b|\b[Pp]resident\b|\bCEO\b|\bCTO\b|\bVP\b|'
@@ -662,8 +670,10 @@ ROLE_BEFORE = re.compile(
     r'后任|后转|转入|转至|后于|任职|任教|兼职|兼任|'
     r'\b[Pp]rofessor\b|\b[Rr]esearcher\b|\b[Ss]cientist\b|\b[Ee]ngineer\b|'
     r'\bfaculty\b|\b[Dd]irector\b|\b[Dd]ean\b|\b[Cc]hair\b|\b[Ff]ounder\b|'
-    r'\b[Mm]anager\b|\b[Pp]resident\b|\bjoined\b|\bjoining\b|\bCEO\b|\bCTO\b')
-EXPLICIT_BEFORE = re.compile(r'现任|现为|转任|起任|后任|后转|转入|转至|后于|加入|任职于|任教于|就职于|供职于|目前任职')
+    r'\b[Mm]anager\b|\b[Pp]resident\b|\bjoined\b|\bjoining\b|\bCEO\b|\bCTO\b|'
+    r'\baffiliated with\b|\bmember of\b|\bnow with\b|\bnow at\b|'
+    r'\bcurrently at\b|\bcurrently with\b')
+EXPLICIT_BEFORE = re.compile(r'现任|现为|转任|起任|后任|后转|转入|转至|后于|加入|任职于|任教于|就职于|供职于|目前任职|现隶属|现任职|现就职|目前隶属')
 PAST_BEFORE = re.compile(
     r'曾任职于|曾任职|曾任|曾在|曾为|曾经|曾就职|曾隶属|曾加入|此前|之前|原任|'
     r'前任|离开|生前|早期在|'
@@ -725,7 +735,7 @@ def _tainted_institutions(text, occ=None):
         before = text[max(0, start - 64):start]
         before_close = text[max(0, start - 16):start]
         after = text[end:end + 28]
-        if re.search(r'现任|现为|转任|起任|后任|任职于|任教于|就职于|供职于|'
+        if re.search(r'现任|现为|转任|起任|后任|任职于|任教于|就职于|供职于|现隶属|现任职|'
                      r'(?<!曾)加入', before_close):
             rescued.add(en)
         if re.search(r'曾任职于|曾任职|曾在|曾为|曾加入|曾就职|曾隶属|此前任|'
@@ -761,8 +771,24 @@ def bio_inst(bio_zh, bio_en, occ_zh=None, occ_en=None, tainted=None):
     offset = len(bio_zh or '') + 1
     occurrences = occ_zh + [(a + offset, b + offset, en, al)
                              for a, b, en, al in occ_en]
+    # dual "affiliated with X and Y" in one clause: primary is ambiguous,
+    # skip those occurrences (存疑不并); a separate explicit role elsewhere
+    # for the same institution still counts via its own occurrence
+    affil_skip = set()
+    for m in re.finditer(r'affiliated with', text, re.I):
+        clause_end = len(text)
+        for sep in ('。', '；', ';', '.'):
+            i = text.find(sep, m.end())
+            if i >= 0:
+                clause_end = min(clause_end, i)
+        span = [(st, en) for st, en_, en, _al in occurrences
+                if m.end() <= st < clause_end and st - m.end() <= 64]
+        if len({en for _st, en in span}) >= 2:
+            affil_skip.update(st for st, _en in span)
     cands = []  # (tier, position-key, en)
     for start, end, en, alias in occurrences:
+        if start in affil_skip:
+            continue
         if en in tainted:
             continue
         before = text[max(0, start - 96):start]
@@ -791,17 +817,55 @@ def bio_inst(bio_zh, bio_en, occ_zh=None, occ_en=None, tainted=None):
                      r'researcher)', before_clause[-32:] + after_clause[:14],
                      re.I):
             continue
+        # current-student affiliation (在读) counts as current institution,
+        # unlike a degree institution (毕业/学位) or a stale entry-year
+        # record (20XX级 / 20XX-entry, 存疑不并). Past guard above already
+        # excludes formerly/was-a-student mentions.
+        clause = before_clause + after_clause
+        stale_student = bool(re.search(
+            r'20\d\d\s*级|20\d\d年入学|\b20\d\d[- ]entry\b|'
+            r'\bentered in 20\d\d\b|\bclass of 20\d\d\b|'
+            r'20\d\d\s*年简介|\b20\d\d bio\b', clause, re.I))
+        stu_zh = re.search(
+            r'博士研究生|博士生(?!导师)|硕士研究生|研究生(?!导师)|'
+            r'博士候选人|博士课程学生', after_clause[:28])
+        student_current = bool(
+            not stale_student and (
+                (stu_zh and not re.search(
+                    r'毕业|学位|（20\d\d）|\(20\d\d\)',
+                    after_clause[:stu_zh.end() + 8]))
+                or re.search(
+                    r'\b(?:student|candidate|doctoral researcher|'
+                    r'student researcher|graduate researcher)\b'
+                    r'[^.;]{0,72}\bat\s+(?:the\s+)?$',
+                    before_clause[-96:], re.I)))
         # degree guard: degree token right after the institution, or
         # 毕业于/degree-from right before it; a role word before the
         # degree token (X大学教授，Y大学博士) still qualifies X.
         deg = DEGREE_AFTER.search(after_clause[:20])
         role_after = ROLE_AFTER.search(after_clause)
-        if deg and not (role_after and role_after.start() < deg.start()):
+        if deg and not student_current and \
+                not (role_after and role_after.start() < deg.start()):
             continue
-        if DEGREE_BEFORE.search(before_clause[-40:]) and not EXPLICIT_BEFORE.search(before_close):
+        if DEGREE_BEFORE.search(before_clause[-40:]) and \
+                not student_current and \
+                not EXPLICIT_BEFORE.search(before_close):
             continue
         explicit = bool(EXPLICIT_BEFORE.search(before_clause[-16:]))
-        role = explicit or bool(role_after) or bool(ROLE_BEFORE.search(before_clause[-56:]))
+        # role ... at X with a department in between ("director of the
+        # Institute ... at FAU Erlangen", "Researcher in the Department
+        # ... at Burapha University"); degree words in between disqualify
+        role_at = re.search(
+            r'\b(?:professor|researcher|scientist|engineer|director|'
+            r'dean|chair|founder|manager|president|faculty|architect)\b'
+            r'[^.;]{0,80}\bat\s+(?:the\s+)?$',
+            before_clause[-112:], re.I)
+        if role_at and re.search(
+                r'\b(?:ph\.?d|degree|graduated|earned|received|'
+                r'formerly|previously)\b', role_at.group(0), re.I):
+            role_at = None
+        role = explicit or student_current or bool(role_at) or \
+            bool(role_after) or bool(ROLE_BEFORE.search(before_clause[-56:]))
         if not role and re.search(r'(在|于)\s*$', before_close) and \
                 re.search(r'从事|领导|主持|负责|任', after_clause[:28]):
             role = True
