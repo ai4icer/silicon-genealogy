@@ -1,0 +1,26 @@
+name,name_zh,name_zh_type,evidence_url,evidence_note
+Xiaofan Chen,陈晓凡,native,https://www.bnrist.tsinghua.edu.cn/info/1190/3541.htm,清华大学信息国家研究中心官方人物页以「陈晓凡」著录，页面载其宽带Doherty功率放大器与微波毫米波集成电路方向并列X. Chen等Doherty/GaN PA论文，机构、方向与论文作者链一致；来源类型：大学官方人物页
+Tsu-Jae King Liu,劉金智潔,native,https://en.wikipedia.org/wiki/Tsu-Jae_King_Liu,页面在英文名后以「Chinese: 劉金智潔」著录汉字本名并保留繁体，页面载其UC Berkeley工学院与新型半导体器件经历，机构与器件方向一致；来源类型：百科人物页
+Yaoyu Li,李瑶玉,native,https://www.sic.tsinghua.edu.cn/info/1060/1860.htm,清华大学集成电路学院官方新闻页在ISSCC 2024低温CMOS双量子比特接口芯片组参与研究生中著录「李瑶玉」，英文检索显示Yaoyu Li为清华cryo-CMOS团队成员并参与同一芯片组，机构与项目一致；来源类型：大学官方新闻页
+Tian Tian,田甜,native,https://www.sic.tsinghua.edu.cn/info/1060/1860.htm,同一清华官方新闻页在ISSCC 2024低温CMOS芯片组参与研究生中著录「田甜」，英文检索显示Tian Tian与Yaoyu Li同属清华cryo-CMOS团队并共同署名量子接口芯片组工作，机构、项目与共同作者一致；来源类型：大学官方新闻页
+Yue Li,李越,native,https://oa.ee.tsinghua.edu.cn/~liyue/chinese.html,清华大学电子工程系个人主页以「李越」著录并载毫米波与太赫兹天线系统及片上天线方向，英文检索定位Yue Li为清华电子系毫米波阵列方向并与197GHz辐射阵列相符，机构与方向一致；来源类型：大学官方个人主页
+Shulin Zeng,曾书霖,native,https://www.eet-china.com/mp/a408555.html,电子工程专辑报道以「曾书霖」著录并称其为清华大学电子工程系博士与博士后，文中载其FPGA软硬协同、AI加速器与模型量化经历，机构与量化加速方向一致；来源类型：行业媒体人物报道
+Peng Yao,姚鹏,native,https://www.bnrist.tsinghua.edu.cn/info/1108/1944.htm,清华大学信息国家研究中心中文新闻页著录清华微电子所博士生姚鹏为Nature忆阻器卷积神经网络论文第一作者，清华忆阻器存算一体方向与RRAM CIM线索一致；来源类型：高校官方中文新闻页
+Bowen Zhang,张博文,native,https://beta.iopscience.iop.org/article/10.1088/1674-1056/ae1f7d,Chinese Physics B论文页直接著录Bowen Zhang（张博文），西安电子科技大学微电子学院GaN-on-Si射频开关器件论文且与Mengdi Li同篇；来源类型：期刊论文页
+Mengdi Li,李萌迪,native,https://beta.iopscience.iop.org/article/10.1088/1674-1056/ae1f7d,Chinese Physics B论文页直接著录Mengdi Li（李萌迪），西安电子科技大学GaN-on-Si器件方向且与Bowen Zhang同篇及多篇西电GaN论文共同署名；来源类型：期刊论文页
+Jiale Du,杜佳乐,native,https://cpb.iphy.ac.cn/en/article/pdf/preview/10.1088/1674-1056/ac1414.pdf,Chinese Physics B论文直接著录Jiale Du（杜佳乐），西安电子科技大学AlGaN/GaN HEMT论文且同组作者含Xiaohua Ma与Yue Hao；来源类型：期刊论文页
+Qichun Liu,刘其春,native,https://www.sic.tsinghua.edu.cn/info/1060/1860.htm,清华大学集成电路学院中文新闻页著录低温CMOS量子计算单元接口芯片组项目参与人员刘其春高级工程师并载ISSCC 2024 cryo-CMOS量子接口芯片论文，低温CMOS量子测控工作一致；来源类型：高校官方中文新闻页
+Yue Wu,吴悦,native,https://repository.um.edu.mo/handle/10692/157467,澳门大学学者库专利页著录发明人吴悦、彭亚涛、殷俊、马许愿、麦沛然，澳门大学压控谐振器与频率合成器专利且合作者与VCO论文的Yatao Peng、Jun Yin、Pui-In Mak一致；来源类型：大学学者库专利著录页
+Huihua Li,李慧华,native,https://repository.um.edu.mo/handle/10692/157585,澳门大学学者库专利页著录发明人李慧华、马乔博、江洋、罗文基、麦沛然、马许愿，澳门大学双路径电源变换器专利且合作者与DC-DC转换器论文的Qiaobo Ma、Yang Jiang、Pui-In Mak一致；来源类型：大学学者库专利著录页
+Nick Nianxiong Tan,谭年熊,native,https://ic.zju.edu.cn/cdgmjcdlsjyjs_54634/list.htm,浙江大学集成电路学院超大规模集成电路设计研究所页面著录谭年熊教授、研究方向模拟/混合集成电路设计、邮箱ntan@zju.edu.cn，浙大VLSI研究所模拟混合信号教授身份与温度传感器方向一致；来源类型：高校官方师资页
+Zhigang Mao,毛志刚,native,http://faculty.sjtu.edu.cn/maozhigang,上海交通大学教师中文主页著录「毛志刚」及邮箱maozhigang@sjtu.edu.cn，主页列CGRA相关论文，与交大CGRA作者Zhigang Mao的机构、邮箱与方向一致；来源类型：高校教师主页
+Yilin Chen,陈怡霖,native,https://cpb.iphy.ac.cn/en/article/pdf/preview/10.1088/1674-1056/acd8a1.pdf,Chinese Physics B论文PDF中英双著作者名「Yilin Chen(陈怡霖)」，论文为InAlN/GaN HEMT射频功率性能，单位西安电子科技大学，与GaN HEMT线索一致；来源类型：期刊论文PDF
+Siyu Liu,刘思雨,native,https://iopscience.iop.org/article/10.1088/1674-1056/acd8a5/meta,Chinese Physics B/IOP文章页中英双著作者名「Si-Yu Liu (刘思雨)」，论文为AlN/GaN HEMT，单位西安电子科技大学微电子学院，与图内GaN HEMT线索一致；来源类型：期刊文章页
+Yanrong Cao,曹艳荣,native,https://cpb.iphy.ac.cn/en/article/pdf/preview/10.1088/1674-1056/ac11e4.pdf,Chinese Physics B论文PDF中英双著作者名「Yan-Rong Cao(曹艳荣)」，论文主题为AlGaN/GaN HEMT重离子辐照界面陷阱，单位西安电子科技大学，与GaN辐照线索完全一致；来源类型：期刊论文PDF
+Milin Zhang,张沕琳,native,https://web.ee.tsinghua.edu.cn/zhangmilin/zh_CN/yjfx/2065/content/1460.htm,清华大学电子工程系教师中文主页标题著录「张沕琳」，主页论文列表含crystal-less all-digital IR-UWB transmitter的JSSC 2024论文且M. Zhang为通讯作者，与crystal-less TX线索一致；来源类型：高校教师中文主页
+Kea-Tiong Tang,鄭桂忠,native,https://ai.site.nthu.edu.tw/var/file/206/1206/img/3850/252807324.pdf,國立清華大學資料以「鄭桂忠」為標題並並列Kea-Tiong (Samuel) Tang，同頁載明其為電機工程學系教授且研究仿神經電路與系統，繁体原样保留；来源类型：大学公开资料
+Anyi Tian,田安宜,native,https://www.ssc.p.isct.ac.jp/news/page/4/,東京科學大學岡田研究室新聞著錄「田 安宜（Anyi Tian）」，岡田研究室成員且與其相控陣AiP論文的機構與團隊一致；来源类型：研究室官方新闻页
+Hailong Yao,姚海龙,native,https://asic-skl.fudan.edu.cn/b8/70/c29456a309360/page.htm,复旦大学讲座页著录报告人「姚海龙（清华大学）」讲微流控生物芯片EDA且同页英文简介作Hailong Yao并述清华博士与microfluidic biochips的CAD方向，机构与方向同页对应确认同人；来源类型：高校讲座页
+Jingshu Guo,郭静姝,native,https://iopscience.iop.org/article/10.1088/1674-1056/acd8a5/meta,Chinese Physics B 2023年AlN/GaN HEMT论文作者表著录「Jing-Shu Guo (郭静姝)」，单位为西安电子科技大学微电子学院宽禁带半导体技术重点实验室，GaN HEMT方向与西电机构一致确认同人；来源类型：期刊论文作者著录
+Taikun Ma,马泰坤,native,https://thurid.lib.tsinghua.edu.cn/scholar/dissertation/653324,清华大学学位论文库池保勇指导论文列表著录「马泰坤（集成电路学院博士）2022年」论文题为毫米波4D成像和通信赋能雷达收发机芯片关键技术研究、关键词含毫米波雷达与混合型锁相环，该页未著录英文名，同人靠清华集成电路学院加导师池保勇加FMCW雷达方向与英文论文Taikun Ma三重对应确认；来源类型：高校学位论文库
+Yaqian Sun,孙雅倩,native,https://thurid.lib.tsinghua.edu.cn/scholar/dissertation/653324,同一清华学位论文库列表著录「孙雅倩（集成电路学院博士）2025年」导师池保勇、论文题为硅基高密度低抖动频率源关键技术研究、关键词含振荡器多核耦合相位噪声锁相环亚采样，该页未著录英文名，同人靠清华集成电路学院加导师池保勇加频率源与PLL方向与英文论文Yaqian Sun对应确认；来源类型：高校学位论文库
