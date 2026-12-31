@@ -92,6 +92,17 @@ A-SSCC/CICC/ISCAS 为 B）。档间比压到约 1.4 倍（考核口径顶级:
 Briefs 短文，故低于 TCAS-I 一档；DAC 于 2026-12-30 定版降一档（T1→T2=7），
 VLSI 保持 T2=7 不降；两者均与 ISSCC/JSSC 旗舰档拉开差距。
 
+交叉锚点（2026-12-31 补）：清华大学集成电路学院重要会议评级
+（电子科学与技术、集成电路科学与工程两学科，2023 年修订）顶尖级
+为 IEDM、ISSCC、DAC，A 类含 VLSI、CICC、RFIC、A-SSCC、ESSCIRC、
+DATE、ISCAS 等，B 类含 ICCAD、ASP-DAC、MICRO、ASPLOS 等。与芯谱
+六档对照：旗舰与 A 类核心（VLSI/CICC/RFIC/A-SSCC/ESSCIRC）位置
+基本吻合，可作高校公开分级的交叉验证；分歧处芯谱不照搬——清华表
+为学院考核口径，ISCAS 列 A、MICRO/ASPLOS 列 B 属学科地盘划分，
+芯谱 ISCAS 置 T3、DAC 置 T2，与圈内实际声望一致（DAC 近年声望
+下行、ISCAS 为覆盖面广的学会旗舰而非硬通货）。高校分级只作锚点，
+不作赋分依据。
+
 披露口径（随榜展示）：加权分是库内覆盖口径、非全生涯统计；权重
 为编辑判断、可复议，不代表论文质量排名。专题 Transactions
 （TPEL/TIE/TVT/TWC 等）分值低表示与 IC 设计核心的相关性低，
