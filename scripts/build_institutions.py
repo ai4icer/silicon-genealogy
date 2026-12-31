@@ -99,10 +99,15 @@ CANON = [
  ("Macau University of Science and Technology","澳门科技大学",[],[]),
  ("Macao Polytechnic University","澳门理工大学",["Macau Polytechnic University"],[]),
  ("National Taiwan University","国立台湾大学",[],["台湾大学"]),
- ("National Tsing Hua University","清华大学（台湾）",[],["国立清华大学","National Tsing Hua"]),
+ # expand17: 台湾清华大学/清华大学（新竹） are NTHU, not Beijing Tsinghua;
+ # the longer alias occurrence drops the contained 清华大学 occurrence
+ ("National Tsing Hua University","清华大学（台湾）",[],
+  ["国立清华大学","National Tsing Hua","台湾清华大学",
+   "清华大学（新竹）","清华大学(新竹)"]),
  ("National Yang Ming Chiao Tung University","阳明交通大学",
   ["National Chiao Tung University","National Chiao-Tung University"],
-  ["国立阳明交通大学","国立交通大学","National Chiao Tung","NYCU"]),
+  ["国立阳明交通大学","国立交通大学","National Chiao Tung","NYCU",
+   "台湾交通大学","台湾阳明交通大学"]),
  ("National Cheng Kung University","国立成功大学",[],["成功大学"]),
  ("National Central University","国立中央大学",[],[]),
  ("National Sun Yat-sen University","台湾中山大学",[],["国立中山大学"]),

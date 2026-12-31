@@ -1,0 +1,969 @@
+# h-index expand17 (2026-12-31)
+
+- 基线：`data/hindex.csv` 主表 1,798 人（HEAD a968b14，graph persons 15,520）。候选 1,100 人（尚无 h 者按战力序，排除既有 h 与历批留空已尝试者）。结果：填上 **149 人**，留空 **951 人**，限流未检索 0 人。输出 `data/hindex_expand17.csv`，date 统一 2026-12-31，按战力名次排序。并入主表后覆盖 1947 人。
+- 来源分布：exaly 80、alphaXiv 26、官方/机构/个人页等其他 25、AD Scientific Index 9、Bohrium 4、ScienceDirect/Scopus 4、Research.com 1。混合口径不可裸比：Scholar 系通常高于 exaly 系；Research.com 为 D-index 学科 h，label 已明标；过期/碎片/合作者页间接数值逐行 label 标注 caution。
+- 方法：逐人公开源检索，串行一次一查；仅机构/方向/论文量与图内一致时填，同名存疑/合并/碎片留空；source_url 逐字抄检索结果，h 须可见才填。未用 Magpie（数值须逐页核实，模型线索不作证据，token 0）。OpenAlex 共享额度仍 0、无 key，未批量调用。
+
+## Top 5（本批新高）
+
+1. Frede Blaabjerg — h=191
+2. James M. Tour — h=183
+3. Chunting Chris Mi — h=100
+4. Cyrill Stachniss — h=96
+5. Dragan Maksimović — h=96
+
+## 留空名单（951 人）
+
+已检索但无可隔离的作者级 h（同名/合并/碎片或无记录），下轮候选排除本名单：
+
+- Hongzhi Wu
+- Liping Zhong
+- Xiongshi Luo
+- Xuxu Cheng
+- Yangyi Zhang
+- Weitao Wu
+- Xinkuang Geng
+- Jun-Suk Bang
+- Barosaim Sung
+- Soo-Min Lee
+- Dongha Lee
+- Pingyi Cai
+- Taiyang Fan
+- Wonjun Jung
+- Ik-Hwan Kim
+- Catherine Wang
+- Takahiro Nomiyama
+- Wenbo Xiao
+- Seki Kim
+- Byoungjoong Kang
+- Ilhoon Jang
+- Yongil Kwon
+- Sunkwon Kim
+- Jongpil Cho
+- Taejin Jang
+- Seungchan Park
+- Ao Liu
+- Moo-Yeol Choi
+- Xuewei You
+- Youngmin Kim
+- Erjing Luo
+- Kwonwoo Kang
+- Sinyoung Kim
+- Honggul Han
+- Chanho Kim
+- Younghwan Choo
+- Kwangmin Lim
+- DongHoon Jung
+- Chilun Lo
+- Jongsoo Lee
+- Youngsea Cho
+- Sodam Ju
+- Yunji Hong
+- Jihoon Lim
+- Inhwan Cho
+- Myungjin Lee
+- Bojun Hu
+- Anna Yu
+- Qijin Deng
+- Sungung Kwak
+- Sung-Ung Kwak
+- Seokwon Lee
+- Woongki Min
+- Sangho Kim
+- Jihoon Lee
+- Junhyeong Kim
+- Sumin Kang
+- Chiyoung Ahn
+- Hyukjun Sung
+- Sungyoub Jung
+- Young-Ho Jung
+- Yan Zeng
+- Hongchang Qiao
+- Kun Zhang
+- Geunhaeng Lee
+- Jaekwon Kim
+- Ziheng Wang
+- Zhaojun Ni
+- Shuya Ji
+- Zijing Niu
+- Yong Wu
+- Francisco Javier Hernandez Santiago
+- Wenkang Luo
+- Hyungjong Ko
+- Ruixian Zhang
+- Taehyun Kwon
+- Seongyoung Ryu
+- Sewhan Na
+- Kangjoo Kim
+- Uijong Song
+- Hyun-Wook Lim
+- Yanghoon Lee
+- Hyeonuk Son
+- Jong-Hyun Jang
+- Jiyoung Lee
+- Joohan Kim
+- Beomkon Kim
+- Tingting Zhang
+- Gyusik Kim
+- Wenhan Guan
+- Jiayao Li
+- Seungyoung Bae
+- Susie Kim
+- Woosik Kim
+- Jeongkwang Lee
+- Jae-Young Ko
+- Hyeokju Na
+- Hoon Kang
+- Sukjin Jung
+- Fuxuan Li
+- Mengshuo Zhang
+- Jaekeun Lee
+- Zhenyu Yao
+- Seong-Eun Cho
+- Chaorong Wang
+- Junhua Zhu
+- Juncheng Wang
+- Wenhui Zhang
+- Sanguk Cho
+- Hyongmin Lee
+- Hiep Pham
+- Qilin Gu
+- Shaojuan Chen
+- Hyoungjoong Kim
+- Hyeonji Han
+- Farzad Niknia
+- Yutao Gong
+- Guodong Yin
+- Qiwei Huang
+- Junghwan Han
+- Younggyun Oh
+- Cheolhwan Lim
+- Seungjun Lee
+- Soonwoo Choi
+- Suseob Ahn
+- Kai Jiang
+- Sungbeom Kim
+- Misuk Cho
+- Dongshen Zhan
+- Min Young Kang
+- Taehyuk Ko
+- Gihyeok Ha
+- Yelim Yoon
+- Byunghak Cho
+- Younghyun Yoon
+- Hyunseok Hwang
+- MooYeol Choi
+- Sung-Youb Jung
+- Seongwon Joo
+- Joongho Lee
+- Suseop Ahn
+- Jaeseung Lee
+- Won Ko
+- Jeongkyun Woo
+- Heejin Lee
+- Hyuokju Na
+- Suhyeon Lee
+- Hyunjun Park
+- Soomin Lee
+- Yunjie Lu
+- Eric Christie
+- Xuefeng Chen
+- Shanshan Liu
+- Chenyang Wang
+- Xindan Yu
+- Jiahan Fu
+- Zhang Qiu
+- Jaehyuk Jang
+- Jaeyoung Kim
+- Sejun Jeon
+- Jinhoon Park
+- Daechul Jeong
+- Ki Yong Son
+- Jongsu Lee
+- Haoyang Sun
+- Mufeng Zhou
+- Xirui Du
+- Zining Ma
+- Pengfei Gou
+- Yong Lu
+- Deliang Fan
+- Taehwan Jin
+- Pilsung Jang
+- Heeseon Shin
+- Chanbin Ko
+- Junseong Park
+- Minki Ahn
+- Jaehyeok Byun
+- Ji-Hun Lee
+- Yongjin Lee
+- Byeongbae Lee
+- Miri Noh
+- Seungchul Pyo
+- Yongki Cho
+- Daeseok Jang
+- Jiahui Lai
+- Jinhua Ni
+- Shubham Mishra
+- Toshio Yasue
+- Sovan Ghosh
+- Jan S. Rentmeister
+- Bin Liu
+- Evgenii Vinogradov
+- Luohan Lin
+- Xingli Cui
+- Albert Yan-Huang
+- Volnei A. Pedroni
+- Richard A. Andersen
+- Jyotindra Shakya
+- Ching-Ju Lu
+- Alex Jurkov
+- Francesco Dell’Atti
+- Sebastian Lam
+- Fantao Gao
+- Mengzhu Li
+- Ziwei Han
+- Nikolas Roeske
+- Xinying Guo
+- Andrea Helga Bernardi
+- Michael Segessenmann
+- Jakub Osieleniec
+- Rhesa Ramadhan
+- Tao Li
+- Zhihang Zhang
+- Calder Wilson
+- Evan C. Markwell
+- Dingsong Jiang
+- Jianle Liu
+- Luigi Mastrodomenico
+- Nathan Wille
+- Upasana Chakraborty
+- Adriano Bernini
+- Pauline Ducouret
+- Janko Čeliković
+- Christos Papavassiliou
+- Jian Yu
+- Jiantao Liu
+- José Martins
+- Eric Flamand
+- Yunnan Fang
+- Rahul Garg
+- Liebin Zhao
+- Zhenhong Liu
+- Linfeng Zhou
+- Minghong Xu
+- Wenbin Zhang
+- Fangyuan Sun
+- Marco Fariselli
+- Romain Donze
+- Serge Monnerat
+- Kangqi Liu
+- Martino Dazzi
+- Evangelos Eleftheriou
+- Timothy Saxe
+- Mao Wang
+- Ket Chong Yap
+- Yilian Zhong
+- Zhiyuan Chen
+- Pei Zheng
+- Kathy Le
+- Jaeseok Jeon
+- Dehong Lv
+- Jie He
+- Dimitrios Stamoulis
+- Luke Theogarajan
+- Sejin Park
+- Junhee Cho
+- Yun Pan
+- Changyoon Han
+- Chih-Hsing Ho
+- Anushka Mukherjee
+- Hyukjae Kwon
+- Nastaran Darabi
+- Divake Kumar
+- Yeshwanth Venkatesha
+- Dinithi Jayasuriya
+- Nethmi Jayasinghe
+- Marco P. E. Apolinario
+- Wu Chen
+- Chankyu Lee
+- Minsuk Koo
+- Akhilesh Jaiswal
+- Xiao Ma
+- Sheng Hu
+- Daisuke Hayashi
+- Jiawei Ding
+- Zhoupeng Wu
+- Weipeng He
+- Xun Liu
+- Yajuan He
+- Tao Hu
+- Jixin Chen
+- Paul Klatser
+- Jungsuk Shim
+- Seungha Roh
+- Edoardo Botti
+- Yitae Kim
+- Jesuk Lee
+- Yuxing Qi
+- Yuanzhe Li
+- Chaoyun Song
+- Zhao Song
+- Zixing Luo
+- Zhimeng Zhang
+- Haonan Huang
+- Zhanming Gao
+- Jun Xiao
+- Wenqi Li
+- Runhan Li
+- Gregor G. Taylor
+- Zhuang Yan
+- Yanfei Liu
+- S. Sarah Feng
+- F. Albert Bao
+- Mingjie Ma
+- Anji Huang
+- Leheng Luo
+- Hanglei Zheng
+- Jiatong Wu
+- Jinsong Kang
+- Yuxuan Dai
+- Linyun Yu
+- Junpeng Wu
+- Shaoxuan Tian
+- Gibum Yu
+- Yichen Duan
+- HaoYu Tian
+- Yang Li u
+- İbrahim Arif
+- Ali Serdar Atalay
+- Serhat Ege İnanç
+- Oguzhan Herkiloğlu
+- Ahmet Yazıcı
+- Muhammed Ozberk
+- Alim Kerem Erdogmus
+- Ali Kafalı
+- Dilara Bayar
+- Muhammed Oğuz Taş
+- Laura Belli
+- Fabio Gelati
+- Hui Guo
+- Jinghong Xiao
+- Beomseok Kang
+- Yimeng Liu
+- Quentin Schmidt
+- Antoine Faurie
+- Yvain Thonnart
+- Baptiste Jadot
+- Xavier Jehl
+- Shinhwan Lim
+- Kyoungmin Koh
+- Yike Li
+- Alexandra Geciova
+- Kun Qian
+- Eliah Aronoff Spencer
+- Rundong Cai
+- Feng Min
+- Weihong Lu
+- Shuai Lang
+- Tianxu Chen
+- Shizhe Hu
+- Shaunak Roy
+- Steffen Lehmann
+- Yifei Zou
+- Derek Chow
+- Bangfei Pan
+- Quan Huang
+- Sha Tang
+- Seungkyu Choi
+- Adam Briga
+- Jiale Ding
+- Yueyun Han
+- Nishant Bhaskar
+- Aaron Schulman
+- Zeshuai An
+- Andrew Edwards
+- Cliff Drowley
+- Linyi Huang
+- Zafrir Levy
+- Shen Li
+- Erda Wen
+- Tim Edwards
+- Matthew S. Willsey
+- Christoph Von Jutrzenka
+- Thuan Nguyen
+- Jose Rizo
+- Macklan Weinstein
+- Raymond Lobaton
+- Trevor Sauerbrey
+- Cruz Sigala
+- Kathryne Bailey
+- Paul J. Mudondo
+- Ashesh Ray Chaudhuri
+- Yuanwen Ou
+- Yuhang Xie
+- Adilson S. Cardoso
+- Marco D'Avino
+- Linping Feng
+- Yong Gao
+- Liwei Wang
+- Wenlong Yang
+- Jun Yu
+- P. R. Shrestha
+- Bobba Bhavani
+- Yadala Venkat
+- Nagaditya Poluri
+- Chunyang He
+- Da Wang
+- J. Keith McElveen
+- Douglas Cairns
+- Doug Overland
+- Jonathan Johnson
+- Rituraj
+- Aleksei Vasilev
+- Shubham Choudhary
+- Zhifei Lu
+- Yawei Guo
+- Quan Chen
+- Tsubasa Koyama
+- Florian Klemme
+- Jintao Li
+- Yuqin Zeng
+- Ramin Rahimzadeh Khorasani
+- Rohit Sharma
+- Satish Kumar
+- Inna Partin-Vaisband
+- Ryan Watson
+- Parker Allred
+- Bibhu Datta Sahoo
+- Nancy Fulda
+- Jordan T. Yorgason
+- Fei Long
+- Armin Tajalli
+- Jungsoo Kim
+- Jaeman Lee
+- Hanming Wu
+- Likang Du
+- Fuhan Liu
+- Cheng-Gang Zhuang
+- Seong-Ho Seok
+- Cheolbok Kim
+- Lalitha Parameswaran
+- Michael Rickley
+- Andrew Kopanski
+- Lauren Cantley
+- Austin Coon
+- Matthew Bernasconi
+- Tairan Wang
+- Nathaniel Livesey
+- Frank Werner
+- Somaya Mansour
+- Chi-Chun Liang
+- Zhihao Lv
+- S. Dutta
+- Zarak Bhat
+- Anish Seshadri
+- Amir Begovic
+- Mark Ren
+- Feng Cheng
+- Jonathan Ku
+- Qi Ding
+- Basile Bougenot
+- Manuel Glahn
+- Felicien Ndozi
+- Nicola Farronato
+- Stefan Walser
+- Andrea Gubler
+- Florian J. Wegehaupt
+- Hesheng Lin
+- Guoqi Zhang
+- Sonia Srinivas
+- Matilde Dirodi
+- Mariana D. Rocha
+- Yuta Hasegawa
+- Koichiro Masuko
+- Yuki Suto
+- Yoshiharu Fujisaku
+- Yawei Li
+- Frazer A. Kelly
+- Anne G. Bang
+- Francesco Greco
+- Katherine Gates
+- Ji-Won Seo
+- H. Tom Soh
+- Andrea Gobbo
+- Franco Fummi
+- Myung-Cheol Kim
+- Jinhun Park
+- Xinglian Zhao
+- HyojunKim
+- Naoto Usami
+- Qian Xiao
+- Yifan Liu
+- Jie Ma
+- Haiying Qin
+- Yang Shi
+- Xing Wei
+- Taifang Wang
+- Yongjian Ma
+- Yimin Lei
+- YuXiang Wei
+- Qiyu Wang
+- Lubing Wei
+- Binglu Chen
+- Yachao Zhang
+- Sen Huang
+- Borui Xue
+- Wen Zhao
+- Ruqing Liu
+- Dinghan Zhang
+- Peilin Zhang
+- Yan Ma
+- Shaoqing Wang
+- Yifan Jia
+- Yuequn Shang
+- Lang Liu
+- Haifeng Chen
+- Junchun Bai
+- Qingliang Feng
+- Ming Du
+- Meghna Madhusudan
+- Samuel Saunders
+- Yaguang Li
+- Kaijie Ma
+- Minhao Li
+- Pisen Zhou
+- Marco Sarmiento
+- Khai-Duy Nguyen
+- Trong-Thuc Hoang
+- Ming Jin
+- Haowen Shu
+- Fenghe Yang
+- Lei Shi
+- Yuansheng Tao
+- Jianrui Deng
+- Ruixuan Chen
+- Changhao Han
+- Sami Alghamdi
+- Chunxu Su
+- Kui Dang
+- Chuzhou Shi
+- Lili Sun
+- Zhongxu Jin
+- Dawei Zhang
+- Xing Liu
+- Yusen Su
+- Chaoping Feng
+- Xinming Zhang
+- Zhengsheng Han
+- Hengshuang Zhang
+- Yuchen Wang
+- J. Frougier
+- Shuang-Ming Yu
+- Xinni Cao
+- Wenchang Li
+- Gang Luo
+- Jianghao Zhang
+- Junbo Peng
+- Lengjun Yang
+- Frank F. Shi
+- Jingxiao Li
+- Yuning Wang
+- Devon Merrill
+- Chin-Chung Chen
+- Xiaoyu Liu
+- Shuai Kong
+- Jianli Wang
+- Xiaoxu Kang
+- Shao-Yun Fang
+- Qichao Ma
+- Yihong Qing
+- Bo Gao
+- Chaohan Wang
+- Mingzi Zhang
+- Esmee Tackx
+- Rony E. Amaya
+- Chengshuo Yu
+- Tianxiao Nie
+- Kagan Irez
+- Lufei Fan
+- Tianhao Li
+- Xun He
+- Junua Liu
+- Thao Cao-Chau
+- Binh-Minh Nguyen
+- Apoorva Bhatia
+- Jianye Liu
+- Mitch Thornton
+- Lin Lin Liu
+- Linlin Liu
+- Yingjia Guo
+- Peng Su
+- Lianhao Zhang
+- Fengyu Liu
+- Zirui Wang
+- Ho-Keun Lee
+- Daehoon Jo
+- Xiaoxuan Ji
+- Seong-Won Jo
+- Jang-Su Kim
+- Zehui Li
+- Siyi Yao
+- Baek-Min Lim
+- Spoorti Patil
+- Keith Kunz
+- Guanhua Wang
+- Sandeep Miryala
+- Tiehui Ted Liu
+- Sijie Pan
+- Jeonghoon Cho
+- Xuecong Zhang
+- Jiujing Man
+- K.K Pakkirisami Churchill
+- Kevin Shidqi
+- Xin Huang
+- Jiacheng Zhang
+- Yoonse Cho
+- Pietro Russo
+- Elisabetta Chicca
+- Yuhan Zheng
+- Zhiyu Zhou
+- Chenglong Su
+- Xiao Zhang
+- Huanan Guo
+- Ziyi Zhao
+- Ketan J. Pol
+- Kajetan Sarnowski
+- Lin Xu
+- Roberta Grasso
+- Marrit Jen Hong Li
+- Junyan Qian
+- Zixu Wang
+- Nishant Bakshi
+- Joshua Yang
+- Satoshi Adachi
+- Masatoshi Itoh
+- Masanori Hashimoto
+- Yongqian Du
+- Kyoung-Rog Lee
+- Kwantae Kim
+- Sanghyuk An
+- Jinhoon Jo
+- Jialuo Huang
+- Herman Oprins
+- Jifeng Zhang
+- Luyao Gao
+- Xugang Ke
+- Jason Campbell
+- Kosmas Galatsis
+- Haolang Wen
+- Zelin Yin
+- Jingbo Zhou
+- Zhujun Yao
+- Bingzhang Huang
+- Hong Zhang
+- Jinfan Liang
+- Jinze Wang
+- Sijia Lai
+- Dongxia Yang
+- Dandan Wang
+- Yunsik Jo
+- Myeong-Cheol Kim
+- Yon Jun Shin
+- Tae-Gun Noh
+- Sunhye Kang
+- Gyumin Kim
+- Do-Hyun Oh
+- Jaenam Kim
+- Zehao Li
+- Wengang Huang
+- Xiaozong Huang
+- Zizhong Wei
+- Liru Zhu
+- Yutian Chen
+- Zhou Wang
+- Rui Bai
+- Minhua Li
+- Daniel Reiter
+- Jian Bai
+- Niccolò Lacaita
+- Jongsuk Lee
+- Meng-Ting Hsu
+- Satoshi Kurachi
+- Tamara I. Ahrens
+- Jose Ale Hejase
+- Jose Daniel Lara
+- Syed Bari
+- Xiongying Liu
+- Josquin Tille
+- Matteo Anderegg
+- Björn Forsberg
+- Tianyu Zhai
+- Chongzheng Fang
+- Wenxuan Cao
+- Jeffrey T. Auletta
+- Haocong Li
+- Mohammadreza Bahramian
+- Sanket Hanamashetti
+- Ming Zhong
+- Woojun Lee
+- Sevrin Mathys
+- Alessandro Zimmaro
+- Guanglu Wei
+- Shenghui Yang
+- Wenyang Cheng
+- Peiran Chen
+- Xuhao Wu
+- Yongkang Zhou
+- Dino Ruic
+- Brian Swahn
+- Mahesh Iyer
+- Prakhar Ganesh
+- Anna Goldie
+- Tianyi Lu
+- Plinio Silveira
+- Rodrigo Antunes
+- Sai Rahul Chalamalasetti
+- Izzat El Hajj
+- Glaucimar Aguiar
+- Pedro Bruel
+- Sergey Serebryakov
+- Cong Xu
+- Can Li
+- Dejan Milojicic
+- Kaizhong Qiu
+- Robin Geens
+- Martin Wiesner
+- Sehyeon Kim
+- Gaurav K. Kumar
+- Ivan Z. Petric
+- Hongyang Wu
+- Annachiara Spagnolo
+- Maarten De Bock
+- M. Hassan Kiani
+- Hanna Mueller
+- Giovanni Pollo
+- Yifan Zhu
+- Shenggao Li
+- Roberto Rabbeni
+- Weikang Kong
+- Raphael Fischer
+- Hsin Cheng
+- Mohamed Atef
+- Jing Yuan
+- Jun Zhao
+- Zhuo Li
+- Tingting Li
+- Jiarong Zhang
+- Junhong Qian
+- Dongge Qin
+- Linfeng Zhang
+- Ho-jin Lee
+- Hans Wouters
+- Martin Kuo
+- Sombuddha Chakraborty
+- Houle Gan
+- Jonathan P. Douglas
+- Harish K. Krishnamurthy
+- Shuai Jiang
+- Hongbo Zhao
+- Long Jin
+- Evan Dogariu
+- Andrew Nadler
+- Arashi Takakura
+- Yuto Umeki
+- Keita Yasutomi
+- Hyo-Sung Park
+- John G. Kauffman
+- Steven Herbst
+- Sixuan Guo
+- Liyan Zhu
+- Chenyu Yi
+- Xingsen Chen
+- Rui Zheng
+- Che-An Cheng
+- Chengjie Wang
+- Saideep Cherukuri
+- Anfu Zhu
+- Mingyu Yang
+- Jingbao Zhou
+- Sudhir Kudva
+- C. Thomas Gray
+- Everest Litchford
+- Pengju Kong
+- Qi Peng
+- Hailong You
+- Chao Han
+- Wenxiao Fang
+- Jianghua Yu
+- Simone Contardi
+- Iacopo Nannipieri
+- Virginia Li
+- Valery Veprinsky
+- Roman Volkov
+- Yunwei Ma
+- Wataru Saito
+- Hannes Stahr
+- Mike Morianz
+- Zhengxing Lei
+- Keng-Tuan Chang
+- Yuhan Zhu
+- Katherine Shu-Min Li
+- Roger T. Howe
+- Chang-Jin Kim
+- Pei-Yu Lee
+- Sooyong Park
+- Kwanwoo Shin
+- Stefano Kron
+- Stefan Selbert
+- Marco Garzola
+- Federico Russo
+- Ludovico Dindelli
+- Davide Plozza
+- Stefan Zihlmann
+- Seonyeong Heo
+- Marko Kozomara
+- Denise Franke
+- Thomas Hermanns
+- Roger Germann
+- Simone Schuerle
+- Mridula Prathapan
+- Austin Carter
+- Pierluigi Cenci
+- Zhenyu Cheng
+- Atsushi Tomiki
+- Yasuo Yano
+- Alberto Cestero
+- Crystal Castellanos
+- M. Silvestre
+- S. Lucarini
+- I. Ahsan
+- E. Leobandung
+- Yen-Yi Wu
+- Gul Rahim
+- Angelo Pereira
+- Jürgen Lübbe
+- You Jang Pyeon
+- Hyunjoong Kim
+- Sangmoon Lee
+- Jong-Hyun Kwak
+- Yunsik Lee
+- Heungjoo Shin
+- Shilong Zhang
+- Yang Zheng
+- Zhishui Jiang
+- Li Wen
+- Pingying Jiang
+- Chenxi Zhen
+- Xiao Peng
+- Yusang Liu
+- Qiang Chen
+- Zhaobao Chen
+- Haoyang Wang
+- Yangang Li
+- Chi-Wa U
+- Cheng-Hou Cheong
+- Sharifah Fatmadiana Wan Muhamad Hatta
+- Feng Wei
+- Yutian Wang
+- Le Xu
+- Fuxing Li
+- Cumhur Erdin
+- Cecilia Possanzini
+- Irena Zivkovic
+- Minglun Zhu
+- Luka Tepavčević
+- Hyosang Lee
+- Myrthe van der Ven
+- Francesco Modena
+- May Wheeler
+- Guillaume Fichet
+- Ivan D. Castro
+- Kanishkan Vadivel
+- Zhe Xuan
+- Minsu Kim
+- Scott Weigand
+- Wiren Dale Becker
+- Sebastian Fisher
+- Chandan Bhat
+- Ken Cooper
+- Yi Fan
+- Tingyu Cheng
+- Thamer S. Almoneef
+- Germain Haugou
+- Lei Li (HIT)
+- Fangfa Fu
+- Jinxiang Wang
+- Zhaoyang Du
+- Jiacheng Ma
+- Boyu Tian
+- Mingyu Gao
+- Guangyu Sun
+- Qiaosha Zou
+- Chad C. Kessens
+- Jeffrey I. Lipton
+- Xiaobo Ma
+- Hongyue Wang
+- Wei Sun
+- Woojin Kim
+- Diego Favaro
+- Jungsuek Oh
+- Ghida Shehadeh
+- Çağla Özsoy
+- Xosé Luís Deán-Ben
+- Enrico Chesta
+- Salvatore Danzeca
+- Rudy Ferraro
+- Panagiotis Gkountoumis
+- Kan Yang
+- Zilong Wang
+- Kuan Zhang
+- Ziteng Ma
+- Kefei Shi
+- Yi Li
+- Mengqing Zhou
+- Xinhui Cui
+- Junshan Zhang
+- Andreas M. A. O. Pollet
+- Jaap M. J. den Toonder
+- Hai Mo
+- Jaeyoung Lee
+- Yong Moon
+- Chien-Ta Chiu
+- Toshihiko Yoshimasu
+- Rodrigo Henriquez-Auba
+- Alfred Krister Ulvog
+- Ashwanth Senthil Kumar
+- Zhemin Zhang
+- Sudip Poddar
+- Jonas Kammere
+- Soran Majied
+- Nader Rohani
+- Taewon Ahn
+- Nobuyuki Itoh
+- Koji Yonemura
+- Xiaochuan Peng
+- Zherui Jerry Wang
+- Xiangyu Ren
+- Jinglei Cheng
+- Shaohua Li
+- Bhargab B. Bhattacharya
+- A. Maxim
+- M. Gheorghe
+- Yiru Wang
+- Bo Xu
+- Milad Kalantarimahmoodabadi
+- Duona Luo
+- Yang Gao
+- Wing Lun Ng
+- Sujiang Rong
+- Hui Zheng
+- Shuzuo Lou
+- Sin Luen Cheung
+- Sy-Chyuan Hwu
+- Qaiser Nehal
+- Kwang Young Kim
+- Edward A. Keehr
+- Roberto Aparicio Joo
+- Timir Nandi
+- Ashok Swaminathan
+- Gerard E. Taylor
