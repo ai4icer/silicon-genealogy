@@ -11,7 +11,7 @@ Anantha P. Chandrakasan,聚能微光宗师,Grandmaster of Low-Power Energy Harve
 Kenichi Okada,东瀛太赫神机,Divine Mechanism of East Sea Terahertz,执教东京科学精研毫米波太赫兹收发与数字PLL，高频机巧冠绝东瀛。
 Behzad Razavi,射频秘籍宗师,Grandmaster of RF & Analog Tomes,坐镇UCLA以模拟射频与经典教材泽被后学，堪称学林秘籍宗师。
 Kofi A. A. Makinwa,灵犀感测妙手,Adept Hand of Smart Sensor Interfaces,耕耘TU Delft专攻传感器接口与智能传感器，毫厘感知洞若观火。
-Ali Niknejad,毫米波澜侠客,Knight of Millimeter-Wave Waves,立足伯克利深耕毫米波无线架构，驾驭高频电波如履平地。
+Ali M. Niknejad,毫米波澜侠客,Knight of Millimeter-Wave Waves,立足伯克利深耕毫米波无线架构，驾驭高频电波如履平地。
 Andrew B. Kahng,开源算道巨擘,Colossus of Open EDA & OpenROAD,执教UCSD领衔EDA与OpenROAD开源生态，广开算道泽被群雄。
 Nan Sun,模数精微神手,Precise Hand of Data Converters & ADC,立足清华潜心数据转换器与ADC设计，毫厘数模转换精妙入微。
 Pavan Kumar Hanumolu,高能有线剑客,Swordsman of Energy-Efficient Wireline,驻守UIUC专攻高能效模拟与有线通信，高速链路兼顾能效锋芒。
@@ -31,3 +31,475 @@ Patrick Reynaert,毫米收发神剑,Divine Sword of Millimeter-Wave Transceivers
 Andrea L. Lacaita,锁频感测名宿,Renowned Elder of PLL & Sensor Systems,坐镇米兰理工深耕频率合成、锁相环与传感器，频锁感测底蕴深厚。
 James Kerr Roberge,五代开山祖师,Founding Patriarch of Five Generations,位列开山榜首，传续五代、门下后代逾百一十一众，谱系根基深厚。
 Donald O. Pederson,仿真开山祖师,Founding Patriarch of Circuit Simulation & SPICE,SPICE之父与开山榜首，传续五代奠定电路仿真根基，泽被千秋。
+Borivoje Nikolic,伯克利射频收发剑客,Swordsman of RF Transceivers (UC Berkeley),规则生成：战力第31（73.0），射频收发方向，加州大学伯克利分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Marian Verhelst,鲁汶智能感测名宿,Veteran Master of Smart Sensing (KU Leuven),规则生成：战力第32（72.4），智能感测方向，鲁汶大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+David D. Wentzloff,密歇根锁相合成名宿,Veteran Master of PLL & Frequency Synthesis (University of Michigan),规则生成：战力第33（71.4），锁相合成方向，密歇根大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Carlo Samori,米兰理工锁相合成巨擘,Colossus of PLL & Frequency Synthesis (Politecnico di Milano),规则生成：战力第34（71.2），锁相合成方向，米兰理工大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Howard C. Luong,港科大锁相合成名宿,Veteran Master of PLL & Frequency Synthesis (Hong Kong University of Science and Technology),规则生成：战力第35（71.1），锁相合成方向，香港科技大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Tomás Palacios,麻省理工射频功放剑客,Swordsman of RF Power Amplifiers (MIT),规则生成：战力第36（70.7），射频功放方向，麻省理工学院；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Boris Murmann,夏威夷大模数转换侠客,Knight of Data Converters (University of Hawai'i at Manoa),规则生成：战力第37（70.6），模数转换方向，夏威夷大学马诺阿分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Wei Deng,清华太赫兹名宿,Veteran Master of Terahertz (Tsinghua University),规则生成：战力第38（70.5），太赫兹方向，清华大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ali Hajimiri,加州理工太赫兹剑客,Swordsman of Terahertz (Caltech),规则生成：战力第39（69.7），太赫兹方向，加州理工学院；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Masoud Babaie,代尔夫特理工毫米波巨擘,Colossus of Millimeter-Wave (Delft University of Technology),规则生成：战力第40（69.3），毫米波方向，代尔夫特理工大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Peter R. Kinget,哥伦比亚锁相合成侠客,Knight of PLL & Frequency Synthesis (Columbia University),规则生成：战力第41（68.5），锁相合成方向，哥伦比亚大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Shreyas Sen,普渡射频收发巨擘,Colossus of RF Transceivers (Purdue University),规则生成：战力第42（68.3），射频收发方向，普渡大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Michiel S. J. Steyaert,鲁汶锁相合成巨擘,Colossus of PLL & Frequency Synthesis (KU Leuven),规则生成：战力第43（68.1），锁相合成方向，鲁汶大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Andrea Mazzanti,帕维亚毫米波剑客,Swordsman of Millimeter-Wave (University of Pavia),规则生成：战力第44（68.0），毫米波方向，帕维亚大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ehsan Afshari,密歇根太赫兹剑客,Swordsman of Terahertz (University of Michigan),规则生成：战力第45（67.8），太赫兹方向，密歇根大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yu Wang,清华模数转换名宿,Veteran Master of Data Converters (Tsinghua University),规则生成：战力第46（67.2），模数转换方向，清华大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Kaushik Sengupta,普林斯顿太赫兹名宿,Veteran Master of Terahertz (Princeton University),规则生成：战力第47（67.1），太赫兹方向，普林斯顿大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yong Chen,清华毫米波剑客,Swordsman of Millimeter-Wave (Tsinghua University),规则生成：战力第48（67.1），毫米波方向，清华大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jaehyouk Choi,首尔锁相合成剑客,Swordsman of PLL & Frequency Synthesis (Seoul National University),规则生成：战力第49（67.0），锁相合成方向，首尔大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Kai Kang,电子科大毫米波巨擘,Colossus of Millimeter-Wave (University of Electronic Science and Technology of China),规则生成：战力第50（66.4），毫米波方向，电子科技大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zhiliang Hong,复旦锁相合成侠客,Knight of PLL & Frequency Synthesis (Fudan University),规则生成：战力第51（66.3），锁相合成方向，复旦大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Haikun Jia,清华太赫兹剑客,Swordsman of Terahertz (Tsinghua University),规则生成：战力第52（66.1），太赫兹方向，清华大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Woogeun Rhee,成均馆锁相合成名宿,Veteran Master of PLL & Frequency Synthesis (Sungkyunkwan University),规则生成：战力第53（66.1），锁相合成方向，成均馆大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jan Craninckx,imec锁相合成巨擘,Colossus of PLL & Frequency Synthesis (imec),规则生成：战力第54（66.0），锁相合成方向，imec；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jiawei Xu,复旦射频收发剑客,Swordsman of RF Transceivers (Fudan University),规则生成：战力第55（66.0），射频收发方向，复旦大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jun Yin,澳门大学毫米波巨擘,Colossus of Millimeter-Wave (University of Macau),规则生成：战力第56（65.8），毫米波方向，澳门大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Mau-Chung Frank Chang,洛杉矶加州雷达射频侠客,Knight of RF Radar (UCLA),规则生成：战力第57（65.6），雷达射频方向，加州大学洛杉矶分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Deming Chen,伊利诺伊算图设计名宿,Veteran Master of EDA (University of Illinois Urbana-Champaign),规则生成：战力第58（65.5），算图设计方向，伊利诺伊大学厄巴纳-香槟分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Elad Alon,伯克利锁相合成巨擘,Colossus of PLL & Frequency Synthesis (UC Berkeley),规则生成：战力第59（65.5），锁相合成方向，加州大学伯克利分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Huaqiang Wu,清华智能感测侠客,Knight of Smart Sensing (Tsinghua University),规则生成：战力第60（65.5），智能感测方向，清华大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ruonan Han,麻省理工太赫兹名宿,Veteran Master of Terahertz (MIT),规则生成：战力第61（65.4），太赫兹方向，麻省理工学院；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ian Galton,圣迭戈加州锁相合成剑客,Swordsman of PLL & Frequency Synthesis (UC San Diego),规则生成：战力第62（65.0），锁相合成方向，加州大学圣迭戈分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Mike Shuo-Wei Chen,南加州射频功放名宿,Veteran Master of RF Power Amplifiers (University of Southern California),规则生成：战力第63（64.8），射频功放方向，南加州大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Piet Wambacq,imec毫米波侠客,Knight of Millimeter-Wave (imec),规则生成：战力第64（64.3），毫米波方向，imec；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Vladimir Stojanovic,伯克利射频收发名宿,Veteran Master of RF Transceivers (UC Berkeley),规则生成：战力第65（64.3），射频收发方向，加州大学伯克利分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Payam Heydari,加州大学太赫兹剑客,Swordsman of Terahertz (UC Irvine),规则生成：战力第66（64.1），太赫兹方向，加州大学欧文分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Amin Arbabian,斯坦福超声成像剑客,Swordsman of Ultrasound Imaging (Stanford University),规则生成：战力第67（63.6），超声成像方向，斯坦福大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Teerachot Siriburanon,都柏林锁相合成侠客,Knight of PLL & Frequency Synthesis (University College Dublin),规则生成：战力第68（63.5），锁相合成方向，都柏林大学学院；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Sudhakar Pamarti,洛杉矶加州射频收发剑客,Swordsman of RF Transceivers (UCLA),规则生成：战力第69（63.3），射频收发方向，加州大学洛杉矶分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Kaushik Roy,普渡算图设计神手,Precise Hand of EDA (Purdue University),规则生成：战力第70（63.2），算图设计方向，普渡大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Huazhong Yang,清华锁相合成名宿,Veteran Master of PLL & Frequency Synthesis (Tsinghua University),规则生成：战力第71（63.1），锁相合成方向，清华大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Hoi Lee,德州大学模数转换神手,Precise Hand of Data Converters (University of Texas at Dallas),规则生成：战力第72（62.9），模数转换方向，德州大学达拉斯分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Fabio Sebastiano,代尔夫特理工射频收发剑客,Swordsman of RF Transceivers (Delft University of Technology),规则生成：战力第73（62.8），射频收发方向，代尔夫特理工大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Harish Krishnaswamy,哥伦比亚毫米波名宿,Veteran Master of Millimeter-Wave (Columbia University),规则生成：战力第74（62.8），毫米波方向，哥伦比亚大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yuan Xie,加州大学智能感测剑客,Swordsman of Smart Sensing (UC Santa Barbara),规则生成：战力第75（61.9），智能感测方向，加州大学圣塔芭芭拉分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Fred C. Lee,弗吉尼亚电源管理名宿,Veteran Master of Power Management (Virginia Tech),规则生成：战力第76（61.8），电源管理方向，弗吉尼亚理工大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Anding Zhu,港中文射频功放名宿,Veteran Master of RF Power Amplifiers (Chinese University of Hong Kong),规则生成：战力第77（61.5），射频功放方向，香港中文大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Atsushi Shirane,东京科学锁相合成侠客,Knight of PLL & Frequency Synthesis (Institute of Science Tokyo),规则生成：战力第78（61.3），锁相合成方向，东京科学大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Krste Asanovic,伯克利算图设计剑客,Swordsman of EDA (UC Berkeley),规则生成：战力第79（61.2），算图设计方向，加州大学伯克利分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yunqiu Wu,电子科大毫米波名宿,Veteran Master of Millimeter-Wave (University of Electronic Science and Technology of China),规则生成：战力第80（61.1），毫米波方向，电子科技大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Weifeng He,上海交大射频收发神手,Precise Hand of RF Transceivers (Shanghai Jiao Tong University),规则生成：战力第81（60.6），射频收发方向，上海交通大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jianshi Tang,算图设计名宿,Veteran Master of EDA,规则生成：战力第82（60.1），算图设计方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Asad A. Abidi,洛杉矶加州锁相合成神手,Precise Hand of PLL & Frequency Synthesis (UCLA),规则生成：战力第83（59.6），锁相合成方向，加州大学洛杉矶分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yuncheng Zhang,东京科学锁相合成神手,Precise Hand of PLL & Frequency Synthesis (Institute of Science Tokyo),规则生成：战力第84（59.6），锁相合成方向，东京科学大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Bram Nauta,特温特锁相合成名宿,Veteran Master of PLL & Frequency Synthesis (University of Twente),规则生成：战力第85（59.2），锁相合成方向，特温特大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Un-Ku Moon,俄勒冈州立锁相合成名宿,Veteran Master of PLL & Frequency Synthesis (Oregon State University),规则生成：战力第86（59.2），锁相合成方向，俄勒冈州立大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Anthony Chan Carusone,高通锁相合成名宿,Veteran Master of PLL & Frequency Synthesis (Qualcomm),规则生成：战力第87（59.0），锁相合成方向，高通；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+C. Patrick Yue,港科大毫米波名宿,Veteran Master of Millimeter-Wave (Hong Kong University of Science and Technology),规则生成：战力第88（58.9），毫米波方向，香港科技大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Junyan Ren,复旦太赫兹剑客,Swordsman of Terahertz (Fudan University),规则生成：战力第89（58.8），太赫兹方向，复旦大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Shanthi Pavan,模数转换剑客,Swordsman of Data Converters,规则生成：战力第90（58.8），模数转换方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Lu Jie,清华模数转换剑客,Swordsman of Data Converters (Tsinghua University),规则生成：战力第91（58.5），模数转换方向，清华大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zhangming Zhu,西电锁相合成侠客,Knight of PLL & Frequency Synthesis (Xidian University),规则生成：战力第92（58.3），锁相合成方向，西安电子科技大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Sining Pan,沉稳模数转换剑客,Swordsman of Data Converters (Steady),规则生成：战力第93（58.0），模数转换方向，清华大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Samuel Palermo,德州农工锁相合成神手,Precise Hand of PLL & Frequency Synthesis (Texas A&M University),规则生成：战力第94（57.9），锁相合成方向，德州农工大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Xiyuan Tang,北京锁相合成巧匠,Artisan of PLL & Frequency Synthesis (Peking University),规则生成：战力第95（57.9），锁相合成方向，北京大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Chenxi Zhao,电子科大毫米波神手,Precise Hand of Millimeter-Wave (University of Electronic Science and Technology of China),规则生成：战力第96（57.7），毫米波方向，电子科技大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jian Pang,上海交大锁相合成侠客,Knight of PLL & Frequency Synthesis (Shanghai Jiao Tong University),规则生成：战力第97（57.7），锁相合成方向，上海交通大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Eric A. M. Klumperink,锁相合成名宿,Veteran Master of PLL & Frequency Synthesis,规则生成：战力第98（57.6），锁相合成方向，特温特大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Simone Mattia Dartizio,米兰理工锁相合成神手,Precise Hand of PLL & Frequency Synthesis (Politecnico di Milano),规则生成：战力第99（57.5），锁相合成方向，米兰理工大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yiming Yu,射频收发剑客,Swordsman of RF Transceivers,规则生成：战力第100（57.3），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Mingoo Seok,哥伦比亚模数转换剑客,Swordsman of Data Converters (Columbia University),规则生成：战力第101（57.2），模数转换方向，哥伦比亚大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Hao Min,复旦振荡锁频剑客,Swordsman of Oscillators (Fudan University),规则生成：战力第102（57.0），振荡锁频方向，复旦大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Chi-Hang Chan,澳门大学锁相合成侠客,Knight of PLL & Frequency Synthesis (University of Macau),规则生成：战力第103（56.8），锁相合成方向，澳门大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Tae-Kwang Jang,苏黎世联邦理工锁相合成神手,Precise Hand of PLL & Frequency Synthesis (ETH Zürich),规则生成：战力第104（56.8），锁相合成方向，苏黎世联邦理工学院；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yan Zhu,澳门大学毫米波剑客,Swordsman of Millimeter-Wave (University of Macau),规则生成：战力第105（56.8），毫米波方向，澳门大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+David T. Blaauw,妙手锁相合成名宿,Veteran Master of PLL & Frequency Synthesis (Dexterous),规则生成：战力第106（56.6），锁相合成方向，密歇根大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Dennis Sylvester,密歇根锁相合成剑客,Swordsman of PLL & Frequency Synthesis (University of Michigan),规则生成：战力第107（56.6），锁相合成方向，密歇根大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Edoardo Charbon,洛桑联邦理工雷达射频神手,Precise Hand of RF Radar (EPFL),规则生成：战力第108（56.6），雷达射频方向，洛桑联邦理工学院；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Wei-Han Yu,澳门大学锁相合成巧匠,Artisan of PLL & Frequency Synthesis (University of Macau),规则生成：战力第109（56.4），锁相合成方向，澳门大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Man-Kay Law,澳门大学振荡锁频名宿,Veteran Master of Oscillators (University of Macau),规则生成：战力第110（56.2），振荡锁频方向，澳门大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zhenghe Feng,射频收发侠客,Knight of RF Transceivers,规则生成：战力第111（56.2），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ka-Fai Un,锁相合成巧匠,Artisan of PLL & Frequency Synthesis,规则生成：战力第112（55.9），锁相合成方向，澳门大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yi Zhong,清华锁相合成侠客,Knight of PLL & Frequency Synthesis (Tsinghua University),规则生成：战力第113（55.7），锁相合成方向，清华大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Fadhel M. Ghannouchi,射频收发神手,Precise Hand of RF Transceivers,规则生成：战力第114（55.4），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Guoxing Wang,潜心射频收发剑客,Swordsman of RF Transceivers (Dedicated),规则生成：战力第115（55.3），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Hanjun Jiang,清华沉稳锁相合成名宿,"Veteran Master of PLL & Frequency Synthesis (Tsinghua University, Steady)",规则生成：战力第116（55.3），锁相合成方向，清华大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Hae-Seung Lee,麻省理工射频收发名宿,Veteran Master of RF Transceivers (MIT),规则生成：战力第117（55.1），射频收发方向，麻省理工学院；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Akira Matsuzawa,东京科学锁相合成剑客,Swordsman of PLL & Frequency Synthesis (Institute of Science Tokyo),规则生成：战力第118（54.9），锁相合成方向，东京科学大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jan M. Rabaey,伯克利锁相合成剑客,Swordsman of PLL & Frequency Synthesis (UC Berkeley),规则生成：战力第119（54.9），锁相合成方向，加州大学伯克利分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Tzu-Yuan Huang,清远射频收发神手,Precise Hand of RF Transceivers (Far-Reaching),规则生成：战力第120（54.9），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Francesco Svelto,帕维亚毫米波神手,Precise Hand of Millimeter-Wave (University of Pavia),规则生成：战力第121（54.7），毫米波方向，帕维亚大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Hao Xu,复旦锁相合成剑客,Swordsman of PLL & Frequency Synthesis (Fudan University),规则生成：战力第122（54.5），锁相合成方向，复旦大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Huihua Liu,射频收发名宿,Veteran Master of RF Transceivers,规则生成：战力第123（54.2），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ray T. Chen,德州大学高速有线名宿,Veteran Master of High-Speed Wireline (University of Texas at Austin),规则生成：战力第124（54.2），高速有线方向，德州大学奥斯汀分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ahmed Elkholy,博通锁相合成巧匠,Artisan of PLL & Frequency Synthesis (Broadcom),规则生成：战力第125（54.0），锁相合成方向，博通；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+John D. Cressler,佐治亚理工射频收发剑客,Swordsman of RF Transceivers (Georgia Tech),规则生成：战力第126（53.9），射频收发方向，佐治亚理工学院；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Amr Elshazly,俄勒冈州立沉稳锁相合成名宿,"Veteran Master of PLL & Frequency Synthesis (Oregon State University, Steady)",规则生成：战力第127（53.8），锁相合成方向，俄勒冈州立大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Nereo Markulic,imec雷达射频神手,Precise Hand of RF Radar (imec),规则生成：战力第128（53.8），雷达射频方向，imec；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Luca Bertulessi,米兰理工毫米波侠客,Knight of Millimeter-Wave (Politecnico di Milano),规则生成：战力第129（53.7），毫米波方向，米兰理工大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Kazuaki Kunihiro,精工灵犀锁相合成名宿,Veteran Master of PLL & Frequency Synthesis (Refined Insightful),规则生成：战力第130（53.6），锁相合成方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Robert Pilawa-Podgurski,伯克利电源管理剑客,Swordsman of Power Management (UC Berkeley),规则生成：战力第131（53.6），电源管理方向，加州大学伯克利分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Francesco Tesolin,锁相合成神手,Precise Hand of PLL & Frequency Synthesis,规则生成：战力第132（53.5），锁相合成方向，米兰理工大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Dmytro Cherniak,英飞凌毫米波剑客,Swordsman of Millimeter-Wave (Infineon),规则生成：战力第133（53.1），毫米波方向，英飞凌；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ka-Meng Lei,灵动锁相合成名宿,Veteran Master of PLL & Frequency Synthesis (Agile),规则生成：战力第134（53.1），锁相合成方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Qiang Li,港大三维封装剑客,Swordsman of 3D Packaging (University of Hong Kong),规则生成：战力第135（53.1），三维封装方向，香港大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ewout Martens,imec锁相合成剑客,Swordsman of PLL & Frequency Synthesis (imec),规则生成：战力第136（53.0），锁相合成方向，imec；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Shiyu Su,滑铁卢锁相合成名宿,Veteran Master of PLL & Frequency Synthesis (University of Waterloo),规则生成：战力第137（52.9），锁相合成方向，滑铁卢大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Chun Wang,清华大学太赫兹侠客,Knight of Terahertz (National Tsing Hua University),规则生成：战力第138（52.7），太赫兹方向，清华大学（台湾）；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+John R. Long,精微锁相合成名宿,Veteran Master of PLL & Frequency Synthesis (Precise),规则生成：战力第139（52.6），锁相合成方向，滑铁卢大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Minjie Chen,普林斯顿射频收发剑客,Swordsman of RF Transceivers (Princeton University),规则生成：战力第140（52.4），射频收发方向，普林斯顿大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Pietro Andreani,隆德锁相合成名宿,Veteran Master of PLL & Frequency Synthesis (Lund University),规则生成：战力第141（52.4），锁相合成方向，隆德大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yanshu Guo,灵犀射频收发剑客,Swordsman of RF Transceivers (Insightful),规则生成：战力第142（52.4），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Tianxiang Qu,锋锐模数转换名宿,Veteran Master of Data Converters (Sharp),规则生成：战力第143（52.2），模数转换方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Robert Weigel,清远锁相合成神手,Precise Hand of PLL & Frequency Synthesis (Far-Reaching),规则生成：战力第144（52.1），锁相合成方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Leo C. N. de Vreede,代尔夫特理工灵动射频收发剑客,"Swordsman of RF Transceivers (Delft University of Technology, Agile)",规则生成：战力第145（52.0），射频收发方向，代尔夫特理工大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ali Sheikholeslami,多伦多高速有线侠客,Knight of High-Speed Wireline (University of Toronto),规则生成：战力第146（51.5），高速有线方向，多伦多大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Dongwon You,振荡锁频名宿,Veteran Master of Oscillators,规则生成：战力第147（51.5），振荡锁频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Naga Sasikanth Mannem,灵动精微射频收发神手,Precise Hand of RF Transceivers (Agile Precise),规则生成：战力第148（51.3），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Taeho Seong,高通锁相合成侠客,Knight of PLL & Frequency Synthesis (Qualcomm),规则生成：战力第149（51.3），锁相合成方向，高通；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jun-Chau Chien,伯克利毫米波剑客,Swordsman of Millimeter-Wave (UC Berkeley),规则生成：战力第150（51.2），毫米波方向，加州大学伯克利分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Mark A. Ferriss,IBM锁相合成少侠,Young Knight of PLL & Frequency Synthesis (IBM),规则生成：战力第151（51.1），锁相合成方向，IBM；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Michael H. Perrott,德州仪器锁相合成剑客,Swordsman of PLL & Frequency Synthesis (Texas Instruments),规则生成：战力第152（51.0），锁相合成方向，德州仪器；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Michele Rossoni,米兰理工锁相合成剑客,Swordsman of PLL & Frequency Synthesis (Politecnico di Milano),规则生成：战力第153（50.8），锁相合成方向，米兰理工大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Guansheng Lv,射频收发新秀,Rising Talent of RF Transceivers,规则生成：战力第154（50.6），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+John Charles Wright,锋锐锁相合成巧匠,Artisan of PLL & Frequency Synthesis (Sharp),规则生成：战力第155（50.6），锁相合成方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yizhe Hu,中国科大毫米波侠客,Knight of Millimeter-Wave (University of Science and Technology of China),规则生成：战力第156（50.6），毫米波方向，中国科学技术大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zhong Tang,智能感测新秀,Rising Talent of Smart Sensing,规则生成：战力第157（50.6），智能感测方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Rinaldo Castello,帕维亚锁相合成神手,Precise Hand of PLL & Frequency Synthesis (University of Pavia),规则生成：战力第158（50.5），锁相合成方向，帕维亚大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Shuyang Li,射频收发新锐,Rising Star of RF Transceivers,规则生成：战力第159（50.5），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Mingtao Zhan,模数转换新秀,Rising Talent of Data Converters,规则生成：战力第160（50.0），模数转换方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Robert G. Meyer,伯克利射频前端侠客,Knight of RF Front-Ends (UC Berkeley),规则生成：战力第161（49.9），射频前端方向，加州大学伯克利分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yunbo Huang,澳门大学锁相合成少侠,Young Knight of PLL & Frequency Synthesis (University of Macau),规则生成：战力第162（49.9），锁相合成方向，澳门大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Archisman Ghosh,灵犀射频收发新锐,Rising Star of RF Transceivers (Insightful),规则生成：战力第163（49.8），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Chien-Ting Tung,器件物理新锐,Rising Star of Devices,规则生成：战力第164（49.8），器件物理方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Xiang Yi,锁相合成少侠,Young Knight of PLL & Frequency Synthesis,规则生成：战力第165（49.8），锁相合成方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Edward Liu,射频收发少侠,Young Knight of RF Transceivers,规则生成：战力第166（49.3），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Qiaochu Zhang,弗吉尼亚模数转换新锐,Rising Star of Data Converters (University of Virginia),规则生成：战力第167（49.3），模数转换方向，弗吉尼亚大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Hongye Huang,东京科学锁相合成新秀,Rising Talent of PLL & Frequency Synthesis (Institute of Science Tokyo),规则生成：战力第168（49.0），锁相合成方向，东京科学大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Minzhe Tang,东京科学毫米波新秀,Rising Talent of Millimeter-Wave (Institute of Science Tokyo),规则生成：战力第169（48.9），毫米波方向，东京科学大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Patrick P. Mercier,锁相合成剑客,Swordsman of PLL & Frequency Synthesis,规则生成：战力第170（48.8），锁相合成方向，加州大学圣迭戈分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Juyeop Kim,KAIST锁相合成少侠,Young Knight of PLL & Frequency Synthesis (KAIST),规则生成：战力第171（48.4），锁相合成方向，KAIST；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Xingcun Li,锋锐灵动射频收发新锐,Rising Star of RF Transceivers (Sharp Agile),规则生成：战力第172（48.4），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Xiangrong Huang,沉稳射频收发新秀,Rising Talent of RF Transceivers (Steady),规则生成：战力第173（48.3），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Bo Zhang,电子科大射频收发神手,Precise Hand of RF Transceivers (University of Electronic Science and Technology of China),规则生成：战力第174（48.0），射频收发方向，电子科技大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Seth R. Sanders,伯克利模拟电路神手,Precise Hand of Analog Circuits (UC Berkeley),规则生成：战力第175（47.8），模拟电路方向，加州大学伯克利分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Vikram Jain,算图设计新秀,Rising Talent of EDA,规则生成：战力第176（47.6），算图设计方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ahmed E. AbdelRahman,伊利诺伊锁相合成新秀,Rising Talent of PLL & Frequency Synthesis (University of Illinois Urbana-Champaign),规则生成：战力第177（47.5），锁相合成方向，伊利诺伊大学厄巴纳-香槟分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ramesh Harjani,明尼苏达锁相合成侠客,Knight of PLL & Frequency Synthesis (University of Minnesota),规则生成：战力第178（47.5），锁相合成方向，明尼苏达大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Krishna C. Saraswat,斯坦福三维封装剑客,Swordsman of 3D Packaging (Stanford University),规则生成：战力第179（47.3），三维封装方向，斯坦福大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Huajun Zhang,模拟电路少侠,Young Knight of Analog Circuits,规则生成：战力第180（47.1），模拟电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Chih-Kong Ken Yang,洛杉矶加州锁相合成名宿,Veteran Master of PLL & Frequency Synthesis (UCLA),规则生成：战力第181（47.0），锁相合成方向，加州大学洛杉矶分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ranjit Gharpurey,德州大学射频收发名宿,Veteran Master of RF Transceivers (University of Texas at Austin),规则生成：战力第182（47.0），射频收发方向，德州大学奥斯汀分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Martin D. F. Wong,香港浸会算图设计神手,Precise Hand of EDA (Hong Kong Baptist University),规则生成：战力第183（46.7），算图设计方向，香港浸会大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Shan X. Wang,斯坦福器件物理神手,Precise Hand of Devices (Stanford University),规则生成：战力第184（46.6），器件物理方向，斯坦福大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Mohamed Eleraky,玄妙射频收发新秀,Rising Talent of RF Transceivers (Profound),规则生成：战力第185（46.5），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Alberto L. Sangiovanni-Vincentelli,伯克利算图设计名宿,Veteran Master of EDA (UC Berkeley),规则生成：战力第186（46.4），算图设计方向，加州大学伯克利分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Drew Hall,圣迭戈加州智能感测侠客,Knight of Smart Sensing (UC San Diego),规则生成：战力第187（46.4），智能感测方向，加州大学圣迭戈分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+David J. Allstot,卡内基梅隆锁相合成侠客,Knight of PLL & Frequency Synthesis (Carnegie Mellon University),规则生成：战力第188（46.3），锁相合成方向，卡内基梅隆大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Kartikeya Mayaram,俄勒冈州立锁相合成神手,Precise Hand of PLL & Frequency Synthesis (Oregon State University),规则生成：战力第189（46.3），锁相合成方向，俄勒冈州立大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Qiuting Huang,苏黎世联邦理工锁相合成名宿,Veteran Master of PLL & Frequency Synthesis (ETH Zürich),规则生成：战力第190（46.2），锁相合成方向，苏黎世联邦理工学院；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Pingda Guan,都柏林毫米波少侠,Young Knight of Millimeter-Wave (University College Dublin),规则生成：战力第191（46.1），毫米波方向，都柏林大学学院；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yudai Yamazaki,东京科学振荡锁频新秀,Rising Talent of Oscillators (Institute of Science Tokyo),规则生成：战力第192（46.1），振荡锁频方向，东京科学大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yi Zhang,锁相合成侠客,Knight of PLL & Frequency Synthesis,规则生成：战力第193（45.9），锁相合成方向，东京科学大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Xiaohua Ma,西电锁相合成剑客,Swordsman of PLL & Frequency Synthesis (Xidian University),规则生成：战力第194（45.8），锁相合成方向，西安电子科技大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Angxiao Yan,清华雷达射频新锐,Rising Star of RF Radar (Tsinghua University),规则生成：战力第195（45.6），雷达射频方向，清华大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Antonio Liscidini,多伦多锁相合成侠客,Knight of PLL & Frequency Synthesis (University of Toronto),规则生成：战力第196（45.5），锁相合成方向，多伦多大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+James Buckwalter,加州大学射频功放名宿,Veteran Master of RF Power Amplifiers (UC Santa Barbara),规则生成：战力第197（45.3），射频功放方向，加州大学圣塔芭芭拉分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Shuhan Liu,器件物理少侠,Young Knight of Devices,规则生成：战力第198（45.1），器件物理方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Peide Ye,普渡器件物理名宿,Veteran Master of Devices (Purdue University),规则生成：战力第199（44.3），器件物理方向，普渡大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Qiaobo Ma,潜心射频收发新锐,Rising Star of RF Transceivers (Dedicated),规则生成：战力第200（44.2），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Peng Cao,玄妙射频收发少侠,Young Knight of RF Transceivers (Profound),规则生成：战力第201（44.0），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Euisik Yoon,密歇根射频收发神手,Precise Hand of RF Transceivers (University of Michigan),规则生成：战力第202（43.9），射频收发方向，密歇根大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Na Yan,复旦毫米波名宿,Veteran Master of Millimeter-Wave (Fudan University),规则生成：战力第203（43.6），毫米波方向，复旦大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ming Liu,复旦智能感测剑客,Swordsman of Smart Sensing (Fudan University),规则生成：战力第204（43.5），智能感测方向，复旦大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Morteza S. Alavi,代尔夫特理工锁相合成剑客,Swordsman of PLL & Frequency Synthesis (Delft University of Technology),规则生成：战力第205（43.4），锁相合成方向，代尔夫特理工大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Chenxin Liu,太赫兹侠客,Knight of Terahertz,规则生成：战力第206（43.3），太赫兹方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yuehang Xu,电子科大射频收发侠客,Knight of RF Transceivers (University of Electronic Science and Technology of China),规则生成：战力第207（42.9），射频收发方向，电子科技大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Rikky Muller,伯克利射频收发神手,Precise Hand of RF Transceivers (UC Berkeley),规则生成：战力第208（42.8），射频收发方向，加州大学伯克利分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Shadi Dayeh,圣迭戈加州智能感测名宿,Veteran Master of Smart Sensing (UC San Diego),规则生成：战力第209（42.8），智能感测方向，加州大学圣迭戈分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ziyi Lin,振荡锁频少侠,Young Knight of Oscillators,规则生成：战力第210（42.7），振荡锁频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Lucien J. Breems,恩智浦锁相合成神手,Precise Hand of PLL & Frequency Synthesis (NXP),规则生成：战力第211（42.3），锁相合成方向，恩智浦；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Saibal Mukhopadhyay,佐治亚理工存算一体名宿,Veteran Master of Memory & Computing (Georgia Tech),规则生成：战力第212（42.3），存算一体方向，佐治亚理工学院；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Dingxin Xu,沉稳锁相合成神手,Precise Hand of PLL & Frequency Synthesis (Steady),规则生成：战力第213（42.0），锁相合成方向，东京科学大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jae-Yoon Sim,浦项科技锁相合成剑客,Swordsman of PLL & Frequency Synthesis (POSTECH),规则生成：战力第214（41.9），锁相合成方向，浦项科技大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Cong Tao,复旦宽带少侠,Young Knight of Fudan Wideband RF,规则生成（青年学者指定扩围）：战力第215，复旦大学集成芯片与系统全国重点实验室研究者，研究方向为宽带射频接收机前端（LNT…称号按青年层取少侠/新锐。
+William J. Dally,英伟达数字电路侠客,Knight of Digital Circuits (NVIDIA),规则生成：战力第216（41.5），数字电路方向，英伟达；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Kazuya Masu,日本产业锁相合成名宿,Veteran Master of PLL & Frequency Synthesis (National Institute of Advanced Industrial Science and Technology),规则生成：战力第217（41.2），锁相合成方向，日本产业技术综合研究所；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ruixue Ding,西电锁相合成少侠,Young Knight of PLL & Frequency Synthesis (Xidian University),规则生成：战力第218（41.1），锁相合成方向，西安电子科技大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Mark A. Horowitz,斯坦福高速有线名宿,Veteran Master of High-Speed Wireline (Stanford University),规则生成：战力第219（40.8），高速有线方向，斯坦福大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jianjun Zhou,上海交大毫米波剑客,Swordsman of Millimeter-Wave (Shanghai Jiao Tong University),规则生成：战力第220（40.6），毫米波方向，上海交通大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ru Huang,东南存算一体神手,Precise Hand of Memory & Computing (Southeast University),规则生成：战力第221（40.6），存算一体方向，东南大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Luca Roselli,佩鲁贾射频收发剑客,Swordsman of RF Transceivers (University of Perugia),规则生成：战力第222（40.4），射频收发方向，佩鲁贾大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Gerhard Klimeck,普渡器件物理剑客,Swordsman of Devices (Purdue University),规则生成：战力第223（40.0），器件物理方向，普渡大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zhangwen Tang,锋锐锁相合成侠客,Knight of PLL & Frequency Synthesis (Sharp),规则生成：战力第224（39.8），锁相合成方向，复旦大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Nandor G. Toth,智能感测少侠,Young Knight of Smart Sensing,规则生成：战力第225（39.7），智能感测方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+SeongHwan Cho,KAIST锁相合成神手,Precise Hand of PLL & Frequency Synthesis (KAIST),规则生成：战力第226（39.7），锁相合成方向，KAIST；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Dushan Boroyevich,电源管理名宿,Veteran Master of Power Management,规则生成：战力第227（39.4），电源管理方向，弗吉尼亚理工大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Noboru Ishihara,东京科学锁相合成少侠,Young Knight of PLL & Frequency Synthesis (Institute of Science Tokyo),规则生成：战力第228（39.1），锁相合成方向，东京科学大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Rob Rutenbar,匹兹堡模拟电路侠客,Knight of Analog Circuits (University of Pittsburgh),规则生成：战力第229（38.9），模拟电路方向，匹兹堡大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ronald Dreslinski,密歇根智能感测侠客,Knight of Smart Sensing (University of Michigan),规则生成：战力第230（38.9），智能感测方向，密歇根大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Danilo Manstretta,帕维亚毫米波名宿,Veteran Master of Millimeter-Wave (University of Pavia),规则生成：战力第231（38.6），毫米波方向，帕维亚大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Muhammad Ashraful Alam,普渡智能感测侠客,Knight of Smart Sensing (Purdue University),规则生成：战力第232（38.1），智能感测方向，普渡大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zheng Li,振荡锁频巧匠,Artisan of Oscillators,规则生成：战力第233（37.5），振荡锁频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Robert K. Brayton,数字电路剑客,Swordsman of Digital Circuits,规则生成：战力第234（37.4），数字电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Bernhard Boser,伯克利模数转换神手,Precise Hand of Data Converters (UC Berkeley),规则生成：战力第235（37.3），模数转换方向，加州大学伯克利分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Hongtao Xu,复旦毫米波神手,Precise Hand of Millimeter-Wave (Fudan University),规则生成：战力第236（37.3），毫米波方向，复旦大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Kwang-Jin Koh,波音毫米波新锐,Rising Star of Millimeter-Wave (Boeing),规则生成：战力第237（37.3），毫米波方向，波音；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zhao Zhang,中科院半导体锁相合成新秀,"Rising Talent of PLL & Frequency Synthesis (Institute of Semiconductors, Chinese Academy of Sciences)",规则生成：战力第238（37.1），锁相合成方向，中科院半导体研究所；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jesús A. del Alamo,射频功放剑客,Swordsman of RF Power Amplifiers,规则生成：战力第239（36.8），射频功放方向，麻省理工学院；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Hiroyuki Sakai,玄妙锁相合成巧匠,Artisan of PLL & Frequency Synthesis (Profound),规则生成：战力第240（36.7），锁相合成方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yannis P. Tsividis,哥伦比亚器件物理剑客,Swordsman of Devices (Columbia University),规则生成：战力第241（36.7），器件物理方向，哥伦比亚大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Basem Abdelaziz Abdelmagid,精工射频收发新秀,Rising Talent of RF Transceivers (Refined),规则生成：战力第242（36.2），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yang Jiang,精工射频收发剑客,Swordsman of RF Transceivers (Refined),规则生成：战力第243（36.0），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Christoph Studer,苏黎世联邦理工算图设计剑客,Swordsman of EDA (ETH Zürich),规则生成：战力第244（35.9），算图设计方向，苏黎世联邦理工学院；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jianhui Wu,东南锁相合成剑客,Swordsman of PLL & Frequency Synthesis (Southeast University),规则生成：战力第245（35.9），锁相合成方向，东南大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Wanghua Wu,三星锁相合成神手,Precise Hand of PLL & Frequency Synthesis (Samsung),规则生成：战力第246（35.9），锁相合成方向，三星；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+John Wawrzynek,伯克利无线通信神手,Precise Hand of Wireless (UC Berkeley),规则生成：战力第247（35.8），无线通信方向，加州大学伯克利分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Igor L. Markov,英伟达算图设计名宿,Veteran Master of EDA (NVIDIA),规则生成：战力第248（35.7），算图设计方向，英伟达；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Joy Laskar,Atto毫米波名宿,Veteran Master of Millimeter-Wave (AttoTude),规则生成：战力第249（35.6），毫米波方向，AttoTude；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Alyssa B. Apsel,康奈尔锁相合成神手,Precise Hand of PLL & Frequency Synthesis (Cornell University),规则生成：战力第250（35.4），锁相合成方向，康奈尔大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Stefan Heinen,亚琛工业锁相合成剑客,Swordsman of PLL & Frequency Synthesis (RWTH Aachen University),规则生成：战力第251（35.4），锁相合成方向，亚琛工业大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Bin Gao,算图设计剑客,Swordsman of EDA,规则生成：战力第252（35.2），算图设计方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Lorenzo Piotto,精工射频收发少侠,Young Knight of RF Transceivers (Refined),规则生成：战力第253（35.2），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Xi Fu,沉稳精工射频收发少侠,Young Knight of RF Transceivers (Steady Refined),规则生成：战力第254（35.2），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Liqun Feng,清华锁相合成少侠,Young Knight of PLL & Frequency Synthesis (Tsinghua University),规则生成：战力第255（35.1），锁相合成方向，清华大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Haoran Li,澳门大学毫米波少侠,Young Knight of Millimeter-Wave (University of Macau),规则生成：战力第256（35.0），毫米波方向，澳门大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Kaiwen Zhou,模数转换新锐,Rising Star of Data Converters,规则生成：战力第257（35.0），模数转换方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Hongzhuo Liu,清华锁相合成新锐,Rising Star of PLL & Frequency Synthesis (Tsinghua University),规则生成：战力第258（34.9），锁相合成方向，清华大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Sena Kato,潜心射频收发神手,Precise Hand of RF Transceivers (Dedicated),规则生成：战力第259（34.9），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zheng Liu,威斯康星太赫兹新锐,Rising Star of Terahertz (University of Wisconsin-Madison),规则生成：战力第260（34.7），太赫兹方向，威斯康星大学麦迪逊分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jin Liu,德州大学模数转换侠客,Knight of Data Converters (University of Texas at Dallas),规则生成：战力第261（34.6），模数转换方向，德州大学达拉斯分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Mingyang Gu,模数转换少侠,Young Knight of Data Converters,规则生成：战力第262（34.6），模数转换方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yunsong Tao,妙手模数转换新秀,Rising Talent of Data Converters (Dexterous),规则生成：战力第263（34.5），模数转换方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Gengzhen Qi,锁相合成新秀,Rising Talent of PLL & Frequency Synthesis,规则生成：战力第264（34.4），锁相合成方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Giacomo Castoro,米兰理工锁相合成新锐,Rising Star of PLL & Frequency Synthesis (Politecnico di Milano),规则生成：战力第265（34.4），锁相合成方向，米兰理工大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Kunle Olukotun,斯坦福数字电路侠客,Knight of Digital Circuits (Stanford University),规则生成：战力第266（34.4），数字电路方向，斯坦福大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Nan Wu,潜心模数转换新秀,Rising Talent of Data Converters (Dedicated),规则生成：战力第267（34.4），模数转换方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Seyeon Yoo,高通锁相合成新秀,Rising Talent of PLL & Frequency Synthesis (Qualcomm),规则生成：战力第268（34.4），锁相合成方向，高通；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Clark Nguyen,伯克利射频前端剑客,Swordsman of RF Front-Ends (UC Berkeley),规则生成：战力第269（34.3），射频前端方向，加州大学伯克利分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+He Qian,算图设计巧匠,Artisan of EDA,规则生成：战力第270（34.3），算图设计方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ashbir Aviat Fadila,精工锁相合成剑客,Swordsman of PLL & Frequency Synthesis (Refined),规则生成：战力第271（34.2），锁相合成方向，东京科学大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Francesco Buccoleri,米兰理工锁相合成少侠,Young Knight of PLL & Frequency Synthesis (Politecnico di Milano),规则生成：战力第272（34.2），锁相合成方向，米兰理工大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Richard Brown,犹他智能感测神手,Precise Hand of Smart Sensing (University of Utah),规则生成：战力第273（34.2），智能感测方向，犹他大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zhenhua Zhu,智能感测神手,Precise Hand of Smart Sensing,规则生成：战力第274（34.2），智能感测方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Gregory D. Durgin,佐治亚理工无线通信侠客,Knight of Wireless (Georgia Tech),规则生成：战力第275（34.1），无线通信方向，佐治亚理工学院；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yongsun Lee,三星锁相合成少侠,Young Knight of PLL & Frequency Synthesis (Samsung),规则生成：战力第276（34.1），锁相合成方向，三星；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Bowen Wang,西电锁相合成新锐,Rising Star of PLL & Frequency Synthesis (Xidian University),规则生成：战力第277（34.0），锁相合成方向，西安电子科技大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+David Murphy,博通毫米波少侠,Young Knight of Millimeter-Wave (Broadcom),规则生成：战力第278（34.0），毫米波方向，博通；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Dongyi Liao,玄妙锁相合成新秀,Rising Talent of PLL & Frequency Synthesis (Profound),规则生成：战力第279（33.9），锁相合成方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Amr Ahmed,妙手射频收发少侠,Young Knight of RF Transceivers (Dexterous),规则生成：战力第280（33.8），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Wenqian Wang,潜心锁相合成新秀,Rising Talent of PLL & Frequency Synthesis (Dedicated),规则生成：战力第281（33.8），锁相合成方向，东京科学大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yu Zhao,洛杉矶加州锁相合成少侠,Young Knight of PLL & Frequency Synthesis (UCLA),规则生成：战力第282（33.8），锁相合成方向，加州大学洛杉矶分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Aravind Nagulu,美国东北毫米波新秀,Rising Talent of Millimeter-Wave (Northeastern University),规则生成：战力第283（33.7），毫米波方向，美国东北大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Guglielmo De Filippi,妙手振荡锁频少侠,Young Knight of Oscillators (Dexterous),规则生成：战力第284（33.7），振荡锁频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Haijun Shao,清远射频收发新秀,Rising Talent of RF Transceivers (Far-Reaching),规则生成：战力第285（33.7），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Xiongjie Zhang,精微模拟电路少侠,Young Knight of Analog Circuits (Precise),规则生成：战力第286（33.7），模拟电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zhiqiang Huang,香港科技锁相合成新锐,Rising Star of PLL & Frequency Synthesis (Hong Kong University of Science and Technology (Guangzhou)),规则生成：战力第287（33.7），锁相合成方向，香港科技大学（广州）；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Dongfan Xu,沉稳锁相合成新秀,Rising Talent of PLL & Frequency Synthesis (Steady),规则生成：战力第288（33.6），锁相合成方向，东京科学大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Junjie Gu,振荡锁频新锐,Rising Star of Oscillators,规则生成：战力第289（33.5），振荡锁频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Mohamed Badr Younis,伊利诺伊锁相合成新锐,Rising Star of PLL & Frequency Synthesis (University of Illinois Urbana-Champaign),规则生成：战力第290（33.5），锁相合成方向，伊利诺伊大学厄巴纳-香槟分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yue Wu,沉稳振荡锁频新锐,Rising Star of Oscillators (Steady),规则生成：战力第291（33.5），振荡锁频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jiang Gong,电子科大锁相合成少侠,Young Knight of PLL & Frequency Synthesis (University of Electronic Science and Technology of China),规则生成：战力第292（33.4），锁相合成方向，电子科技大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jieyu Li,精微射频收发少侠,Young Knight of RF Transceivers (Precise),规则生成：战力第293（33.4），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jingzhi Zhang,灵动振荡锁频少侠,Young Knight of Oscillators (Agile),规则生成：战力第294（33.4），振荡锁频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Kiseo Kang,清远模数转换新秀,Rising Talent of Data Converters (Far-Reaching),规则生成：战力第295（33.4），模数转换方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Xibi Chen,港大太赫兹少侠,Young Knight of Terahertz (University of Hong Kong),规则生成：战力第296（33.4），太赫兹方向，香港大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Hangi Park,KAIST锁相合成新秀,Rising Talent of PLL & Frequency Synthesis (KAIST),规则生成：战力第297（33.3），锁相合成方向，KAIST；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Mahmoud A. Khalil,伊利诺伊锁相合成少侠,Young Knight of PLL & Frequency Synthesis (University of Illinois Urbana-Champaign),规则生成：战力第298（33.3），锁相合成方向，伊利诺伊大学厄巴纳-香槟分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zule Xu,imec锁相合成新秀,Rising Talent of PLL & Frequency Synthesis (imec),规则生成：战力第299（33.3），锁相合成方向，imec；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Mario Mercandelli,米兰理工锁相合成新秀,Rising Talent of PLL & Frequency Synthesis (Politecnico di Milano),规则生成：战力第300（33.2），锁相合成方向，米兰理工大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Mark Lundstrom,器件物理剑客,Swordsman of Devices,规则生成：战力第301（33.1），器件物理方向，普渡大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Qingfeng Zhang,振荡锁频新秀,Rising Talent of Oscillators,规则生成：战力第302（33.1），振荡锁频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zunsong Yang,中科院微电子锁相合成新秀,"Rising Talent of PLL & Frequency Synthesis (Institute of Microelectronics, Chinese Academy of Sciences)",规则生成：战力第303（33.1），锁相合成方向，中科院微电子研究所；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+David Munzer,灵动射频收发少侠,Young Knight of RF Transceivers (Agile),规则生成：战力第304（33.0），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Girish Pahwa,灵动智能感测少侠,Young Knight of Smart Sensing (Agile),规则生成：战力第305（33.0），智能感测方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Seungjong Lee,灵犀振荡锁频新锐,Rising Star of Oscillators (Insightful),规则生成：战力第306（33.0），振荡锁频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zheng Sun,灵动锁相合成侠客,Knight of PLL & Frequency Synthesis (Agile),规则生成：战力第307（33.0），锁相合成方向，东京科学大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Boce Lin,精工射频收发新锐,Rising Star of RF Transceivers (Refined),规则生成：战力第308（32.9），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Xiang Gao,浙江锁相合成新锐,Rising Star of PLL & Frequency Synthesis (Zhejiang University),规则生成：战力第309（32.9），锁相合成方向，浙江大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Alessio Santiccioli,锁相合成新锐,Rising Star of PLL & Frequency Synthesis,规则生成：战力第310（32.8），锁相合成方向，米兰理工大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Chao Yu,东南射频功放剑客,Swordsman of RF Power Amplifiers (Southeast University),规则生成：战力第311（32.8），射频功放方向，东南大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Eunseok Lee,麻省理工毫米波新锐,Rising Star of Millimeter-Wave (MIT),规则生成：战力第312（32.8），毫米波方向，麻省理工学院；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jinchen Wang,麻省理工太赫兹新秀,Rising Talent of Terahertz (MIT),规则生成：战力第313（32.8），太赫兹方向，麻省理工学院；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Lawrence E. Larson,布朗无线通信剑客,Swordsman of Wireless (Brown University),规则生成：战力第314（32.8），无线通信方向，布朗大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Morteza Tavakoli Taba,精微振荡锁频新锐,Rising Star of Oscillators (Precise),规则生成：战力第315（32.8），振荡锁频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Riccardo Moleri,锋锐锁相合成新锐,Rising Star of PLL & Frequency Synthesis (Sharp),规则生成：战力第316（32.8），锁相合成方向，米兰理工大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Xun Luo,深圳毫米波名宿,Veteran Master of Millimeter-Wave (Shenzhen University),规则生成：战力第317（32.8），毫米波方向，深圳大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Emir Ali Karahan,锋锐射频收发新秀,Rising Talent of RF Transceivers (Sharp),规则生成：战力第318（32.7），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yanan Sun,潜心模数转换少侠,Young Knight of Data Converters (Dedicated),规则生成：战力第319（32.7），模数转换方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Chanwoong Hwang,KAIST锁相合成新锐,Rising Star of PLL & Frequency Synthesis (KAIST),规则生成：战力第320（32.6），锁相合成方向，KAIST；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Kyu-Sang Park,英伟达锁相合成少侠,Young Knight of PLL & Frequency Synthesis (NVIDIA),规则生成：战力第321（32.6），锁相合成方向，英伟达；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yuhwan Shin,沉稳锁相合成新锐,Rising Star of PLL & Frequency Synthesis (Steady),规则生成：战力第322（32.6），锁相合成方向，KAIST；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Xiaohua Huang,代尔夫特理工锁相合成新秀,Rising Talent of PLL & Frequency Synthesis (Delft University of Technology),规则生成：战力第323（32.5），锁相合成方向，代尔夫特理工大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Shiwei Zhang,清华锁相合成新秀,Rising Talent of PLL & Frequency Synthesis (Tsinghua University),规则生成：战力第324（32.4），锁相合成方向，清华大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Taewook Kang,妙手锋锐射频收发新锐,Rising Star of RF Transceivers (Dexterous Sharp),规则生成：战力第325（32.4），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yijie Li,灵犀射频收发新秀,Rising Talent of RF Transceivers (Insightful),规则生成：战力第326（32.4），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Bruce A. Wooley,斯坦福模数转换侠客,Knight of Data Converters (Stanford University),规则生成：战力第327（32.3），模数转换方向，斯坦福大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Guohao Dai,清远智能感测神手,Precise Hand of Smart Sensing (Far-Reaching),规则生成：战力第328（32.3），智能感测方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yongwoo Jo,灵犀锁相合成少侠,Young Knight of PLL & Frequency Synthesis (Insightful),规则生成：战力第329（32.3），锁相合成方向，KAIST；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Huibo Wu,灵动精微射频收发新秀,Rising Talent of RF Transceivers (Agile Precise),规则生成：战力第330（32.2），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Hyojun Kim,首尔锁相合成新锐,Rising Star of PLL & Frequency Synthesis (Seoul National University),规则生成：战力第331（32.2），锁相合成方向，首尔大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Sayeef Salahuddin,智能感测剑客,Swordsman of Smart Sensing,规则生成：战力第332（32.2），智能感测方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Fei Tan,沉稳射频收发少侠,Young Knight of RF Transceivers (Steady),规则生成：战力第333（32.1），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Qinwen Fan,智能感测新锐,Rising Star of Smart Sensing,规则生成：战力第334（32.1），智能感测方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Wenjian Yu,清华算图设计侠客,Knight of EDA (Tsinghua University),规则生成：战力第335（32.1），算图设计方向，清华大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Xiyu He,清远模数转换少侠,Young Knight of Data Converters (Far-Reaching),规则生成：战力第336（32.1），模数转换方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zezheng Liu,东京科学潜心锁相合成新秀,"Rising Talent of PLL & Frequency Synthesis (Institute of Science Tokyo, Dedicated)",规则生成：战力第337（32.1），锁相合成方向，东京科学大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Andrea Bevilacqua,帕多瓦雷达射频名宿,Veteran Master of RF Radar (University of Padova),规则生成：战力第338（32.0），雷达射频方向，帕多瓦大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Muhammad Ibrahim Wasiq Khan,精微射频收发新锐,Rising Star of RF Transceivers (Precise),规则生成：战力第339（32.0），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Chuxiong Lin,灵动射频收发新锐,Rising Star of RF Transceivers (Agile),规则生成：战力第340（31.9），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jiaqi Gu,高速有线新锐,Rising Star of High-Speed Wireline,规则生成：战力第341（31.9），高速有线方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Mina Rais-Zadeh,美国喷气器件物理侠客,Knight of Devices (Jet Propulsion Laboratory),规则生成：战力第342（31.9），器件物理方向，美国喷气推进实验室；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zhizhan Yang,精工振荡锁频新秀,Rising Talent of Oscillators (Refined),规则生成：战力第343（31.9），振荡锁频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Dihang Yang,博通锁相合成少侠,Young Knight of PLL & Frequency Synthesis (Broadcom),规则生成：战力第344（31.8），锁相合成方向，博通；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Hanli Liu,东京科学锁相合成新锐,Rising Star of PLL & Frequency Synthesis (Institute of Science Tokyo),规则生成：战力第345（31.8），锁相合成方向，东京科学大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yi-Chen Lu,精工算图设计新秀,Rising Talent of EDA (Refined),规则生成：战力第346（31.8），算图设计方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zhong Gao,精微锁相合成新秀,Rising Talent of PLL & Frequency Synthesis (Precise),规则生成：战力第347（31.8），锁相合成方向，代尔夫特理工大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+C. P. Wong,佐治亚理工三维封装侠客,Knight of 3D Packaging (Georgia Tech),规则生成：战力第348（31.7），三维封装方向，佐治亚理工学院；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Hangxing Liu,玄妙射频收发新锐,Rising Star of RF Transceivers (Profound),规则生成：战力第349（31.7），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Mostafa Gamal Ahmed,潜心锁相合成少侠,Young Knight of PLL & Frequency Synthesis (Dedicated),规则生成：战力第350（31.7），锁相合成方向，伊利诺伊大学厄巴纳-香槟分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Peter Asbeck,圣迭戈加州射频功放名宿,Veteran Master of RF Power Amplifiers (UC San Diego),规则生成：战力第351（31.7），射频功放方向，加州大学圣迭戈分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Shiyan Sun,雷达射频新锐,Rising Star of RF Radar,规则生成：战力第352（31.7），雷达射频方向，清华大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yuanming Zhu,锋锐射频收发新锐,Rising Star of RF Transceivers (Sharp),规则生成：战力第353（31.7），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zhaowen Wang,精微锁相合成少侠,Young Knight of PLL & Frequency Synthesis (Precise),规则生成：战力第354（31.7），锁相合成方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zhiqun Li,东南毫米波侠客,Knight of Millimeter-Wave (Southeast University),规则生成：战力第355（31.7），毫米波方向，东南大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Chih-Wei Yao,三星锁相合成新锐,Rising Star of PLL & Frequency Synthesis (Samsung),规则生成：战力第356（31.6），锁相合成方向，三星；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Dongwon Lee,妙手射频收发新锐,Rising Star of RF Transceivers (Dexterous),规则生成：战力第357（31.6），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Pietro Salvi,灵动锁相合成少侠,Young Knight of PLL & Frequency Synthesis (Agile),规则生成：战力第358（31.6），锁相合成方向，米兰理工大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Qixiu Wu,灵犀锁相合成新秀,Rising Talent of PLL & Frequency Synthesis (Insightful),规则生成：战力第359（31.6），锁相合成方向，清华大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Seng-Pan U,澳门大学模数转换神手,Precise Hand of Data Converters (University of Macau),规则生成：战力第360（31.6），模数转换方向，澳门大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Cheng-Ru Ho,玄妙锁相合成少侠,Young Knight of PLL & Frequency Synthesis (Profound),规则生成：战力第361（31.5），锁相合成方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Colin Weltin-Wu,Aeon锁相合成新秀,Rising Talent of PLL & Frequency Synthesis (Aeonsemi),规则生成：战力第362（31.5），锁相合成方向，Aeonsemi；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+David Dolt,德州农工锁相合成新锐,Rising Star of PLL & Frequency Synthesis (Texas A&M University),规则生成：战力第363（31.5），锁相合成方向，德州农工大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jaeho Lee,沉稳精工射频收发新锐,Rising Star of RF Transceivers (Steady Refined),规则生成：战力第364（31.5），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Michael Peter Kennedy,都柏林锁相合成新锐,Rising Star of PLL & Frequency Synthesis (University College Dublin),规则生成：战力第365（31.5），锁相合成方向，都柏林大学学院；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Subhasish Mitra,清远智能感测少侠,Young Knight of Smart Sensing (Far-Reaching),规则生成：战力第366（31.5），智能感测方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yanqiao Li,高速有线新秀,Rising Talent of High-Speed Wireline,规则生成：战力第367（31.5），高速有线方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yun Wang,毫米波新秀,Rising Talent of Millimeter-Wave,规则生成：战力第368（31.5），毫米波方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Hans Herdian,太赫兹新秀,Rising Talent of Terahertz,规则生成：战力第369（31.3），太赫兹方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Haochen Zhang,锋锐灵动射频收发新秀,Rising Talent of RF Transceivers (Sharp Agile),规则生成：战力第370（31.3），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Liangbo Lei,潜心射频收发新秀,Rising Talent of RF Transceivers (Dedicated),规则生成：战力第371（31.3），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Marvin Joshi,清远潜心射频收发少侠,Young Knight of RF Transceivers (Far-Reaching Dedicated),规则生成：战力第372（31.3），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Pruek Vanna-Iampikul,算图设计新锐,Rising Star of EDA,规则生成：战力第373（31.3），算图设计方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jaehong Jung,麻省理工锁相合成少侠,Young Knight of PLL & Frequency Synthesis (MIT),规则生成：战力第374（31.2），锁相合成方向，麻省理工学院；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Qinjing Pan,锋锐智能感测新锐,Rising Star of Smart Sensing (Sharp),规则生成：战力第375（31.2），智能感测方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Romesh Kumar Nandwana,伊利诺伊精工锁相合成新锐,"Rising Star of PLL & Frequency Synthesis (University of Illinois Urbana-Champaign, Refined)",规则生成：战力第376（31.2），锁相合成方向，伊利诺伊大学厄巴纳-香槟分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ruichang Ma,锋锐灵动锁相合成新秀,Rising Talent of PLL & Frequency Synthesis (Sharp Agile),规则生成：战力第377（31.2），锁相合成方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Suneui Park,沉稳锁相合成少侠,Young Knight of PLL & Frequency Synthesis (Steady),规则生成：战力第378（31.2），锁相合成方向，KAIST；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Suresh Venkatesh,北卡罗来太赫兹新锐,Rising Star of Terahertz (North Carolina State University),规则生成：战力第379（31.2），太赫兹方向，北卡罗来纳州立大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Xin Liu,清远射频收发新锐,Rising Star of RF Transceivers (Far-Reaching),规则生成：战力第380（31.2），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Daxu Zhang,精工锁相合成新秀,Rising Talent of PLL & Frequency Synthesis (Refined),规则生成：战力第381（31.1），锁相合成方向，东京科学大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Huanyu Ge,精微锁相合成新锐,Rising Star of PLL & Frequency Synthesis (Precise),规则生成：战力第382（31.1），锁相合成方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Michihiro Ide,精工灵犀射频收发少侠,Young Knight of RF Transceivers (Refined Insightful),规则生成：战力第383（31.1），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Nathaniel Safron,灵动器件物理新锐,Rising Star of Devices (Agile),规则生成：战力第384（31.1），器件物理方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Stefano Gallucci,锋锐锁相合成少侠,Young Knight of PLL & Frequency Synthesis (Sharp),规则生成：战力第385（31.1），锁相合成方向，米兰理工大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zhishuai Zhang,锋锐模数转换少侠,Young Knight of Data Converters (Sharp),规则生成：战力第386（31.1），模数转换方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jiawen Chen,精工锁相合成新锐,Rising Star of PLL & Frequency Synthesis (Refined),规则生成：战力第387（31.0），锁相合成方向，都柏林大学学院；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jiaxin Liu (UT Austin),灵犀模数转换少侠,Young Knight of Data Converters (Insightful),规则生成：战力第388（31.0），模数转换方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Niels Fakkel,妙手射频收发新秀,Rising Talent of RF Transceivers (Dexterous),规则生成：战力第389（31.0），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Pratap Tumkur Renukaswamy,imec雷达射频新锐,Rising Star of RF Radar (imec),规则生成：战力第390（31.0），雷达射频方向，imec；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Shiheng Yang,电子科大锁相合成新锐,Rising Star of PLL & Frequency Synthesis (University of Electronic Science and Technology of China),规则生成：战力第391（31.0），锁相合成方向，电子科技大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yihang Cheng,精工灵犀射频收发新锐,Rising Star of RF Transceivers (Refined Insightful),规则生成：战力第392（31.0），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zhongkai Wang,妙手锁相合成新锐,Rising Star of PLL & Frequency Synthesis (Dexterous),规则生成：战力第393（31.0），锁相合成方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Charles A. Lynch,玄妙妙手射频收发少侠,Young Knight of RF Transceivers (Profound Dexterous),规则生成：战力第394（30.9），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Fuyuan Zhao,精微射频收发新秀,Rising Talent of RF Transceivers (Precise),规则生成：战力第395（30.9），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jianglin Du,毫米波少侠,Young Knight of Millimeter-Wave,规则生成：战力第396（30.9），毫米波方向，都柏林大学学院；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Peng Wang,妙手模数转换新锐,Rising Star of Data Converters (Dexterous),规则生成：战力第397（30.9），模数转换方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+S. M. Hossein Naghavi,清远振荡锁频少侠,Young Knight of Oscillators (Far-Reaching),规则生成：战力第398（30.9），振荡锁频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Sayan Kumar,潜心锁相合成新锐,Rising Star of PLL & Frequency Synthesis (Dedicated),规则生成：战力第399（30.9），锁相合成方向，都柏林大学学院；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Tsung-Hsien Lin,台大锁相合成侠客,Knight of PLL & Frequency Synthesis (National Taiwan University),规则生成：战力第400（30.9），锁相合成方向，国立台湾大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Younghyun Lim,庆熙锁相合成新锐,Rising Star of PLL & Frequency Synthesis (Kyung Hee University),规则生成：战力第401（30.9），锁相合成方向，庆熙大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Andreia Cathelin,意法振荡锁频新锐,Rising Star of Oscillators (STMicroelectronics),规则生成：战力第402（30.8），振荡锁频方向，意法半导体；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Saurav Maji,算图设计少侠,Young Knight of EDA,规则生成：战力第403（30.8），算图设计方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Tatsuo Itoh,集成电路神手,Precise Hand of Integrated Circuits,规则生成：战力第404（30.8），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Tian-Ling Ren,清华智能感测剑客,Swordsman of Smart Sensing (Tsinghua University),规则生成：战力第405（30.8），智能感测方向，清华大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Xuansheng Ji,清华玄妙锁相合成新秀,"Rising Talent of PLL & Frequency Synthesis (Tsinghua University, Profound)",规则生成：战力第406（30.8），锁相合成方向，清华大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Akihide Sai,东芝锁相合成新秀,Rising Talent of PLL & Frequency Synthesis (Toshiba),规则生成：战力第407（30.7），锁相合成方向，东芝；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Dan Shi,妙手锋锐锁相合成新锐,Rising Star of PLL & Frequency Synthesis (Dexterous Sharp),规则生成：战力第408（30.7），锁相合成方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Marco Saif,妙手锋锐射频收发少侠,Young Knight of RF Transceivers (Dexterous Sharp),规则生成：战力第409（30.7），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ya Zhao,妙手锋锐振荡锁频新秀,Rising Talent of Oscillators (Dexterous Sharp),规则生成：战力第410（30.7），振荡锁频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Francesco Conti,锋锐射频收发少侠,Young Knight of RF Transceivers (Sharp),规则生成：战力第411（30.6），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Liheng Liu,精工模数转换新锐,Rising Star of Data Converters (Refined),规则生成：战力第412（30.6），模数转换方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Rolando Burgos,弗吉尼亚电源管理侠客,Knight of Power Management (Virginia Tech),规则生成：战力第413（30.6），电源管理方向，弗吉尼亚理工大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Seunghyun Moon,灵动智能感测新锐,Rising Star of Smart Sensing (Agile),规则生成：战力第414（30.6），智能感测方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ziyang Luo,集成电路新秀,Rising Talent of Integrated Circuits,规则生成：战力第415（30.6），集成电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Amir Bozorg,灵犀射频收发少侠,Young Knight of RF Transceivers (Insightful),规则生成：战力第416（30.5），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Che-Fu Liang,妙手锁相合成新秀,Rising Talent of PLL & Frequency Synthesis (Dexterous),规则生成：战力第417（30.5），锁相合成方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Dongze Li,沉稳射频收发新锐,Rising Star of RF Transceivers (Steady),规则生成：战力第418（30.5），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Hao Zhang,潜心沉稳射频收发少侠,Young Knight of RF Transceivers (Dedicated Steady),规则生成：战力第419（30.5），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Luc Enthoven,清远射频收发少侠,Young Knight of RF Transceivers (Far-Reaching),规则生成：战力第420（30.5），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yuxiang Tang,精微玄妙模数转换少侠,Young Knight of Data Converters (Precise Profound),规则生成：战力第421（30.5），模数转换方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Amirhossein Jouyaeian,妙手智能感测新秀,Rising Talent of Smart Sensing (Dexterous),规则生成：战力第422（30.4），智能感测方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Baibhab Chatterjee,佛罗里达射频收发新锐,Rising Star of RF Transceivers (University of Florida),规则生成：战力第423（30.4），射频收发方向，佛罗里达大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Daniele Lodi Rizzini,米兰理工潜心锁相合成少侠,"Young Knight of PLL & Frequency Synthesis (Politecnico di Milano, Dedicated)",规则生成：战力第424（30.4），锁相合成方向，米兰理工大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Haihua Li,精工灵犀锁相合成新锐,Rising Star of PLL & Frequency Synthesis (Refined Insightful),规则生成：战力第425（30.4），锁相合成方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+John Papapolymerou,密歇根州立太赫兹神手,Precise Hand of Terahertz (Michigan State University),规则生成：战力第426（30.4），太赫兹方向，密歇根州立大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Junjun Qiu,东京科学沉稳锁相合成新秀,"Rising Talent of PLL & Frequency Synthesis (Institute of Science Tokyo, Steady)",规则生成：战力第427（30.4），锁相合成方向，东京科学大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Abdulrahman A. Alhamed,潜心射频收发少侠,Young Knight of RF Transceivers (Dedicated),规则生成：战力第428（30.3），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ali H. Nayfeh,器件物理名宿,Veteran Master of Devices,规则生成：战力第429（30.3），器件物理方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Berke Gungor,锋锐灵动射频收发少侠,Young Knight of RF Transceivers (Sharp Agile),规则生成：战力第430（30.3），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Chaoyang Xing,精工灵犀模数转换新锐,Rising Star of Data Converters (Refined Insightful),规则生成：战力第431（30.3），模数转换方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Evangelos Dikopoulos,潜心算图设计新秀,Rising Talent of EDA (Dedicated),规则生成：战力第432（30.3），算图设计方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Hooman Darabi,玄妙锁相合成名宿,Veteran Master of PLL & Frequency Synthesis (Profound),规则生成：战力第433（30.3），锁相合成方向，加州大学洛杉矶分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jean-Olivier Plouchart,IBM毫米波新秀,Rising Talent of Millimeter-Wave (IBM),规则生成：战力第434（30.3），毫米波方向，IBM；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Lili Chen,清远振荡锁频新秀,Rising Talent of Oscillators (Far-Reaching),规则生成：战力第435（30.3），振荡锁频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Long Kong,复旦锁相合成新锐,Rising Star of PLL & Frequency Synthesis (Fudan University),规则生成：战力第436（30.3），锁相合成方向，复旦大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Md Faizul Bari,潜心沉稳射频收发新锐,Rising Star of RF Transceivers (Dedicated Steady),规则生成：战力第437（30.3），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Peng Chen,澳门大学精微锁相合成少侠,"Young Knight of PLL & Frequency Synthesis (University of Macau, Precise)",规则生成：战力第438（30.3），锁相合成方向，澳门大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ruhao Xia,伊利诺伊妙手锁相合成少侠,"Young Knight of PLL & Frequency Synthesis (University of Illinois Urbana-Champaign, Dexterous)",规则生成：战力第439（30.3），锁相合成方向，伊利诺伊大学厄巴纳-香槟分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yao-Hong Liu,imec锁相合成名宿,Veteran Master of PLL & Frequency Synthesis (imec),规则生成：战力第440（30.3），锁相合成方向，imec；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yuhang Zhang,灵动射频收发新秀,Rising Talent of RF Transceivers (Agile),规则生成：战力第441（30.3），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jaehan Park,精工灵犀振荡锁频少侠,Young Knight of Oscillators (Refined Insightful),规则生成：战力第442（30.2），振荡锁频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jincheng Zhang,沉稳精工射频收发新秀,Rising Talent of RF Transceivers (Steady Refined),规则生成：战力第443（30.2），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Keren Zhu,玄妙模数转换新锐,Rising Star of Data Converters (Profound),规则生成：战力第444（30.2），模数转换方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Seungheun Song,苹果锁相合成少侠,Young Knight of PLL & Frequency Synthesis (Apple),规则生成：战力第445（30.2），锁相合成方向，苹果；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Shoubhik Karmakar,灵动精微模数转换新秀,Rising Talent of Data Converters (Agile Precise),规则生成：战力第446（30.2），模数转换方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Xi Meng,妙手锁相合成少侠,Young Knight of PLL & Frequency Synthesis (Dexterous),规则生成：战力第447（30.2），锁相合成方向，澳门大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yechen Tian,灵动振荡锁频新锐,Rising Star of Oscillators (Agile),规则生成：战力第448（30.2），振荡锁频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yiyang Yuan,清远模数转换新锐,Rising Star of Data Converters (Far-Reaching),规则生成：战力第449（30.2），模数转换方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Youngwoo Ji,清远潜心射频收发新锐,Rising Star of RF Transceivers (Far-Reaching Dedicated),规则生成：战力第450（30.2），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ali Ameri,灵动精微振荡锁频少侠,Young Knight of Oscillators (Agile Precise),规则生成：战力第451（30.1），振荡锁频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Bodhisatwa Sadhu,IBM灵犀锁相合成少侠,"Young Knight of PLL & Frequency Synthesis (IBM, Insightful)",规则生成：战力第452（30.1），锁相合成方向，IBM；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Chen Chen,电源管理新秀,Rising Talent of Power Management,规则生成：战力第453（30.1），电源管理方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Chris Mi,圣迭戈州立无线通信侠客,Knight of Wireless (San Diego State University),规则生成：战力第454（30.1），无线通信方向，圣迭戈州立大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jaeho Kim,首尔毫米波新秀,Rising Talent of Millimeter-Wave (Seoul National University),规则生成：战力第455（30.1），毫米波方向，首尔大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Luke Wormald,精微模数转换新锐,Rising Star of Data Converters (Precise),规则生成：战力第456（30.1），模数转换方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Marco Berkhout,灵动模拟电路少侠,Young Knight of Analog Circuits (Agile),规则生成：战力第457（30.1），模拟电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Thomas A. Henzinger,数字电路名宿,Veteran Master of Digital Circuits,规则生成：战力第458（30.1），数字电路方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Xiangxing Yang,灵犀清远锁相合成新锐,Rising Star of PLL & Frequency Synthesis (Insightful Far-Reaching),规则生成：战力第459（30.1），锁相合成方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Zheng Wang,电子科大太赫兹神手,Precise Hand of Terahertz (University of Electronic Science and Technology of China),规则生成：战力第460（30.1），太赫兹方向，电子科技大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ahmed Afifi,精微灵犀射频收发新锐,Rising Star of RF Transceivers (Precise Insightful),规则生成：战力第461（30.0），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Hossein Razavi,精微振荡锁频新秀,Rising Talent of Oscillators (Precise),规则生成：战力第462（30.0），振荡锁频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jorge Lagos,灵动精微模数转换少侠,Young Knight of Data Converters (Agile Precise),规则生成：战力第463（30.0），模数转换方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Qiuyu Peng,潜心沉稳振荡锁频新秀,Rising Talent of Oscillators (Dedicated Steady),规则生成：战力第464（30.0），振荡锁频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Sensen Li,玄妙妙手射频收发新锐,Rising Star of RF Transceivers (Profound Dexterous),规则生成：战力第465（30.0），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Amr Khashaba,联发科锁相合成新锐,Rising Star of PLL & Frequency Synthesis (MediaTek),规则生成：战力第466（29.9），锁相合成方向，联发科；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+ByungJun Kim,灵犀振荡锁频新秀,Rising Talent of Oscillators (Insightful),规则生成：战力第467（29.9），振荡锁频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Guanghui He,沉稳精工模数转换新锐,Rising Star of Data Converters (Steady Refined),规则生成：战力第468（29.9），模数转换方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Hsiang-Wen Chen,密歇根锁相合成新锐,Rising Star of PLL & Frequency Synthesis (University of Michigan),规则生成：战力第469（29.9），锁相合成方向，密歇根大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Robert W. Brodersen,射频前端剑客,Swordsman of RF Front-Ends,规则生成：战力第470（29.9），射频前端方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Shengman Li,妙手器件物理少侠,Young Knight of Devices (Dexterous),规则生成：战力第471（29.9），器件物理方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Tejasvi Anand,伊利诺伊灵动锁相合成新秀,"Rising Talent of PLL & Frequency Synthesis (University of Illinois Urbana-Champaign, Agile)",规则生成：战力第472（29.9），锁相合成方向，伊利诺伊大学厄巴纳-香槟分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Wei-Zen Chen,阳明交通锁相合成剑客,Swordsman of PLL & Frequency Synthesis (National Yang Ming Chiao Tung University),规则生成：战力第473（29.9），锁相合成方向，阳明交通大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Xiaolin Wang,玄妙妙手射频收发新秀,Rising Talent of RF Transceivers (Profound Dexterous),规则生成：战力第474（29.9），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Xiaoteng Zhao,西电锁相合成新秀,Rising Talent of PLL & Frequency Synthesis (Xidian University),规则生成：战力第475（29.9），锁相合成方向，西安电子科技大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yuanjin Zheng,南洋理工雷达射频新锐,Rising Star of RF Radar (Nanyang Technological University),规则生成：战力第476（29.9），雷达射频方向，南洋理工大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ce Yang,精微灵犀射频收发少侠,Young Knight of RF Transceivers (Precise Insightful),规则生成：战力第477（29.8），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Haoming Zhang,东京锁相合成新秀,Rising Talent of PLL & Frequency Synthesis (University of Tokyo),规则生成：战力第478（29.8），锁相合成方向，东京大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Il-Min Yi,精微玄妙射频收发少侠,Young Knight of RF Transceivers (Precise Profound),规则生成：战力第479（29.8），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ja-Yol Lee,韩国电子毫米波少侠,Young Knight of Millimeter-Wave (ETRI),规则生成：战力第480（29.8），毫米波方向，韩国电子通信研究院；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Luca Fanori,精工灵犀锁相合成少侠,Young Knight of PLL & Frequency Synthesis (Refined Insightful),规则生成：战力第481（29.8），锁相合成方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Mingjie Liu,灵动模数转换少侠,Young Knight of Data Converters (Agile),规则生成：战力第482（29.8），模数转换方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Wim Dehaene,鲁汶锁相合成名宿,Veteran Master of PLL & Frequency Synthesis (KU Leuven),规则生成：战力第483（29.8），锁相合成方向，鲁汶大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Arun Natarajan,耶鲁毫米波剑客,Swordsman of Millimeter-Wave (Yale University),规则生成：战力第484（29.7），毫米波方向，耶鲁大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Gerd Kiene,精微清远射频收发少侠,Young Knight of RF Transceivers (Precise Far-Reaching),规则生成：战力第485（29.7），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Ian Hiskens,密歇根电源管理剑客,Swordsman of Power Management (University of Michigan),规则生成：战力第486（29.7），电源管理方向，密歇根大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jian Chen,沉稳精工锁相合成新秀,Rising Talent of PLL & Frequency Synthesis (Steady Refined),规则生成：战力第487（29.7），锁相合成方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Liang Zhen,哈工大器件物理侠客,Knight of Devices (Harbin Institute of Technology),规则生成：战力第488（29.7），器件物理方向，哈尔滨工业大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Shuhao Fan,清远潜心射频收发新秀,Rising Talent of RF Transceivers (Far-Reaching Dedicated),规则生成：战力第489（29.7），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yatao Peng,清远潜心振荡锁频少侠,Young Knight of Oscillators (Far-Reaching Dedicated),规则生成：战力第490（29.7），振荡锁频方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Yongxin Li,伊利诺伊沉稳锁相合成新秀,"Rising Talent of PLL & Frequency Synthesis (University of Illinois Urbana-Champaign, Steady)",规则生成：战力第491（29.7），锁相合成方向，伊利诺伊大学厄巴纳-香槟分校；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Chao-Chieh Li,妙手锋锐锁相合成新秀,Rising Talent of PLL & Frequency Synthesis (Dexterous Sharp),规则生成：战力第492（29.6），锁相合成方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Davide Rossi,灵犀清远射频收发新秀,Rising Talent of RF Transceivers (Insightful Far-Reaching),规则生成：战力第493（29.6），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Heng Huang,灵动精微射频收发少侠,Young Knight of RF Transceivers (Agile Precise),规则生成：战力第494（29.6），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Jiyue Yang,妙手模数转换少侠,Young Knight of Data Converters (Dexterous),规则生成：战力第495（29.6），模数转换方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Long Chen,精微玄妙射频收发新锐,Rising Star of RF Transceivers (Precise Profound),规则生成：战力第496（29.6），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Siwei Li,妙手锋锐射频收发新秀,Rising Talent of RF Transceivers (Dexterous Sharp),规则生成：战力第497（29.6），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Xiaoling Yi,精微算图设计新锐,Rising Star of EDA (Precise),规则生成：战力第498（29.6），算图设计方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Bangan Liu,东京科学灵动锁相合成少侠,"Young Knight of PLL & Frequency Synthesis (Institute of Science Tokyo, Agile)",规则生成：战力第499（29.5），锁相合成方向，东京科学大学；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Gourab Barik,精微灵犀射频收发新秀,Rising Talent of RF Transceivers (Precise Insightful),规则生成：战力第500（29.5），射频收发方向；称号按战力/资历分层（青年少侠/新锐，不称宗师）。
+Chenhui Zhou,超声成像新锐,Rising Star of Ultrasound Imaging,规则生成（青年学者指定扩围）：战力第4504，复旦大学集成芯片与系统全国重点实验室研究者，研究方向为超声成像ASIC（模拟前端…称号按青年层取少侠/新锐。
+Lei Li (HIT),航天读出少侠,Young Knight of Space Readout Chips,规则生成（青年学者指定扩围）：战力第7975，哈尔滨工业大学航天学院微电子中心共著作者，研究方向为航天像素硅探测器读出芯片与数…称号按青年层取少侠/新锐。
