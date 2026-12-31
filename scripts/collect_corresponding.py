@@ -33,8 +33,10 @@ def main():
         batch = todo[i:i + 50]
         url = "https://api.openalex.org/works?" + urllib.parse.urlencode(
             {"filter": "doi:" + "|".join(batch),
-             "select": "id,doi,authorships", "per-page": 50})
-        req = urllib.request.Request(url, headers={"User-Agent": "silicon-genealogy/1.0"})
+             "select": "id,doi,authorships", "per-page": 50,
+             "mailto": "ai4icer@users.noreply.github.com"})
+        req = urllib.request.Request(url, headers={
+            "User-Agent": "silicon-genealogy/1.0 (mailto:ai4icer@users.noreply.github.com)"})
         try:
             with urllib.request.urlopen(req, timeout=60) as r:
                 data = json.load(r)
