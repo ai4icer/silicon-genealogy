@@ -1,41 +1,41 @@
 {
  "seed_rows": 1295,
  "attempted": 1295,
- "matched_papers": 5922,
- "persons": 12613,
- "coauthor_edges": 64678,
- "advisor_edges_verified": 3484,
- "stub_persons": 2388,
- "persons_ge2_papers": 4833,
+ "matched_papers": 6229,
+ "persons": 13405,
+ "coauthor_edges": 73094,
+ "advisor_edges_verified": 3602,
+ "stub_persons": 2493,
+ "persons_ge2_papers": 5168,
  "institutions_covered": 231,
- "name_zh_count": 790,
+ "name_zh_count": 812,
  "name_zh_transliteration_count": 18,
  "field_counts": {
-  "adc": 376,
-  "analog": 1711,
-  "pll": 1161,
+  "adc": 402,
+  "analog": 1792,
+  "pll": 1186,
   "trx": 722,
-  "power": 353,
-  "rf": 1418,
-  "rfic": 964,
+  "power": 378,
+  "rf": 1497,
+  "rfic": 1036,
   "rfid": 66,
-  "serdes": 291,
-  "digital": 734,
-  "eda": 527,
-  "device": 683
+  "serdes": 315,
+  "digital": 808,
+  "eda": 594,
+  "device": 721
  },
- "name_zh_endpoint_count": 506,
- "bio_count": 2459,
+ "name_zh_endpoint_count": 514,
+ "bio_count": 2680,
  "bio_evidence_count": 1863,
- "bio_advisor_count": 303,
- "advisor_endpoint_count": 339,
- "venue_tier_persons": 9294,
- "venue_tier_papers": 5165,
- "hindex_records": 630,
- "hindex_nodes": 630,
- "weighted_persons": 10192,
+ "bio_advisor_count": 304,
+ "advisor_endpoint_count": 343,
+ "venue_tier_persons": 9875,
+ "venue_tier_papers": 5376,
+ "hindex_records": 734,
+ "hindex_nodes": 735,
+ "weighted_persons": 10880,
  "corresponding_coverage": {
-  "papers": 5922,
+  "papers": 6229,
   "doi_matched": 0,
   "with_corr_flag": 0
  },
@@ -46,44 +46,44 @@
   "concern": 0,
   "checked_date": "2026-12-30"
  },
- "unlabeled_persons": 8459,
+ "unlabeled_persons": 9058,
  "paper_venue_counts": {
-  "JSSC": 937,
-  "ISSCC": 538,
-  "TCAS-I": 427,
-  "ISCAS": 357,
-  "TCAS-II": 326,
-  "CICC": 323,
-  "VLSI": 317,
-  "TMTT": 302,
-  "ESSCIRC": 288,
-  "RFIC": 287,
-  "A-SSCC": 209,
-  "TCAD": 170,
-  "DAC": 152,
-  "TVLSI": 151,
-  "TED": 134,
+  "JSSC": 958,
+  "ISSCC": 554,
+  "TCAS-I": 443,
+  "ISCAS": 374,
+  "TCAS-II": 344,
+  "CICC": 333,
+  "VLSI": 328,
+  "TMTT": 308,
+  "ESSCIRC": 297,
+  "RFIC": 296,
+  "A-SSCC": 215,
+  "TED": 189,
+  "TCAD": 171,
+  "TVLSI": 156,
+  "DAC": 154,
+  "IMS": 127,
+  "MWTL": 115,
   "TPEL": 103,
-  "MWTL": 101,
-  "IMS": 96,
-  "TBioCAS": 92,
-  "SSCL": 89,
-  "ICCAD": 78,
-  "ASP-DAC": 69,
+  "SSCL": 96,
+  "TBioCAS": 94,
+  "EDL": 88,
+  "ICCAD": 79,
+  "ASP-DAC": 71,
   "DATE": 59,
-  "EDL": 56,
-  "Sensors": 47,
-  "IEDM": 41,
-  "OJ-SSCS": 41,
+  "Sensors": 48,
+  "IEDM": 47,
+  "OJ-SSCS": 44,
+  "JEDS": 20,
   "TAP": 19,
-  "JEDS": 16,
   "Nature Electronics": 15,
   "TIE": 9,
   "TPDS": 9,
   "TBME": 7,
   "MWSCAS": 6,
+  "TCSI": 5,
   "TUFFC": 4,
-  "TCSI": 4,
   "JESTPE": 3,
   "TIFS": 3,
   "TMC": 3,
@@ -115,7 +115,8 @@
   "IEICE Electronics Express": 1,
   "TSE": 1,
   "TVT": 1,
-  "TITS": 1
+  "TITS": 1,
+  "TCOM": 1
  },
  "paper_year_counts": {
   "1992": 1,
@@ -140,19 +141,19 @@
   "2018": 67,
   "2019": 65,
   "2020": 57,
-  "2021": 745,
-  "2022": 757,
-  "2023": 757,
-  "2024": 774,
-  "2025": 902,
-  "2026": 1000,
+  "2021": 756,
+  "2022": 808,
+  "2023": 808,
+  "2024": 831,
+  "2025": 951,
+  "2026": 1088,
   "None": 83
  },
  "top_weighted": [
   {
    "name": "Rui P. Martins",
-   "score": 650.7,
-   "recent": 626.4,
+   "score": 660.9,
+   "recent": 636.6,
    "first_corr": 0,
    "corr": 0
   },
@@ -165,8 +166,8 @@
   },
   {
    "name": "Pui-In Mak",
-   "score": 510.9,
-   "recent": 489.7,
+   "score": 513.9,
+   "recent": 492.7,
    "first_corr": 0,
    "corr": 0
   },
@@ -206,9 +207,16 @@
    "corr": 0
   },
   {
+   "name": "Xiaohua Ma",
+   "score": 297.4,
+   "recent": 297.4,
+   "first_corr": 0,
+   "corr": 0
+  },
+  {
    "name": "Kenichi Okada",
-   "score": 254.4,
-   "recent": 201.3,
+   "score": 264.0,
+   "recent": 210.9,
    "first_corr": 0,
    "corr": 0
   },
@@ -217,6 +225,13 @@
    "score": 241.8,
    "recent": 239.7,
    "first_corr": 7.0,
+   "corr": 0
+  },
+  {
+   "name": "Yue Hao",
+   "score": 237.6,
+   "recent": 237.6,
+   "first_corr": 0,
    "corr": 0
   },
   {
@@ -239,20 +254,6 @@
    "recent": 215.2,
    "first_corr": 0,
    "corr": 0
-  },
-  {
-   "name": "Kofi A. A. Makinwa",
-   "score": 223.7,
-   "recent": 209.5,
-   "first_corr": 0,
-   "corr": 0
-  },
-  {
-   "name": "Jun Yin",
-   "score": 210.8,
-   "recent": 161.7,
-   "first_corr": 44.0,
-   "corr": 0
   }
  ],
  "top_persons": [
@@ -262,15 +263,19 @@
   },
   {
    "name": "Rui P. Martins",
-   "papers": 284
+   "papers": 289
   },
   {
    "name": "Pui-In Mak",
-   "papers": 219
+   "papers": 221
   },
   {
    "name": "Zhihua Wang",
    "papers": 187
+  },
+  {
+   "name": "Xiaohua Ma",
+   "papers": 152
   },
   {
    "name": "Wei Deng",
@@ -285,16 +290,12 @@
    "papers": 126
   },
   {
+   "name": "Yue Hao",
+   "papers": 122
+  },
+  {
    "name": "Luca Benini",
    "papers": 120
-  },
-  {
-   "name": "Robert Bogdan Staszewski",
-   "papers": 119
-  },
-  {
-   "name": "Kenichi Okada",
-   "papers": 106
   }
  ]
 }
