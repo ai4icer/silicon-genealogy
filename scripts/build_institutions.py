@@ -595,6 +595,10 @@ CANON = [
  ("National Semiconductor","National Semiconductor",[],[]),
  ("Kawasaki Microelectronics America","Kawasaki Microelectronics America",
   [],[]),
+ # ---- expand15确证小扩围（泛型提取名归一） ----
+ ("King Abdullah University of Science and Technology","阿卜杜拉国王科技大学",
+  ["KAUST"],["KAUST"]),
+ ("Boston University","波士顿大学",[],[]),
 ]
 CANON = [(en, zh, list(dict.fromkeys([en] + subs)),
           list(dict.fromkeys([a for a in [zh, en] + aliases if a])))
@@ -685,7 +689,7 @@ ROLE_AFTER = re.compile(
     r'博士生导师|硕士生导师|研究生导师|教授|副教授|助理教授|讲师|教师|研究员|'
     r'副研究员|助理研究员|研究者|研究人员|工程师|科学家|博士后|主任|院长|副院长|'
     r'校长|副校长|系主任|所长|副所长|负责人|创始人|总裁|副总裁|总经理|董事长|'
-    r'首席|党委书记|党委副书记|主管|课题组成员|组成员|实验室成员|架构师|协调人|'
+    r'首席|党委书记|党委副书记|主管|课题组成员|组成员|实验室成员|架构师|协调人|顾问|'
     r'\b[Pp]rofessor\b|\b[Rr]esearcher\b|\b[Ss]cientist\b|\b[Ee]ngineer\b|'
     r'\bfaculty\b|\b[Dd]irector\b|\b[Dd]ean\b|\b[Cc]hair\b|\b[Ff]ounder\b|'
     r'\b[Mm]anager\b|\b[Pp]resident\b|\bCEO\b|\bCTO\b|\bVP\b|'
@@ -749,7 +753,7 @@ def alias_occurrences(text):
 
 EMPLOY_ROLE = re.compile(
     r'教授|研究员|工程师|科学家|教师|讲师|博士后|总监|经理|总裁|副总裁|总经理|'
-    r'创始人|负责人|副主任|研究者|研究人员')
+    r'创始人|负责人|副主任|研究者|研究人员|顾问')
 def _tainted_institutions(text, occ=None):
     """Institutions named only as a past employer in this language's bio
     (曾任X教授/曾加入X/自X退休/formerly at X). A past admin title alone
@@ -897,10 +901,14 @@ def bio_inst(bio_zh, bio_en, occ_zh=None, occ_en=None, tainted=None):
         # role ... at X with a department in between ("director of the
         # Institute ... at FAU Erlangen", "Researcher in the Department
         # ... at Burapha University"); degree words in between disqualify
+        # "advisor" only in role...at form ("scientific advisor for the
+        # ... at CEA-Leti"); bare advisor after an institution is the
+        # degree-advisor trap ("University of Michigan, 2022 (advisor
+        # Michael Flynn)") and must not qualify that institution
         role_at = re.search(
             r'\b(?:professor|researcher|scientist|engineer|director|'
             r'dean|chair|founder|manager|president|faculty|architect|'
-            r'postdoc|postdoctoral)\b'
+            r'advisor|postdoc|postdoctoral)\b'
             r'[^.;]{0,80}\bat\s+(?:the\s+)?$',
             before_clause[-112:], re.I)
         if role_at and re.search(
@@ -955,7 +963,7 @@ ZH_DEPT = re.compile(
     r'环境|土木|建筑|管理|经济|金融|统计|数据|人工智能|网络|微纳电子|电子科学与技术|'
     r'电气工程与计算机科学|电机工程|电子与信息|信息科学与工程|集成电路与系统)学院$')
 ZH_ROLE = (r'(?:教授|教师|研究员|研究人员|研究者|工程师|科学家|主任|院长|校长|'
-           r'负责人|博士后|讲师|总监|经理|总裁|创始人|从事|领导|主持|负责)')
+           r'负责人|博士后|讲师|总监|经理|总裁|创始人|顾问|从事|领导|主持|负责)')
 ZH_GENERIC = [
     re.compile(r'(?:现任|现为|转任|起任|后任|任职于|任教于|就职于|供职于|加入|'
                r'隶属于|隶属)([\u4e00-\u9fff]{2,16}?(?:大学|学院|研究所|研究院|'
