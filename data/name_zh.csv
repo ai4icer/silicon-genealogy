@@ -760,3 +760,17 @@ Yuandan Dong,董元旦,native,https://faculty.uestc.edu.cn/dongyuandan,电子科
 Yuefeng Cao,曹越峰,native,https://faculty.uestc.edu.cn/caoyuefeng/zh_CN/index.htm,电子科技大学教师主页标题「曹越峰」，教授/博士生导师，ISSCC 2024 远东杰出论文奖，与名单一致
 Hao Guo,郭昊,native,http://sme.ustc.edu.cn/2025/1219/c30996a716855/page.htm,中国科大微电子学院教师页标题「郭昊」，特任教授，澳门大学博士、ISSCC Lewis 奖，与名单一致（同名地学郭昊已排除）
 Cheng Wang (UESTC),王成,native,https://faculty.uestc.edu.cn/wangcheng/zh_CN/index.htm,电子科技大学中文主页标题「王成」，教授/四川省量子科技学院副院长，MIT 博士 2015-2020，与英文页 Cheng Wang 同一人；节点名加 (UESTC) 消歧
+David Z. Pan,潘志刚,native,https://pmc.whu.edu.cn/info/1091/11823.htm,武汉大学讲座通知明写潘志刚（David Z. Pan）UT Austin ECE讲席教授
+Deming Chen,陈德铭,native,https://ceca.pku.edu.cn/news/45ceca20918.htm,北京大学中心页明写伊利诺伊大学香槟分校陈德铭教授且英文简介为Deming Chen UIUC ECE
+Haoran Li,李浩然,native,https://repository.um.edu.mo/handle/10692/157455,澳门大学学者库毫米波锁相环专利发明人李浩然与殷俊麦沛然马许愿同组与澳门大学AMSV低抖动毫米波PLL方向一致
+Jin Liu,刘瑾,native,https://seit.sysu.edu.cn/event/471,中山大学学术报告页明写Prof. Jin Liu UTDallas（刘瑾教授德州大学达拉斯分校）且简介为高速ADC方向
+Xibi Chen,陈希比,native,https://www.ese.uestc.edu.cn/info/1129/23856.htm,电子科技大学论坛页明写香港大学助理教授陈希比且英文简介为Xibi Chen HKU太赫兹方向
+Yan Wang,王燕,native,https://www.sic.tsinghua.edu.cn/info/1014/1793.htm,清华大学集成电路学院长聘教授主页，方向器件建模与EDA、微波/毫米波集成电路、宽禁带半导体，与简介一致，页面含英文署名Yan Wang论文
+Chun-Yu Lin,林君豫,native,https://tdr.lib.ntu.edu.tw/handle/123456789/79247?locale=en,台大博士论文库2022年博士论文《高效節能時脈系統設計》作者栏Chun-Yu Lin 林君豫，导师林宗賢，含32.768kHz fractional-N PLL，与简介对应
+Peng Feng,冯鹏,native,http://people.ucas.ac.cn/~0024831,中国科学院大学页面：冯鹏，研究员/博导，中科院半导体研究所，高速CMOS图像传感与数模混合集成电路，与简介机构方向一致
+Yuyang Zhu,朱玉揚,native,https://www.jst.go.jp/pr/announce/20260214/pdf/20260214.pdf,JST新闻稿列东京大学饭塚哲也组ISSCC 2026级联SPLL作者朱玉揚并给出英文名Yuyang Zhu对照，按日文稿汉字原样
+Haoming Zhang,張浩明,native,https://www.jst.go.jp/pr/announce/20260214/pdf/20260214.pdf,JST新闻稿列东京大学饭塚哲也组ISSCC 2026级联fractional-N PLL作者張浩明并给出英文名Haoming Zhang对照，按日文稿汉字原样
+Chia-Chun Liao,廖家群,native,https://tdr.lib.ntu.edu.tw/jspui/handle/123456789/66758?mode=simple,台大论文库2011年硕士论文《3GPP LTE用戶端基頻收發機設計》作者Chia-Chun Liao 廖家群，与其台大电子所2011硕士、4G LTE基频履历一致
+Zuow-Zun Chen,陳兆人,native,https://tdr.lib.ntu.edu.tw/handle/123456789/9639,國立臺灣大學電子工程學研究所碩士論文庫明列作者 Zuow-Zun Chen 陳兆人；指導教授李泰成（Tai-Cheng Lee）；論文為雙延遲路徑環型振盪器與多相位補償分數N頻率合成器，與名單數字PLL/亞採樣PLL/頻率合成方向一致
+To-Po Wang,王多柏,native,https://hdl.handle.net/11296/mwys3s,臺灣博碩士論文知識加值系統明列指導教授王多柏/指導教授（外文）To-Po Wang；國立臺北科技大學射頻電路方向，與名單PLL論文方向一致
+Ruibing Dong,董锐冰,native,https://people.ucas.ac.cn/~dongrb,中国科学院大学师资页明列董锐冰、毫米波/射频集成电路方向；九州大学博士论文库列 DONG RUIBING 董?冰（2011）；NICT年报300GHz CMOS收发项目列董鋭冰。注：输入简介作董瑞兵，与公开证据不符，应为董锐冰
