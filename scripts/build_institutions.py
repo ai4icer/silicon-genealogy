@@ -34,36 +34,49 @@ CANON = [
  ("Peking University","北京大学",[],["北京医科大学"]),
  # expand20: 上海医科大学 merged into Fudan University (2000)
  ("Fudan University","复旦大学",[],["上海医科大学"]),
- ("Shanghai Jiao Tong University","上海交通大学",[],["上海交通大学","Shanghai Jiao Tong"]),
+ # expand21: 上海第二医科大学 merged into SJTU (2005)
+ ("Shanghai Jiao Tong University","上海交通大学",[],["上海交通大学","Shanghai Jiao Tong","上海第二医科大学"]),
  # expand20: 杭州大学/浙江医科大学 merged into Zhejiang University (1998)
  ("Zhejiang University","浙江大学",[],["杭州大学","浙江医科大学"]),
  ("University of Science and Technology of China","中国科学技术大学",[],[]),
  # expand20: 成都电讯工程学院 renamed UESTC (1988)
  ("University of Electronic Science and Technology of China","电子科技大学",["UESTC"],["UESTC","成都电讯工程学院"]),
- ("Xidian University","西安电子科技大学",[],[]),
+ # expand21: 西北电讯工程学院 renamed Xidian University (1988)
+ ("Xidian University","西安电子科技大学",[],["西北电讯工程学院"]),
  # expand20: 杭州电子工业学院 renamed Hangzhou Dianzi University (2004)
  ("Hangzhou Dianzi University","杭州电子科技大学",[],["杭州电子工业学院"]),
  # expand20: 桂林电子工业学院 renamed Guilin Univ. of Electronic Tech. (2006)
  ("Guilin University of Electronic Technology","桂林电子科技大学",[],["桂林电子工业学院"]),
  ("Harbin Institute of Technology","哈尔滨工业大学",["HIT"],["HIT","哈工大"]),
  ("Harbin Engineering University","哈尔滨工程大学",[],[]),
- ("Southeast University","东南大学",[],[]),
+ # expand21: 南京工学院 renamed Southeast University (1988);
+ # 南京铁道医学院 merged into it (2000)
+ ("Southeast University","东南大学",[],["南京工学院","南京铁道医学院"]),
  ("Nanjing University","南京大学",[],[]),
  ("Nanjing University of Science and Technology","南京理工大学",[],[]),
  ("Nanjing University of Aeronautics and Astronautics","南京航空航天大学",[],[]),
  ("Nanjing University of Posts and Telecommunications","南京邮电大学",[],[]),
- ("Beijing Institute of Technology","北京理工大学",[],[]),
+ # expand21: 北京工业学院 renamed Beijing Institute of Technology (1988)
+ ("Beijing Institute of Technology","北京理工大学",[],["北京工业学院"]),
  ("Beijing University of Technology","北京工业大学",[],[]),
  ("Beijing Jiaotong University","北京交通大学",[],[]),
- ("Beihang University","北京航空航天大学",[],["北航"]),
+ # expand21: 北京航空学院 renamed Beihang University (1988)
+ ("Beihang University","北京航空航天大学",[],["北航","北京航空学院"]),
  ("Tianjin University","天津大学",[],[]),
  # expand19: 华中理工大学 merged into HUST (2000)
  # expand20: 同济医科大学 also merged into HUST (2000)
- ("Huazhong University of Science and Technology","华中科技大学",[],["华中理工大学","同济医科大学"]),
+ ("Huazhong University of Science and Technology","华中科技大学",[],
+  # expand21: 华中工学院 renamed 华中理工大学 (1988), then merged (2000)
+  ["华中理工大学","同济医科大学","华中工学院"]),
  # expand19: 武汉测绘科技大学 merged into Wuhan University (2000)
- ("Wuhan University","武汉大学",[],["武汉测绘科技大学"]),
- ("Sun Yat-sen University","中山大学",[],[]),
- ("South China University of Technology","华南理工大学",[],[]),
+ ("Wuhan University","武汉大学",[],
+  # expand21: 武汉水利电力大学/湖北医科大学 merged into Wuhan Univ. (2000)
+  ["武汉测绘科技大学","武汉水利电力大学","湖北医科大学"]),
+ # expand21: 中山医科大学 merged into Sun Yat-sen University (2001);
+ # Taiwan's National Sun Yat-sen University stays a separate entry below
+ ("Sun Yat-sen University","中山大学",[],["中山医科大学"]),
+ # expand21: 华南工学院 renamed SCUT (1988)
+ ("South China University of Technology","华南理工大学",[],["华南工学院"]),
  ("Shenzhen University","深圳大学",[],[]),
  ("Southern University of Science and Technology","南方科技大学",["SUSTech"],["SUSTech","南科大"]),
  ("ShanghaiTech University","上海科技大学",["Shanghaitech University"],["ShanghaiTech","上科大"]),
@@ -75,14 +88,22 @@ CANON = [
  ("Northwestern Polytechnical University","西北工业大学",[],[]),
  # expand20: 西安医科大学 merged into Xi'an Jiaotong University (2000)
  ("Xi'an Jiaotong University","西安交通大学",["Xian Jiaotong University"],["西安医科大学"]),
- ("Dalian University of Technology","大连理工大学",[],[]),
+ # expand21: 大连工学院 renamed Dalian University of Technology (1988)
+ ("Dalian University of Technology","大连理工大学",[],["大连工学院"]),
  # expand19: 吉林工业大学 merged into Jilin University (2000)
- ("Jilin University","吉林大学",[],["吉林工业大学"]),
- ("Shandong University","山东大学",[],[]),
+ ("Jilin University","吉林大学",[],
+  # expand21: 白求恩医科大学/长春科技大学/长春邮电学院 merged into Jilin Univ. (2000)
+  ["吉林工业大学","白求恩医科大学","长春科技大学","长春邮电学院"]),
+ # expand21: 山东医科大学/山东工业大学 merged into Shandong University (2000)
+ ("Shandong University","山东大学",[],["山东医科大学","山东工业大学"]),
  ("Xiamen University","厦门大学",[],[]),
  ("Hunan University","湖南大学",[],[]),
- ("Chongqing University","重庆大学",[],[]),
- ("Sichuan University","四川大学",[],[]),
+ # expand21: 重庆建筑大学 merged into Chongqing University (2000)
+ ("Chongqing University","重庆大学",[],["重庆建筑大学"]),
+ ("Sichuan University","四川大学",[],
+  # expand21: 成都科技大学 merged into Sichuan Univ. (1994),
+  # 华西医科大学 merged into it (2000)
+  ["成都科技大学","华西医科大学"]),
  # expand19: exact entry so a current-role bio normalizes instead of a
  # zh generic fragment; paper-affiliation wording alone still does not
  # qualify (Zhizhan Yang stays uncovered, sandbox-verified)
@@ -231,44 +252,64 @@ CANON = [
  ("University of Catania","卡塔尼亚大学",[],[]),
  ("Istituto Italiano di Tecnologia","意大利技术研究院",
   ["Italian Institute of Technology"],["意大利理工学院","Italian Institute of Technology"]),
- ("Delft University of Technology","代尔夫特理工大学",["TU Delft","Kavli Institute of Nanoscience"],
-  ["TU Delft"]),
- ("University of Twente","特温特大学",[],["特文特大学"]),
- ("TU Eindhoven","埃因霍温理工大学",["Eindhoven University of Technology"],
-  ["Eindhoven University of Technology"]),
- ("ETH Zürich","苏黎世联邦理工学院",["ETH Zurich","=ETH"],["ETH Zurich","ETH"]),
+ ("Delft University of Technology","代尔夫特理工大学",
+  ["TU Delft","Kavli Institute of Nanoscience","Technische Hogeschool Delft"],
+  ["TU Delft","Technische Hogeschool Delft"]),
+ ("University of Twente","特温特大学",["Technische Hogeschool Twente"],
+  ["特文特大学","Technische Hogeschool Twente"]),
+ ("TU Eindhoven","埃因霍温理工大学",
+  ["Eindhoven University of Technology","Technische Hogeschool Eindhoven"],
+  ["Eindhoven University of Technology","Technische Hogeschool Eindhoven"]),
+ ("ETH Zürich","苏黎世联邦理工学院",
+  ["ETH Zurich","=ETH","Eidgenossische Technische Hochschule Zurich"],
+  ["ETH Zurich","ETH","Eidgenössische Technische Hochschule Zürich"]),
  ("EPFL","洛桑联邦理工学院",
   ["Ecole Polytechnique Federale de Lausanne"],
   ["École Polytechnique Fédérale de Lausanne"]),
  # expand19: 荷语鲁汶大学/荷语布鲁塞尔自由大学 are the exact Dutch-side
  # names; bare 鲁汶大学/布鲁塞尔自由大学 could denote UCLouvain/ULB in a
  # future bio (0 such hits now), the qualified forms cannot
- ("KU Leuven","鲁汶大学",[],["荷语鲁汶大学"]),
+ ("KU Leuven","鲁汶大学",["Katholieke Universiteit Leuven"],
+  ["荷语鲁汶大学","Katholieke Universiteit Leuven"]),
  ("Vrije Universiteit Brussel","布鲁塞尔自由大学",["VUB"],
   ["VUB","荷语布鲁塞尔自由大学"]),
  ("Ghent University","根特大学",[],[]),
  ("imec","imec",["=Imc","Holst Centre"],[]),
  ("University College Dublin","都柏林大学学院",[],["都柏林大学"]),
  ("Johannes Kepler University Linz","林茨大学",["Johannes Kepler University"],["Johannes Kepler"]),
- ("TU Wien","维也纳工业大学",["Vienna University of Technology"],["Vienna University of Technology"]),
- ("TU Graz","格拉茨工业大学",["Graz University of Technology"],["Graz University of Technology"]),
+ ("TU Wien","维也纳工业大学",
+  ["Vienna University of Technology","Technische Hochschule Wien"],
+  ["Vienna University of Technology","Technische Hochschule Wien"]),
+ ("TU Graz","格拉茨工业大学",
+  ["Graz University of Technology","Technische Hochschule Graz"],
+  ["Graz University of Technology","Technische Hochschule Graz"]),
  ("Institute of Science and Technology Austria","奥地利科学技术研究所",["ISTA"],["ISTA"]),
- ("RWTH Aachen University","亚琛工业大学",["RWTH Aachen"],["RWTH Aachen"]),
+ ("RWTH Aachen University","亚琛工业大学",
+  ["RWTH Aachen","Technische Hochschule Aachen"],
+  ["RWTH Aachen","Technische Hochschule Aachen"]),
  ("Technical University of Munich","慕尼黑工业大学",
-  ["Technische Universitaet Muenchen","TUM"],["Technische Universität München","TUM"]),
+  ["Technische Universitaet Muenchen","TUM","Technische Hochschule Muenchen"],
+  ["Technische Universität München","TUM","Technische Hochschule München"]),
  # expand18: English "Technical University of X" forms (generic extraction
  # cannot capture them: bare "Technical University" is ambiguous-blocked)
- ("TU Dresden","德累斯顿工业大学",["Technische Universitaet Dresden","Dresden University of Technology"],
+ ("TU Dresden","德累斯顿工业大学",
+  ["Technische Universitaet Dresden","Dresden University of Technology",
+   "Technische Hochschule Dresden"],
   ["Technische Universität Dresden","Technical University of Dresden",
-   "Dresden University of Technology"]),
- ("University of Stuttgart","斯图加特大学",[],[]),
+   "Dresden University of Technology","Technische Hochschule Dresden"]),
+ ("University of Stuttgart","斯图加特大学",["Technische Hochschule Stuttgart"],
+  ["Technische Hochschule Stuttgart"]),
  ("Ruhr University Bochum","波鸿鲁尔大学",[],[]),
- ("TU Braunschweig","布伦瑞克工业大学",["Technische Universitaet Braunschweig"],
+ ("TU Braunschweig","布伦瑞克工业大学",
+  ["Technische Universitaet Braunschweig","Technische Hochschule Braunschweig"],
   ["Technische Universität Braunschweig",
-   "Technical University of Braunschweig"]),
+   "Technical University of Braunschweig",
+   "Technische Hochschule Braunschweig"]),
  ("TU Berlin","柏林工业大学",
-  ["Technische Universitaet Berlin","Technische Universitat Berlin"],
-  ["Technische Universität Berlin","Technical University of Berlin"]),
+  ["Technische Universitaet Berlin","Technische Universitat Berlin",
+   "Technische Hochschule Berlin"],
+  ["Technische Universität Berlin","Technical University of Berlin",
+   "Technische Hochschule Berlin"]),
  ("University of the Bundeswehr Munich","慕尼黑联邦国防军大学",
   ["University of the Armed Forces Munich"],
   ["慕尼黑联邦国防大学","Universität der Bundeswehr München"]),
@@ -280,20 +321,33 @@ CANON = [
   ["莱布尼茨高性能微电子研究所"]),
  ("Fraunhofer Institute","弗劳恩霍夫研究所",["Fraunhofer"],["Fraunhofer","弗劳恩霍夫"]),
  ("King's College London","伦敦国王学院",[],[]),
- ("Imperial College London","帝国理工学院",[],[]),
+ ("Imperial College London","帝国理工学院",
+  ["Imperial College of Science Technology and Medicine"],
+  ["Imperial College of Science, Technology and Medicine"]),
  ("University of Cambridge","剑桥大学",[],[]),
  ("University of Oxford","牛津大学",[],[]),
  ("University of Edinburgh","爱丁堡大学",[],[]),
- ("University of Manchester","曼彻斯特大学",[],[]),
+ # expand21: UMIST merged into University of Manchester (2004)
+ ("University of Manchester","曼彻斯特大学",
+  ["University of Manchester Institute of Science and Technology","UMIST"],
+  ["University of Manchester Institute of Science and Technology","UMIST"]),
  ("University of Bordeaux","波尔多大学",["Univ. Bordeaux","Universite de Bordeaux"],[]),
- ("Lund University","隆德大学",[],["瑞典隆德大学"]),
- ("KTH Royal Institute of Technology","瑞典皇家理工学院",["KTH"],["KTH"]),
- ("Chalmers University of Technology","查尔姆斯理工大学",[],[]),
- ("Uppsala University","乌普萨拉大学",[],[]),
+ ("Lund University","隆德大学",["Lunds universitet"],
+  ["瑞典隆德大学","Lunds universitet"]),
+ ("KTH Royal Institute of Technology","瑞典皇家理工学院",
+  ["KTH","Kungliga Tekniska hogskolan"],["KTH","Kungliga Tekniska högskolan"]),
+ ("Chalmers University of Technology","查尔姆斯理工大学",
+  ["Chalmers tekniska hogskola"],["Chalmers tekniska högskola"]),
+ ("Uppsala University","乌普萨拉大学",["Uppsala universitet"],
+  ["Uppsala universitet"]),
  # Helsinki University of Technology merged into Aalto University (2010)
- ("Aalto University","阿尔托大学",["Helsinki University of Technology"],
-  ["芬兰阿尔托大学","赫尔辛基理工大学","Helsinki University of Technology"]),
- ("Technical University of Denmark","丹麦技术大学",["DTU"],["DTU"]),
+ ("Aalto University","阿尔托大学",
+  ["Helsinki University of Technology","Helsingin teknillinen korkeakoulu"],
+  ["芬兰阿尔托大学","赫尔辛基理工大学","Helsinki University of Technology",
+   "Helsingin teknillinen korkeakoulu"]),
+ ("Technical University of Denmark","丹麦技术大学",
+  ["DTU","Danmarks Tekniske Universitet"],
+  ["DTU","Danmarks Tekniske Universitet"]),
  ("CEA-Leti","CEA-Leti",["CEA Leti"],[]),
  ("Tyndall National Institute","廷德尔国家研究所",["Tyndall"],["Tyndall"]),
  ("VTT","VTT",["VTT Technical Research Centre"],[]),
@@ -344,6 +398,12 @@ CANON = [
  ("Ohio State University","俄亥俄州立大学",["The Ohio State University"],[]),
  ("Case Western Reserve University","凯斯西储大学",[],[]),
  ("University of Michigan","密歇根大学",[],[]),
+ # expand21: Dearborn is a separate campus, not Ann Arbor; the one
+ # in-graph mention is past-only (Chris Mi, primary San Diego State
+ # University, sandbox-verified no flip). Bare "University of Michigan"
+ # occurrence inside the longer Dearborn name is dropped by containment.
+ # Flint has 0 in-graph hits and is not added.
+ ("University of Michigan-Dearborn","密歇根大学迪尔伯恩分校",[],[]),
  ("Michigan State University","密歇根州立大学",[],[]),
  ("Wayne State University","韦恩州立大学",[],[]),
  ("University of Wisconsin-Madison","威斯康星大学麦迪逊分校",
@@ -465,7 +525,10 @@ CANON = [
  ("Amazon","亚马逊",[],[]),
  ("Meta","Meta",[],[]),
  ("IBM","IBM",[],[]),
- ("Broadcom","博通",[],[]),
+ # expand21: Avago Technologies renamed itself Broadcom (2016); the one
+ # in-graph mention is "Avago/Broadcom Fellow" (Richard C. Ruby, primary
+ # already Broadcom, sandbox-verified no flip)
+ ("Broadcom","博通",["Avago Technologies"],["Avago Technologies","Avago"]),
  ("Qualcomm","高通",[],[]),
  ("Marvell","美满电子",[],["迈威尔"]),
  ("MediaTek","联发科",[],[]),
