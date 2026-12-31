@@ -51,6 +51,24 @@ h1{letter-spacing:.02em}
 .board td{transition:background var(--dur-fast) var(--ease)}
 .tblwrap,.weights{border-radius:20px}
 @media(max-width:640px){header{padding-top:26px}#boards{position:static}}
+/* 榜单分组切换：顶层 segmented（次于导航、高于组内榜单按钮） */
+#groupbar{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin:18px 0 4px}
+#groups{display:flex;gap:2px;flex-wrap:nowrap;max-width:100%;overflow-x:auto;padding:4px;
+  border:1px solid var(--line);border-radius:14px;background:var(--chip);
+  box-shadow:inset 0 1px 3px rgba(60,45,20,.08);scrollbar-width:none}
+#groups::-webkit-scrollbar{display:none}
+#groups button{border:none;background:transparent;border-radius:10px;padding:9px 18px;
+  font-size:15px;color:var(--muted);white-space:nowrap;cursor:pointer}
+#groups button:hover{color:var(--accent);transform:none}
+#groups button.on{background:var(--surface);color:var(--accent);font-weight:800;
+  box-shadow:0 2px 8px rgba(60,45,20,.14)}
+#groupDesc{text-align:center;color:var(--muted);font-size:13.5px;margin:8px auto 2px;max-width:820px;line-height:1.7}
+.panel[hidden]{display:none!important}
+.panel-in{animation:fadeUp .5s var(--ease) both}
+#shortNote{text-align:center;color:var(--muted);font-size:13px;margin:10px auto 0;max-width:820px;line-height:1.7}
+#method .note{max-width:none}
+@media(max-width:640px){#groups button{padding:8px 12px;font-size:13.5px}
+  #groupbar{justify-content:flex-start}#groups{flex:1}}
 </style></head><body>
 <header>
 <h1 id="title">芯谱排名板块</h1>
@@ -61,18 +79,24 @@ h1{letter-spacing:.02em}
   <a href="rankings.html" class="on">排名 / Rankings</a>
 </nav>
 <p class="page-purpose" id="purpose"></p>
-<p class="note" id="note"></p>
+<p id="shortNote"></p>
 </header>
 <div id="boot"><div class="boot-in"><div class="boot-t">正在载入谱系数据… Loading genealogy data…</div><div class="skl" style="width:62%"></div><div class="skl" style="width:88%"></div><div class="skl" style="width:45%"></div></div></div>
 
 <main>
+<div id="groupbar"><div id="groups" role="tablist"></div><button id="langBtn">EN</button></div>
+<p id="groupDesc"></p>
+<section class="panel" id="panelScholar">
 <div class="controls" id="boards"></div>
-<div class="controls"><label id="fieldLabel"></label><select id="field"></select>
-<button id="langBtn">EN</button></div>
-<div class="tblwrap reveal-io"><table class="board"><thead><tr id="head"></tr></thead><tbody id="rows"></tbody></table></div>
-<section class="weights reveal-io" id="weights"></section>
-<section class="weights reveal-io" id="inst"></section>
-<section class="weights reveal-io" id="fun"></section>
+<div class="controls"><label id="fieldLabel"></label><select id="field"></select></div>
+<div class="tblwrap"><table class="board"><thead><tr id="head"></tr></thead><tbody id="rows"></tbody></table></div>
+</section>
+<section class="weights panel" id="inst" hidden></section>
+<section class="weights panel" id="fun" hidden></section>
+<section class="weights panel" id="method" hidden>
+<p class="note" id="note"></p>
+<div id="weights"></div>
+</section>
 </main>
 <footer id="foot"></footer>
 <script src="motion.js"></script>
@@ -107,16 +131,37 @@ const WEIGHT_ROWS=[
  ["T5",2,"其他 IEEE Transactions/Letters · 区域 CAS 会（APCCAS/MWSCAS 等）"],
  ["T6",1,"其他同行评议 venue"],
 ];
+const GROUPS=[
+ {k:"output",zh:"学者产出",en:"Scholar output",boards:["weighted","wrecent","total","conf","journal","recent","hindex"],
+  dzh:"加权分、顶会顶刊计数、近五年活跃与 h-index——看产出量与影响力（库内覆盖）。",
+  den:"Weighted score, top-venue counts, recent activity and h-index (in-library coverage)."},
+ {k:"roles",zh:"角色与师承",en:"Roles & mentorship",boards:["wfc","wcorr","first","corr","students"],
+  dzh:"一作/通讯角色加权与学生数——看在论文与师承中的角色。",
+  den:"First/corresponding-author roles and verified student counts."},
+ {k:"institutions",zh:"机构榜",en:"Institutions",boards:[],
+  dzh:"按主机构聚合的战力、论文与师承（覆盖率有限，横比谨慎）。",
+  den:"Aggregated by primary institution (limited coverage — compare with care)."},
+ {k:"fun",zh:"趣味榜",en:"Fun boards",boards:[],
+  dzh:"战力、桃李、开山、枢纽、六度——中性好玩，非质量排名。",
+  den:"Power, descendants, depth, hubs, six degrees — neutral fun, not a quality ranking."},
+ {k:"method",zh:"口径说明",en:"Method",boards:[],
+  dzh:"计数口径、venue 分档权重与角色系数全文。",
+  den:"Counting method, venue weight tiers and role coefficients."},
+];
 let lang="zh",board="weighted",field="all";
+let group=(location.hash||"").replace("#","");
+if(!GROUPS.some(g=>g.k===group))group="output";
+const groupBoards={output:"weighted",roles:"wfc"};
+board=groupBoards[group]||"weighted";
 const T={
- zh:{title:"芯谱排名板块",purpose:"本页是<b>排名</b>：顶会顶刊计数、加权分、h-index 等多榜单（库内覆盖口径）。想看某人的师承与合作去「谱系图」，想看世代全景去「师承树」。",field:"领域筛选",all:"全部领域",unlabeled:"未标注领域",
+ zh:{short:"口径：库内覆盖计数与加权分，非全生涯记录、非学术质量排名；细节见「口径说明」组。",title:"芯谱排名板块",purpose:"本页是<b>排名</b>：顶会顶刊计数、加权分、h-index 等多榜单（库内覆盖口径）。想看某人的师承与合作去「谱系图」，想看世代全景去「师承树」。",field:"领域筛选",all:"全部领域",unlabeled:"未标注领域",
   stats:[[M.persons,"入图学者"],[M.papers,"入图论文"],[M.venue_tier_papers,"顶会顶刊论文"],[M.advisor_edges,"已证实师承边"]],
   note:`口径：以下均为库内覆盖——计数与加权分只覆盖图内入图论文（${(M.papers||0).toLocaleString()} 篇，其中顶会顶刊 ${(M.venue_tier_papers||0).toLocaleString()} 篇），学生数只计已核带证据师承边。这不是全生涯发表记录，也不是学术质量排名；同名存疑者不另计。加权分按下方公开分档表计算（T1=10 … T6=1），权重为编辑判断、可复议；专题 Transactions（TPEL/TIE/TVT/TWC 等）分值低表示与 IC 设计核心的相关性低，不表示刊物质量低，跨方向比较请优先看分领域榜。h-index 逐人标注公开来源与采集日期，各数据库口径差异大、勿裸比。领域标签只标有证据者，未标注不等于无方向。角色系数（乘在 venue 权重上，多角色取最高不叠加）：通讯 1.0、一作 1.0、共同一作 0.8、共同通讯 0.8、第二作者 0.5、其他作者 0.3；共同一作/共同通讯标记在公开元数据中普遍缺失，未编造，按普通一作/通讯计。通讯作者来自 OpenAlex is_corresponding 公开标记：入图论文中 DOI 匹配 OpenAlex ${(M.corr_doi_matched||0).toLocaleString()} 篇、其中带通讯标记 ${(M.corr_with_flag||0).toLocaleString()} 篇（覆盖率 ${M.corr_papers?Math.round(1000*(M.corr_with_flag||0)/M.corr_papers)/10:0}%），无标记论文不拿末位冒充通讯、角色系数按作者顺序计，通讯榜因此为下限。官方撤稿/更正按 Crossref updated-by（含 Retraction Watch 数据与出版社声明）逐 DOI 核查（${M.retr_checked_date||"—"} 核查 ${(M.retr_checked||0).toLocaleString()} 篇：已撤稿 ${M.retr_retracted||0} 篇已从计数与加权分剔除、已更正 ${M.retr_corrected||0} 篇保留计数并在人物卡标注官方声明链接；不依据匿名评论、不标记争议作者）。每榜 Top 100，点击姓名跳回谱系图人物卡。`,
   head:["#","学者","数值","明细（角色加权/近五年加权/一作通讯加权 · 顶会/顶刊/一作/通讯/近五年/学生 · h）","机构","领域","年份"],
   wTitle:"venue 分档权重表（依据与披露口径见仓库 docs/data-model.md）",
   wHead:["档","分","Venue"],
   foot:"芯谱 Silicon Genealogy · 数据随构建生成 · 中性呈现，不作人品评价"},
- en:{title:"Silicon Genealogy Rankings",purpose:"This page is <b>Rankings</b>: leaderboards by top-venue counts, weighted score and h-index (in-library coverage). For one scholar\u2019s lineage see Graph; for the generational panorama see Tree.",field:"Field",all:"All fields",unlabeled:"Unlabeled",
+ en:{short:"In-library coverage counts and weighted scores — not a full record, not a quality ranking. Details under Method.",title:"Silicon Genealogy Rankings",purpose:"This page is <b>Rankings</b>: leaderboards by top-venue counts, weighted score and h-index (in-library coverage). For one scholar\u2019s lineage see Graph; for the generational panorama see Tree.",field:"Field",all:"All fields",unlabeled:"Unlabeled",
   stats:[[M.persons,"Scholars"],[M.papers,"Papers in library"],[M.venue_tier_papers,"Top-venue papers"],[M.advisor_edges,"Verified advisor edges"]],
   note:`Method: all figures are in-library coverage. Counts and weighted scores cover only papers in this graph (${(M.papers||0).toLocaleString()} papers, ${(M.venue_tier_papers||0).toLocaleString()} of them top-venue); student counts cover only verified mentorship edges with evidence. This is not a full publication record and not a ranking of academic quality; ambiguous same-name attributions are not separately counted. Weighted score uses the public tier table below (T1=10 … T6=1); weights are editorial judgment, open to revision. Low weights for specialist Transactions (TPEL/TIE/TVT/TWC, etc.) reflect relevance to core IC design, not journal quality — compare within fields first. h-index values carry a public source and collection date per person; databases differ, do not compare bare numbers. Field tags are evidence-based only; unlabeled does not mean directionless. Role coefficients (multiply venue weight; highest role only, no stacking): corresponding 1.0, first 1.0, co-first 0.8, co-corresponding 0.8, second 0.5, other 0.3. Co-first/co-corresponding flags are largely absent from public metadata and are not fabricated; such authors count as ordinary first/corresponding. Corresponding authors come from OpenAlex is_corresponding: ${(M.corr_doi_matched||0).toLocaleString()} in-library papers matched by DOI, ${(M.corr_with_flag||0).toLocaleString()} with a corresponding flag (${M.corr_papers?Math.round(1000*(M.corr_with_flag||0)/M.corr_papers)/10:0}% coverage). Papers without a flag never use last author as a proxy; their role coefficient follows author order, so the corresponding board is a lower bound. Official retractions/corrections are checked per DOI via Crossref updated-by (including Retraction Watch data and publisher notices; checked ${M.retr_checked_date||"—"}, ${(M.retr_checked||0).toLocaleString()} papers: ${M.retr_retracted||0} retracted, excluded from counts and weighted scores; ${M.retr_corrected||0} corrected, kept and labelled with the official notice on profiles; anonymous comments are never used and no author is flagged as disputed). Top 100 per board; click a name to open the profile.`,
   head:["#","Scholar","Value","Detail (role-W/recent-W/first-corr-W · conf/journal/first/corr/recent/students · h)","Institution","Fields","Years"],
@@ -133,12 +178,23 @@ function render(){
  if(!render._counted){render._counted=1;Motion.countStats(document.getElementById("stats"))}
  document.getElementById("purpose").innerHTML=t.purpose;
  document.getElementById("note").textContent=t.note;
+ document.getElementById("shortNote").textContent=t.short;
  document.getElementById("fieldLabel").textContent=t.field;
  document.getElementById("foot").textContent=t.foot;
  document.getElementById("langBtn").textContent=lang==="zh"?"EN":"中文";
- document.getElementById("boards").innerHTML=BOARDS.map(b=>
+ document.getElementById("groups").innerHTML=GROUPS.map(g=>
+  `<button role="tab" data-g="${g.k}" class="${g.k===group?"on":""}" aria-selected="${g.k===group}">${esc(lang==="zh"?g.zh:g.en)}</button>`).join("");
+ document.querySelectorAll("#groups button").forEach(x=>x.onclick=()=>setGroup(x.dataset.g));
+ const gnow=GROUPS.find(g=>g.k===group);
+ document.getElementById("groupDesc").textContent=lang==="zh"?gnow.dzh:gnow.den;
+ document.getElementById("panelScholar").hidden=!(group==="output"||group==="roles");
+ document.getElementById("inst").hidden=group!=="institutions";
+ document.getElementById("fun").hidden=group!=="fun";
+ document.getElementById("method").hidden=group!=="method";
+ const inGroup=BOARDS.filter(b=>gnow.boards.includes(b.k));
+ document.getElementById("boards").innerHTML=inGroup.map(b=>
   `<button data-k="${b.k}" class="${b.k===board?"on":""}">${esc(lang==="zh"?b.zh:b.en)}</button>`).join("");
- document.querySelectorAll("#boards button").forEach(x=>x.onclick=()=>{board=x.dataset.k;render()});
+ document.querySelectorAll("#boards button").forEach(x=>x.onclick=()=>{board=x.dataset.k;groupBoards[group]=board;render()});
  const sel=document.getElementById("field");
  sel.innerHTML=`<option value="all">${t.all}</option><option value="__none">${t.unlabeled}</option>`
   +FIELDS.map(f=>`<option ${f===field?"selected":""}>${f}</option>`).join("");
@@ -156,18 +212,31 @@ function render(){
   .map(p=>[b.val(p),p]).filter(x=>x[0]>0)
   .sort((a,c)=>c[0]-a[0]||wg(c[1]).score-wg(a[1]).score||c[1].paper_count-a[1].paper_count).slice(0,100);
  const maxV=rows.length?rows[0][0]:1;
- document.getElementById("rows").innerHTML=rows.map(([v,p],i)=>{const x=vt(p),w=wg(p);
+ document.getElementById("rows").innerHTML=(rows.length?rows.map(([v,p],i)=>{const x=vt(p),w=wg(p);
   let detail=`${w.score}/${w.recent}/${w.first_corr} · ${x.conf}/${x.journal}/${x.first_author}/${x.corresponding_author}/${x.recent_total||0}/${students.get(p.id)||0}`;
   if(p.h_index)detail+=` · h=${p.h_index.h} (${p.h_index.source_label||""}, ${p.h_index.date||""})`;
   detail+=Object.entries(x.counts||{}).slice(0,5).map(([k,n])=>` · ${k} ${n}`).join("");
   const yrs=x.year_min?`${x.year_min}–${x.year_max}`:"";
   return `<tr class="reveal" style="--i:${Math.min(i,25)}"><td>${i+1}</td><td><a href="index.html?person=${encodeURIComponent(p.id)}">${esc(disp(p))}</a></td>`
   +`<td class="num">${v}<div class="barfill" style="--i:${Math.min(i,25)};width:${Math.max(3,Math.round(100*v/maxV))}%"></div></td><td>${esc(detail)}</td><td>${esc((p.institutions||[])[0]||"")}</td>`
-  +`<td>${(p.fields||[]).map(f=>`<span class="chip field">${esc(f)}</span>`).join("")}</td><td class="muted">${yrs}</td></tr>`}).join("");
+  +`<td>${(p.fields||[]).map(f=>`<span class="chip field">${esc(f)}</span>`).join("")}</td><td class="muted">${yrs}</td></tr>`}).join("")
+  :`<tr><td colspan="7" class="muted" style="padding:22px;text-align:center">${lang==="zh"?"该榜暂无数据（通讯作者标记待 OpenAlex 补采，覆盖后自动出现，不拿末位冒充）。":"No data yet for this board (corresponding-author flags pending OpenAlex collection; last author is never used as a proxy)."}</td></tr>`);
 }
 
+function setGroup(k,fromHash){
+ if(!GROUPS.some(g=>g.k===k))k="output";
+ group=k;
+ if(groupBoards[k])board=groupBoards[k];
+ if(!fromHash&&location.hash!=="#"+k)history.replaceState(null,"","#"+k);
+ render();renderInst();renderFun();
+ const panel={output:"panelScholar",roles:"panelScholar",institutions:"inst",fun:"fun",method:"method"}[k];
+ const el=document.getElementById(panel);
+ if(el){el.classList.remove("panel-in");void el.offsetWidth;el.classList.add("panel-in")}
+}
+window.addEventListener("hashchange",()=>setGroup((location.hash||"").replace("#",""),true));
+
 // ---- institution boards ----
-let instBoard="power",instField="all",instOpen=null;
+let instBoard="power",instField="all",instOpen=null,funBoard="power";
 function renderInst(){
  const D=window.INST; if(!D)return;
  const zh=lang==="zh";
@@ -216,11 +285,11 @@ function renderInst(){
    instOpen=instOpen===a.dataset.inst?null:a.dataset.inst;renderInst()});
 }
 
-document.getElementById("langBtn").onclick=()=>{lang=lang==="zh"?"en":"zh";render();renderInst()};
-render();renderInst();
+document.getElementById("langBtn").onclick=()=>{lang=lang==="zh"?"en":"zh";render();renderInst();renderFun()};
+render();renderInst();renderFun();
 
 // ---- fun boards (neutral, formula public) ----
-(function(){
+function renderFun(){
  const F=window.FUN||{boards:{},stats:{}};
  const defs=[
   ["power","⚔️ 战力榜","Power index","综合指数：加权分50%+h-index30%+学生数20%，对数归一化到100；无h记录按0计。公式见下，可复议。"],
@@ -231,15 +300,20 @@ render();renderInst();
  ];
  const el=document.getElementById("fun");
  if(!el||!F.boards.power)return;
+ const cur=defs.find(d=>d[0]===funBoard)||defs[0];
+ const list=F.boards[cur[0]]||[];
+ const maxV=list.length?Math.max(...list.map(x=>parseFloat(x.value)||0)):1;
  el.innerHTML=`<h2>趣味榜 Fun boards（中性好玩，非质量排名）</h2>`
   +`<p class="note">库内覆盖口径：只计图内论文与带证据师承边，不是全生涯记录，更不是人品分。诨号为本站趣味拟号（天地高手榜式），非本人称号。${esc(F.formula||"")}</p>`
-  +`<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px">`
-  +defs.map(([k,zh,en,note])=>`<div><h3 style="margin:8px 0 2px">${zh} <span class="muted">${en}</span></h3>`
-    +`<p class="muted" style="margin:0 0 6px;line-height:1.6">${esc(note)}</p><table>`
-    +(F.boards[k]||[]).map((x,i)=>`<tr class="reveal" style="--i:${i}"><td>${i+1}</td><td><a href="index.html?person=${encodeURIComponent(x.id)}">${esc((x.nickname_zh?x.nickname_zh+" · ":"")+(x.name_zh?x.name_zh+" ("+x.name+")":x.name))}</a><div class="muted">${esc(x.detail||"")}</div></td><td class="w">${x.value}</td></tr>`).join("")
-    +`</table></div>`).join("")
-  +`</div><p class="note">六度实测：平均最短路径 ${F.stats.avg_path} 步，${F.stats.le6_pct}% 的两人组合 ≤6 步（师承+合作图，${F.stats.sample_sources} 源点精确 BFS 抽样）。详见<a href="tree.html#six">族谱页「IC圈有多小」</a>。</p>`;
-})();
+  +`<div class="controls">`+defs.map(([k,zh,en])=>`<button data-fb="${k}" class="${k===funBoard?"on":""}">${zh} ${en}</button>`).join("")+`</div>`
+  +`<h3 style="margin:10px 0 2px">${cur[1]} <span class="muted">${cur[2]}</span></h3>`
+  +`<p class="muted" style="margin:0 0 8px;line-height:1.6">${esc(cur[3])}</p>`
+  +`<div class="tblwrap" style="margin:0"><table class="board" style="min-width:560px"><tbody>`
+  +list.map((x,i)=>`<tr class="reveal" style="--i:${Math.min(i,25)}"><td>${i+1}</td><td><a href="index.html?person=${encodeURIComponent(x.id)}">${esc((x.nickname_zh?x.nickname_zh+" · ":"")+(x.name_zh?x.name_zh+" ("+x.name+")":x.name))}</a><div class="muted">${esc(x.detail||"")}</div></td><td class="num">${x.value}<div class="barfill" style="--i:${Math.min(i,25)};width:${Math.max(3,Math.round(100*(parseFloat(x.value)||0)/maxV))}%"></div></td></tr>`).join("")
+  +`</tbody></table></div>`
+  +`<p class="note">六度实测：平均最短路径 ${F.stats.avg_path} 步，${F.stats.le6_pct}% 的两人组合 ≤6 步（师承+合作图，${F.stats.sample_sources} 源点精确 BFS 抽样）。详见<a href="tree.html#six">族谱页「IC圈有多小」</a>。</p>`;
+ el.querySelectorAll("[data-fb]").forEach(b=>b.onclick=()=>{funBoard=b.dataset.fb;renderFun()});
+}
 }
 Motion.load(["graph-data.js","fun-data.js","inst-data.js"],__init);
 </script></body></html>
