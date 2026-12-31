@@ -54,11 +54,13 @@ footer{padding-bottom:36px;color:var(--muted);font-size:13px;line-height:1.8}
 <button id="langBtn">EN</button></div>
 <div class="tblwrap"><table class="board"><thead><tr id="head"></tr></thead><tbody id="rows"></tbody></table></div>
 <section class="weights" id="weights"></section>
+<section class="weights" id="inst"></section>
 <section class="weights" id="fun"></section>
 </main>
 <footer id="foot"></footer>
 <script src="graph-data.js"></script>
 <script src="fun-data.js"></script>
+<script src="inst-data.js"></script>
 <script>
 const G=window.GRAPH||{persons:[],advisor_edges:[],meta:{}};
 const M=G.meta||{};
@@ -144,8 +146,59 @@ function render(){
   +`<td class="num">${v}</td><td>${esc(detail)}</td><td>${esc((p.institutions||[])[0]||"")}</td>`
   +`<td>${(p.fields||[]).map(f=>`<span class="chip">${esc(f)}</span>`).join("")}</td><td class="muted">${yrs}</td></tr>`}).join("");
 }
-document.getElementById("langBtn").onclick=()=>{lang=lang==="zh"?"en":"zh";render()};
-render();
+
+// ---- institution boards ----
+let instBoard="power",instField="all",instOpen=null;
+function renderInst(){
+ const D=window.INST; if(!D)return;
+ const zh=lang==="zh";
+ const boards=[
+  ["power",zh?"机构战力（成员加权分合计）":"Institution power (Σ member weighted)"],
+  ["papers",zh?"顶会顶刊论文（去重DOI）":"Top-venue papers (dedup DOI)"],
+  ["recent",zh?"近五年活跃（2021–2026顶会顶刊）":"Recent 5y top-venue papers"],
+  ["scholars",zh?"学者人数":"Scholars"],
+  ["mentors",zh?"导师数（有带证据学生者）":"Mentors (with verified students)"],
+  ["students",zh?"学生总数（成员带证据学生合计）":"Students (Σ verified)"],
+  ["h_sum",zh?"h-index合计（仅有记录者）":"h-index sum (recorded only)"],
+ ];
+ const mOf=x=>instField==="all"?x.m:(x.by_field[instField]||null);
+ const rows=D.institutions.map(x=>[x,mOf(x)]).filter(r=>r[1]&&r[1][instBoard]>0)
+   .sort((a,b)=>b[1][instBoard]-a[1][instBoard]).slice(0,30);
+ const meta=D.meta;
+ const note=zh
+  ?`口径：库内覆盖，非机构质量排名。每位学者只归一个主机构（简介现职优先，其次论文署名机构，中英文/缩写已归一，存疑不并；东京工业大学已并入东京科学大学）。有机构归属学者 ${meta.covered.toLocaleString()}/${meta.persons.toLocaleString()}（覆盖率 ${meta.coverage_pct}%），无机构学者不计，覆盖偏向简介/署名齐全的圈子，横比须谨慎。论文按 DOI 去重、只计顶会顶刊口径；h 合计只加有公开记录者并标注人数。每榜 Top 30，点击机构展开学者列表。`
+  :`Method: in-library coverage, not an institution quality ranking. Each scholar counts toward one primary institution (current role in bio first, else paper affiliation; zh/en/abbreviation variants normalized, uncertain ones not merged; Tokyo Institute of Technology merged into Institute of Science Tokyo). ${meta.covered.toLocaleString()}/${meta.persons.toLocaleString()} scholars have an institution (${meta.coverage_pct}% coverage); others are excluded, so coverage favors well-documented circles — compare with care. Papers are DOI-deduplicated top-venue only; h sum covers recorded members only, with count shown. Top 30 per board; click an institution for its scholars.`;
+ document.getElementById("inst").innerHTML=
+  `<h2>${zh?"🏛️ 机构榜":"🏛️ Institution boards"} <span class="muted">${meta.institutions} ${zh?"个机构":"institutions"}</span></h2>`
+  +`<p class="note">${esc(note)}</p>`
+  +`<div class="controls">`+boards.map(([k,l])=>`<button data-ib="${k}" class="${k===instBoard?"on":""}">${esc(l)}</button>`).join("")
+  +`<select id="instField"><option value="all">${zh?"全部领域":"All fields"}</option>`
+  +FIELDS.map(f=>`<option ${f===instField?"selected":""}>${f}</option>`).join("")+`</select></div>`
+  +`<div class="tblwrap" style="margin:0"><table class="board" style="min-width:640px"><thead><tr>`
+  +[zh?"#":"#",zh?"机构":"Institution",zh?"数值":"Value",zh?"明细（战力·顶会顶刊·近五年·学者·导师/学生·h合计/人数）":"Detail (power·papers·recent·scholars·mentors/students·h sum/n)"]
+    .map(h=>`<th>${esc(h)}</th>`).join("")+`</tr></thead><tbody>`
+  +rows.map(([x,m],i)=>{
+     const name=zh&&x.name_zh?`${x.name_zh} (${x.name})`:x.name;
+     let html=`<tr><td>${i+1}</td><td><a href="#" data-inst="${esc(x.name)}">${esc(name)}</a></td>`
+      +`<td class="num">${m[instBoard].toLocaleString()}</td>`
+      +`<td>${m.power} · ${m.papers} · ${m.recent} · ${m.scholars} · ${m.mentors}/${m.students} · h=${m.h_sum} (${m.h_n}${zh?"人":""})</td></tr>`;
+     if(instOpen===x.name){
+       const mem=x.members.filter(id=>instField==="all"||(D.members[id].fields||[]).includes(instField));
+       html+=`<tr><td></td><td colspan="3">`+mem.map(id=>{const q=D.members[id];
+         const dn=zh&&q.name_zh?`${q.name_zh} (${q.name})`:q.name;
+         return `<span class="chip"><a href="index.html?person=${encodeURIComponent(id)}">${esc(dn)}</a> ${q.w}${q.h?` · h=${q.h}`:""}${q.students?` · ${zh?"学生":"students"}${q.students}`:""}</span>`}).join(" ")
+         +`</td></tr>`;
+     }
+     return html}).join("")
+  +`</tbody></table></div>`;
+ document.querySelectorAll("[data-ib]").forEach(b=>b.onclick=()=>{instBoard=b.dataset.ib;renderInst()});
+ document.getElementById("instField").onchange=e=>{instField=e.target.value;renderInst()};
+ document.querySelectorAll("[data-inst]").forEach(a=>a.onclick=e=>{e.preventDefault();
+   instOpen=instOpen===a.dataset.inst?null:a.dataset.inst;renderInst()});
+}
+
+document.getElementById("langBtn").onclick=()=>{lang=lang==="zh"?"en":"zh";render();renderInst()};
+render();renderInst();
 
 // ---- fun boards (neutral, formula public) ----
 (function(){
