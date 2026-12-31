@@ -570,6 +570,17 @@ CANON = [
  ("Hikvision","海康威视",[],[]),
  ("iFlytek","科大讯飞",[],[]),
  ("SenseTime","商汤科技",[],["商汤"]),
+ # ---- expand13确证小扩围 ----
+ ("pSemi","pSemi",[],[]),
+ ("National Institute of Information and Communications Technology",
+  "日本信息通信研究机构",["NICT"],["NICT"]),
+ ("Rhonexum","Rhonexum",[],[]),
+ ("Axiro","Axiro",[],[]),
+ ("IT'IS Foundation","IT'IS基金会",[],["IT'IS 基金会"]),
+ ("Gwangju Institute of Science and Technology","光州科学技术院",
+  ["GIST"],["GIST"]),
+ ("National ASIC System Engineering Research Center",
+  "国家专用集成电路系统工程技术研究中心",[],[]),
 ]
 CANON = [(en, zh, list(dict.fromkeys([en] + subs)),
           list(dict.fromkeys([a for a in [zh, en] + aliases if a])))
@@ -672,15 +683,15 @@ ROLE_BEFORE = re.compile(
     r'\bfaculty\b|\b[Dd]irector\b|\b[Dd]ean\b|\b[Cc]hair\b|\b[Ff]ounder\b|'
     r'\b[Mm]anager\b|\b[Pp]resident\b|\bjoined\b|\bjoining\b|\bCEO\b|\bCTO\b|'
     r'\baffiliated with\b|\bmember of\b|\bnow with\b|\bnow at\b|'
-    r'\bcurrently at\b|\bcurrently with\b')
-EXPLICIT_BEFORE = re.compile(r'现任|现为|转任|起任|后任|后转|转入|转至|后于|加入|任职于|任教于|就职于|供职于|目前任职|现隶属|现任职|现就职|目前隶属')
+    r'\bcurrently at\b|\bcurrently with\b|\blater at\b')
+EXPLICIT_BEFORE = re.compile(r'现任|现为|转任|起任|后任|后转|转入|转至|后于|后在|后到|加入|任职于|任教于|就职于|供职于|目前任职|现隶属|现任职|现就职|目前隶属')
 PAST_BEFORE = re.compile(
     r'曾任职于|曾任职|曾任|曾在|曾为|曾经|曾就职|曾隶属|曾加入|此前|之前|原任|'
     r'前任|离开|生前|早期在|'
     r'\bformerly\b|\bpreviously\b|\bformer\b|\bwas a\b|\bwas an\b|\bwas at\b|'
     r'\bleft\b|\bworked\b', re.I)
 DEGREE_AFTER = re.compile(
-    r'硕士生(?!导师)|博士生(?!导师)|研究生(?!导师)|硕士|博士(?!后)|学士|本科|毕业生|校友|在读|学生|'
+    r'硕士生(?!导师)|博士生(?!导师)|研究生(?!导师)|硕士(?!生导师)|博士(?!后|生导师)|学士|本科|毕业生|校友|在读|学生|'
     r'学位|毕业|'
     r'\bPh\.?D\.?\b|\bM\.?S\.?\b|\bB\.?S\.?\b|\balumnus\b|\balumna\b|'
     r'\bgraduate\b|\bstudent\b', re.I)
@@ -735,7 +746,7 @@ def _tainted_institutions(text, occ=None):
         before = text[max(0, start - 64):start]
         before_close = text[max(0, start - 16):start]
         after = text[end:end + 28]
-        if re.search(r'现任|现为|转任|起任|后任|任职于|任教于|就职于|供职于|现隶属|现任职|'
+        if re.search(r'现任|现为|转任|起任|后任|后在|后到|任职于|任教于|就职于|供职于|现隶属|现任职|'
                      r'(?<!曾)加入', before_close):
             rescued.add(en)
         if re.search(r'曾任职于|曾任职|曾在|曾为|曾加入|曾就职|曾隶属|此前任|'
@@ -752,7 +763,13 @@ def _tainted_institutions(text, occ=None):
                 not re.search(r'\bnow\b', before, re.I):
             # formerly earlier in the same clause, alias is its object
             clause = re.split(r'[。；;]', before)[-1]
-            if re.search(r'\bformerly\b|\bpreviously\b', clause, re.I) and \
+            # "(formerly <old name>)" after the current name denotes the
+            # institution's former name, not past employment there
+            former_name = bool(re.search(
+                r'[(（]\s*formerly\s+$', before_close, re.I)) and \
+                after[:1] in (')', '）')
+            if not former_name and \
+                    re.search(r'\bformerly\b|\bpreviously\b', clause, re.I) and \
                     len(clause) <= 72:
                 tainted.add(en)
     return tainted - rescued
@@ -857,7 +874,8 @@ def bio_inst(bio_zh, bio_en, occ_zh=None, occ_en=None, tainted=None):
         # ... at Burapha University"); degree words in between disqualify
         role_at = re.search(
             r'\b(?:professor|researcher|scientist|engineer|director|'
-            r'dean|chair|founder|manager|president|faculty|architect)\b'
+            r'dean|chair|founder|manager|president|faculty|architect|'
+            r'postdoc|postdoctoral)\b'
             r'[^.;]{0,80}\bat\s+(?:the\s+)?$',
             before_clause[-112:], re.I)
         if role_at and re.search(
@@ -866,8 +884,15 @@ def bio_inst(bio_zh, bio_en, occ_zh=None, occ_en=None, tainted=None):
             role_at = None
         role = explicit or student_current or bool(role_at) or \
             bool(role_after) or bool(ROLE_BEFORE.search(before_clause[-56:]))
+        if not role and re.search(r'博士后在\s*$', before_close):
+            role = True
+        # 在X研究 counts only when 研究 directly follows the institution
+        # (or its lab/center suffix); "收录于X机构典藏，研究方向…" is a
+        # repository mention, not employment
         if not role and re.search(r'(在|于)\s*$', before_close) and \
-                re.search(r'从事|领导|主持|负责|任', after_clause[:28]):
+                (re.search(r'从事|领导|主持|负责|任', after_clause[:28]) or
+                 re.match(r'(?:实验室|研究所|研究院|中心|基金会)?研究',
+                          after_clause)):
             role = True
         if not role:
             continue
