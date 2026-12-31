@@ -30,15 +30,21 @@ TOP = set("ISSCC VLSI IEDM CICC ESSCIRC A-SSCC RFIC ISCAS DAC ICCAD DATE ASP-DAC
 CANON = [
  # ---- China ----
  ("Tsinghua University","清华大学",["BNRist"],[]),
- ("Peking University","北京大学",[],[]),
- ("Fudan University","复旦大学",[],[]),
+ # expand20: 北京医科大学 merged into Peking University (2000)
+ ("Peking University","北京大学",[],["北京医科大学"]),
+ # expand20: 上海医科大学 merged into Fudan University (2000)
+ ("Fudan University","复旦大学",[],["上海医科大学"]),
  ("Shanghai Jiao Tong University","上海交通大学",[],["上海交通大学","Shanghai Jiao Tong"]),
- ("Zhejiang University","浙江大学",[],[]),
+ # expand20: 杭州大学/浙江医科大学 merged into Zhejiang University (1998)
+ ("Zhejiang University","浙江大学",[],["杭州大学","浙江医科大学"]),
  ("University of Science and Technology of China","中国科学技术大学",[],[]),
- ("University of Electronic Science and Technology of China","电子科技大学",["UESTC"],["UESTC"]),
+ # expand20: 成都电讯工程学院 renamed UESTC (1988)
+ ("University of Electronic Science and Technology of China","电子科技大学",["UESTC"],["UESTC","成都电讯工程学院"]),
  ("Xidian University","西安电子科技大学",[],[]),
- ("Hangzhou Dianzi University","杭州电子科技大学",[],[]),
- ("Guilin University of Electronic Technology","桂林电子科技大学",[],[]),
+ # expand20: 杭州电子工业学院 renamed Hangzhou Dianzi University (2004)
+ ("Hangzhou Dianzi University","杭州电子科技大学",[],["杭州电子工业学院"]),
+ # expand20: 桂林电子工业学院 renamed Guilin Univ. of Electronic Tech. (2006)
+ ("Guilin University of Electronic Technology","桂林电子科技大学",[],["桂林电子工业学院"]),
  ("Harbin Institute of Technology","哈尔滨工业大学",["HIT"],["HIT","哈工大"]),
  ("Harbin Engineering University","哈尔滨工程大学",[],[]),
  ("Southeast University","东南大学",[],[]),
@@ -52,7 +58,8 @@ CANON = [
  ("Beihang University","北京航空航天大学",[],["北航"]),
  ("Tianjin University","天津大学",[],[]),
  # expand19: 华中理工大学 merged into HUST (2000)
- ("Huazhong University of Science and Technology","华中科技大学",[],["华中理工大学"]),
+ # expand20: 同济医科大学 also merged into HUST (2000)
+ ("Huazhong University of Science and Technology","华中科技大学",[],["华中理工大学","同济医科大学"]),
  # expand19: 武汉测绘科技大学 merged into Wuhan University (2000)
  ("Wuhan University","武汉大学",[],["武汉测绘科技大学"]),
  ("Sun Yat-sen University","中山大学",[],[]),
@@ -66,7 +73,8 @@ CANON = [
  ("Guangdong Technion - Israel Institute of Technology","广东以色列理工学院",
   ["Guangdong Technion"],["广东以色列理工","Guangdong Technion"]),
  ("Northwestern Polytechnical University","西北工业大学",[],[]),
- ("Xi'an Jiaotong University","西安交通大学",["Xian Jiaotong University"],[]),
+ # expand20: 西安医科大学 merged into Xi'an Jiaotong University (2000)
+ ("Xi'an Jiaotong University","西安交通大学",["Xian Jiaotong University"],["西安医科大学"]),
  ("Dalian University of Technology","大连理工大学",[],[]),
  # expand19: 吉林工业大学 merged into Jilin University (2000)
  ("Jilin University","吉林大学",[],["吉林工业大学"]),
@@ -133,7 +141,9 @@ CANON = [
  ("National Chung Hsing University","国立中兴大学",[],["台湾中兴大学","中兴大学"]),
  ("Tamkang University","淡江大学",[],[]),
  ("Tunghai University","东海大学",[],["台湾东海大学"]),
- ("Chung-Hua University","中华大学",[],[]),
+ # expand20: "Chung Hua University" is the space variant of the same
+ # Hsinchu university (Yao-Huang Kao bio_en), not a distinct school
+ ("Chung-Hua University","中华大学",["Chung Hua University"],["Chung Hua University"]),
  ("Industrial Technology Research Institute","台湾工业技术研究院",["ITRI"],["工业技术研究院","ITRI","工研院"]),
  # ---- Japan / Korea / Singapore / India ----
  ("University of Tokyo","东京大学",["The University of Tokyo"],[]),
@@ -143,7 +153,10 @@ CANON = [
   ["Tokyo Institute of Technology","Science Tokyo",
    "Tokyo Medical and Dental University"],
   ["东京工业大学","Tokyo Institute of Technology","Science Tokyo",
-   "东京医科齿科大学","Tokyo Medical and Dental University"]),
+   "东京医科齿科大学","Tokyo Medical and Dental University",
+   # expand20: zh rendering paired with Institute of Science Tokyo
+   # in-graph (Yuxuan Liu); prevents a zh generic fragment
+   "日本科学技术大学"]),
  ("Kyoto University","京都大学",[],[]),
  ("Osaka University","大阪大学",[],[]),
  ("Nagoya University","名古屋大学",[],[]),
@@ -152,6 +165,12 @@ CANON = [
  ("Waseda University","早稻田大学",[],[]),
  ("Keio University","庆应义塾大学",[],[]),
  ("Hiroshima University","广岛大学",[],[]),
+ # expand20: exact entry so a future current-role bio normalizes instead
+ # of a generic fragment; the one in-graph mention is past-only
+ # (Masanori Furuta, primary Toshiba, sandbox-verified no flip).
+ # Bare 罗马大学/University of Rome deliberately NOT added: Sapienza vs
+ # Roma Tre vs Tor Vergata is ambiguous (Francesco Amato past postdoc)
+ ("Shizuoka University","静冈大学",[],[]),
  ("Osaka Institute of Technology","大阪工业大学",[],[]),
  ("National Institute of Advanced Industrial Science and Technology","日本产业技术综合研究所",
   ["AIST"],["产业技术综合研究所","AIST","产综研"]),
@@ -621,10 +640,17 @@ CANON = [
  ("National Kaohsiung Normal University","国立高雄师范大学",[],
   ["台湾高雄师范大学"]),
  # National Kaohsiung First Univ. of Sci. & Tech. merged into NKUST (2018)
+ # expand20: the other two 2018 merger partners of NKUST
  ("National Kaohsiung University of Science and Technology","高雄科技大学",
-  ["National Kaohsiung First University of Science and Technology"],
+  ["National Kaohsiung First University of Science and Technology",
+   "National Kaohsiung University of Applied Sciences",
+   "National Kaohsiung Marine University"],
   ["国立高雄第一科技大学",
-   "National Kaohsiung First University of Science and Technology"]),
+   "National Kaohsiung First University of Science and Technology",
+   "国立高雄应用科技大学",
+   "National Kaohsiung University of Applied Sciences",
+   "国立高雄海洋科技大学",
+   "National Kaohsiung Marine University"]),
  ("Air Force Research Laboratory","美国空军研究实验室",["AFRL"],["AFRL"]),
  ("MoSys","MoSys",[],[]),
  ("Sana Semiconductors","Sana Semiconductors",[],[]),
