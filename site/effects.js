@@ -435,5 +435,137 @@ if(graphSvg){
   graphSvg.addEventListener("mouseleave",function(){
     document.body.classList.remove("fx-showcase");});
 }
+
+/* ---------- 8/9/10. hero trace + story / fingerprint+badge / atmosphere ---------- */
+var descMemo=new Map();
+function descCount(id,seen){
+  if(descMemo.has(id))return descMemo.get(id);
+  seen=seen||new Set();if(seen.has(id))return 0;seen.add(id);
+  var n=0;(stuOf.get(id)||[]).forEach(function(k){n+=1+descCount(k,seen);});
+  descMemo.set(id,n);return n;
+}
+if(document.getElementById("stats")&&document.getElementById("graph")){
+  /* 8a hero trace under stats */
+  var statsEl=document.getElementById("stats");
+  var trace=document.createElementNS("http://www.w3.org/2000/svg","svg");
+  trace.setAttribute("class","fx-hero-trace");trace.setAttribute("viewBox","0 0 760 34");
+  trace.setAttribute("aria-hidden","true");
+  trace.innerHTML='<path d="M20 17 H180 l14-10 h120 l14 20 h104 l14-20 h120 l14 10 H740"/>'
+    +[95,285,475,665].map(function(x){
+      return '<circle cx="'+x+'" cy="17" r="5"/>';}).join("");
+  statsEl.parentNode.insertBefore(trace,statsEl.nextSibling);
+  requestAnimationFrame(function(){trace.classList.add("go");});
+
+  /* 8b scroll narrative before footer */
+  var M=G.meta||{};
+  var roots=0;stuOf.forEach(function(_,id){if(!(advOf.get(id)||[]).length)roots++;});
+  var story=document.createElement("section");story.className="fx-story";
+  var avg=(window.FUN&&window.FUN.stats&&window.FUN.stats.avg_path)||"—";
+  story.innerHTML='<div class="fx-step"><div class="fx-big">'+roots.toLocaleString()
+    +' 支源头</div><p>库内无导师记录的谱系源头。每一支都从一位祖师开始，沿带证据的师承边向下生长。'
+    +' Lineage roots with no advisor on record.</p></div>'
+    +'<div class="fx-step"><div class="fx-big">'+(M.advisor_edges||0).toLocaleString()
+    +' 条师承边</div><p>每条边都挂公开证据并逐页核对，合著不作师承证据，争议先隐藏。'
+    +' Every advisor edge carries a public evidence link.</p></div>'
+    +'<div class="fx-step"><div class="fx-big">'+(M.persons||G.persons.length).toLocaleString()
+    +' 位学者</div><p>覆盖 PLL、模拟、RF、ADC、电源、SerDes、数字、EDA、器件十二线，'
+    +'搜索任一名字即可围绕他展开谱系。 Twelve field lines, searchable by name.</p></div>'
+    +'<div class="fx-step"><div class="fx-big" id="fxAvg">'+avg+' 步</div><p>任意两人平均最短路径（师承+合作图实测）。'
+    +'IC 圈比想象中小——去查查你和导师的导师隔几步。 Measured average shortest path.</p></div>';
+  waitFor(function(){return window.FUN&&window.FUN.stats&&window.FUN.stats.avg_path;},
+    function(){var el=document.getElementById("fxAvg");
+      if(el)el.textContent=window.FUN.stats.avg_path+" 步";});
+  var footer=document.querySelector("footer");
+  footer.parentNode.insertBefore(story,footer);
+  if(reduced||!("IntersectionObserver" in window)){
+    story.querySelectorAll(".fx-step").forEach(function(el){el.classList.add("in");});
+  }else{
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){
+      if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});},
+      {threshold:0.35});
+    story.querySelectorAll(".fx-step").forEach(function(el){io.observe(el);});
+  }
+}
+/* 9 fingerprint + descendant badge in person card; badge on tree center */
+var F12=["pll","analog","rf","rfic","rfid","trx","adc","power","serdes","digital","eda","device"];
+var FC12=["#245a8f","#a84a18","#2e6b4f","#7a4a8f","#b03a5b","#1f7a7a",
+          "#8f6a1f","#4a5db0","#6b8f2e","#90502e","#2e7ab0","#5b4a8f"];
+function addFingerprint(){
+  var card=document.getElementById("card");
+  var center=window.SG&&window.SG.center&&window.SG.center();
+  if(!card||!center||card.querySelector(".fx-finger"))return;
+  var p=byId.get(center);if(!p)return;
+  var tiers=(p.weighted&&p.weighted.tiers)||{};
+  var tmax=Math.max.apply(null,Object.values(tiers).concat([1]));
+  var box=document.createElement("div");box.className="fx-finger";
+  box.innerHTML='<span class="fx-badge">后代 +'+descCount(center).toLocaleString()
+    +' descendants</span>'
+    +'<h3>领域指纹 Field fingerprint</h3>'
+    +F12.map(function(f,i){
+      var on=(p.fields||[]).indexOf(f)>=0;
+      return '<div class="fx-frow"><span class="fx-flab">'+f.toUpperCase()+'</span>'
+        +'<span class="fx-fbar"><span class="fx-ffill" style="width:'+(on?100:6)
+        +'%;background:'+(on?FC12[i]:"#c7d0da")+'"></span></span></div>';}).join("")
+    +'<h3 style="margin-top:10px">加权分层级 Weighted tiers</h3>'
+    +["T1","T2","T3","T4","T5","T6"].map(function(t){
+      var v=tiers[t]||0;
+      return '<div class="fx-frow"><span class="fx-flab">'+t+'</span>'
+        +'<span class="fx-fbar"><span class="fx-ffill" style="width:'
+        +Math.round(100*v/tmax)+'%;background:var(--poly,#a84a18)"></span></span>'
+        +'<span>'+v+'</span></div>';}).join("");
+  card.appendChild(box);
+}
+var cardEl2=document.getElementById("card");
+if(cardEl2){
+  new MutationObserver(function(){
+    clearTimeout(addFingerprint._t);
+    addFingerprint._t=setTimeout(addFingerprint,60);
+  }).observe(cardEl2,{childList:true});
+  waitFor(function(){return window.SG;},addFingerprint);
+}
+/* 10 atmosphere: litho wave + strong-edge pulse + probe tooltip */
+if(graphSvg){
+  var probe=document.createElement("div");probe.className="fx-probe";
+  document.body.appendChild(probe);
+  function pulseEdges(){
+    graphSvg.querySelectorAll(".edge").forEach(function(l){
+      if(l.getAttribute("stroke")==="#5f7f5a")l.classList.add("fx-pulse-edge");});
+  }
+  new MutationObserver(function(){pulseEdges();})
+    .observe(graphSvg,{childList:true});
+  pulseEdges();
+  graphSvg.addEventListener("mouseover",function(e){
+    var g=e.target.closest&&e.target.closest(".node");
+    if(!g)return;
+    var p=byId.get(g.dataset.id);if(!p)return;
+    var c=g.querySelector("circle");
+    if(c&&!reduced){
+      var wave=document.createElementNS("http://www.w3.org/2000/svg","circle");
+      wave.setAttribute("class","fx-wave");
+      wave.setAttribute("cx",c.getAttribute("cx"));
+      wave.setAttribute("cy",c.getAttribute("cy"));
+      wave.setAttribute("r","8");
+      graphSvg.appendChild(wave);
+      setTimeout(function(){wave.remove();},950);
+    }
+    var tiers=(p.weighted&&p.weighted.tiers)||{};
+    var vals=["T1","T2","T3","T4","T5","T6"].map(function(t){return tiers[t]||0;});
+    var vmax=Math.max.apply(null,vals.concat([1]));
+    var pts2=vals.map(function(v,i){
+      return (i*18)+","+(26-22*v/vmax).toFixed(1);}).join(" ");
+    probe.innerHTML="<b>"+esc(p.name_zh||p.name)+"</b>"
+      +'<div class="fx-pmeta">PROBE · '+(p.fields||[]).join("/").toUpperCase()
+      +" · score "+((p.weighted&&p.weighted.score)||0)
+      +" · 后代 +"+descCount(p.id)+"</div>"
+      +'<svg width="96" height="30"><polyline points="'+pts2
+      +'" fill="none" stroke="var(--poly,#a84a18)" stroke-width="2"/></svg>';
+    probe.style.display="block";
+  });
+  graphSvg.addEventListener("mousemove",function(e){
+    probe.style.left=Math.min(innerWidth-270,e.clientX+14)+"px";
+    probe.style.top=Math.min(innerHeight-130,e.clientY+14)+"px";
+  });
+  graphSvg.addEventListener("mouseleave",function(){probe.style.display="none";});
+}
 }
 })();
