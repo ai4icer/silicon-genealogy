@@ -1,43 +1,43 @@
 {
  "seed_rows": 1295,
  "attempted": 1295,
- "matched_papers": 8352,
- "persons": 21111,
- "coauthor_edges": 103518,
- "advisor_edges_verified": 8052,
- "stub_persons": 6606,
- "persons_ge2_papers": 7089,
+ "matched_papers": 8365,
+ "persons": 21222,
+ "coauthor_edges": 103591,
+ "advisor_edges_verified": 8152,
+ "stub_persons": 6704,
+ "persons_ge2_papers": 7101,
  "institutions_covered": 231,
  "name_zh_count": 993,
  "name_zh_transliteration_count": 18,
  "field_counts": {
-  "adc": 880,
-  "analog": 3457,
-  "pll": 1947,
+  "adc": 882,
+  "analog": 3474,
+  "pll": 1948,
   "trx": 722,
-  "power": 935,
-  "device": 1429,
-  "rf": 3141,
-  "rfic": 2650,
+  "power": 936,
+  "device": 1434,
+  "rf": 3147,
+  "rfic": 2654,
   "rfid": 66,
-  "digital": 1942,
+  "digital": 1963,
   "serdes": 838,
-  "eda": 1689
+  "eda": 1710
  },
  "name_zh_endpoint_count": 535,
- "bio_count": 11701,
+ "bio_count": 11921,
  "bio_evidence_count": 1863,
- "bio_advisor_count": 547,
- "advisor_endpoint_count": 658,
- "venue_tier_persons": 12740,
- "venue_tier_papers": 6947,
- "hindex_records": 2963,
- "hindex_nodes": 2964,
- "weighted_persons": 14473,
+ "bio_advisor_count": 555,
+ "advisor_endpoint_count": 661,
+ "venue_tier_persons": 12752,
+ "venue_tier_papers": 6959,
+ "hindex_records": 2979,
+ "hindex_nodes": 2980,
+ "weighted_persons": 14486,
  "corresponding_coverage": {
-  "papers": 8352,
-  "doi_matched": 0,
-  "with_corr_flag": 0
+  "papers": 8365,
+  "doi_matched": 152,
+  "with_corr_flag": 152
  },
  "retraction_coverage": {
   "checked": 3373,
@@ -46,32 +46,32 @@
   "concern": 0,
   "checked_date": "2026-12-30"
  },
- "unlabeled_persons": 12075,
+ "unlabeled_persons": 12157,
  "paper_venue_counts": {
-  "JSSC": 1176,
+  "JSSC": 1177,
   "ISSCC": 671,
-  "TCAS-I": 569,
-  "ISCAS": 515,
-  "TCAS-II": 482,
+  "TCAS-I": 570,
+  "ISCAS": 516,
+  "TCAS-II": 483,
   "TMTT": 415,
-  "CICC": 404,
+  "CICC": 405,
   "VLSI": 397,
-  "ESSCIRC": 378,
+  "ESSCIRC": 379,
   "RFIC": 366,
   "TED": 292,
   "A-SSCC": 285,
-  "MWTL": 225,
+  "MWTL": 226,
   "TCAD": 223,
   "TVLSI": 218,
-  "DAC": 200,
+  "DAC": 203,
   "IMS": 164,
   "EDL": 153,
   "SSCL": 152,
   "TPEL": 138,
   "TBioCAS": 126,
   "DATE": 115,
-  "ASP-DAC": 95,
-  "ICCAD": 93,
+  "ASP-DAC": 96,
+  "ICCAD": 95,
   "Sensors": 85,
   "OJ-SSCS": 69,
   "TAP": 60,
@@ -150,12 +150,12 @@
   "2018": 67,
   "2019": 65,
   "2020": 57,
-  "2021": 1031,
-  "2022": 1152,
-  "2023": 1114,
+  "2021": 1033,
+  "2022": 1159,
+  "2023": 1116,
   "2024": 1172,
-  "2025": 1336,
-  "2026": 1560,
+  "2025": 1337,
+  "2026": 1561,
   "None": 83
  },
  "top_weighted": [
@@ -175,17 +175,17 @@
   },
   {
    "name": "Pui-In Mak",
-   "score": 526.4,
-   "recent": 505.2,
-   "first_corr": 0,
-   "corr": 0
+   "score": 564.4,
+   "recent": 543.2,
+   "first_corr": 60.0,
+   "corr": 60.0
   },
   {
    "name": "Wei Deng",
-   "score": 501.8,
-   "recent": 401.0,
-   "first_corr": 91.0,
-   "corr": 0
+   "score": 506.8,
+   "recent": 406.0,
+   "first_corr": 101.0,
+   "corr": 10.0
   },
   {
    "name": "Yue Hao",
@@ -202,17 +202,17 @@
    "corr": 0
   },
   {
+   "name": "Robert Bogdan Staszewski",
+   "score": 367.2,
+   "recent": 251.3,
+   "first_corr": 47.0,
+   "corr": 10.0
+  },
+  {
    "name": "Haikun Jia",
    "score": 363.9,
    "recent": 358.4,
    "first_corr": 31.0,
-   "corr": 0
-  },
-  {
-   "name": "Robert Bogdan Staszewski",
-   "score": 362.2,
-   "recent": 246.3,
-   "first_corr": 37.0,
    "corr": 0
   },
   {
@@ -224,10 +224,10 @@
   },
   {
    "name": "Kenichi Okada",
-   "score": 282.0,
-   "recent": 228.3,
-   "first_corr": 0,
-   "corr": 0
+   "score": 284.1,
+   "recent": 230.4,
+   "first_corr": 3.0,
+   "corr": 3.0
   },
   {
    "name": "Xiaohua Ma",
@@ -237,31 +237,31 @@
    "corr": 0
   },
   {
+   "name": "Jun Yin",
+   "score": 260.0,
+   "recent": 210.9,
+   "first_corr": 91.0,
+   "corr": 47.0
+  },
+  {
    "name": "Shubin Liu",
-   "score": 242.8,
-   "recent": 240.7,
-   "first_corr": 7.0,
-   "corr": 0
+   "score": 247.7,
+   "recent": 245.6,
+   "first_corr": 14.0,
+   "corr": 7.0
+  },
+  {
+   "name": "Yong Chen",
+   "score": 237.5,
+   "recent": 225.5,
+   "first_corr": 34.0,
+   "corr": 34.0
   },
   {
    "name": "Salvatore Levantino",
    "score": 236.5,
    "recent": 151.1,
    "first_corr": 27.0,
-   "corr": 0
-  },
-  {
-   "name": "Hua Wang",
-   "score": 231.5,
-   "recent": 231.5,
-   "first_corr": 0,
-   "corr": 0
-  },
-  {
-   "name": "Jun Yin",
-   "score": 229.1,
-   "recent": 180.0,
-   "first_corr": 44.0,
    "corr": 0
   }
  ],

@@ -9,23 +9,23 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/jssc.2025.3611417,,,NR:not-collected-or-not-in-openalex
 10.1109/isscc49661.2025.10904636,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2024.3432096,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2025.3624476,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2024.3447021,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2025.3624476,,Taekwang Jang,publisher_footnote
+10.1109/jssc.2024.3447021,,Dingxin Xu,publisher_footnote
 10.1109/jssc.2025.3532504,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2025.3558534,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2025.3558534,,Yizhe Hu,publisher_footnote
 10.1109/jssc.2024.3488277,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2024.3477498,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2025.3549690,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2025.3549690,,Matthew R. Belz,publisher_footnote
 10.1109/jssc.2025.3595657,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2024.3516139,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2024.3516139,,Tetsuya Iizuka,publisher_footnote
 10.1109/jssc.2024.3469556,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2025.3535888,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2024.3433521,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2024.3501196,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2024.3514870,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2025.3618958,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2025.3548028,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2024.3456566,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2025.3548028,,Dihang Yang,publisher_footnote
+10.1109/jssc.2024.3456566,,Woogeun Rhee,publisher_footnote
 10.23919/vlsitechnologyandcir65189.2025.11074797,,,NR:not-collected-or-not-in-openalex
 10.23919/vlsitechnologyandcir65189.2025.11075194,,,NR:not-collected-or-not-in-openalex
 10.23919/vlsitechnologyandcir65189.2025.11075118,,,NR:not-collected-or-not-in-openalex
@@ -66,20 +66,20 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/isscc49657.2024.10454284,,,NR:not-collected-or-not-in-openalex
 10.1109/isscc49657.2024.10454388,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2024.3460178,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2023.3297618,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2023.3297618,,Jaehyouk Choi; Younghyun Lim,publisher_footnote
 10.1109/jssc.2023.3331519,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2024.3458463,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2024.3373620,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2023.3343952,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2024.3458463,,Jun Yin 0001,publisher_footnote
+10.1109/jssc.2024.3373620,,Aditya Narayanan,publisher_footnote
+10.1109/jssc.2023.3343952,,Woogeun Rhee,publisher_footnote
 10.1109/jssc.2024.3465436,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2024.3353219,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2024.3358564,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2024.3401593,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2024.3353219,,Masaru Osada,publisher_footnote
+10.1109/jssc.2024.3358564,,Xiang Gao 0028,publisher_footnote
+10.1109/jssc.2024.3401593,,SeongHwan Cho,publisher_footnote
 10.1109/jssc.2024.3456105,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2024.3383605,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2024.3380589,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2023.3339679,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2024.3393478,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2024.3393478,,Zhong Gao; Robert Bogdan Staszewski,publisher_footnote
 10.1109/jssc.2023.3320886,,,NR:not-collected-or-not-in-openalex
 10.1109/vlsitechnologyandcir46783.2024.10631416,,,NR:not-collected-or-not-in-openalex
 10.1109/vlsitechnologyandcir46783.2024.10631396,,,NR:not-collected-or-not-in-openalex
@@ -105,19 +105,19 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/isscc42615.2023.10067638,,,NR:not-collected-or-not-in-openalex
 10.1109/isscc42615.2023.10067748,,,NR:not-collected-or-not-in-openalex
 10.1109/isscc42615.2023.10067516,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2022.3225105,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2022.3225105,,Yu Zhao 0056,publisher_footnote
 10.1109/jssc.2022.3208869,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2022.3228899,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2022.3220547,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2023.3263075,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2023.3263075,,David Murphy 0005,publisher_footnote
 10.1109/jssc.2022.3209338,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2023.3311681,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2022.3223629,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2022.3223629,,Jiang Gong,publisher_footnote
 10.1109/jssc.2023.3272483,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2023.3321837,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2022.3210212,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2023.3242617,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2023.3236640,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2023.3236640,,Kyumin Kwon,publisher_footnote
 10.23919/vlsitechnologyandcir57934.2023.10185300,,,NR:not-collected-or-not-in-openalex
 10.23919/vlsitechnologyandcir57934.2023.10185269,,,NR:not-collected-or-not-in-openalex
 10.23919/vlsitechnologyandcir57934.2023.10185259,,,NR:not-collected-or-not-in-openalex
@@ -155,7 +155,7 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/jssc.2022.3148174,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2022.3200475,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2022.3141782,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2021.3105335,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2021.3105335,,Jiang Gong,publisher_footnote
 10.1109/jssc.2022.3149239,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2021.3116149,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2022.3154752,,,NR:not-collected-or-not-in-openalex
@@ -175,7 +175,7 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/esscirc55480.2022.9911298,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsii.2021.3105552,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsi.2021.3096843,,,NR:not-collected-or-not-in-openalex
-10.1109/tmtt.2022.3145369,,,NR:not-collected-or-not-in-openalex
+10.1109/tmtt.2022.3145369,,Shubin Liu,publisher_footnote
 10.1109/esscirc55480.2022.9911362,,,NR:not-collected-or-not-in-openalex
 10.1109/tvlsi.2021.3140206,,,NR:not-collected-or-not-in-openalex
 10.1109/rfic54546.2022.9863190,,,NR:not-collected-or-not-in-openalex
@@ -191,7 +191,7 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/jssc.2020.3033271,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2020.2995326,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2020.3047431,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2021.3101046,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2021.3101046,,Jianglin Du,publisher_footnote
 10.1109/jssc.2020.3048650,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2021.3089930,,,NR:not-collected-or-not-in-openalex
 10.23919/vlsicircuits52068.2021.9492506,,,NR:not-collected-or-not-in-openalex
@@ -202,7 +202,7 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/cicc51472.2021.9431439,,,NR:not-collected-or-not-in-openalex
 10.1109/cicc51472.2021.9431474,,,NR:not-collected-or-not-in-openalex
 10.1109/tmtt.2021.3094189,,,NR:not-collected-or-not-in-openalex
-10.1109/tcsi.2021.3065462,,,NR:not-collected-or-not-in-openalex
+10.1109/tcsi.2021.3065462,,Yong Chen 0005,publisher_footnote
 10.1109/tvlsi.2021.3123140,,,NR:not-collected-or-not-in-openalex
 10.1109/a-sscc53895.2021.9634799,,,NR:not-collected-or-not-in-openalex
 10.1109/iscas51556.2021.9401314,,,NR:not-collected-or-not-in-openalex
@@ -233,7 +233,7 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/dac18074.2021.9586318,,,NR:not-collected-or-not-in-openalex
 10.1109/rfic51843.2021.9490409,,,NR:not-collected-or-not-in-openalex
 10.1109/iscas51556.2021.9401212,,,NR:not-collected-or-not-in-openalex
-10.1109/tcsi.2020.3040346,,,NR:not-collected-or-not-in-openalex
+10.1109/tcsi.2020.3040346,,Enrique Alvarez-Fontecilla,publisher_footnote
 10.1109/iscas51556.2021.9401208,,,NR:not-collected-or-not-in-openalex
 10.1109/esscirc53450.2021.9567810,,,NR:not-collected-or-not-in-openalex
 10.1109/esscirc53450.2021.9567841,,,NR:not-collected-or-not-in-openalex
@@ -260,10 +260,10 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/jssc.2019.2959735,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2019.2950184,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2019.2950154,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2019.2954232,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2019.2954232,,Xiaolong Liu,publisher_footnote
 10.1109/jssc.2019.2951384,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2019.2948008,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2019.2951377,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2019.2951377,,Dhon-Gue Lee,publisher_footnote
 10.1109/jssc.2019.2959513,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2020.2993717,,,NR:not-collected-or-not-in-openalex
 10.1109/vlsicircuits18222.2020.9162799,,,NR:not-collected-or-not-in-openalex
@@ -273,7 +273,7 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/vlsicircuits18222.2020.9162828,,,NR:not-collected-or-not-in-openalex
 10.1109/cicc48029.2020.9075897,,,NR:not-collected-or-not-in-openalex
 10.1109/cicc48029.2020.9075927,,,NR:not-collected-or-not-in-openalex
-10.1109/tcsi.2020.2997598,,,NR:not-collected-or-not-in-openalex
+10.1109/tcsi.2020.2997598,,Dongsheng Liu 0001,publisher_footnote
 10.1109/a-sscc48613.2020.9336144,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsi.2020.2975362,,,NR:not-collected-or-not-in-openalex
 10.1109/iscas45731.2020.9180412,,,NR:not-collected-or-not-in-openalex
@@ -292,14 +292,14 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/tcsi.2020.3013625,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsii.2020.2977025,,,NR:not-collected-or-not-in-openalex
 10.1109/iscas45731.2020.9180886,,,NR:not-collected-or-not-in-openalex
-10.1109/tvlsi.2019.2956100,,,NR:not-collected-or-not-in-openalex
-10.1109/tcsi.2019.2960752,,,NR:not-collected-or-not-in-openalex
+10.1109/tvlsi.2019.2956100,,Pallavi Paliwal,publisher_footnote
+10.1109/tcsi.2019.2960752,,Soumyajit Mandal,publisher_footnote
 10.1109/tcsii.2019.2913023,,,NR:not-collected-or-not-in-openalex
 10.1109/iscas45731.2020.9180827,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsi.2019.2962220,,,NR:not-collected-or-not-in-openalex
 10.1109/tmtt.2019.2957372,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsii.2020.2999753,,,NR:not-collected-or-not-in-openalex
-10.1109/tcsi.2019.2959252,,,NR:not-collected-or-not-in-openalex
+10.1109/tcsi.2019.2959252,,Luca Avallone,publisher_footnote
 10.1109/tcsii.2019.2929359,,,NR:not-collected-or-not-in-openalex
 10.1109/tmtt.2020.3006504,,,NR:not-collected-or-not-in-openalex
 10.1109/isscc.2019.8662374,,,NR:not-collected-or-not-in-openalex
@@ -312,7 +312,7 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/jssc.2019.2899726,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2019.2926191,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2018.2875116,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2019.2940332,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2019.2940332,,"Bertulessi, Luca",publisher_footnote
 10.1109/jssc.2019.2918940,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2019.2911888,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2019.2941113,,,NR:not-collected-or-not-in-openalex
@@ -375,11 +375,11 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/isscc.2018.8310214,,,NR:not-collected-or-not-in-openalex
 10.1109/isscc.2018.8310377,,,NR:not-collected-or-not-in-openalex
 10.1109/isscc.2018.8310342,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2018.2843337,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2018.2843337,,Naser Pourmousavian,publisher_footnote
 10.1109/jssc.2018.2791486,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2018.2820149,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2017.2762698,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2018.2866454,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2018.2866454,,Mario Mercandelli,publisher_footnote
 10.1109/jssc.2018.2878822,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2017.2768411,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2018.2871632,,,NR:not-collected-or-not-in-openalex
@@ -390,7 +390,7 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/vlsic.2018.8502425,,,NR:not-collected-or-not-in-openalex
 10.1109/cicc.2018.8357091,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsii.2018.2873619,,,NR:not-collected-or-not-in-openalex
-10.1109/tvlsi.2018.2797280,,,NR:not-collected-or-not-in-openalex
+10.1109/tvlsi.2018.2797280,,Nanjian Wu,publisher_footnote
 10.1109/rfic.2018.8429041,,,NR:not-collected-or-not-in-openalex
 10.1109/asscc.2018.8579328,,,NR:not-collected-or-not-in-openalex
 10.1109/rfic.2018.8429027,,,NR:not-collected-or-not-in-openalex
@@ -418,9 +418,9 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/tcsii.2017.2726527,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsi.2018.2855972,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsii.2018.2878565,,,NR:not-collected-or-not-in-openalex
-10.1109/tcsi.2018.2819024,,,NR:not-collected-or-not-in-openalex
+10.1109/tcsi.2018.2819024,,Enrique Alvarez-Fontecilla,publisher_footnote
 10.1109/tcsi.2017.2763581,,,NR:not-collected-or-not-in-openalex
-10.1109/tvlsi.2017.2788882,,,NR:not-collected-or-not-in-openalex
+10.1109/tvlsi.2017.2788882,,Deukhyoun Heo,publisher_footnote
 10.1109/sirf.2018.8304221,,,NR:not-collected-or-not-in-openalex
 10.23919/eumc.2018.8541563,,,NR:not-collected-or-not-in-openalex
 10.1109/mwsym.2018.8439188,,,NR:not-collected-or-not-in-openalex
@@ -1139,7 +1139,7 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/isscc49663.2026.11409312,,,NR:not-collected-or-not-in-openalex
 10.1109/isscc49663.2026.11409147,,,NR:not-collected-or-not-in-openalex
 10.1109/isscc49663.2026.11409352,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2026.3704989,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2026.3704989,,Jiayoon Ru,publisher_footnote
 10.1109/jssc.2026.3725003,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2026.3653994,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2026.3671094,,,NR:not-collected-or-not-in-openalex
@@ -1149,9 +1149,9 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/jssc.2026.3652928,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2026.3663074,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2025.3560870,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2025.3629876,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2025.3629876,,Jun Yin 0001,publisher_footnote
 10.1109/jssc.2026.3706350,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2025.3566271,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2025.3566271,,Yizhe Hu,publisher_footnote
 10.1109/icta68203.2025.11329713,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2026.3735859,,,NR:not-collected-or-not-in-openalex
 10.1109/vlsitechnologyandcir65830.2026.11577587,,,NR:not-collected-or-not-in-openalex
@@ -1164,7 +1164,7 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/isscc49663.2026.11409177,,,NR:not-collected-or-not-in-openalex
 10.1109/isscc49663.2026.11409313,,,NR:not-collected-or-not-in-openalex
 10.1109/isscc49663.2026.11409001,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2026.3712802,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2026.3712802,,Woogeun Rhee,publisher_footnote
 10.1109/jssc.2025.3602459,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2026.3764727,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2026.3663515,,,NR:not-collected-or-not-in-openalex
@@ -1206,7 +1206,7 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/isscc49657.2024.10454356,,,NR:not-collected-or-not-in-openalex
 10.1109/isscc49657.2024.10454392,,,NR:not-collected-or-not-in-openalex
 10.1109/isscc49657.2024.10454366,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2023.3340890,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2023.3340890,,Bo Zhou,publisher_footnote
 10.1109/tcsii.2023.3336943,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsii.2024.3390653,,,NR:not-collected-or-not-in-openalex
 10.1109/cicc57935.2023.10121227,,,NR:not-collected-or-not-in-openalex
@@ -1269,12 +1269,12 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/jssc.2026.3668132,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2026.3746040,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2026.3653449,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2025.3603916,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2025.3603916,,Ka-Meng Lei,publisher_footnote
 10.1109/jssc.2026.3710258,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2025.3620802,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2026.3657367,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2026.3760239,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2026.3656981,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2026.3656981,,Pui-In Mak,publisher_footnote
 10.1109/jssc.2025.3607917,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2026.3750435,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2026.3695612,,,NR:not-collected-or-not-in-openalex
@@ -1286,8 +1286,8 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/jssc.2026.3654912,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2026.3681940,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2025.3650592,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2025.3557459,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2026.3680317,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2025.3557459,,Pui-In Mak,publisher_footnote
+10.1109/jssc.2026.3680317,,Pui-In Mak,publisher_footnote
 10.1109/jssc.2026.3702012,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2026.3677432,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2026.3763543,,,NR:not-collected-or-not-in-openalex
@@ -1310,7 +1310,7 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/tcsi.2026.3700711,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsi.2026.3691205,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsi.2026.3709332,,,NR:not-collected-or-not-in-openalex
-10.1109/tcsi.2025.3604129,,,NR:not-collected-or-not-in-openalex
+10.1109/tcsi.2025.3604129,,Harikrishnan Ramiah,publisher_footnote
 10.1109/tcsi.2025.3620579,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsi.2026.3704009,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsi.2026.3657294,,,NR:not-collected-or-not-in-openalex
@@ -1319,7 +1319,7 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/tcsi.2026.3719824,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsi.2026.3735365,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsi.2025.3642813,,,NR:not-collected-or-not-in-openalex
-10.1109/tcsi.2026.3714478,,,NR:not-collected-or-not-in-openalex
+10.1109/tcsi.2026.3714478,,Wei-Han Yu,publisher_footnote
 10.1109/tcsi.2026.3752817,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsi.2026.3660655,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsi.2026.3745714,,,NR:not-collected-or-not-in-openalex
@@ -1405,18 +1405,18 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/jssc.2024.3515640,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2024.3413891,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2025.3577051,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2025.3552098,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2025.3552098,,Yatao Peng,publisher_footnote
 10.1109/jssc.2024.3451654,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2024.3433026,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2025.3574578,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2024.3523474,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2024.3499855,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2024.3499855,,Teerachot Siriburanon,publisher_footnote
 10.1109/jssc.2025.3561203,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2025.3586452,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2025.3586452,,Wei Deng,publisher_footnote
 10.1109/jssc.2025.3532544,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2024.3442013,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2025.3611233,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2024.3519534,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2024.3519534,,Milin Zhang,publisher_footnote
 10.1109/rfic61188.2025.11082866,,,NR:not-collected-or-not-in-openalex
 10.1109/rfic61188.2025.11082890,,,NR:not-collected-or-not-in-openalex
 10.1109/rfic61188.2025.11082867,,,NR:not-collected-or-not-in-openalex
@@ -1432,7 +1432,7 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/tcsi.2025.3529018,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsi.2024.3497187,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsii.2025.3553716,,,NR:not-collected-or-not-in-openalex
-10.1109/tcsii.2025.3531710,,,NR:not-collected-or-not-in-openalex
+10.1109/tcsii.2025.3531710,,Ka-Meng Lei,publisher_footnote
 10.1109/tcsii.2025.3552970,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsii.2025.3550938,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsii.2024.3485011,,,NR:not-collected-or-not-in-openalex
@@ -1481,7 +1481,7 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/iscas58744.2024.10557985,,,NR:not-collected-or-not-in-openalex
 10.1109/iscas58744.2024.10558031,,,NR:not-collected-or-not-in-openalex
 10.1109/isscc49657.2024.10454289,,,NR:not-collected-or-not-in-openalex
-10.1109/isscc49657.2024.10454298,,,NR:not-collected-or-not-in-openalex
+10.1109/isscc49657.2024.10454298,,Jun Yin,publisher_footnote
 10.1109/isscc49657.2024.10454322,,,NR:not-collected-or-not-in-openalex
 10.1109/isscc49657.2024.10454548,,,NR:not-collected-or-not-in-openalex
 10.1109/isscc49657.2024.10454464,,,NR:not-collected-or-not-in-openalex
@@ -1492,8 +1492,8 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/jssc.2023.3291376,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2023.3344798,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2023.3300589,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2024.3394000,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2024.3462093,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2024.3394000,,Zhikuang Cai; Pui-In Mak,publisher_footnote
+10.1109/jssc.2024.3462093,,Pui-In Mak,publisher_footnote
 10.1109/jssc.2024.3383292,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2024.3387995,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2023.3322134,,,NR:not-collected-or-not-in-openalex
@@ -1506,8 +1506,8 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/jssc.2023.3274178,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2023.3308562,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2024.3353067,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2023.3349002,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2024.3394881,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2023.3349002,,Yuncheng Zhang,publisher_footnote
+10.1109/jssc.2024.3394881,,Jun Yin,publisher_footnote
 10.1109/jssc.2024.3367351,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2024.3368281,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2023.3346292,,,NR:not-collected-or-not-in-openalex
@@ -1529,7 +1529,7 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/tcsi.2023.3325850,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsi.2023.3330746,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsi.2023.3326351,,,NR:not-collected-or-not-in-openalex
-10.1109/tcsi.2024.3424880,,,NR:not-collected-or-not-in-openalex
+10.1109/tcsi.2024.3424880,,Woogeun Rhee,publisher_footnote
 10.1109/tcsi.2024.3371969,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsi.2024.3445179,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsi.2024.3412151,,,NR:not-collected-or-not-in-openalex
@@ -1546,7 +1546,7 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/tcsii.2023.3295269,,,NR:not-collected-or-not-in-openalex
 10.1109/ted.2024.3412866,,,NR:not-collected-or-not-in-openalex
 10.1109/ted.2024.3384930,,,NR:not-collected-or-not-in-openalex
-10.1109/tmtt.2024.3368190,,,NR:not-collected-or-not-in-openalex
+10.1109/tmtt.2024.3368190,,Xun Luo,publisher_footnote
 10.1109/tmtt.2023.3315792,,,NR:not-collected-or-not-in-openalex
 10.1109/tvlsi.2023.3330012,,,NR:not-collected-or-not-in-openalex
 10.1109/tvlsi.2023.3336020,,,NR:not-collected-or-not-in-openalex
@@ -1603,7 +1603,7 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/isscc42615.2023.10067495,,,NR:not-collected-or-not-in-openalex
 10.1109/isscc42615.2023.10067737,,,NR:not-collected-or-not-in-openalex
 10.1109/isscc42615.2023.10067628,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2023.3269077,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2023.3269077,,Ka-Meng Lei,publisher_footnote
 10.1109/jssc.2022.3227139,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2023.3237788,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2023.3272829,,,NR:not-collected-or-not-in-openalex
@@ -1621,9 +1621,9 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/rfic54547.2023.10186166,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsi.2023.3320745,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsi.2023.3263963,,,NR:not-collected-or-not-in-openalex
-10.1109/tcsi.2023.3236309,,,NR:not-collected-or-not-in-openalex
+10.1109/tcsi.2023.3236309,,Yong Chen,publisher_footnote
 10.1109/tcsi.2023.3304664,,,NR:not-collected-or-not-in-openalex
-10.1109/tcsi.2023.3312817,,,NR:not-collected-or-not-in-openalex
+10.1109/tcsi.2023.3312817,,Jun Yin,publisher_footnote
 10.1109/tcsi.2022.3223468,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsi.2022.3211177,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsii.2023.3277838,,,NR:not-collected-or-not-in-openalex
@@ -1676,9 +1676,9 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/isscc42614.2022.9731581,,,NR:not-collected-or-not-in-openalex
 10.1109/isscc42614.2022.9731713,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2021.3113773,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2021.3129744,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2021.3129744,,Pui-In Mak,publisher_footnote
 10.1109/jssc.2022.3191008,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2022.3174418,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2022.3174418,,Hanjun Jiang; Yuanjin Zheng,publisher_footnote
 10.1109/jssc.2022.3200932,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2021.3121014,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2022.3155514,,,NR:not-collected-or-not-in-openalex
@@ -1717,7 +1717,7 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/tcsii.2022.3186304,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsii.2022.3182217,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsii.2021.3097069,,,NR:not-collected-or-not-in-openalex
-10.1109/tcsii.2022.3161063,,,NR:not-collected-or-not-in-openalex
+10.1109/tcsii.2022.3161063,,Woogeun Rhee,publisher_footnote
 10.1109/tcsii.2022.3196434,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsii.2021.3087364,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsii.2022.3175431,,,NR:not-collected-or-not-in-openalex
@@ -1769,8 +1769,8 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/tcsi.2020.3038865,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsi.2021.3070782,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsi.2020.3033540,,,NR:not-collected-or-not-in-openalex
-10.1109/tcsi.2021.3090567,,,NR:not-collected-or-not-in-openalex
-10.1109/tcsi.2020.3043466,,,NR:not-collected-or-not-in-openalex
+10.1109/tcsi.2021.3090567,,Woogeun Rhee,publisher_footnote
+10.1109/tcsi.2020.3043466,,Saleh Karman,publisher_footnote
 10.1109/tcsi.2021.3059368,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsii.2021.3080831,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsii.2020.3032149,,,NR:not-collected-or-not-in-openalex
@@ -1779,7 +1779,7 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/tcsii.2021.3096193,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsii.2020.3008365,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsii.2020.3045180,,,NR:not-collected-or-not-in-openalex
-10.1109/tcsii.2020.3025187,,,NR:not-collected-or-not-in-openalex
+10.1109/tcsii.2020.3025187,,Shen-Iuan Liu,publisher_footnote
 10.1109/tcsii.2019.2937542,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsii.2020.3035758,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsii.2021.3095283,,,NR:not-collected-or-not-in-openalex
@@ -1800,8 +1800,8 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/jssc.2026.3673972,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2025.3583372,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2026.3661191,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2025.3621088,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2025.3596162,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2025.3621088,,Yong Chen,publisher_footnote
+10.1109/jssc.2025.3596162,,Chia-Hsiang Yang,publisher_footnote
 10.1109/jssc.2026.3717666,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2025.3638779,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2026.3721315,,,NR:not-collected-or-not-in-openalex
@@ -1825,9 +1825,9 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/isscc49661.2025.10904577,,,NR:not-collected-or-not-in-openalex
 10.1109/isscc49661.2025.10904746,,,NR:not-collected-or-not-in-openalex
 10.1109/isscc49661.2025.10904751,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2024.3523482,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2024.3523482,,Zhong Tang,publisher_footnote
 10.1109/jssc.2024.3421363,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2024.3402131,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2024.3402131,,Nandor G. Toth,publisher_footnote
 10.1109/tcsi.2025.3561452,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsi.2025.3533539,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsii.2024.3518084,,,NR:not-collected-or-not-in-openalex
@@ -2157,7 +2157,7 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/rfic61188.2025.11082798,,,NR:not-collected-or-not-in-openalex
 10.1109/rfic61188.2025.11082820,,,NR:not-collected-or-not-in-openalex
 10.1109/rfic61188.2025.11082824,,,NR:not-collected-or-not-in-openalex
-10.1109/tcsi.2025.3528374,,,NR:not-collected-or-not-in-openalex
+10.1109/tcsi.2025.3528374,,Hao Min,publisher_footnote
 10.1109/tcsi.2025.3552956,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsi.2025.3526365,,,NR:not-collected-or-not-in-openalex
 10.1109/tmtt.2025.3584275,,,NR:not-collected-or-not-in-openalex
@@ -2214,7 +2214,7 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/jssc.2022.3148385,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2021.3102876,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2022.3145394,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2021.3124486,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2021.3124486,,Zhaowen Wang,publisher_footnote
 10.1109/jssc.2021.3136787,,,NR:not-collected-or-not-in-openalex
 10.1109/rfic54546.2022.9863130,,,NR:not-collected-or-not-in-openalex
 10.1109/rfic54546.2022.9863113,,,NR:not-collected-or-not-in-openalex
@@ -2491,7 +2491,7 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/iscas66217.2026.11563056,,,NR:not-collected-or-not-in-openalex
 10.1109/isscc49663.2026.11409315,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2025.3650429,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2025.3615160,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2025.3615160,,Pawan K. Khanna,publisher_footnote
 10.1109/jssc.2026.3651452,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2026.3753535,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2026.3726445,,,NR:not-collected-or-not-in-openalex
@@ -2526,10 +2526,10 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/cicc57935.2023.10121287,,,NR:not-collected-or-not-in-openalex
 10.1109/esscirc59616.2023.10268807,,,NR:not-collected-or-not-in-openalex
 10.1109/isscc42615.2023.10067331,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2022.3214226,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2022.3214226,,Stephen Weinreich,publisher_footnote
 10.1109/jssc.2023.3257820,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2022.3192523,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2023.3244910,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2023.3244910,,Hossein Razavi,publisher_footnote
 10.1109/jssc.2022.3228760,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsi.2023.3289189,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsii.2023.3257844,,,NR:not-collected-or-not-in-openalex
@@ -2603,7 +2603,7 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/tcsii.2022.3159448,,,NR:not-collected-or-not-in-openalex
 10.1109/cicc51472.2021.9431477,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2021.3057608,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2021.3074814,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2021.3074814,,Enrique Alvarez-Fontecilla,publisher_footnote
 10.1109/rfic51843.2021.9490459,,,NR:not-collected-or-not-in-openalex
 10.1109/rfic51843.2021.9490497,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsi.2020.3047987,,,NR:not-collected-or-not-in-openalex
@@ -2659,7 +2659,7 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/esserc62670.2024.10719477,,,NR:not-collected-or-not-in-openalex
 10.1109/iscas58744.2024.10558587,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2024.3384936,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2024.3373553,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2024.3373553,,Jonah Van Assche,publisher_footnote
 10.1109/vlsitechnologyandcir46783.2024.10631524,,,NR:not-collected-or-not-in-openalex
 10.1109/dac56929.2023.10247664,,,NR:not-collected-or-not-in-openalex
 10.1109/dac56929.2023.10247800,,,NR:not-collected-or-not-in-openalex
@@ -2733,7 +2733,7 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/tcad.2026.3759141,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsi.2025.3628957,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsi.2026.3695668,,,NR:not-collected-or-not-in-openalex
-10.1109/tcsii.2026.3680570,,,NR:not-collected-or-not-in-openalex
+10.1109/tcsii.2026.3680570,,Xiongchuan Huang,publisher_footnote
 10.1109/tcsii.2026.3749455,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsii.2025.3641796,,,NR:not-collected-or-not-in-openalex
 10.1109/tcsii.2026.3705196,,,NR:not-collected-or-not-in-openalex
@@ -2776,7 +2776,7 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/esserc62670.2024.10719480,,,NR:not-collected-or-not-in-openalex
 10.1109/isscc49657.2024.10454493,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2024.3393021,,,NR:not-collected-or-not-in-openalex
-10.1109/jssc.2023.3283961,,,NR:not-collected-or-not-in-openalex
+10.1109/jssc.2023.3283961,,Weifeng He,publisher_footnote
 10.1109/jssc.2024.3351615,,,NR:not-collected-or-not-in-openalex
 10.1109/jssc.2023.3303424,,,NR:not-collected-or-not-in-openalex
 10.1109/rfic61187.2024.10599995,,,NR:not-collected-or-not-in-openalex
@@ -2862,3 +2862,76 @@ doi,corr_openalex_ids,corr_names,source
 10.1109/tmtt.2020.3035354,,,NR:not-collected-or-not-in-openalex
 10.1109/tmtt.2020.3039517,,,NR:not-collected-or-not-in-openalex
 10.1109/tvlsi.2020.3036822,,,NR:not-collected-or-not-in-openalex
+10.1109/cicc65509.2026.11509501,,Libo Qian,publisher_footnote
+10.1109/ims40360.2025.11103922,,Theodore W. Callis,publisher_footnote
+10.1109/iscas66217.2026.11562314,,Kang-Yoon Lee; Jun-Eun Park,publisher_footnote
+10.1109/jsen.2023.3341260,,Wenchang Li; Jian Liu,publisher_footnote
+10.1109/jssc.2018.2878836,,Hanli Liu,publisher_footnote
+10.1109/jssc.2020.3048664,,Daniel S. Truesdell,publisher_footnote
+10.1109/jssc.2021.3104540,,Anjana Dissanayake,publisher_footnote
+10.1109/jssc.2022.3159656,,In-Young Lee,publisher_footnote
+10.1109/jssc.2022.3161340,,Jin Jin,publisher_footnote
+10.1109/jssc.2022.3172467,,Keun-Mok Kim,publisher_footnote
+10.1109/jssc.2022.3208563,,Kyung-Sik Choi,publisher_footnote
+10.1109/jssc.2022.3226167,,Wei-Zen Chen,publisher_footnote
+10.1109/jssc.2023.3261600,,Alexander S. Delke,publisher_footnote
+10.1109/jssc.2023.3278622,,Yao-Chia Liu; Wei-Zen Chen,publisher_footnote
+10.1109/jssc.2023.3289406,,Jaeho Im,publisher_footnote
+10.1109/jssc.2023.3316594,,Negar Reiskarimian,publisher_footnote
+10.1109/jssc.2023.3316648,,Heejin Yang,publisher_footnote
+10.1109/jssc.2023.3317778,,Hayden Bialek,publisher_footnote
+10.1109/jssc.2023.3329448,,Jaehong Jung,publisher_footnote
+10.1109/jssc.2023.3349179,,Jungho Lee,publisher_footnote
+10.1109/jssc.2024.3350449,,Shuo Li,publisher_footnote
+10.1109/jssc.2024.3407241,,Emiel Zijlma,publisher_footnote
+10.1109/jssc.2024.3441858,,Jongsoo Lee,publisher_footnote
+10.1109/jssc.2025.3551673,,Mohammad Ali Montazerolghaem,publisher_footnote
+10.1109/jssc.2025.3554814,,Saleh Hassanzadehyamchi,publisher_footnote
+10.1109/jssc.2025.3590375,,Zixi Jing,publisher_footnote
+10.1109/jssc.2025.3611114,,Jeroen Ponte,publisher_footnote
+10.1109/jssc.2025.3623395,,Tsung-Hsien Lin,publisher_footnote
+10.1109/jssc.2025.3624099,,Anjali Agrawal,publisher_footnote
+10.1109/jssc.2025.3630125,,Harikrishnan Ramiah; Yong Chen,publisher_footnote
+10.1109/jssc.2025.3631053,,Meghna Madhusudan,publisher_footnote
+10.1109/jssc.2025.3640681,,Hui Wang,publisher_footnote
+10.1109/jssc.2025.3642231,,Tony Chan Carusone,publisher_footnote
+10.1109/jssc.2025.3649681,,Dawei Ye,publisher_footnote
+10.1109/jssc.2026.3662153,,Zhiyuan Chen,publisher_footnote
+10.1109/jssc.2026.3677418,,Hui Wang,publisher_footnote
+10.1109/jssc.2026.3711071,,Sining Pan,publisher_footnote
+10.1109/jssc.2026.3718973,,Maryam Dodangeh,publisher_footnote
+10.1109/jssc.2026.3719689,,Jiawei Xu,publisher_footnote
+10.1109/lssc.2022.3188925,,Qirui Zhang,publisher_footnote
+10.1109/lssc.2022.3192314,,Wei-Zen Chen,publisher_footnote
+10.1109/lssc.2023.3296083,,Jaehyouk Choi,publisher_footnote
+10.1109/lssc.2024.3352736,,Hóngyè Huáng,publisher_footnote
+10.1109/lssc.2024.3399228,,Dingxin Xu,publisher_footnote
+10.1109/lssc.2025.3559900,,Wanyeong Jung,publisher_footnote
+10.1109/ojsscs.2024.3464551,,Kenichi Okada,publisher_footnote
+10.1109/ojsscs.2026.3724807,,Lingke Ding,publisher_footnote
+10.1109/tbcas.2022.3154793,,Hanjun Jiang,publisher_footnote
+10.1109/tbcas.2023.3244570,,Kaushik Sengupta,publisher_footnote
+10.1109/tcsi.2020.3032431,,Eugene Koskin,publisher_footnote
+10.1109/tcsi.2021.3095622,,Le Ye; Ru Huang,publisher_footnote
+10.1109/tcsi.2022.3196820,,Neeraj Mishra,publisher_footnote
+10.1109/tcsi.2022.3213504,,Hossein Rahmanian Kooshkaki,publisher_footnote
+10.1109/tcsi.2023.3306308,,Daniel S. Truesdell,publisher_footnote
+10.1109/tcsi.2024.3385483,,Rong Zhou,publisher_footnote
+10.1109/tcsi.2024.3486936,,Xu Lu,publisher_footnote
+10.1109/tcsi.2024.3501998,,Xu Wang,publisher_footnote
+10.1109/tcsi.2024.3518462,,Rong Zhou,publisher_footnote
+10.1109/tcsi.2025.3567445,,Hua Fan; Qi Wei,publisher_footnote
+10.1109/tcsi.2025.3571723,,Hui Wang,publisher_footnote
+10.1109/tcsi.2025.3578832,,Jiayoon Ru; Jinghua Zhang,publisher_footnote
+10.1109/tcsii.2020.3007195,,Lianxi Liu,publisher_footnote
+10.1109/tcsii.2020.3043165,,Yizhe Hu; Teerachot Siriburanon,publisher_footnote
+10.1109/tcsii.2020.3046091,,Keigo Bunsen,publisher_footnote
+10.1109/tcsii.2022.3186381,,Jusung Kim,publisher_footnote
+10.1109/tcsii.2022.3217756,,Sung Min Park,publisher_footnote
+10.1109/tcsii.2023.3292428,,Francois Rivet,publisher_footnote
+10.1109/tcsii.2024.3377714,,Wanyeong Jung,publisher_footnote
+10.1109/tcsii.2024.3502159,,Rong Zhou,publisher_footnote
+10.1109/tmtt.2021.3088503,,Kang-Yoon Lee,publisher_footnote
+10.1109/tmtt.2022.3149826,,David Gaidioz,publisher_footnote
+10.1109/tmtt.2024.3514324,,Yuanjin Zheng; Chun-Huat Heng; Hao Gao,publisher_footnote
+10.1109/tmtt.2025.3614087,,Marvin Joshi,publisher_footnote
