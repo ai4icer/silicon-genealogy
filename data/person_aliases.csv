@@ -564,3 +564,5 @@ orcid:0000-0001-6748-2153,name:zhiwei-zong,Zhiwei Zong,Zhiwei Zong,姓名归一�
 orcid:0000-0003-1343-7845,name:zilu-liu,Zilu Liu,Zilu Liu,"姓名归一相同+证据; 共同合著者2人(Li Wang); 机构重合:hong,kong,sar; 节点论文数 alias=1/canonical=1; ORCID保留:0000-0003-1343-7845",confirmed
 name:ju--h,name:hyungsik-ju,"Ju, H",Hyungsik Ju,audit-dedup web核实 JSSC 2016 ADPLL (10.1109/jssc.2015.2494365) 作者全名 Hyungsik Ju，与 Haisu/Haram Ju 非同人，补全名而非合并,confirmed
 name:jason-t-stauth,name:jason-thaine-stauth,Jason T. Stauth,Jason Thaine Stauth,"同一人姓名变体(Dartmouth功率电子,pool5批次核实)",confirmed
+name:david-atienza-alonso,name:david-atienza,David Atienza Alonso,David Atienza,EPFL people页全名与图内短名同一人(expand43师承批核名); 图内节点论文数2,confirmed
+name:andreas-peter-burg,name:andreas-burg,Andreas Peter Burg,Andreas Burg,EPFL people页全名与图内短名同一人(expand43师承批核名); 图内节点论文数2,confirmed
