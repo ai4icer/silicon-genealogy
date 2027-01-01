@@ -70,6 +70,7 @@
     .bar{flex-wrap:wrap}.bar input{flex:1 1 100%}.bar button{flex:1}}
 </style>
 <link rel="stylesheet" href="chip.css?v=1">
+<link rel="stylesheet" href="effects.css?v=1">
 </head>
 <body>
 <header>
@@ -423,10 +424,12 @@ document.getElementById("langBtn").addEventListener("click",()=>{
   lang = lang==="zh" ? "en" : "zh"; document.documentElement.lang = lang==="zh"?"zh-CN":"en"; render();
 });
 render();
+window.SG={center:function(){return center;},goto:function(id){center=id;render();}};
 (function(){var F=window.FUN;if(!F||!F.stats.avg_path)return;
 document.getElementById("sixBanner").innerHTML="🌐 <b>IC 圈有多小？</b>实测平均最短路径 <b>"+F.stats.avg_path+" 步</b>，<b>"+F.stats.le6_pct+"%</b> 的任意两人 ≤6 步相连（师承+合作图）。<a href=\"tree.html#six\">看六度实测与随机两人演示 →</a> · <a href=\"tree.html#kin\">我俩同源吗 →</a> · <a href=\"rankings.html#fun\">趣味榜（战力/桃李/开山/枢纽/六度）→</a>";})();
 }
 Motion.load(["graph-data.js","fun-data.js"],__init);
 </script>
+<script src="effects.js?v=1" defer></script>
 </body>
 </html>

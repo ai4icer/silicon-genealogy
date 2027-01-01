@@ -113,6 +113,7 @@ h1{letter-spacing:.02em}
  .examples .browse{margin-left:0}.crumb{line-height:1.9}}
 </style>
 <link rel="stylesheet" href="chip.css?v=1">
+<link rel="stylesheet" href="effects.css?v=1">
 </head>
 <body>
 <header>
@@ -450,6 +451,7 @@ function randomFocus(){
   if(pick)setFocus(pick,false);
 }
 document.getElementById("randomFocusBtn").onclick=randomFocus;
+window.SG={focus:function(){return focusId;},setFocus:setFocus};
 document.getElementById("browseBtn").onclick=()=>{
   focusId=null; page=0;
   try{history.replaceState(null,"",location.pathname)}catch(e){}
@@ -485,5 +487,6 @@ else randomFocus();
 }
 Motion.load(["graph-data.js","fun-data.js"],__init);
 </script>
+<script src="effects.js?v=1" defer></script>
 </body>
 </html>

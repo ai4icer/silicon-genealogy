@@ -1,0 +1,275 @@
+/* Silicon Genealogy visual effects layer.
+   Batch 1: 1 signal-trace path pulse / 2 wafer die institution map / 3 orbit radial tree.
+   Reads window.GRAPH / window.INST only; never mutates data. */
+(function(){
+"use strict";
+var reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){
+  return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+function waitFor(cond,cb){var n=0;(function t(){if(cond())return cb();
+  if(++n>300)return; setTimeout(t,100);})();}
+
+waitFor(function(){return window.GRAPH&&window.GRAPH.persons&&window.GRAPH.persons.length;},init);
+
+function init(){
+var G=window.GRAPH, byId=new Map(G.persons.map(function(p){return[p.id,p];}));
+var advOf=new Map(), stuOf=new Map(), coAdj=new Map(), advKind=new Map();
+(G.advisor_edges||[]).forEach(function(e){
+  if(!advOf.has(e.student))advOf.set(e.student,[]);
+  if(!stuOf.has(e.advisor))stuOf.set(e.advisor,[]);
+  advOf.get(e.student).push(e.advisor); stuOf.get(e.advisor).push(e.student);
+  advKind.set(e.student+"|"+e.advisor,e.relation_type||"phd");
+});
+(G.edges||[]).forEach(function(e){
+  if(!coAdj.has(e.source))coAdj.set(e.source,[]);
+  if(!coAdj.has(e.target))coAdj.set(e.target,[]);
+  coAdj.get(e.source).push(e.target); coAdj.get(e.target).push(e.source);
+});
+function nameOf(id){var p=byId.get(id);return p?(p.name_zh||p.name):id;}
+function resolve(q){
+  q=(q||"").trim(); if(!q)return null;
+  var lq=q.toLowerCase(), hit=null;
+  for(var i=0;i<G.persons.length;i++){var p=G.persons[i];
+    if(p.name.toLowerCase()===lq||p.name_zh===q)return p;}
+  var toks=lq.split(/\s+/).filter(Boolean);
+  for(var j=0;j<G.persons.length;j++){var p2=G.persons[j],ln=p2.name.toLowerCase();
+    if(toks.every(function(t){return ln.includes(t);})||(p2.name_zh&&p2.name_zh.includes(q))){hit=p2;break;}}
+  return hit;
+}
+var allAdj=new Map();
+function neighbors(id){
+  var r=allAdj.get(id);
+  if(!r){r=(advOf.get(id)||[]).concat(stuOf.get(id)||[],coAdj.get(id)||[]);
+    allAdj.set(id,r);}
+  return r;
+}
+function bfs(a,b){ /* bidirectional: coauthor graph is dense, one-way BFS explodes */
+  if(a===b)return[a];
+  var prevA=new Map([[a,null]]),prevB=new Map([[b,null]]);
+  var frontA=[a],frontB=[b];
+  function expand(front,prev,other){
+    var next=[];
+    for(var i=0;i<front.length;i++){var nbs=neighbors(front[i]);
+      for(var j=0;j<nbs.length;j++){var nb=nbs[j];
+        if(prev.has(nb))continue; prev.set(nb,front[i]);
+        if(other.has(nb))return nb;
+        next.push(nb);}}
+    front.length=0; for(var k=0;k<next.length;k++)front.push(next[k]);
+    return null;
+  }
+  while(frontA.length&&frontB.length){
+    var meet=frontA.length<=frontB.length
+      ?expand(frontA,prevA,prevB):expand(frontB,prevB,prevA);
+    if(meet){
+      var left=[],c=meet;
+      while(c){left.unshift(c);c=prevA.get(c);}
+      c=prevB.get(meet);
+      while(c){left.push(c);c=prevB.get(c);}
+      return left;
+    }
+  }
+  return null;
+}
+function kindOf(a,b){
+  if(advKind.has(a+"|"+b))return advKind.get(a+"|"+b)==="phd"?"导师 mentor":advKind.get(a+"|"+b);
+  if(advKind.has(b+"|"+a))return advKind.get(b+"|"+a)==="phd"?"学生 student":advKind.get(b+"|"+a);
+  return "合作 coauthor";
+}
+
+/* ---------- 1. signal trace path pulse ---------- */
+var traceAnim=null;
+function renderTrace(host,path){
+  if(!host||!path||path.length<2)return;
+  var old=host.querySelector(".fx-trace"); if(old)old.remove();
+  var W=760,H=104,n=path.length;
+  var xs=path.map(function(_,i){return n===1?W/2:56+(W-112)*i/(n-1);});
+  var ys=path.map(function(_,i){return i%2?66:34;});
+  var pts=[];
+  for(var i=0;i<n;i++){
+    if(i>0){var mx=(xs[i-1]+xs[i])/2;pts.push([mx,ys[i-1]],[mx,ys[i]]);}
+    pts.push([xs[i],ys[i]]);
+  }
+  var d="M"+pts.map(function(p){return p[0].toFixed(1)+" "+p[1];}).join(" L");
+  var s='<div class="fx-cap">SIGNAL TRACE · 信号寻径（师承+合作最短） · '+(n-1)+' hops</div>'
+    +'<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="signal trace path">'
+    +'<path class="fx-wire" d="'+d+'"/><path class="fx-wire-lit" d="'+d+'"/>';
+  path.forEach(function(id,i){
+    var nm=nameOf(id); if(nm.length>14)nm=nm.slice(0,13)+"…";
+    var above=ys[i]<50;
+    s+='<circle class="fx-via'+(i===0||i===n-1?" on":"")+'" cx="'+xs[i]+'" cy="'+ys[i]+'" r="6"/>'
+      +'<text x="'+xs[i]+'" y="'+(above?ys[i]-13:ys[i]+22)+'" text-anchor="middle">'+esc(nm)+'</text>';
+    if(i<n-1)s+='<text class="fx-kind" x="'+((xs[i]+xs[i+1])/2)+'" y="'+(H-4)+'" text-anchor="middle">'
+      +esc(kindOf(path[i],path[i+1]))+'</text>';
+  });
+  s+='<circle class="fx-pulse" r="5" cx="'+xs[0]+'" cy="'+ys[0]+'"/></svg>';
+  var box=document.createElement("div");box.className="fx-trace";box.innerHTML=s;
+  host.appendChild(box);
+  if(reduced)return;
+  var wire=box.querySelector(".fx-wire"),pulse=box.querySelector(".fx-pulse");
+  var L=wire.getTotalLength(),t0=performance.now();
+  if(traceAnim)cancelAnimationFrame(traceAnim);
+  (function frame(now){
+    if(!box.isConnected)return;
+    var k=((now-t0)%2800)/2800, pt=wire.getPointAtLength(k*L);
+    pulse.setAttribute("cx",pt.x);pulse.setAttribute("cy",pt.y);
+    traceAnim=requestAnimationFrame(frame);
+  })(t0);
+}
+function hookTrace(btnId,aId,bId,outId){
+  var btn=document.getElementById(btnId); if(!btn)return;
+  btn.addEventListener("click",function(){
+    setTimeout(function(){
+      var pa=resolve(document.getElementById(aId).value),
+          pb=resolve(document.getElementById(bId).value);
+      if(pa&&pb)renderTrace(document.getElementById(outId),bfs(pa.id,pb.id));
+    },60);
+  });
+}
+hookTrace("distBtn","distA","distB","distResult");
+(function(){var q=new URLSearchParams(location.search);
+  if(q.get("a")&&q.get("b")&&document.getElementById("distA")){
+    document.getElementById("distA").value=q.get("a");
+    document.getElementById("distB").value=q.get("b");
+    waitFor(function(){return window.SG;},function(){document.getElementById("distBtn").click();});}})();
+hookTrace("kinBtn","kinA","kinB","kinOut");
+var randOut=document.getElementById("randOut");
+if(randOut)new MutationObserver(function(){
+  var bs=randOut.querySelectorAll("b");
+  if(bs.length>=2&&!randOut.querySelector(".fx-trace")){
+    var pa=resolve(bs[0].textContent),pb=resolve(bs[1].textContent);
+    if(pa&&pb)renderTrace(randOut,bfs(pa.id,pb.id));
+  }
+}).observe(randOut,{childList:true});
+
+/* ---------- 2. wafer die institution map ---------- */
+var inst=document.getElementById("inst");
+if(inst)waitFor(function(){return window.INST;},function(){
+  function draw(){
+    if(inst.querySelector(".fx-wafer"))return;
+    var table=inst.querySelector(".tblwrap"); if(!table)return;
+    var zh=(document.getElementById("langBtn")||{}).textContent!=="中文";
+    var rows=window.INST.institutions.filter(function(x){return x.m&&x.m.power>0;})
+      .sort(function(a,b){return b.m.power-a.m.power;}).slice(0,49);
+    if(!rows.length)return;
+    var max=rows[0].m.power, cols=9, cell=100/cols, pos=[];
+    for(var r=0;r<cols;r++)for(var c=0;c<cols;c++){
+      var dx=c-(cols-1)/2,dy=r-(cols-1)/2;
+      if(dx*dx+dy*dy<=17)pos.push({c:c,r:r,d:dx*dx+dy*dy});
+    }
+    pos.sort(function(a,b){return a.d-b.d;});
+    var dies=rows.slice(0,pos.length).map(function(x,i){
+      var p=pos[i],k=Math.sqrt(x.m.power/max);
+      var bg="rgba(168,74,24,"+(0.14+0.72*k).toFixed(2)+")";
+      var nm=zh&&x.name_zh?x.name_zh:x.name;
+      var lab=i<16?'<b>'+esc(nm.length>10?nm.slice(0,9)+"…":nm)+'</b>'
+        +'<span class="fx-die-v">'+Math.round(x.m.power)+'</span>':"";
+      return '<div class="fx-die" role="button" tabindex="0" data-fxinst="'+esc(x.name)+'"'
+        +' title="'+esc(nm)+" · "+(zh?"战力":"power")+" "+x.m.power+" · "+x.m.scholars+(zh?" 学者":" scholars")+'"'
+        +' style="left:'+(p.c*cell)+'%;top:'+(p.r*cell)+'%;width:'+cell+'%;height:'+cell+'%;background:'+bg+'">'
+        +lab+"</div>";
+    }).join("");
+    var box=document.createElement("div");box.className="fx-wafer";
+    box.innerHTML='<div class="fx-cap">WAFER MAP · '+(zh?"机构晶圆图":"Institution wafer map")+'</div>'
+      +'<div class="fx-wafer-in">'+dies+"</div>"
+      +'<div class="fx-note">'+(zh
+        ?"每颗 die 是一个机构，铜色深浅 = 成员加权分合计（战力），中心为最高；点 die 展开下方榜单对应机构。口径同机构榜：库内覆盖，非机构质量排名。"
+        :"Each die is an institution; copper depth = summed member weighted score, highest at center. Click a die to open it in the table below. Same method as the institution board: in-library coverage, not a quality ranking.")
+      +"</div>";
+    table.parentNode.insertBefore(box,table);
+    box.querySelectorAll("[data-fxinst]").forEach(function(el){
+      function go(){var a=inst.querySelector('[data-inst="'+CSS.escape(el.dataset.fxinst)+'"]');
+        if(a){a.click();a.scrollIntoView({block:"center",behavior:reduced?"auto":"smooth"});}}
+      el.addEventListener("click",go);
+      el.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();go();}});
+    });
+  }
+  new MutationObserver(function(){draw();}).observe(inst,{childList:true});
+  draw();
+});
+
+/* ---------- 3. orbit radial tree ---------- */
+var focusEl=document.getElementById("focus");
+if(focusEl){
+  var bar=document.createElement("div");bar.className="fx-viewbar";
+  bar.innerHTML='<button type="button" class="on" data-fxview="focus">聚焦式 Focus</button>'
+    +'<button type="button" data-fxview="orbit">Orbit 轨道</button>';
+  focusEl.parentNode.insertBefore(bar,focusEl);
+  var orbit=document.createElement("div");orbit.className="fx-orbit";orbit.hidden=true;
+  focusEl.parentNode.insertBefore(orbit,focusEl.nextSibling);
+  var orbitOn=false;
+  function focusId(){
+    if(window.SG&&window.SG.focus)return window.SG.focus();
+    var q=new URLSearchParams(location.search).get("person");
+    return q&&byId.has(q)?q:null;
+  }
+  function ring(ids,r,cx,cy,cls,cap,labelEvery){
+    var s="",list=ids.slice(0,cap);
+    list.forEach(function(id,i){
+      var a=2*Math.PI*i/Math.max(list.length,1)-Math.PI/2;
+      var x=cx+r*Math.cos(a),y=cy+r*Math.sin(a);
+      s+='<line class="fx-spoke" x1="'+cx+'" y1="'+cy+'" x2="'+x.toFixed(1)+'" y2="'+y.toFixed(1)+'"/>'
+        +'<g class="fx-onode '+cls+'" data-fxid="'+esc(id)+'"><title>'+esc(nameOf(id))+'</title>'
+        +'<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="'+(cls==="adv"?11:8)+'"/>';
+      if(i%labelEvery===0){
+        var nm=nameOf(id); if(nm.length>10)nm=nm.slice(0,9)+"…";
+        var anchor=Math.cos(a)>0.35?"start":Math.cos(a)<-0.35?"end":"middle";
+        s+='<text x="'+(x+14*Math.cos(a)).toFixed(1)+'" y="'+(y+14*Math.sin(a)+4).toFixed(1)
+          +'" text-anchor="'+anchor+'">'+esc(nm)+"</text>";
+      }
+      s+="</g>";
+    });
+    return s;
+  }
+  function drawOrbit(){
+    var id=focusId(); if(!id){orbit.innerHTML='<div class="fx-note">先在上方输入名字聚焦一位学者，再看 Orbit。Focus a scholar above first.</div>';return;}
+    var cx=380,cy=300;
+    var advs=(advOf.get(id)||[]).slice();
+    var grand=[];advs.forEach(function(a){(advOf.get(a)||[]).forEach(function(g){
+      if(grand.indexOf(g)<0&&g!==id)grand.push(g);});});
+    var kids=(stuOf.get(id)||[]).slice();
+    var grandKids=[];kids.forEach(function(k){(stuOf.get(k)||[]).forEach(function(g){
+      if(grandKids.indexOf(g)<0)grandKids.push(g);});});
+    var s='<svg viewBox="0 0 760 600" role="img" aria-label="orbit radial tree">';
+    [86,150,228,282].forEach(function(r){s+='<circle class="fx-ring" cx="'+cx+'" cy="'+cy+'" r="'+r+'"/>';});
+    [[282,"徒孙 GRAND-STUDENTS "+grandKids.length],[228,"学生 STUDENTS "+kids.length],
+     [150,"师祖 GRAND-MENTORS "+grand.length],[86,"导师 MENTORS "+advs.length]]
+     .forEach(function(rl){s+='<text class="fx-ringlab" text-anchor="end" x="'
+       +(cx-rl[0]*0.71).toFixed(0)+'" y="'+(cy-rl[0]*0.71-4).toFixed(0)+'">'+rl[1]+"</text>";});
+    s+=ring(grandKids,282,cx,cy,"gk",72,6);
+    s+=ring(kids,228,cx,cy,"kid",40,2);
+    s+=ring(grand,150,cx,cy,"adv",16,1);
+    s+=ring(advs,86,cx,cy,"adv",12,1);
+    var p=byId.get(id);
+    s+='<rect x="'+(cx-34)+'" y="'+(cy-34)+'" width="68" height="68" fill="var(--hl,#f7e3c8)" stroke="var(--poly,#a84a18)" stroke-width="2.4"/>'
+      +'<text class="fx-center-name" x="'+cx+'" y="'+(cy+58)+'" text-anchor="middle">'+esc(nameOf(id))+'</text>'
+      +(p&&p.name_zh?'<text x="'+cx+'" y="'+(cy+76)+'" text-anchor="middle" fill="var(--muted)">'+esc(p.name)+"</text>":"")
+      +"</svg>"
+      +'<div class="fx-note">中心为本人（die），内环导师/师祖，外环学生/徒孙；点任一节点换他为中心。Center is the scholar; inner rings mentors, outer rings students. Click a node to re-center.'
+      +(kids.length>40||grandKids.length>72?" 图中学生/徒孙已截断显示，完整名单见聚焦式。":"")+"</div>";
+    orbit.innerHTML=s;
+    orbit.querySelectorAll("[data-fxid]").forEach(function(g){
+      g.addEventListener("click",function(){
+        if(window.SG&&window.SG.setFocus)window.SG.setFocus(g.dataset.fxid,false);
+        setTimeout(drawOrbit,80);
+      });
+    });
+  }
+  bar.querySelectorAll("[data-fxview]").forEach(function(b){
+    b.addEventListener("click",function(){
+      orbitOn=b.dataset.fxview==="orbit";
+      bar.querySelectorAll("button").forEach(function(x){x.classList.toggle("on",x===b);});
+      orbit.hidden=!orbitOn;
+      focusEl.style.display=orbitOn?"none":"";
+      var tree=document.getElementById("tree"),pager=document.getElementById("pager");
+      if(tree)tree.style.display=orbitOn?"none":"";
+      if(pager)pager.style.display=orbitOn?"none":"";
+      if(orbitOn)drawOrbit();
+    });
+  });
+  if(location.hash.indexOf("orbit")>=0)
+    bar.querySelector('[data-fxview="orbit"]').click();
+  new MutationObserver(function(){if(orbitOn)drawOrbit();})
+    .observe(focusEl,{childList:true});
+}
+}
+})();
