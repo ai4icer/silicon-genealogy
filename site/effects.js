@@ -270,6 +270,170 @@ if(focusEl){
     bar.querySelector('[data-fxview="orbit"]').click();
   new MutationObserver(function(){if(orbitOn)drawOrbit();})
     .observe(focusEl,{childList:true});
+
+}
+/* ---------- 5/6/7. terrain + overlay/density + depth + showcase (index) ---------- */
+var distEl=document.getElementById("dist");
+if(distEl){
+  var FIELDS=["pll","analog","rf","rfic","rfid","trx","adc","power","serdes","digital","eda","device"];
+  var FCOL=["#245a8f","#a84a18","#2e6b4f","#7a4a8f","#b03a5b","#1f7a7a",
+            "#8f6a1f","#4a5db0","#6b8f2e","#90502e","#2e7ab0","#5b4a8f"];
+  var pts=G.persons.filter(function(p){return p.first_year&&p.weighted&&p.weighted.score>0;})
+    .map(function(p){return{y:p.first_year,s:p.weighted.score,
+      f:FIELDS.indexOf((p.fields||[])[0]),id:p.id};});
+  pts.sort(function(a,b){return b.s-a.s;});
+  if(pts.length>6000)pts=pts.slice(0,6000);
+  var years=pts.map(function(p){return p.y;});
+  var yMin=Math.max(1950,Math.min.apply(null,years)),yMax=Math.max.apply(null,years);
+  var panel=document.createElement("div");panel.className="fx-panel";panel.id="fxTerrainPanel";
+  panel.innerHTML='<h2>年代地形 · 生长回放 <span style="color:var(--muted);font-size:13px">Terrain &amp; replay</span></h2>'
+    +'<p class="fx-sub">横轴 = 库内首篇论文年（活跃年代代理，非出生/学位年），纵轴 = 加权分（对数）。'
+    +'拖年份滑杆或点播放，看 IC 谱系逐年点亮；Overlay 按年代换色，Density 看领域最忙处。'
+    +' X = first in-library paper year (activity proxy), Y = weighted score (log).</p>'
+    +'<div class="fx-modes" role="tablist">'
+    +'<button type="button" class="on" data-fxmode="terrain">年代地形 Terrain</button>'
+    +'<button type="button" data-fxmode="overlay">Overlay 年代</button>'
+    +'<button type="button" data-fxmode="density">Density 热力</button></div>'
+    +'<div class="fx-yearbar"><button type="button" id="fxPlay">▶ 回放 Replay</button>'
+    +'<input type="range" id="fxYear" min="'+yMin+'" max="'+yMax+'" value="'+yMax+'" step="1" aria-label="year">'
+    +'<span class="fx-year" id="fxYearLab"></span></div>'
+    +'<canvas id="fxTerrain"></canvas>'
+    +'<div class="fx-depthbar"><b>深度展开 Depth</b>'
+    +'<input type="range" id="fxDepth" min="1" max="3" step="1" value="2" aria-label="depth">'
+    +'<span class="fx-dlab" id="fxDepthLab"></span></div>'
+    +'<svg id="fxEgo" viewBox="0 0 760 520" role="img" aria-label="ego depth view"></svg>'
+    +'<p class="fx-sub">深度图以当前中心学者为 die，环 = 跳数（师承+合作），点节点换中心。'
+    +' Rings are hops from the current center scholar; click to re-center.</p>';
+  distEl.parentNode.insertBefore(panel,distEl.nextSibling);
+  var cv=document.getElementById("fxTerrain"),ctx=cv.getContext("2d");
+  var mode="terrain",year=yMax,playing=false,playTimer=null;
+  var yearEl=document.getElementById("fxYear"),yearLab=document.getElementById("fxYearLab");
+  function drawTerrain(){
+    var r=cv.getBoundingClientRect(),dpr=Math.min(2,devicePixelRatio||1);
+    if(cv.width!==Math.round(r.width*dpr)){cv.width=r.width*dpr;cv.height=340*dpr;}
+    var W=cv.width,H=cv.height,padL=44*dpr,padB=26*dpr,padT=12*dpr,padR=12*dpr;
+    var dark=matchMedia("(prefers-color-scheme: dark)").matches;
+    ctx.clearRect(0,0,W,H);
+    var sMax=Math.log10(Math.max.apply(null,pts.map(function(p){return p.s;}))+1);
+    function X(y){return padL+(W-padL-padR)*(y-yMin)/Math.max(1,yMax-yMin);}
+    function Y(s){return H-padB-(H-padT-padB)*Math.log10(s+1)/sMax;}
+    ctx.strokeStyle=dark?"#2c3846":"#c7d0da";ctx.fillStyle=dark?"#a7b4c2":"#4d5a68";
+    ctx.font=(11*dpr)+"px monospace";ctx.lineWidth=dpr;
+    for(var gy=Math.ceil(yMin/10)*10;gy<=yMax;gy+=10){
+      ctx.beginPath();ctx.moveTo(X(gy),padT);ctx.lineTo(X(gy),H-padB);ctx.stroke();
+      ctx.fillText(gy,X(gy)-14*dpr,H-8*dpr);}
+    [1,10,100].forEach(function(s){if(Math.log10(s+1)<=sMax){
+      ctx.fillText(s,8*dpr,Y(s)+4*dpr);}});
+    var shown=pts.filter(function(p){return p.y<=year;});
+    if(mode==="density"){
+      var bins={},bw=(W-padL-padR)/56,bh=(H-padT-padB)/28;
+      shown.forEach(function(p){
+        var bx=Math.min(55,Math.floor((X(p.y)-padL)/bw)),
+            by=Math.min(27,Math.floor((Y(p.s)-padT)/bh));
+        bins[bx+","+by]=(bins[bx+","+by]||0)+1;});
+      var bmax=Math.max.apply(null,Object.values(bins).concat([1]));
+      Object.keys(bins).forEach(function(k){
+        var xy=k.split(","),v=bins[k]/bmax;
+        ctx.fillStyle="rgba(168,74,24,"+(0.08+0.82*Math.sqrt(v)).toFixed(2)+")";
+        ctx.fillRect(padL+xy[0]*bw,padT+xy[1]*bh,bw-1,bh-1);});
+    }else{
+      shown.forEach(function(p){
+        if(mode==="overlay"){
+          var t=(p.y-yMin)/Math.max(1,yMax-yMin);
+          ctx.fillStyle="rgba("+Math.round(36+168*t)+","+Math.round(90-16*t)+","
+            +Math.round(143-111*t)+",.75)";
+        }else ctx.fillStyle=(p.f>=0?FCOL[p.f]:"#8a94a2")+"";
+        ctx.globalAlpha=mode==="terrain"?0.72:1;
+        ctx.beginPath();ctx.arc(X(p.y),Y(p.s),Math.max(1.2,Math.sqrt(p.s)/4)*dpr,0,7);ctx.fill();
+      });
+      ctx.globalAlpha=1;
+    }
+    yearLab.textContent=year+" · 样本 "+shown.length.toLocaleString()+" 人";
+  }
+  panel.querySelectorAll("[data-fxmode]").forEach(function(b){
+    b.addEventListener("click",function(){mode=b.dataset.fxmode;
+      panel.querySelectorAll("[data-fxmode]").forEach(function(x){
+        x.classList.toggle("on",x===b);});
+      drawTerrain();});
+  });
+  yearEl.addEventListener("input",function(){year=+yearEl.value;
+    requestAnimationFrame(drawTerrain);});
+  document.getElementById("fxPlay").addEventListener("click",function(){
+    var btn=this;
+    if(playing){playing=false;clearInterval(playTimer);btn.textContent="▶ 回放 Replay";return;}
+    if(reduced){year=yMax;yearEl.value=year;drawTerrain();return;}
+    playing=true;btn.textContent="⏸ 暂停 Pause";year=yMin;
+    playTimer=setInterval(function(){
+      year+=2;if(year>=yMax){year=yMax;playing=false;
+        clearInterval(playTimer);btn.textContent="▶ 回放 Replay";}
+      yearEl.value=year;drawTerrain();
+    },90);
+  });
+  new IntersectionObserver(function(es){
+    if(es[0].isIntersecting)drawTerrain();
+  },{threshold:0.05}).observe(cv);
+  addEventListener("resize",function(){requestAnimationFrame(drawTerrain);});
+
+  /* depth ego view */
+  var depthEl=document.getElementById("fxDepth"),
+      depthLab=document.getElementById("fxDepthLab"),
+      ego=document.getElementById("fxEgo");
+  function drawEgo(){
+    var center=window.SG&&window.SG.center();
+    if(!center||!byId.has(center)){ego.innerHTML="";return;}
+    var depth=+depthEl.value,cap=[0,28,70,120][depth];
+    var seen=new Map([[center,0]]),front=[center];
+    for(var d=1;d<=depth;d++){var next=[];
+      front.forEach(function(id){neighbors(id).forEach(function(nb){
+        if(!seen.has(nb)&&seen.size<cap){seen.set(nb,d);next.push(nb);}});});
+      front=next;}
+    var byHop=[[],[],[],[]];
+    seen.forEach(function(h,id){if(h>0)byHop[h].push(id);});
+    var cx=380,cy=260,s="";
+    [86,158,228].slice(0,depth).forEach(function(r){
+      s+='<circle cx="'+cx+'" cy="'+cy+'" r="'+r+'" fill="none" stroke="var(--line)" stroke-dasharray="3 5"/>';});
+    var pos=new Map([[center,[cx,cy]]]);
+    byHop.forEach(function(ids,h){if(!h)return;
+      var r=[0,86,158,228][h];
+      ids.forEach(function(id,i){
+        var a=2*Math.PI*i/Math.max(ids.length,1)-Math.PI/2+h*0.35;
+        pos.set(id,[cx+r*Math.cos(a)*1.42,cy+r*Math.sin(a)]);});});
+    seen.forEach(function(h,id){if(!h)return;
+      var p=pos.get(id);
+      s+='<line class="fx-spoke" x1="'+cx+'" y1="'+cy+'" x2="'+p[0].toFixed(1)+'" y2="'+p[1].toFixed(1)+'"/>';});
+    seen.forEach(function(h,id){if(!h)return;var p=pos.get(id);
+      s+='<g class="fx-enode" data-fxid="'+esc(id)+'"><title>'+esc(nameOf(id))+'</title>'
+        +'<circle cx="'+p[0].toFixed(1)+'" cy="'+p[1].toFixed(1)+'" r="'+(h===1?9:6)+'"/>';
+      if(h===1&&byHop[1].indexOf(id)%Math.max(1,Math.ceil(byHop[1].length/14))===0){
+        var nm=nameOf(id);if(nm.length>10)nm=nm.slice(0,9)+"…";
+        s+='<text x="'+p[0].toFixed(1)+'" y="'+(p[1]+22).toFixed(1)+'" text-anchor="middle">'+esc(nm)+"</text>";}
+      s+="</g>";});
+    s+='<rect x="'+(cx-26)+'" y="'+(cy-26)+'" width="52" height="52" fill="var(--hl,#f7e3c8)" stroke="var(--poly,#a84a18)" stroke-width="2.4"/>'
+      +'<text x="'+cx+'" y="'+(cy+46)+'" text-anchor="middle" font-weight="700" font-size="13">'
+      +esc(nameOf(center))+"</text>";
+    ego.innerHTML=s;
+    depthLab.textContent=depth+" 跳 · "+seen.size+" 人 hops · scholars";
+    ego.querySelectorAll("[data-fxid]").forEach(function(g){
+      g.addEventListener("click",function(){
+        if(window.SG)window.SG.goto(g.dataset.fxid);
+        setTimeout(drawEgo,80);});
+    });
+  }
+  depthEl.addEventListener("input",drawEgo);
+  var cardEl=document.getElementById("card");
+  if(cardEl)new MutationObserver(function(){
+    clearTimeout(drawEgo._t);drawEgo._t=setTimeout(drawEgo,120);
+  }).observe(cardEl,{childList:true});
+  waitFor(function(){return window.SG;},drawEgo);
+}
+/* showcase: hovering the ego graph fades the rest of the page */
+var graphSvg=document.getElementById("graph");
+if(graphSvg){
+  graphSvg.addEventListener("mouseover",function(e){
+    if(e.target.closest&&e.target.closest(".node"))
+      document.body.classList.add("fx-showcase");});
+  graphSvg.addEventListener("mouseleave",function(){
+    document.body.classList.remove("fx-showcase");});
 }
 }
 })();

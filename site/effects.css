@@ -54,3 +54,29 @@
 @media(prefers-reduced-motion:reduce){
   .fx-trace .fx-wire-lit{animation:none}
 }
+
+/* batch 3: terrain / overlay / density / depth / showcase */
+.fx-panel{border:1px solid var(--line);background:var(--surface);padding:14px 16px;margin-top:16px}
+.fx-panel h2{font-size:17px;margin:0 0 4px}
+.fx-panel .fx-sub{color:var(--muted);font-size:13px;line-height:1.65;margin:0 0 10px}
+.fx-modes{display:flex;gap:0;border:1px solid var(--line);width:max-content;max-width:100%;flex-wrap:wrap}
+.fx-modes button{border:0;background:var(--surface);color:var(--ink);padding:7px 14px;font:inherit;font-size:13.5px;cursor:pointer}
+.fx-modes button.on{background:var(--poly,#a84a18);color:#fff;font-weight:700}
+@media(prefers-color-scheme:dark){.fx-modes button.on{color:#161c24}}
+.fx-yearbar{display:flex;align-items:center;gap:12px;margin:12px 0 4px;flex-wrap:wrap}
+.fx-yearbar input[type=range]{flex:1;min-width:140px;accent-color:var(--poly,#a84a18)}
+.fx-yearbar .fx-year{font-family:var(--mono,monospace);font-size:15px;font-weight:700;min-width:118px}
+.fx-yearbar button{padding:7px 14px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;font:inherit;font-size:13.5px}
+#fxTerrain{display:block;width:100%;height:340px}
+.fx-depthbar{display:flex;align-items:center;gap:12px;margin:10px 0 4px;flex-wrap:wrap}
+.fx-depthbar input[type=range]{width:170px;accent-color:var(--poly,#a84a18)}
+.fx-depthbar .fx-dlab{font-family:var(--mono,monospace);font-size:13px;color:var(--muted)}
+#fxEgo{display:block;width:100%;height:auto}
+#fxEgo .fx-spoke{stroke:var(--line)}
+#fxEgo .fx-enode{cursor:pointer}
+#fxEgo .fx-enode circle{fill:var(--chip,#e6ebf0);stroke:var(--metal,#245a8f);stroke-width:1.4}
+#fxEgo text{font-size:10.5px;fill:var(--ink)}
+body.fx-showcase #card,body.fx-showcase .legend,body.fx-showcase #dist,
+body.fx-showcase header .stats,body.fx-showcase #sixBanner{opacity:.32}
+#card,.legend,#dist,header .stats,#sixBanner{transition:opacity .25s ease}
+@media(prefers-reduced-motion:reduce){#card,.legend,#dist,header .stats,#sixBanner{transition:none}}
