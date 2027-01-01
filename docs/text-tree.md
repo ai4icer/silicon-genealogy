@@ -1,6 +1,6 @@
 # 芯谱 Silicon Genealogy — 师承文本树
 
-已证实师承边 5875 条（每条证据见 data/advisor_edges.csv）。
+已证实师承边 5976 条（每条证据见 data/advisor_edges.csv）。
 缩进表示导师→学生；非 phd 关系显式标注。
 [顶会X/顶刊Y] 为本库入图论文内的顶会顶刊计数（口径见 docs/data-model.md），非全生涯发表记录。
 
@@ -20,7 +20,7 @@ A. Richard Newton — 图内师承记录显示指导过 27 名学生（学位机
   - Brian W. O'Krafka (University of California, Berkeley 1991)
   - Pranav N. Ashar (University of California, Berkeley 1991)
   - Jaijeet S. Roychowdhury (University of California, Berkeley 1992)
-  - Brian D. N. Lee (University of California, Berkeley 1993)
+  - Brian D. N. Lee — 图内师承记录显示师从A. Richard Newton（University of California, Berkeley，… (University of California, Berkeley 1993)
   - Charles J. Kring, Jr. (University of California, Berkeley 1994)
   - Christopher K. Lennard (University of California, Berkeley 1995)
   - Wendell C. Baker (University of California, Berkeley 1996)
@@ -37,7 +37,7 @@ A. Richard Newton — 图内师承记录显示指导过 27 名学生（学位机
   - 王子铭 (Ziming Wang) — 哈尔滨工业大学（深圳）2017级微电子学硕士研究生，导师崔爱娇，故障注入防护FSM论文获IEEE SOCC 2020最佳论文奖。 (Harbin Institute of Technology, Shenzhen) [ms]
 松澤昭 (Akira Matsuzawa) [顶会14/顶刊5] — Institute of Science Tokyo 荣休教授，研究混合信号技术与 RF CMOS 集成电路设计，早期工作包括…
   - 徐祖楽 (Zule Xu) [顶会11/顶刊6] — 徐祖楽为imec荷兰研究员，曾任东京大学系统设计实验室高级助理教授，研究时间数字转换器及其在分数N频率合成器与数字PLL中的应… (Tokyo Institute of Technology 2015) [co-advised]
-  - Teerachot Siriburanon [顶会29/顶刊22] — Teerachot Siriburanon 是都柏林大学学院助理教授，研究 CMOS 无线收发系统以及面向无线/有线通信的时钟… (Tokyo Institute of Technology 2016) [co-advised]
+  - Teerachot Siriburanon [顶会30/顶刊22] — Teerachot Siriburanon 是都柏林大学学院助理教授，研究 CMOS 无线收发系统以及面向无线/有线通信的时钟… (Tokyo Institute of Technology 2016) [co-advised]
     - 胡诣哲 (Yizhe Hu) [顶会15/顶刊11] — 中国科学技术大学特任教授、博士生导师，研究数字化射频与全数字锁相环，方向包括电荷域 ADPLL、相控阵与毫米波数字雷达。 (University College Dublin 2019) [co-advised]
   - Dongsheng Yang [顶会3/顶刊1] — 曾在东京工业大学从事可综合时钟生成电路研究，代表工作为自动布局布线的两级分数N注入锁定PLL，采用软注入技术实现片上时钟生成。 (Tokyo Institute of Technology 2017) [co-advised]
 Al-Thaddeus Avestruz — Volt Harbor 总裁、首席执行官兼联合创始人，此前为密歇根大学电气工程与计算机科学助理教授（2016 年加入），研究高…
@@ -93,7 +93,7 @@ Alberto L. Sangiovanni-Vincentelli [顶会0/顶刊1] — 加州大学伯克利�
   - Amit Narayan — 图内师承记录显示师从Alberto L. Sangiovanni-Vincentelli（University of Cali… (University of California, Berkeley 1998)
   - Amit Mehrotra — 图内师承记录显示师从Alberto L. Sangiovanni-Vincentelli（University of Cali… (University of California, Berkeley 1999)
   - Iason Vassiliou (University of California, Berkeley 1999)
-  - Bassam Tabbara (University of California, Berkeley 2000)
+  - Bassam Tabbara — 图内师承记录显示师从Alberto L. Sangiovanni-Vincentelli（University of Cali… (University of California, Berkeley 2000)
   - Harry C. C. Hsieh (University of California, Berkeley 2000)
   - Mireille E. Broucke (University of California, Berkeley 2000)
   - Wilsin Gosti (University of California, Berkeley 2000)
@@ -128,7 +128,7 @@ Alberto L. Sangiovanni-Vincentelli [顶会0/顶刊1] — 加州大学伯克利�
   - Pierluigi Nuzzo [顶会1/顶刊0] — 与 Jan Craninckx 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括振荡器、锁相环与时钟生成。 (University of California, Berkeley 2015)
   - Antonio Iannopollo — 图内师承记录显示师从Alberto L. Sangiovanni-Vincentelli（University of Cali… (University of California, Berkeley 2018)
   - Shromona Ghosh (University of California, Berkeley 2019)
-  - Baihong Jin (University of California, Berkeley 2020)
+  - Baihong Jin — 图内师承记录显示师从Alberto L. Sangiovanni-Vincentelli（University of Cali… (University of California, Berkeley 2020)
   - Inigo Incer (University of California, Berkeley 2022)
   - Xiangyu Yue (University of California, Berkeley 2022)
   - Edward Kim (University of California, Berkeley 2023)
@@ -140,7 +140,7 @@ Alexandra von Meier — 曾任加州大学伯克利分校电气工程与计算�
 Alexandre Bayen — 图内师承记录显示指导过 14 名学生（学位机构包括University of California, Berkeley；现职机…
   - Christian Claudel (University of California, Berkeley 2010)
   - Andrew Tinka — 图内师承记录显示师从Alexandre Bayen（University of California, Berkeley，20… (University of California, Berkeley 2012)
-  - Aude Hofleitner (University of California, Berkeley 2013)
+  - Aude Hofleitner — 图内师承记录显示师从Alexandre Bayen（University of California, Berkeley，20… (University of California, Berkeley 2013)
   - Kevin Weekly (University of California, Berkeley 2014)
   - Timothy Hunter (University of California, Berkeley 2014)
   - Walid Krichene (University of California, Berkeley 2016)
@@ -150,7 +150,7 @@ Alexandre Bayen — 图内师承记录显示指导过 14 名学生（学位机�
   - Theophile Cabannes (University of California, Berkeley 2022)
   - Fangyu Wu (University of California, Berkeley 2024)
   - Kathy Jang (University of California, Berkeley 2024)
-  - Arwa AlAnqary (University of California, Berkeley 2025)
+  - Arwa AlAnqary — 图内师承记录显示师从Alexandre Bayen（University of California, Berkeley，20… (University of California, Berkeley 2025)
   - Nathan Lichtle (University of California, Berkeley 2025)
 Ali H. Nayfeh — 弗吉尼亚理工大学工程学科大学杰出教授，研究非线性动力学、摄动方法、结构动力学及 MEMS/NEMS。2017年3月27日逝世（…
   - Sudip K. Mazumder (Virginia Tech 2001) [co-advised]
@@ -277,6 +277,10 @@ Andreas Andreou — Johns Hopkins 教授，Alyssa Apsel 博士导师，研究低
     - Thomas Tapen — 康奈尔大学博士（2021，Alyssa Apsel 实验室），研究灵活频谱射频收发机，EchoICs 联合创始人。 (Cornell University 2021)
     - Olalekan Afuye (Cornell University)
     - Rajeev Dokania (Cornell University)
+Andreas Kuehlmann
+  - Donald Chai (University of California, Berkeley 2009)
+  - Nathan Boyd Kitchen (University of California, Berkeley 2010)
+  - Tobias Welp (University of California, Berkeley 2013)
 Andrew B. Kahng [顶会19/顶刊12] — 加州大学圣迭戈分校计算机科学与工程系及电气与计算机工程系杰出教授、高性能计算讲席教授，研究电子设计自动化，领导开源数字实现工具…
   - Igor L. Markov — 密歇根大学电气工程与计算机科学系教授（该校页面所列），研究应用算法与大规模优化，面向计算机辅助设计等计算问题。2018年已离开… (University of California, Los Angeles 2001)
     - Stephen M. Plaza (University of Michigan 2008) [co-advised]
@@ -292,7 +296,7 @@ Andrew B. Kahng [顶会19/顶刊12] — 加州大学圣迭戈分校计算机科�
     - Saurabh Adya (University of Michigan)
     - Smita Krishnaswamy (University of Michigan)
   - Bangqi Xu [顶会0/顶刊4] — 与 Andrew B. Kahng 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括数字电路与 EDA。 (University of California, Los Angeles / San Diego)
-  - Bao Liu (University of California, Los Angeles / San Diego)
+  - Bao Liu — 图内师承记录显示师从Andrew B. Kahng（University of California, Los Angeles… (University of California, Los Angeles / San Diego)
   - Charles J. Alpert (University of California, Los Angeles / San Diego)
   - Chul-Hong Park [顶会0/顶刊1] — 与 Andrew B. Kahng 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括数字电路与 EDA。 (University of California, Los Angeles / San Diego)
   - Chung-Wen Albert Tsao (University of California, Los Angeles / San Diego)
@@ -369,7 +373,7 @@ Andrew R. Neureuther — 图内师承记录显示指导过 40 名学生（学位
 Andrzej Strojwas — 图内师承记录显示指导过 2 名学生（学位机构包括Carnegie Mellon University；现职机构与头衔未核）。图…
   - Frank Liu [顶会2/顶刊0] — 与 Aaron Young 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括ADPLL+divider、数字… (Carnegie Mellon University 1999) [co-advised]
   - Davide Pandini (Carnegie Mellon University 2001) [co-advised]
-Angjoo Kanazawa
+Angjoo Kanazawa — 图内师承记录显示指导过 7 名学生（学位机构包括University of California, Berkeley；现职机构…
   - Matthew Tancik (University of California, Berkeley 2023)
   - Shubham Goel (University of California, Berkeley 2023)
   - Evonne Ng (University of California, Berkeley 2024)
@@ -384,17 +388,6 @@ Anthony Grbic — 图内师承记录显示指导过 1 名学生（学位机构�
 Antonio Liscidini [顶会3/顶刊1] — 多伦多大学电气与计算机工程教授兼研究生副系主任，研究模拟与混合信号集成电路，方向包括射频前端、超低功耗收发机与频率综合器。
   - Gurjeet Singh (University of Pavia) [co-advised]
   - Xhulio Selmani (University of Pavia) [co-advised]
-Armando Fox
-  - Peter Bodik (University of California, Berkeley 2010)
-  - Wei Xu (University of California, Berkeley 2010)
-  - Shoaib Ashraf Kamil (University of California, Berkeley 2012)
-  - Michael Armbrust (University of California, Berkeley 2013)
-  - Beth Trushkowsky (University of California, Berkeley 2014)
-  - Erin Carson (University of California, Berkeley 2015)
-  - Kristal Curtis (University of California, Berkeley 2015)
-  - Kristin Stephens-Martinez (University of California, Berkeley 2017)
-  - Michael Driscoll (University of California, Berkeley 2018)
-  - Nathaniel Weinman (University of California, Berkeley 2022)
 Asad M. Madni — UCLA ECE 杰出兼职教授与杰出科学家，领导智能微传感器与系统及 MEMS GyroChip 的开发，早期从事射频与微波系…
   - 张妍 (Yan Zhang) [顶会2/顶刊1] — 加州大学洛杉矶分校电气工程博士，研究宽带毫米波感知的基带与本振技术，代表方向为级联PLL、亚采样PLL与毫米波频率合成。 (University of California, Los Angeles 2020) [co-advised]
 Asif I. Khan — 佐治亚理工学院电气与计算机工程系副教授，研究面向先进存储、逻辑与 AI 硬件的半导体材料与器件，重点为铁电与氧化物材料，并完成…
@@ -408,7 +401,7 @@ Asif I. Khan — 佐治亚理工学院电气与计算机工程系副教授，研
   - Chinsung Park (Georgia Institute of Technology 2024)
   - Nashrah Afroze (Georgia Institute of Technology 2026)
   - Dipjyoti Das (Georgia Institute of Technology) [postdoc]
-Avideh Zakhor
+Avideh Zakhor — 图内师承记录显示指导过 20 名学生（学位机构包括University of California, Berkeley；现职机…
   - Søren Hein (University of California, Berkeley 1992)
   - Yong Liu [顶会1/顶刊0] — 与 Donhee Ham 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括Hybrid PLL。 (University of California, Berkeley 1992)
   - David S. Taubman (University of California, Berkeley 1994)
@@ -429,12 +422,12 @@ Avideh Zakhor
   - Eric Turner (University of California, Berkeley 2015)
   - Nicholas Corso (University of California, Berkeley 2016)
   - Lucas Jaffe (University of California, Berkeley 2024)
-Avishay Tal
+Avishay Tal — 图内师承记录显示指导过 4 名学生（学位机构包括University of California, Berkeley；现职机构…
   - Kewen Wu (University of California, Berkeley 2025)
   - Orr Paradise (University of California, Berkeley 2025)
   - Hongxun Wu (University of California, Berkeley 2026)
   - Xin Lyu (University of California, Berkeley 2026)
-Aydin Karsilayan
+Aydin Karsilayan — 图内师承记录显示指导过 7 名学生（学位机构包括Texas A&M University；现职机构与头衔未核）。图内无论文记录…
   - Hengsheng Liu (Texas A&M University 2002)
   - Taner Sumesaglam (Texas A&M University 2004)
   - Mohammad Reza Samadi Boroujeni (Texas A&M University 2006)
@@ -454,7 +447,7 @@ Azita Emami [顶会5/顶刊7] — 加州理工学院Andrew and Peggy Cherng电�
   - Kuan-Chang Chen [顶会0/顶刊2] — 与 Azita Emami 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括有线/光通信接口、传感器接口与基… (California Institute of Technology 2022)
   - Arian Hashemi Talkhooncheh [顶会1/顶刊2] — 与 Azita Emami 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括有线/光通信接口、传感器接口与基… (California Institute of Technology 2023)
   - Saransh Sharma [顶会3/顶刊3] — 与 Jaehong Jung（Massachusetts Institute of Technology (MIT), Cam… (California Institute of Technology 2023)
-  - Benyamin Allahgholizadeh Haghi (California Institute of Technology 2024)
+  - Benyamin Allahgholizadeh Haghi — 图内师承记录显示师从Azita Emami（California Institute of Technology，2024 年… (California Institute of Technology 2024)
   - Fatemeh Aghlmand [顶会0/顶刊1] — 与 Azita Emami 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括传感器接口与基准电路。 (California Institute of Technology 2024)
   - Shawn JiaXiang Sheng (California Institute of Technology 2026)
   - Steven Patrick Bulfer (California Institute of Technology 2026)
@@ -464,7 +457,7 @@ Azita Emami [顶会5/顶刊7] — 加州理工学院Andrew and Peggy Cherng电�
   - 李东方 (Li Dongfang) — 清华大学硕士（2022年，导师池保勇），学位论文方向为毫米波/太赫兹收发前端。 (Tsinghua University 2022) [ms]
   - 马泰坤 (Taikun Ma) [顶会5/顶刊2] — 与 Wei Deng（Tsinghua University） 等合作的论文作者（图内合著聚类，现职机构与头衔未核），研究收发… (Tsinghua University 2022)
   - 贾海洋 (Jia Haiyang) — 清华大学硕士（2023年，导师池保勇），学位论文方向为超宽带接收机射频前端。 (Tsinghua University 2023) [ms]
-  - Pingda Guan [顶会12/顶刊8] — 在图内以U波段PLL、注入锁定倍频与数字波锁定环论文出现，研究方向包括CPPLL与毫米波频率合成。 (Tsinghua University 2023)
+  - Pingda Guan [顶会13/顶刊8] — 在图内以U波段PLL、注入锁定倍频与数字波锁定环论文出现，研究方向包括CPPLL与毫米波频率合成。 (Tsinghua University 2023)
   - 吴奇修 (Qixiu Wu) [顶会8/顶刊3] — 其研究聚焦低抖动 PLL、双核 VCO 与 D 波段 MIMO FMCW 雷达收发机。 (Tsinghua University 2024)
   - 王琛 (Wang Chen) — 清华大学硕士（2024年，导师池保勇），学位论文方向为宽带高线性度射频电路。 (Tsinghua University 2024) [ms]
   - 黄向荣 (Xiangrong Huang) [顶会11/顶刊6] — 隶属清华大学集成电路学院（论文署名单位），研究相控阵发射机与多波束收发机。 (Tsinghua University 2024)
@@ -500,7 +493,7 @@ Azita Emami [顶会5/顶刊7] — 加州理工学院Andrew and Peggy Cherng电�
   - Sameet Ramakrishnan (University of California, Berkeley 2016)
   - Xiao Xiao (University of California, Berkeley 2016)
   - Antonio Puglielli — 图内师承记录显示师从Borivoje Nikolic（University of California, Berkeley，2… (University of California, Berkeley 2017) [co-advised]
-  - Ben Keller (University of California, Berkeley 2017) [co-advised]
+  - Ben Keller — 图内师承记录显示师从Borivoje Nikolic（University of California, Berkeley，2… (University of California, Berkeley 2017) [co-advised]
   - Katerina Papadopoulou (University of California, Berkeley 2017)
   - Amy Whitcombe [顶会4/顶刊3] — 与 Abhishek Agrawal 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括模数/数模转换器、锁相… (University of California, Berkeley 2018)
   - Angie Wang — 图内师承记录显示师从Borivoje Nikolic（University of California, Berkeley，2… (University of California, Berkeley 2018)
@@ -533,7 +526,7 @@ Bram Nauta [顶会11/顶刊32] — 特文特大学集成电路设计教授，以
   - Joep Zanen [顶会0/顶刊2] — 与 Bram Nauta 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路。 (University of Twente 2023) [co-advised]
   - Vijaya Purushothaman — 特温特大学博士（2024），论文研究面向物联网的抗干扰 CMOS 接收机与低功耗高线性射频前端。 (University of Twente 2024) [co-advised]
   - Stef van Zanten [顶会1/顶刊3] — 与 Bram Nauta 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路、模拟与混合信… (University of Twente 2025)
-Brian A. Barsky
+Brian A. Barsky — 图内师承记录显示指导过 13 名学生（学位机构包括University of California, Berkeley；现职机…
   - Anthony D. DeRose — 图内师承记录显示师从Brian A. Barsky（University of California, Berkeley，19… (University of California, Berkeley 1985)
   - Jane P. Wilhelms (University of California, Berkeley 1985)
   - Mark E. Dippé (University of California, Berkeley 1985)
@@ -549,7 +542,7 @@ Brian A. Barsky
   - Fu-Chung Huang (University of California, Berkeley 2013)
 C. P. Wong — 佐治亚理工学院校董教授，研究聚合物材料、电子封装与互连及纳米功能材料。
   - Lara J. Martin (Georgia Institute of Technology 2008) [co-advised]
-俞捷 (C. Patrick Yue) [顶会12/顶刊16] — 香港科技大学电气与计算机工程系教授，研究光无线物理层电路与系统、高速有线通信 SoC 及毫米波通信与传感。
+俞捷 (C. Patrick Yue) [顶会12/顶刊17] — 香港科技大学电气与计算机工程系教授，研究光无线物理层电路与系统、高速有线通信 SoC 及毫米波通信与传感。
   - 路延 (Yan Lu) [顶会28/顶刊24] — 清华大学电子工程系长聘教授、兴华讲席教授，研究功率转换器、电源管理芯片、无线能量传输与能量采集。 (Hong Kong University of Science and Technology 2013)
   - 潘权 (Quan Pan) [顶会25/顶刊26] — 与 Fuzhan Chen 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。图内论文署名机构包括 Southern Un… (Hong Kong University of Science and Technology 2014)
   - 贾海昆 (Haikun Jia) [顶会85/顶刊35] — 清华大学集成电路学院副教授、博士生导师，研究硅基毫米波与太赫兹集成电路及高速串行接口，方向含太赫兹信号源、毫米波收发阵列与FM… (Hong Kong University of Science and Technology 2016)
@@ -563,8 +556,8 @@ C. P. Wong — 佐治亚理工学院校董教授，研究聚合物材料、电�
   - Can Wang [顶会0/顶刊3] — 香港科技大学哲学硕士（MPhil，2020年），导师为C. Patrick Yue，属港科大集成电路设计中心（ICDC）毕业生。 (Hong Kong University of Science and Technology 2020) [ms]
   - Xuan Wu [顶会2/顶刊0] — 香港科技大学哲学硕士（MPhil，2020年），导师为C. Patrick Yue，属港科大集成电路设计中心（ICDC）毕业生。 (Hong Kong University of Science and Technology 2020) [ms]
   - Babar Hussain — 与 C. Patrick Yue 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括模拟与混合信号电路。 (Hong Kong University of Science and Technology 2021)
-  - Li Wang [顶会12/顶刊10] — 香港科技大学电子及计算机工程学系研究者，研究高速PAM4接收机、子采样PLL与级联PLL时钟恢复。 (Hong Kong University of Science and Technology 2021)
-  - Bo Xu (Hong Kong University of Science and Technology 2022)
+  - Li Wang [顶会12/顶刊11] — 香港科技大学电子及计算机工程学系研究者，研究高速PAM4接收机、子采样PLL与级联PLL时钟恢复。 (Hong Kong University of Science and Technology 2021)
+  - Bo Xu — 图内师承记录显示师从C. Patrick Yue（Hong Kong University of Science and Te… (Hong Kong University of Science and Technology 2022)
   - Rehan Azmat [顶会0/顶刊2] — 与 C. Patrick Yue 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括有线/光通信接口。 (Hong Kong University of Science and Technology 2022)
   - Tianxin Min [顶会1/顶刊0] — 香港科技大学哲学硕士（MPhil，2022年），导师为C. Patrick Yue，属港科大集成电路设计中心（ICDC）毕业生。 (Hong Kong University of Science and Technology 2022) [ms]
   - Yiru Wang (Hong Kong University of Science and Technology 2022)
@@ -615,7 +608,7 @@ Carlo Samori [顶会33/顶刊27] — 米兰理工大学电气工程全职教授�
 Charles A. Desoer
   - Robert W. Newcomb (University of California, Berkeley 1960)
   - Elijah Polak (University of California, Berkeley 1962)
-    - Bernard W. Jordan, Jr. (University of California, Berkeley 1964)
+    - Bernard W. Jordan, Jr. — 图内师承记录显示师从Elijah Polak（University of California, Berkeley，1964 … (University of California, Berkeley 1964)
     - Andrew Larsen, Jr. — 图内师承记录显示师从Elijah Polak（University of California, Berkeley，1965 … (University of California, Berkeley 1965)
     - Clifton D. Cullum, Jr. (University of California, Berkeley 1966)
     - Jean-Paul Jacob (University of California, Berkeley 1966)
@@ -656,7 +649,7 @@ Charles A. Desoer
   - Eliezer T. Schoen (University of California, Berkeley 1966)
   - Kenneth K.-H. Wong (University of California, Berkeley 1967)
   - Min-Yen Wu (University of California, Berkeley 1968)
-  - Behrouz Peikari (University of California, Berkeley 1969)
+  - Behrouz Peikari — 图内师承记录显示师从Charles A. Desoer（University of California, Berkeley，… (University of California, Berkeley 1969)
   - Richard F. Estrada (University of California, Berkeley 1969)
   - Mehmet K. Inan (University of California, Berkeley 1970)
   - Mark J. Shensa (University of California, Berkeley 1971)
@@ -730,7 +723,7 @@ Chittoor V. Ramamoorthy
   - Theodore D. Friedman (University of California, Berkeley 1977)
   - Siu-Bun Franklin Ho (University of California, Berkeley 1978)
   - Tanuku Krishnarao (University of California, Berkeley 1978)
-  - Benjamin W.-S. Wah (University of California, Berkeley 1979)
+  - Benjamin W.-S. Wah — 图内师承记录显示师从Chittoor V. Ramamoorthy（University of California, Ber… (University of California, Berkeley 1979)
   - Gary S.-F. Ho (University of California, Berkeley 1979)
   - Hon Hing So (University of California, Berkeley 1979)
   - Paulo M. B. Franca (University of California, Berkeley 1979)
@@ -752,7 +745,7 @@ Chittoor V. Ramamoorthy
   - Joo-Seok Song (University of California, Berkeley 1988)
   - Khosrow Dahi-Taleghani (University of California, Berkeley 1988)
   - Vijay K. Garg (University of California, Berkeley 1988)
-  - Atul Prakash (University of California, Berkeley 1989)
+  - Atul Prakash — 图内师承记录显示师从Chittoor V. Ramamoorthy（University of California, Ber… (University of California, Berkeley 1989)
   - Shashi Shekhar (University of California, Berkeley 1990)
   - Wen-perng Tai (University of California, Berkeley 1990)
   - Chien Chen (University of California, Berkeley 1991)
@@ -762,7 +755,7 @@ Chittoor V. Ramamoorthy
   - Claudia Chandra (University of California, Berkeley 1994)
   - Han-gyu Kim (University of California, Berkeley 1994)
   - Michael C. Shebanow (University of California, Berkeley 1994)
-  - Bharghavan Vaduvur (University of California, Berkeley 1995)
+  - Bharghavan Vaduvur — 图内师承记录显示师从Chittoor V. Ramamoorthy（University of California, Ber… (University of California, Berkeley 1995)
   - Chye L. Chee (University of California, Berkeley 1995)
   - Vikram Vij (University of California, Berkeley 1995)
   - Keith B. Vanderveen (University of California, Berkeley 1998)
@@ -787,7 +780,7 @@ Christian Enz [顶会3/顶刊0] — 与 Edoardo Charbon 等合作的论文作者
   - Viswanathan Balasubramanian (École Polytechnique Fédérale de Lausanne 2013)
   - Anurag Mangla — 图内师承记录显示师从Christian Enz（École Polytechnique Fédérale de Lausann… (École Polytechnique Fédérale de Lausanne 2014)
   - Frédéric Zanella (École Polytechnique Fédérale de Lausanne 2014) [co-advised]
-  - Assim Boukhayma (École Polytechnique Fédérale de Lausanne 2016)
+  - Assim Boukhayma — 图内师承记录显示师从Christian Enz（École Polytechnique Fédérale de Lausann… (École Polytechnique Fédérale de Lausanne 2016)
   - Maria-Anna Chalkiadaki (École Polytechnique Fédérale de Lausanne 2016)
   - Raghavasimhan Thirunarayanan [顶会1/顶刊0] — 与 Christian C. Enz 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括DPLL。 (École Polytechnique Fédérale de Lausanne 2016)
   - Huaiqi Huang (École Polytechnique Fédérale de Lausanne 2018)
@@ -819,7 +812,7 @@ Christos Papadimitriou
   - Christopher Wilkens (University of California, Berkeley 2013)
   - George Pierrakos (University of California, Berkeley 2013)
   - Rafael Frongillo (University of California, Berkeley 2013)
-  - Aviad Rubinstein (University of California, Berkeley 2017)
+  - Aviad Rubinstein — 图内师承记录显示师从Christos Papadimitriou（University of California, Berk… (University of California, Berkeley 2017)
   - Christos-Alexandros Psomas (University of California, Berkeley 2017)
   - Sam Wong (University of California, Berkeley 2018)
 Cindy Finelli
@@ -975,19 +968,19 @@ Daryl Egbert Hooper — 拉筹伯大学教授（1930–1985），1975 年创立�
       - Axel Dominique Berny [顶会1/顶刊0] — 与 Ali M. Niknejad 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括振荡器。 (University of California, Berkeley 2006)
       - Gang Liu [顶会0/顶刊1] — 与 Chenxi Zhao 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路。 (University of California, Berkeley 2006)
       - Yuen Hui Chee (University of California, Berkeley 2006)
-      - Babak Heydari (University of California, Berkeley 2008)
+      - Babak Heydari — 图内师承记录显示师从Ali M. Niknejad（University of California, Berkeley，20… (University of California, Berkeley 2008)
       - Mohan Vamsi Dunga (University of California, Berkeley 2008)
       - Mounir Bohsali [顶会2/顶刊1] — National Semiconductor Santa Clara研究人员，研究低噪声频率合成，代表方向为次采样PLL及其杂… (University of California, Berkeley 2008)
       - Nuntachai Poobuapheun (University of California, Berkeley 2009)
       - Wei-Hung Chen [顶会1/顶刊0] — 与 Andrew Ng 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括有线/光通信接口。 (University of California, Berkeley 2009)
-      - Bagher Afshar (University of California, Berkeley 2010)
+      - Bagher Afshar — 图内师承记录显示师从Ali M. Niknejad（University of California, Berkeley，20… (University of California, Berkeley 2010)
       - Debopriyo Chowdhury [顶会1/顶刊1] — 与 Ali Afsahi 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括电源管理与功率电路。 (University of California, Berkeley 2010)
       - Ehsan Adabi Firouzjaei (University of California, Berkeley 2010)
       - Omar Bakr (University of California, Berkeley 2010)
       - Zhiming Deng (University of California, Berkeley 2010)
       - Amin Arbabian [顶会8/顶刊6] — 斯坦福大学电气工程教授，研究毫米波与高频电路系统、成像技术、万物互联器件与无线输电、医疗植入器件，方向包括超声供能与数据链路的… (University of California, Berkeley 2011)
         - Mustafa Rangwala (Stanford University 2013) [ms]
-        - Ashkan Eghtesadi (Stanford University 2014) [ms]
+        - Ashkan Eghtesadi — 图内师承记录显示师从Amin Arbabian（Stanford University，2014 年，硕士学位记录）（现职机构… (Stanford University 2014) [ms]
         - Rex Garland (Stanford University 2017) [ms]
         - Hao Nan (Stanford University 2018)
         - Jayant Charthad — 斯坦福大学电气工程博士（2018），研究毫米级可植入神经刺激器件，以超声实现无线输电与数据通信，获 2020 年 IEEE T… (Stanford University 2018)
@@ -1009,15 +1002,15 @@ Daryl Egbert Hooper — 拉筹伯大学教授（1930–1985），1975 年创立�
         - Soheil Hor (Stanford University 2024)
         - Joshuah Chen (Stanford University 2025) [ms]
         - Owen Ryan (Stanford University 2026) [ms]
-        - Aslan Etminan (Stanford University) [postdoc]
-        - Babak Mamandipoor (Stanford University) [postdoc]
-        - Baptiste Grave (Stanford University) [postdoc]
+        - Aslan Etminan — 图内师承记录显示师从Amin Arbabian（Stanford University）（现职机构与头衔未核）。图内无论文记录… (Stanford University) [postdoc]
+        - Babak Mamandipoor — 图内师承记录显示师从Amin Arbabian（Stanford University）（现职机构与头衔未核）。图内无论文记录… (Stanford University) [postdoc]
+        - Baptiste Grave — 图内师承记录显示师从Amin Arbabian（Stanford University）（现职机构与头衔未核）。图内无论文记录… (Stanford University) [postdoc]
         - Clément Jany (Stanford University) [postdoc]
         - Mojtaba Fallahpour (Stanford University) [postdoc]
         - Nemat Dolatsha (Stanford University) [postdoc]
         - Peter Kairouz (Stanford University) [postdoc]
       - Cristian Marcu (University of California, Berkeley 2011)
-      - Ashkan Borna (University of California, Berkeley 2012)
+      - Ashkan Borna — 图内师承记录显示师从Ali M. Niknejad（University of California, Berkeley，20… (University of California, Berkeley 2012)
       - Jung-Dong Park (University of California, Berkeley 2012)
       - JiaShu Chen (University of California, Berkeley 2013)
       - Lu Ye (University of California, Berkeley 2013)
@@ -1040,7 +1033,7 @@ Daryl Egbert Hooper — 拉筹伯大学教授（1930–1985），1975 年创立�
       - Matthew Anderson (University of California, Berkeley 2022) [co-advised]
       - Alex Moreno — 图内师承记录显示师从Ali M. Niknejad（University of California, Berkeley，20… (University of California, Berkeley 2023) [co-advised]
       - Meng Wei [顶会3/顶刊0] — 与 Ali M. Niknejad 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路。 (University of California, Berkeley 2023) [co-advised]
-      - Benyuanyi Liu (University of California, Berkeley 2024)
+      - Benyuanyi Liu — 图内师承记录显示师从Ali M. Niknejad（University of California, Berkeley，20… (University of California, Berkeley 2024)
       - Ethan Chou [顶会4/顶刊1] — 与 Ali M. Niknejad（University of California, Berkeley, CA） 等合作的论… (University of California, Berkeley 2024)
       - Ali Ameri [顶会1/顶刊3] — 与 Ali M. Niknejad（University of California, Berkeley, CA） 等合作的论… (University of California, Berkeley 2025)
       - Hesham Beshary [顶会3/顶刊3] — 加州大学伯克利分校 EECS 博士后学者，研究面向下一代通信与通感一体的毫米波/亚太赫兹集成电路系统。 (University of California, Berkeley 2025)
@@ -1050,7 +1043,7 @@ Daryl Egbert Hooper — 拉筹伯大学教授（1930–1985），1975 年创立�
       - Rohit Braganza (University of California, Berkeley 2025)
       - Yahia Ibrahim [顶会1/顶刊2] — 与 Ali M. Niknejad 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路。 (University of California, Berkeley 2025)
       - Yikuan Chen [顶会1/顶刊1] — 与 Ali M. Niknejad 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路。 (University of California, Berkeley 2025)
-      - Averal Kandala (University of California, Berkeley 2026)
+      - Averal Kandala — 图内师承记录显示师从Ali M. Niknejad（University of California, Berkeley，20… (University of California, Berkeley 2026)
       - Micah Roschelle [顶会1/顶刊1] — 与 Mekhail Anwar 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路。 (University of California, Berkeley 2026)
     - Emmanouil T. Terrovitis (University of California, Berkeley 2001)
     - Sang Won Son [顶会10/顶刊4] — 图内记录显示其任职于三星半导体（圣何塞），2017 至 2021 年间发表采样与亚采样锁相环等频率合成论文，方向集中于低抖动分… (University of California, Berkeley 2002)
@@ -1059,20 +1052,20 @@ Daryl Egbert Hooper — 拉筹伯大学教授（1930–1985），1975 年创立�
     - Henry C.-H. Jen (University of California, Berkeley 2005)
     - Axel Dominique Berny [顶会1/顶刊0] — 与 Ali M. Niknejad 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括振荡器。 (University of California, Berkeley 2006) [co-advised]
 David A. Hodges — 曾任加州大学伯克利分校电气工程与计算机科学教授及工程学院院长，集成电路设计先驱，工作涵盖 MOS 模拟/数字混合信号电路与 M…
-  - Bernard A. Streberger (University of California, Berkeley 1972)
+  - Bernard A. Streberger — 图内师承记录显示师从David A. Hodges（University of California, Berkeley，19… (University of California, Berkeley 1972)
   - Raymond A. Heald (University of California, Berkeley 1975)
   - Jose F. Albarran-Nunez (University of California, Berkeley 1976)
   - Wing-Yen Chu (University of California, Berkeley 1976)
   - Thomas G. Wilson, Jr. (University of California, Berkeley 1977)
   - Gheorghe Smarandoiu (University of California, Berkeley 1978)
   - Ian A. Young [顶会1/顶刊0] — 与 Alexandra M. Kern 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括CPPLL。 (University of California, Berkeley 1978)
-  - Bahram Fotouhi (University of California, Berkeley 1980)
+  - Bahram Fotouhi — 图内师承记录显示师从David A. Hodges（University of California, Berkeley，19… (University of California, Berkeley 1980)
   - William C. Black, Jr. (University of California, Berkeley 1980)
   - Robert H. McCharles (University of California, Berkeley 1981)
   - 蘇東來 (Charles G. Sodini) — 麻省理工学院 LeBel 电气工程教授，创办并领导医疗电子器件实现中心，研究医疗电子系统（监测与成像）及极低能耗混合信号集成电… (University of California, Berkeley 1982) [co-advised]
     - Michael H. Perrott [顶会3/顶刊0] — 曾任 Masdar Institute 微系统工程教授，此前为 MIT 电气工程与计算机科学助理/副教授，并曾任 SiTime… (Massachusetts Institute of Technology 1997) [co-advised]
       - Scott Edward Meninger (Massachusetts Institute of Technology 2005)
-      - Belal Moheedin Helal (Massachusetts Institute of Technology 2008)
+      - Belal Moheedin Helal — 图内师承记录显示师从Michael H. Perrott（Massachusetts Institute of Technol… (Massachusetts Institute of Technology 2008)
       - Chun-Ming Hsu (Massachusetts Institute of Technology 2008)
       - Matthew A. Z. Straayer (Massachusetts Institute of Technology 2008)
       - Matthew Jeremiah Park (Massachusetts Institute of Technology 2009)
@@ -1130,7 +1123,7 @@ David A. Hodges — 曾任加州大学伯克利分校电气工程与计算机科
   - Anthony Chan Carusone [顶会7/顶刊3] — 多伦多大学电气与计算机工程系教授（现为缩减聘任），2022年起任 Alphawave Semi 首席技术官，Alphawave… (University of Toronto 2002)
     - Kentaro Yamamoto (University of Toronto 2012)
     - Shayan Shahramian [顶会1/顶刊0] — 与 Anthony Chan Carusone 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括有线/光通信… (University of Toronto 2016)
-    - Behzad Dehlaghi (University of Toronto 2017)
+    - Behzad Dehlaghi — 图内师承记录显示师从Anthony Chan Carusone（University of Toronto，2017 年，博士… (University of Toronto 2017)
     - Richard Barrie [顶会0/顶刊1] — 多伦多大学电子与计算机工程系硕士（M.A.Sc.，2024年），在 Anthony Chan Carusone 的集成系统实验… (University of Toronto 2024) [ms]
     - Adesh Garg — 图内师承记录显示师从Anthony Chan Carusone（University of Toronto，硕士学位记录）（现… (University of Toronto) [ms]
     - Ahmad Darabiha — 图内师承记录显示师从Anthony Chan Carusone（University of Toronto，博士学位记录）（现… (University of Toronto)
@@ -1169,7 +1162,7 @@ David A. Patterson
   - Robert D. Selinger (University of California, Berkeley 1983)
   - David Michael Ungar (University of California, Berkeley 1986)
   - Mark Donald Hill (University of California, Berkeley 1987)
-  - Bidyut Kumar Bose (University of California, Berkeley 1988)
+  - Bidyut Kumar Bose — 图内师承记录显示师从David A. Patterson（University of California, Berkeley… (University of California, Berkeley 1988)
   - Paul Mark Hansen (University of California, Berkeley 1988)
   - Shing Ip Kong (University of California, Berkeley 1989)
   - Garth Alan Gibson (University of California, Berkeley 1991)
@@ -1220,7 +1213,7 @@ David E. Culler
   - Steven Sam Lumetta (University of California, Berkeley 1998)
   - Alan M. Mainwaring — 图内师承记录显示师从David E. Culler（University of California, Berkeley，19… (University of California, Berkeley 1999)
   - Richard Paul Martin (University of California, Berkeley 1999)
-  - Brent N. Chun (University of California, Berkeley 2001)
+  - Brent N. Chun — 图内师承记录显示师从David E. Culler（University of California, Berkeley，20… (University of California, Berkeley 2001)
   - Drew S. Roselli (University of California, Berkeley 2001)
   - Matthew D. Welsh (University of California, Berkeley 2002)
   - Philip Buonadonna (University of California, Berkeley 2002)
@@ -1263,14 +1256,14 @@ David G. Messerschmitt
     - Joseph T. Buck (University of California, Berkeley 1993)
     - Philip Bitar (University of California, Berkeley 1993)
     - Shuvra S. Bhattacharyya (University of California, Berkeley 1994)
-    - Asawaree P. Kalavade (University of California, Berkeley 1995)
+    - Asawaree P. Kalavade — 图内师承记录显示师从Edward A. Lee（University of California, Berkeley，1995… (University of California, Berkeley 1995)
     - Sundararajan Sriram (University of California, Berkeley 1995)
     - Thomas M. Parks (University of California, Berkeley 1995)
     - Praveen K. Murthy (University of California, Berkeley 1996)
     - Michael M. Goodwin (University of California, Berkeley 1997)
     - Stephen A. Edwards (University of California, Berkeley 1997)
     - Michael C. Williamson (University of California, Berkeley 1998)
-    - Bilung Lee (University of California, Berkeley 2000)
+    - Bilung Lee — 图内师承记录显示师从Edward A. Lee（University of California, Berkeley，2000… (University of California, Berkeley 2000)
     - John S. Davis II (University of California, Berkeley 2000)
     - 刘杰 (Jie Liu) [顶会3/顶刊6] (University of California, Berkeley 2001)
     - Yuhong Xiong (University of California, Berkeley 2002)
@@ -1286,7 +1279,7 @@ David G. Messerschmitt
     - 赵阳 (Yang Zhao) [顶会16/顶刊9] — 上海交通大学副研究员，研究近零功耗生物医疗传感接口、生物信号处理AI加速与高效率能量回收。 (University of California, Berkeley 2009)
     - Eleftherios Matsikoudis (University of California, Berkeley 2010)
     - Jia Zou (University of California, Berkeley 2011)
-    - Ben Lickly (University of California, Berkeley 2012)
+    - Ben Lickly — 图内师承记录显示师从Edward A. Lee（University of California, Berkeley，2012… (University of California, Berkeley 2012)
     - Isaac Liu (University of California, Berkeley 2012)
     - Christos Stergiou (University of California, Berkeley 2013)
     - Dai Bui (University of California, Berkeley 2013)
@@ -1294,7 +1287,7 @@ David G. Messerschmitt
     - Christopher Shaver (University of California, Berkeley 2016)
     - Ilge Akkaya (University of California, Berkeley 2016)
     - Hokeun Kim (University of California, Berkeley 2017)
-    - Ben Zhang (University of California, Berkeley 2018)
+    - Ben Zhang — 图内师承记录显示师从Edward A. Lee（University of California, Berkeley，2018… (University of California, Berkeley 2018)
     - Matthew Weber (University of California, Berkeley 2019)
     - Marten Lohstroh (University of California, Berkeley 2020)
     - Gil Lederman (University of California, Berkeley 2021)
@@ -1306,7 +1299,7 @@ David G. Messerschmitt
   - Vijay K. Madisetti (University of California, Berkeley 1989)
   - Thomas M. Chen (University of California, Berkeley 1990)
   - Yuh-Min R. Lin (University of California, Berkeley 1990)
-  - Biswa R. Ghosh (University of California, Berkeley 1991)
+  - Biswa R. Ghosh — 图内师承记录显示师从David G. Messerschmitt（University of California, Berk… (University of California, Berkeley 1991)
   - Chung-Sheng Li (University of California, Berkeley 1991)
   - Horng-Dar Lin (University of California, Berkeley 1991)
   - Valerie E. Taylor (University of California, Berkeley 1991)
@@ -1331,7 +1324,7 @@ David Tse
   - Changho Suh (University of California, Berkeley 2011)
   - I-Hsiang Wang [顶会1/顶刊0] — 与 Chi-Cheng Lai 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括模拟与混合信号电路。 (University of California, Berkeley 2011)
   - Guy Bresler (University of California, Berkeley 2012)
-  - Baosen Zhang (University of California, Berkeley 2013)
+  - Baosen Zhang — 图内师承记录显示师从David Tse（University of California, Berkeley，2013 年，博… (University of California, Berkeley 2013)
   - Sudeep Kamath (University of California, Berkeley 2013)
 David Wagner
   - Hao Chen [顶会9/顶刊1] — Hao Chen 的 MAGICAL 工作署名得克萨斯大学奥斯汀分校，研究模拟与混合信号版图综合和晶体管级布线等 EDA 方法。 (University of California, Berkeley 2004)
@@ -1461,7 +1454,7 @@ Donald O. Pederson — UC Berkeley 电气工程教授，曾任电子研究实验
         - 陆倩云 (Qianyun Lu) (Stanford University 2023)
       - Xuesong Jiang (University of California, Berkeley 2003)
       - Vladimir P. Petkov (University of California, Berkeley 2004)
-      - Baris Cagdaser (University of California, Berkeley 2005)
+      - Baris Cagdaser — 图内师承记录显示师从Bernhard Boser（University of California, Berkeley，200… (University of California, Berkeley 2005)
       - Kenneth E. Wojciechowski (University of California, Berkeley 2005)
       - Chinwuba David Ezekwe (University of California, Berkeley 2007)
       - Turgut Sefket Aytur (University of California, Berkeley 2007)
@@ -1472,7 +1465,7 @@ Donald O. Pederson — UC Berkeley 电气工程教授，曾任电子研究实验
       - Richard Przybyla (University of California, Berkeley 2013)
       - Igor Izyumin (University of California, Berkeley 2014)
       - Pramod Murali (University of California, Berkeley 2015) [co-advised]
-      - Behnam Behroozpour Baghmisheh (University of California, Berkeley 2016)
+      - Behnam Behroozpour Baghmisheh — 图内师承记录显示师从Bernhard Boser（University of California, Berkeley，201… (University of California, Berkeley 2016)
       - Hao-Yen Tang (University of California, Berkeley 2016)
       - Burak Eminoglu (University of California, Berkeley 2017)
       - Efthymios Papageorgiou (University of California, Berkeley 2019)
@@ -1496,7 +1489,7 @@ Donald O. Pederson — UC Berkeley 电气工程教授，曾任电子研究实验
       - Kshitiz Tyagi [顶会2/顶刊1] — 与 Behzad Razavi 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括有线/光通信接口、射频收发机… (University of California, Los Angeles 2024)
       - Makar Chand Snai [顶会2/顶刊1] — 与 Behzad Razavi 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路。 (University of California, Los Angeles 2024)
       - Sean Chia-Shiuan Wang (University of California, Los Angeles 2025)
-      - Bibhudatta Sahoo (University of California, Los Angeles)
+      - Bibhudatta Sahoo — 图内师承记录显示师从Behzad Razavi（University of California, Los Angeles，博… (University of California, Los Angeles)
       - 李致毅 (Jri Lee) [顶会0/顶刊1] — 与 Huaide Wang 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括IL-PLL。 (University of California, Los Angeles)
       - Mohamed Aboudina (University of California, Los Angeles)
       - Sameh Ibrahim [顶会0/顶刊1] — 与 Chih-Kong Ken Yang 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括模拟与混合信号电路。 (University of California, Los Angeles)
@@ -1504,7 +1497,7 @@ Donald O. Pederson — UC Berkeley 电气工程教授，曾任电子研究实验
       - 李泰成 (Tai-Cheng Lee) [顶会7/顶刊2] — 台湾大学电子工程学研究所教授，图内代表方向为倍频延迟锁相环、亚采样锁相环与基于模数转换器的数字锁相环等高速混合信号电路。 (University of California, Los Angeles)
     - Louis Albert Williams III (Stanford University 1993)
     - Adrian Karl Ong — 图内师承记录显示师从Bruce A. Wooley（Stanford University，1999 年，博士学位记录）（现职… (Stanford University 1999)
-    - Bharadwaj S. Amrutur (Stanford University 1999) [co-advised]
+    - Bharadwaj S. Amrutur — 图内师承记录显示师从Bruce A. Wooley（Stanford University，1999 年，共同指导记录）、Ma… (Stanford University 1999) [co-advised]
     - Joseph Michael Ingino Jr. (Stanford University 1999)
     - Katayoun Falakshahi (Stanford University 1999)
     - Min Xu (Stanford University 2001)
@@ -1522,7 +1515,7 @@ Doug Tygar
   - Marco Antonio Barreno (University of California, Berkeley 2008)
   - Yaping Li (University of California, Berkeley 2008)
   - Chris K. Karlof (University of California, Berkeley 2009)
-  - Bradley Miller (University of California, Berkeley 2015)
+  - Bradley Miller — 图内师承记录显示师从Doug Tygar（University of California, Berkeley，2015 年，… (University of California, Berkeley 2015)
   - Alex Kantchelian — 图内师承记录显示师从Doug Tygar（University of California, Berkeley，2016 年，… (University of California, Berkeley 2016)
   - David Fifield (University of California, Berkeley 2017)
 Douglas J. Hamilton — 道格拉斯·J·汉密尔顿（1930–2024）曾任亚利桑那大学电气工程教授30年，1989年退休，2024年2月20日逝世，享年…
@@ -1551,7 +1544,7 @@ Douglas J. Hamilton — 道格拉斯·J·汉密尔顿（1930–2024）曾任亚�
       - Glenn Cowan (Columbia University 2005)
       - Mehmet Ozgun (Columbia University 2005)
       - Shaorui Li (Columbia University 2005)
-      - Atsushi Yoshizawa (Columbia University 2006)
+      - Atsushi Yoshizawa — 图内师承记录显示师从Yannis P. Tsividis（Columbia University，2006 年，博士学位记录）… (Columbia University 2006)
       - Nebojsa Stanic (Columbia University 2007)
       - Robert Schell (Columbia University 2008)
       - Ari Klein — 图内师承记录显示师从Yannis P. Tsividis（Columbia University，2009 年，博士学位记录）… (Columbia University 2009)
@@ -1568,7 +1561,7 @@ Douglas J. Hamilton — 道格拉斯·J·汉密尔顿（1930–2024）曾任亚�
     - Daniel Senderowicz (University of California, Berkeley 1982) [co-advised]
     - Jesus A. Guinea (University of California, Berkeley 1982)
     - Kuo-Chiang Hsieh [顶会1/顶刊0] — 与 Aldo Bottelli 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括SSPLL。 (University of California, Berkeley 1982)
-    - Bang-Sup Song (University of California, Berkeley 1983)
+    - Bang-Sup Song — 图内师承记录显示师从Paul R. Gray（University of California, Berkeley，1983 … (University of California, Berkeley 1983)
     - Robert C.-T. Yen (University of California, Berkeley 1983) [co-advised]
     - Ronald T. Kaneshiro (University of California, Berkeley 1983) [co-advised]
     - Ping-Wai Li (University of California, Berkeley 1984)
@@ -1586,10 +1579,10 @@ Douglas J. Hamilton — 道格拉斯·J·汉密尔顿（1930–2024）曾任亚�
     - Cheng-Chung Shih (University of California, Berkeley 1985)
     - Haideh Khorramabadi (University of California, Berkeley 1985)
     - 汪重光 (Chorng-Kuang Wang) [顶会1/顶刊0] — 与 Chao-Shiun Wang 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括CPPLL。 (University of California, Berkeley 1986)
-    - Bosco H.-C. Leung (University of California, Berkeley 1987)
+    - Bosco H.-C. Leung — 图内师承记录显示师从Paul R. Gray（University of California, Berkeley，1987 … (University of California, Berkeley 1987)
     - Stephen H. Lewis (University of California, Berkeley 1987)
     - Sehat Sutarja (University of California, Berkeley 1988)
-    - Beomsup Kim (University of California, Berkeley 1990)
+    - Beomsup Kim — 图内师承记录显示师从Paul R. Gray（University of California, Berkeley，1990 … (University of California, Berkeley 1990)
     - Lee-Chung Yiu (University of California, Berkeley 1992)
     - Gani Jusuf (University of California, Berkeley 1993)
     - Gregory T. Uehara (University of California, Berkeley 1993)
@@ -1618,7 +1611,7 @@ Duncan Callaway — UC Berkeley 能源与资源系主任兼教授、劳伦斯伯
   - Ciaran Roberts (University of California, Berkeley 2023) [co-advised]
 Edgar Sanchez-Sinencio
   - Antonio Francisco Mondragon-Torres — 图内师承记录显示师从Edgar Sánchez-Sinencio（Texas A&M University，2002 年，博士… (Texas A&M University 2002)
-  - Benoit Provost (Texas A&M University 2002)
+  - Benoit Provost — 图内师承记录显示师从Edgar Sánchez-Sinencio（Texas A&M University，2002 年，博士… (Texas A&M University 2002)
   - Fikret Dulger [顶会1/顶刊2] — Fikret Dulger 是德州仪器射频集成电路设计组的设计工程师，获德州农工大学博士学位。研究包括射频积木块、LC VCO… (Texas A&M University 2002)
   - Shouli Yan [顶会1/顶刊0] — 与 Yunchu Li 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括CPPLL。 (Texas A&M University 2002)
   - Wenjun Sheng (Texas A&M University 2002)
@@ -1627,7 +1620,7 @@ Edgar Sanchez-Sinencio
   - Keliu Shu (Texas A&M University 2003)
   - 李云初 (Yunchu Li) [顶会3/顶刊1] — 与 Gengzhen Qi 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路、CPPLL。 (Texas A&M University 2003)
   - Ari Y. Valero-Lopez — 图内师承记录显示师从Edgar Sánchez-Sinencio（Texas A&M University，2004 年，博士… (Texas A&M University 2004)
-  - Bo Xia (Texas A&M University 2004)
+  - Bo Xia — 图内师承记录显示师从Edgar Sánchez-Sinencio（Texas A&M University，2004 年，博士… (Texas A&M University 2004)
   - Chunyu Xin (Texas A&M University 2004)
   - Sungtae Moon (Texas A&M University 2005)
   - Alberto Valdes-Garcia [顶会6/顶刊6] — 曾任职于 IBM T. J. Watson 研究中心，研究硅基毫米波系统与低相噪锁相环，代表工作为 25GHz 线性化 VCO… (Texas A&M University 2006)
@@ -1668,7 +1661,7 @@ Edwin R. Lewis
   - Nasser A. Farahbakhsh (University of California, Berkeley 1982)
   - Richard A. Baird (University of California, Berkeley 1982)
   - Bruce R. Parnas (University of California, Berkeley 1992)
-  - Bennett H. Bonham (University of California, Berkeley 1994)
+  - Bennett H. Bonham — 图内师承记录显示师从Edwin R. Lewis（University of California, Berkeley，199… (University of California, Berkeley 1994)
   - Gregory J. Wolodkin (University of California, Berkeley 1996)
 Eli Yablonovitch
   - Matteo Staffaroni (University of California, Berkeley 2011)
@@ -1701,7 +1694,43 @@ Eric A. M. Klumperink [顶会4/顶刊16] — 特文特大学集成电路设计�
   - Joep Zanen [顶会0/顶刊2] — 与 Bram Nauta 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路。 (University of Twente 2023) [co-advised]
   - Vijaya Purushothaman — 特温特大学博士（2024），论文研究面向物联网的抗干扰 CMOS 接收机与低功耗高线性射频前端。 (University of Twente 2024) [co-advised]
 Eric Brewer — UC Berkeley 计算机科学荣休教授、Google 基础设施副总裁，研究互联网系统、可扩展服务器、传感器网络及面向发展中…
+  - Armando Fox — 图内师承记录显示指导过 10 名学生（学位机构包括University of California, Berkeley；现职机… (University of California, Berkeley 1998)
+    - Peter Bodik (University of California, Berkeley 2010)
+    - Wei Xu (University of California, Berkeley 2010)
+    - Shoaib Ashraf Kamil (University of California, Berkeley 2012)
+    - Michael Armbrust (University of California, Berkeley 2013)
+    - Beth Trushkowsky — 图内师承记录显示师从Armando Fox（University of California, Berkeley，2014 年… (University of California, Berkeley 2014)
+    - Erin Carson (University of California, Berkeley 2015)
+    - Kristal Curtis (University of California, Berkeley 2015)
+    - Kristin Stephens-Martinez (University of California, Berkeley 2017)
+    - Michael Driscoll (University of California, Berkeley 2018)
+    - Nathaniel Weinman (University of California, Berkeley 2022)
+  - David A. Wagner (University of California, Berkeley 2000)
+  - Ian A. Goldberg (University of California, Berkeley 2000)
+  - Steven D. Gribble (University of California, Berkeley 2000)
+  - Yatin D. Chawathe (University of California, Berkeley 2000)
+  - Yen-Yang M. Chen (University of California, Berkeley 2004)
+  - Barbara Ann Hohlt (University of California, Berkeley 2005)
+  - Nikita Borisov (University of California, Berkeley 2005)
+  - 周锋 (Feng Zhou) — 1999年获复旦大学固体电子学博士后留校，曾任AUTO-ID Center China技术主任，领导RFID芯片与系统研究组，… (University of California, Berkeley 2007)
+  - Michael Demmer (University of California, Berkeley 2008)
+  - Sergiu Nedevschi (University of California, Berkeley 2008)
+  - Bowei Du (University of California, Berkeley 2009)
+  - Rabin Krushnachandra Patra (University of California, Berkeley 2009)
+  - Russell C Sears (University of California, Berkeley 2009)
+  - Sonesh Surana (University of California, Berkeley 2009)
+  - Bill McCloskey (University of California, Berkeley 2010)
+  - Richard Edward Honicky (University of California, Berkeley 2010)
+  - Zachary Ryan Anderson (University of California, Berkeley 2010)
+  - Kurtis Heimerl (University of California, Berkeley 2013)
+  - Barret Rhoden (University of California, Berkeley 2014)
   - Achintya Madduri — 图内师承记录显示师从Eric Brewer（University of California, Berkeley，2015 年… (University of California, Berkeley 2015) [co-advised]
+  - Kevin Klues (University of California, Berkeley 2015)
+  - Yahel Ben David (University of California, Berkeley 2015)
+  - Yu Zhu [顶会3/顶刊2] — 与 Guohao Dai 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括数字电路与 EDA、传感器接口与基… (University of California, Berkeley 2017)
+  - Jordan Freitas (University of California, Berkeley 2019)
+  - Shaddi Hasan (University of California, Berkeley 2019)
+  - Noah Klugman (University of California, Berkeley 2021)
 Eric Pop [顶会7/顶刊5] — 斯坦福大学电气工程系教授（兼材料科学与工程），研究电子学、纳米材料与能源交叉领域，方向包括节能晶体管、存储与集成电路，以及石墨…
   - Zhun-Yong Ong (University of Illinois at Urbana-Champaign 2011)
   - Albert Liao — 图内师承记录显示师从Eric Pop（University of Illinois at Urbana-Champaign，2… (University of Illinois at Urbana-Champaign 2012)
@@ -1729,7 +1758,7 @@ Eric Pop [顶会7/顶刊5] — 斯坦福大学电气工程系教授（兼材料�
   - Connor McClellan (Stanford University 2021)
   - Kirstin Schauble [顶会1/顶刊0] — 与 Eric Pop 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括半导体器件。 (Stanford University 2022)
   - Victoria Chen — 与 Alwin Daus 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括半导体器件。 (Stanford University 2022)
-  - Asir I. Khan (Stanford University 2023)
+  - Asir I. Khan — 图内师承记录显示师从Eric Pop（Stanford University，2023 年，博士学位记录）（现职机构与头衔未核… (Stanford University 2023)
   - Connor Bailey (Stanford University 2023)
   - Marc Jaikissoon [顶会0/顶刊1] — 与 Eric Pop 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括半导体器件。 (Stanford University 2023)
   - Michelle E. Chen — 与 Asir Intisar Khan 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括半导体器件。 (Stanford University 2023)
@@ -1755,13 +1784,13 @@ Ernest S. Kuh
   - Yen-Long Kuo (University of California, Berkeley 1966)
   - Yum Tong Chan (University of California, Berkeley 1966)
   - Ranendra N. Biswas (University of California, Berkeley 1967)
-  - Bill Rothfarb (University of California, Berkeley 1968)
+  - Bill Rothfarb — 图内师承记录显示师从Ernest S. Kuh（University of California, Berkeley，1968… (University of California, Berkeley 1968)
   - Hikmat A. Abed (University of California, Berkeley 1970)
   - Ibrahim N. Hajj (University of California, Berkeley 1970)
   - Theodor K. Breuning (University of California, Berkeley 1972)
   - Lap-Kit Cheung (University of California, Berkeley 1973)
   - Ming-Jeh Chien (University of California, Berkeley 1975)
-  - Benjamin S.-M. Ting (University of California, Berkeley 1976)
+  - Benjamin S.-M. Ting — 图内师承记录显示师从Ernest S. Kuh（University of California, Berkeley，1976… (University of California, Berkeley 1976)
   - Chi-Ping Hsu (University of California, Berkeley 1983)
   - Nang-Ping Chen (University of California, Berkeley 1983)
   - Chung-Kuan Cheng [顶会8/顶刊7] — 与 Andrew B. Kahng 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括数字电路与 EDA。 (University of California, Berkeley 1984)
@@ -1821,7 +1850,7 @@ Eugene Wong
     - Tina Han-Ting Wong (University of California, Berkeley 2000)
     - Chen-Nee Chuah (University of California, Berkeley 2001)
     - Jiahe Helen Wang (University of California, Berkeley 2001)
-    - Bhaskaran Raman (University of California, Berkeley 2002)
+    - Bhaskaran Raman — 图内师承记录显示师从Randy H. Katz（University of California, Berkeley，2002… (University of California, Berkeley 2002)
     - Todd D. Hodes (University of California, Berkeley 2002)
     - Jimmy Ssu-Ging Shih (University of California, Berkeley 2003)
     - Yan Chen [顶会1/顶刊2] — 与 Gaofeng Jin 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。图内论文署名机构包括 Zhejiang Un… (University of California, Berkeley 2003)
@@ -1969,7 +1998,7 @@ Gabriel Rebeiz [顶会17/顶刊43] — 加州大学圣迭戈分校电气与计�
   - Omar El-Aassar [顶会0/顶刊1] — UCSD 2020 年博士（导师 Gabriel Rebeiz），获 2020 最佳学位论文奖，研究相控阵。 (UC San Diego 2020)
   - Gökhan Gültepe [顶会0/顶刊6] — 与 Gabriel Rebeiz 等合作的论文作者（图内合著聚类，现职机构与头衔未核），研究相控阵与波束成形、收发机、滤波/混… (University of California, San Diego 2021)
   - Kevin Kai Wei Low [顶会0/顶刊3] — 与 Gabriel Rebeiz 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路。 (University of California, San Diego 2021)
-  - Zhe Zhang [顶会0/顶刊4] — 与 Gabriel Rebeiz 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路。 (University of California, San Diego 2021)
+  - Zhe Zhang [顶会1/顶刊4] — 与 Gabriel Rebeiz 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路。 (University of California, San Diego 2021)
   - Oguz Kazan [顶会2/顶刊3] — 与 Gabriel Rebeiz 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路。 (University of California, San Diego 2022)
   - Amr Ahmed [顶会7/顶刊6] — 佐治亚理工学院电气与计算机工程学院研究者，研究毫米波接收机与无源混频器优先接收前端。 (University of California, San Diego 2023)
   - 胡兆鑫 (Zhaoxin Hu) [顶会2/顶刊5] — 与 Gabriel Rebeiz 等合作的论文作者（图内合著聚类，现职机构与头衔未核），研究相控阵与波束成形、收发机、压控振荡… (University of California, San Diego 2023)
@@ -1997,7 +2026,7 @@ George L. Turin
   - Mohammad A. Kamil (University of California, Berkeley 1981)
   - Christopher Flores (University of California, Berkeley 1983)
   - Chia-Chi Huang (University of California, Berkeley 1984)
-  - Audrey M. Viterbi (University of California, Berkeley 1985)
+  - Audrey M. Viterbi — 图内师承记录显示师从George L. Turin（University of California, Berkeley，19… (University of California, Berkeley 1985)
   - Tarek Makansi (University of California, Berkeley 1985)
   - Vijaya R. R. Kolavennu (University of California, Berkeley 1987)
   - Stuart Sechrest (University of California, Berkeley 1988)
@@ -2070,7 +2099,7 @@ Gerhard Klimeck — 普渡大学电气工程系 Elmore 讲席教授、计算纳�
   - Yuan Zhang (Stanford University 2008)
   - Deji Akinwande (Stanford University 2009)
   - Albert Lin — 图内师承记录显示师从H.-S. Philip Wong（Stanford University，2010 年，博士学位记录）（… (Stanford University 2010)
-  - Lan Wei (Stanford University 2010)
+  - Lan Wei [顶会1/顶刊0] (Stanford University 2010)
   - Li-Wen Chang (Stanford University 2010)
   - Saeroonter Oh (Stanford University 2010)
   - SangBum Kim (Stanford University 2010)
@@ -2221,7 +2250,7 @@ Ian Galton [顶会4/顶刊16] — 加州大学圣迭戈分校电气工程教授�
     - Shi Bu [顶会2/顶刊3] — 射频集成电路设计者，加州大学洛杉矶分校博士（2021，导师 Sudhakar Pamarti），研究周期时变 filterin… (University of California, Los Angeles 2021)
   - Sheng Ye (University of California, San Diego 2003)
   - Eric Siragusa (University of California, San Diego 2004)
-  - Ashok Swaminathan (University of California, San Diego 2006)
+  - Ashok Swaminathan — 图内师承记录显示师从Ian Galton（University of California, San Diego，2006 年… (University of California, San Diego 2006)
   - Kok Lim Chan (University of California, San Diego 2007)
   - Andrea Panigada [顶会0/顶刊1] — 与 Ian Galton 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括模数/数模转换器。 (University of California, San Diego 2009)
   - Kevin Jia-Nong Wang (University of California, San Diego 2010)
@@ -2247,7 +2276,7 @@ Ioannis Kymissis — 哥伦比亚大学电气工程Kenneth Brayer讲席教授。
   - Kshitij Yadav (Columbia University 2012) [co-advised]
 Ion Stoica [顶会1/顶刊0] — 与 Albert Ou 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括数字电路与 EDA。
   - Sylvia P. Ratnasamy (University of California, Berkeley 2002)
-  - Boon Thau Loo (University of California, Berkeley 2006)
+  - Boon Thau Loo — 图内师承记录显示师从Ion Stoica（University of California, Berkeley，2006 年，… (University of California, Berkeley 2006)
   - Dennis Michael Geels (University of California, Berkeley 2006)
   - Ananth Rao — 图内师承记录显示师从Ion Stoica（University of California, Berkeley，2007 年，… (University of California, Berkeley 2007)
   - Karthik Kalambur Lakshminarayanan (University of California, Berkeley 2007)
@@ -2292,7 +2321,7 @@ Ion Stoica [顶会1/顶刊0] — 与 Albert Ou 等合作的论文作者（图内
   - Michael Luo (University of California, Berkeley 2025)
   - Peter Schafhalter (University of California, Berkeley 2025)
   - Woosuk Kwon (University of California, Berkeley 2025)
-  - Audrey Cheng (University of California, Berkeley 2026)
+  - Audrey Cheng — 图内师承记录显示师从Ion Stoica（University of California, Berkeley，2026 年，… (University of California, Berkeley 2026)
   - Gur-Eyal Sela (University of California, Berkeley 2026)
   - Simon Mo (University of California, Berkeley 2026)
   - Vinamra Benara (University of California, Berkeley 2026)
@@ -2372,10 +2401,10 @@ James Kerr Roberge — MIT 电气工程教授（1967年起任教，1976年晋升
     - Ali Hajimiri [顶会6/顶刊10] — 加州理工学院 Bren 教授（电气工程与医学工程）、空间太阳能项目联合主任，研究毫米波/太赫兹硅基集成电路、CMOS 功率放大… (Stanford University 1999)
       - Donhee Ham [顶会1/顶刊0] — 与 Kyoungho Woo 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括Hybrid PLL。 (California Institute of Technology 2002)
       - Hui Wu [顶会11/顶刊1] — 与 Jie Yang 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路、数字电路与 ED… (California Institute of Technology 2003)
-      - Hossein Hashemi [顶会2/顶刊0] — 与 Ce Yang 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括EOPLL、射频收发机与射频电路。 (California Institute of Technology 2004)
+      - Hossein Hashemi [顶会2/顶刊1] — 与 Ce Yang 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括EOPLL、射频收发机与射频电路。 (California Institute of Technology 2004)
       - Roberto Aparicio Joo (California Institute of Technology 2004)
       - Christopher John White (California Institute of Technology 2005)
-      - Behnam Analui (California Institute of Technology 2006)
+      - Behnam Analui — 图内师承记录显示师从Ali Hajimiri（California Institute of Technology，2006 … (California Institute of Technology 2006)
       - James Franklin Buckwalter (California Institute of Technology 2006)
       - Xiang Guan (California Institute of Technology 2006)
       - Abbas Komijani — 图内师承记录显示师从Ali Hajimiri（California Institute of Technology，2007 … (California Institute of Technology 2007)
@@ -2400,7 +2429,7 @@ James Kerr Roberge — MIT 电气工程教授（1967年起任教，1976年晋升
         - Bahareh Hadidian [顶会2/顶刊3] — 与 Ehsan Afshari 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路、有线/… (University of Michigan 2024)
         - Morteza Fayazi [顶会3/顶刊6] — 与 Ronald Dreslinski 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括数字 SoC 与处理… (University of Michigan 2024) [co-advised]
         - Aditya Varma Muppala [顶会0/顶刊2] — 与 Ehsan Afshari 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路。 (University of Michigan 2025)
-        - Aysu Akbari (University of Michigan 2026) [ms]
+        - Aysu Akbari — 图内师承记录显示师从Ehsan Afshari（University of Michigan，2026 年，硕士学位记录）（现… (University of Michigan 2026) [ms]
         - Hamad Alotaibi [顶会0/顶刊1] — 与 Aditya Varma Muppala 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射… (University of Michigan 2026)
         - Jim Gruber (University of Michigan 2026)
         - 韩若楠 (Ruonan Han) [顶会19/顶刊13] — Ruonan Han 是麻省理工学院电气工程与计算机科学系教授，研究微电子电路与系统，致力于桥接微波与红外之间的太赫兹频段。 (Cornell University)
@@ -2443,17 +2472,17 @@ James Kerr Roberge — MIT 电气工程教授（1967年起任教，1976年晋升
       - Amirreza Safaripour Tabbalvandani — 图内师承记录显示师从Ali Hajimiri（California Institute of Technology，2017 … (California Institute of Technology 2017)
       - Constantine Sideris (California Institute of Technology 2017)
       - Behrooz Abiri [顶会0/顶刊1] — 与 Ali Hajimiri 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括电源管理与功率电路。 (California Institute of Technology 2018)
-      - Brian Daffern Hong (California Institute of Technology 2019)
+      - Brian Daffern Hong — 图内师承记录显示师从Ali Hajimiri（California Institute of Technology，2019 … (California Institute of Technology 2019)
       - Aroutin Khachaturian — 图内师承记录显示师从Ali Hajimiri（California Institute of Technology，2021 … (California Institute of Technology 2021)
       - Matan Gal-Katziri [顶会2/顶刊2] — 与 Ali Hajimiri 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路、CPPL… (California Institute of Technology 2021)
       - Seyed Mohammadreza Fatemi (California Institute of Technology 2021)
-      - Austin Covey Fikes (California Institute of Technology 2022)
+      - Austin Covey Fikes — 图内师承记录显示师从Ali Hajimiri（California Institute of Technology，2022 … (California Institute of Technology 2022)
       - David Elliott Williams (California Institute of Technology 2022)
       - Parham Porsandeh Khial [顶会1/顶刊2] — 与 Ali Hajimiri 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路。 (California Institute of Technology 2022)
       - Craig Edward Ives (California Institute of Technology 2024)
       - Ailec Wu — 图内师承记录显示师从Ali Hajimiri（California Institute of Technology，2026 … (California Institute of Technology 2026)
       - Alex Eben Ayling — 图内师承记录显示师从Ali Hajimiri（California Institute of Technology，2026 … (California Institute of Technology 2026)
-      - Baris Volkan Gurses (California Institute of Technology 2026)
+      - Baris Volkan Gurses — 图内师承记录显示师从Ali Hajimiri（California Institute of Technology，2026 … (California Institute of Technology 2026)
       - Oren Simon Mizrahi (California Institute of Technology 2026)
       - Samir Vahdat Nooshabadi (California Institute of Technology 2026)
 拉贝艾（译） (Jan M. Rabaey) [顶会3/顶刊2] — 加州大学伯克利分校荣休教授、Berkeley 无线研究中心与 Ubiquitous SwarmLab 创始主任，研究先进无线系…
@@ -2545,7 +2574,7 @@ James Kerr Roberge — MIT 电气工程教授（1967年起任教，1976年晋升
     - Peng Yu [顶会1/顶刊0] — 与 Foster F. Dai 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括CPPLL。 (The University of Texas at Austin 2009)
     - Sean Xiaokang Shi (The University of Texas at Austin 2009)
     - Tony Quan (The University of Texas at Austin 2009) [ms]
-    - Ashutosh Chakraborty (The University of Texas at Austin 2010)
+    - Ashutosh Chakraborty — 图内师承记录显示师从David Z. Pan（The University of Texas at Austin，2010 年… (The University of Texas at Austin 2010)
     - Kun Yuan (The University of Texas at Austin 2010)
     - Duo Ding (The University of Texas at Austin 2011)
     - Jae-seok Yang (The University of Texas at Austin 2011)
@@ -2621,7 +2650,7 @@ James Kerr Roberge — MIT 电气工程教授（1967年起任教，1976年晋升
     - Taigon Song [顶会0/顶刊1] — 与 Heein Yoon 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括振荡器。 (Georgia Institute of Technology 2015)
     - Yarui Peng [顶会1/顶刊0] — 与 MD Arafat Kabir 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括模拟与混合信号电路。 (Georgia Institute of Technology 2016)
     - Sandeep Samal (Georgia Institute of Technology 2017)
-    - Bon Woong Ku (Georgia Institute of Technology 2018)
+    - Bon Woong Ku — 图内师承记录显示师从Sung Kyu Lim（Georgia Institute of Technology，2018 年，博… (Georgia Institute of Technology 2018)
     - Kyungwook Chang [顶会0/顶刊4] — 与 Sung Kyu Lim 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括数字电路与 EDA。 (Georgia Institute of Technology 2018)
     - Rakesh Perumal (Georgia Institute of Technology 2018) [ms]
     - Anthony Agnesina [顶会1/顶刊4] — 与 Sung Kyu Lim 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括数字电路与 EDA。 (Georgia Institute of Technology 2022)
@@ -2655,7 +2684,7 @@ James Kerr Roberge — MIT 电气工程教授（1967年起任教，1976年晋升
     - Chen-Hsuan Lin (University of Illinois at Urbana-Champaign 2018)
     - Di He (University of Illinois at Urbana-Champaign 2019)
     - Yi Liang (University of Illinois at Urbana-Champaign 2019)
-    - Ashutosh Dhar (University of Illinois at Urbana-Champaign 2021)
+    - Ashutosh Dhar — 图内师承记录显示师从Deming Chen（University of Illinois at Urbana-Champaig… (University of Illinois at Urbana-Champaign 2021)
     - Sitao Huang [顶会1/顶刊0] — 与 Aayush Ankit 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括数字电路与 EDA。 (University of Illinois at Urbana-Champaign 2021) [co-advised]
     - Xiaofan Zhang [顶会4/顶刊3] — 与 Deming Chen 等合作的论文作者（图内合著聚类，现职机构与头衔未核），研究AI 加速与处理器、EDA 与 FPGA… (University of Illinois at Urbana-Champaign 2022)
     - Xinheng Liu [顶会1/顶刊0] — 与 Deming Chen 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括数字电路与 EDA。 (University of Illinois at Urbana-Champaign 2022)
@@ -2683,7 +2712,7 @@ James Kerr Roberge — MIT 电气工程教授（1967年起任教，1976年晋升
   - Hui Huang (University of California, Los Angeles 2014)
   - Mo Xu (University of California, Los Angeles 2014) [ms]
   - Sen Li (University of California, Los Angeles 2014) [ms]
-  - Bingjun Xiao (University of California, Los Angeles 2015)
+  - Bingjun Xiao — 图内师承记录显示师从Jason Cong（University of California, Los Angeles，2015… (University of California, Los Angeles 2015)
   - Di Wu [顶会3/顶刊2] — 与 Albert Lee 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括数字电路与 EDA、半导体器件、振… (University of California, Los Angeles 2017)
   - Muhuan Huang (University of California, Los Angeles 2017)
   - Peng Wei (University of California, Los Angeles 2018)
@@ -2725,7 +2754,7 @@ Jeffrey Bokor
   - Yu-Chih Tseng (University of California, Berkeley 2009)
   - Cheuk Chi Lo (University of California, Berkeley 2011)
   - David Carlton (University of California, Berkeley 2012)
-  - Brian Lambson (University of California, Berkeley 2013)
+  - Brian Lambson — 图内师承记录显示师从Jeffrey Bokor（University of California, Berkeley，2013… (University of California, Berkeley 2013)
   - Zheng Gu (University of California, Berkeley 2014)
   - Akshay Pattabi — 图内师承记录显示师从Jeffrey Bokor（University of California, Berkeley，2020… (University of California, Berkeley 2020)
   - Juan Llinas (University of California, Berkeley 2020)
@@ -2739,11 +2768,11 @@ Jeffrey Fessler
 Jerome A. Feldman
   - Terrance P. Regier (University of California, Berkeley 1992)
   - Andreas Stolcke — 图内师承记录显示师从Jerome A. Feldman（University of California, Berkeley，… (University of California, Berkeley 1994)
-  - Benedict A. Gomes (University of California, Berkeley 1997)
+  - Benedict A. Gomes — 图内师承记录显示师从Jerome A. Feldman（University of California, Berkeley，… (University of California, Berkeley 1997)
   - David P. Stoutamire (University of California, Berkeley 1997)
   - David R. Bailey (University of California, Berkeley 1997)
   - Srinivas S. Narayanan (University of California, Berkeley 1997)
-  - Boris Weissman (University of California, Berkeley 1998)
+  - Boris Weissman — 图内师承记录显示师从Jerome A. Feldman（University of California, Berkeley，… (University of California, Berkeley 1998)
   - Christoph Bregler (University of California, Berkeley 1998)
   - John C. Wendelken (University of California, Berkeley 2003)
   - Eva H. Mok (University of California, Berkeley 2008)
@@ -2753,19 +2782,19 @@ Jerome A. Feldman
   - Steve Sinha (University of California, Berkeley 2008)
   - Leon Rubin Barrett (University of California, Berkeley 2010)
 Jerome R. Singer
-  - Amnon Yariv (University of California, Berkeley 1959)
+  - Amnon Yariv — 图内师承记录显示师从Jerome R. Singer（University of California, Berkeley，1… (University of California, Berkeley 1959)
   - James C. Kemp (University of California, Berkeley 1960)
   - Leslie K. Wanlass (University of California, Berkeley 1961)
   - Joseph Wakabayashi (University of California, Berkeley 1962)
   - Istvan Gorog (University of California, Berkeley 1964)
-  - Alan S. Pine (University of California, Berkeley 1965)
+  - Alan S. Pine — 图内师承记录显示师从Jerome R. Singer（University of California, Berkeley，1… (University of California, Berkeley 1965)
   - Lawrence H. C. Lin (University of California, Berkeley 1965)
   - Oliver C. Morse III (University of California, Berkeley 1970)
   - Thomas P. Grover (University of California, Berkeley 1971)
-  - Benjamin Zee (University of California, Berkeley 1977)
+  - Benjamin Zee — 图内师承记录显示师从Jerome R. Singer（University of California, Berkeley，1… (University of California, Berkeley 1977)
   - Joseph A. Murphy-Boesch (University of California, Berkeley 1979)
   - Joel Libove (University of California, Berkeley 1981)
-  - An H. Nguyen (University of California, Berkeley 1993)
+  - An H. Nguyen — 图内师承记录显示师从Jerome R. Singer（University of California, Berkeley，1… (University of California, Berkeley 1993)
 Jesús A. del Alamo — 麻省理工学院电气工程与计算机科学系 Donner 教授，研究 III-V 化合物半导体场效应晶体管的物理、技术、建模与可靠性，…
   - Roxann Broughton-Blanchard (Massachusetts Institute of Technology 2000)
   - James Fiorenza (Massachusetts Institute of Technology 2002)
@@ -2829,7 +2858,7 @@ Jitendra Malik
     - Spencer Kent (University of California, Berkeley 2020)
     - Taesung Park (University of California, Berkeley 2021)
     - Allan Jabri — 图内师承记录显示师从Alexei A. Efros（University of California, Berkeley，20… (University of California, Berkeley 2023)
-    - Bill Peebles (University of California, Berkeley 2023)
+    - Bill Peebles — 图内师承记录显示师从Alexei A. Efros（University of California, Berkeley，20… (University of California, Berkeley 2023)
     - Tim Brooks (University of California, Berkeley 2023)
     - Yu Sun (University of California, Berkeley 2023)
     - Dave Epstein (University of California, Berkeley 2024)
@@ -2845,13 +2874,13 @@ Jitendra Malik
   - Ryan White (University of California, Berkeley 2007)
   - Tamara Lee Berg (University of California, Berkeley 2007)
   - Michael Randolph Maire (University of California, Berkeley 2009)
-  - Ashley Michelle Eden (University of California, Berkeley 2010)
-  - Benjamin Jackson Culpepper (University of California, Berkeley 2011)
+  - Ashley Michelle Eden — 图内师承记录显示师从Jitendra Malik（University of California, Berkeley，201… (University of California, Berkeley 2010)
+  - Benjamin Jackson Culpepper — 图内师承记录显示师从Jitendra Malik（University of California, Berkeley，201… (University of California, Berkeley 2011)
   - Lubomir Bourdev (University of California, Berkeley 2011)
   - Subhransu Maji (University of California, Berkeley 2011)
   - Chunhui Gu (University of California, Berkeley 2012)
   - Jonathan Barron (University of California, Berkeley 2013)
-  - Bharath Hariharan (University of California, Berkeley 2015)
+  - Bharath Hariharan — 图内师承记录显示师从Jitendra Malik（University of California, Berkeley，201… (University of California, Berkeley 2015)
   - Michael Tao (University of California, Berkeley 2015)
   - Georgia Gkioxari (University of California, Berkeley 2016)
   - Abhishek Kar — 图内师承记录显示师从Jitendra Malik（University of California, Berkeley，201… (University of California, Berkeley 2017)
@@ -2885,7 +2914,7 @@ John Charles Wright [顶会6/顶刊2] — 图内记录显示其学生学位机�
 John D. Cressler [顶会0/顶刊17] — 佐治亚理工学院 ECE 系 Regents 教授、Schlumberger 讲席教授，研究硅基带隙工程微电子器件与电路，方向包…
   - Alvin Joseph — 图内师承记录显示师从John D. Cressler（Auburn University，1996 年，博士学位记录）（现职机… (Auburn University 1996)
   - David Richey (Auburn University 1996)
-  - Bill Ansley (Auburn University 1998)
+  - Bill Ansley — 图内师承记录显示师从John D. Cressler（Auburn University，1998 年，博士学位记录）（现职机… (Auburn University 1998)
   - Suraj Mathew (Auburn University 1999)
   - David Sheridan (Auburn University 2000)
   - Ying Li (Georgia Institute of Technology 2004)
@@ -2897,7 +2926,7 @@ John D. Cressler [顶会0/顶刊17] — 佐治亚理工学院 ECE 系 Regents �
   - Jon Comeau (Georgia Institute of Technology 2006)
   - Lance Kuo (Georgia Institute of Technology 2006)
   - Tianbing Chen (Georgia Institute of Technology 2006)
-  - Bhaskar Banerjee (Georgia Institute of Technology 2007) [co-advised]
+  - Bhaskar Banerjee — 图内师承记录显示师从John D. Cressler（Georgia Institute of Technology，2007… (Georgia Institute of Technology 2007) [co-advised]
   - Chendong Zhu (Georgia Institute of Technology 2007)
   - Ramkumar Krithivasan (Georgia Institute of Technology 2007)
   - Yuan Lu (Georgia Institute of Technology 2007)
@@ -2971,7 +3000,7 @@ John F. Canny
   - Ioannis Z. Emiris (University of California, Berkeley 1994)
   - Aaron S. Wallack — 图内师承记录显示师从John F. Canny（University of California, Berkeley，1995… (University of California, Berkeley 1995)
   - Archibald L. Cobbs — 图内师承记录显示师从John F. Canny（University of California, Berkeley，1995… (University of California, Berkeley 1995)
-  - Ashutosh G. Rege (University of California, Berkeley 1996)
+  - Ashutosh G. Rege — 图内师承记录显示师从John F. Canny（University of California, Berkeley，1996… (University of California, Berkeley 1996)
   - Brian V. Mirtich (University of California, Berkeley 1996)
   - Paul B. Horton II (University of California, Berkeley 1997)
   - Dan S. Reznik (University of California, Berkeley 2000)
@@ -2995,7 +3024,7 @@ John F. Canny
   - Anuj Tewari — 图内师承记录显示师从John F. Canny（University of California, Berkeley，2013… (University of California, Berkeley 2013)
   - Huasha Zhao (University of California, Berkeley 2014)
   - Pablo Paredes (University of California, Berkeley 2015)
-  - Biye Jiang (University of California, Berkeley 2018)
+  - Biye Jiang — 图内师承记录显示师从John F. Canny（University of California, Berkeley，2018… (University of California, Berkeley 2018)
   - Jinkyu Kim (University of California, Berkeley 2019)
   - Daniel Seita (University of California, Berkeley 2021)
   - Philippe Laban (University of California, Berkeley 2021)
@@ -3015,14 +3044,67 @@ John Papapolymerou — 曾任佐治亚理工学院电气与计算机工程副教
   - Dane Thompson (Georgia Institute of Technology 2006) [co-advised]
   - Kongpop U-yen (Georgia Institute of Technology 2006) [co-advised]
   - Symeon Nikolaou (Georgia Institute of Technology 2007) [co-advised]
-  - Bo Pan (Georgia Institute of Technology 2008) [co-advised]
+  - Bo Pan — 图内师承记录显示师从John Papapolymerou（Georgia Institute of Technology，20… (Georgia Institute of Technology 2008) [co-advised]
 John R. Whinnery — 加州大学伯克利分校电气工程教授、荣休教授（1916–2009），曾任工程学院院长，2009年2月1日逝世。研究领域为电磁学与通…
+  - Sriramamurti V. Yadavalli (University of California, Berkeley 1953)
+  - Malcolm R. Currie (University of California, Berkeley 1954)
+  - Wilbur H. Watson (University of California, Berkeley 1957)
+  - William M. Mueller (University of California, Berkeley 1958)
+  - Armand Staprans (University of California, Berkeley 1959)
+  - Glenn A. Gray (University of California, Berkeley 1959)
+  - Howard R. Jory (University of California, Berkeley 1960)
+  - Robert L. Hess (University of California, Berkeley 1960)
+  - Theodore Van Duzer (University of California, Berkeley 1961)
+    - Johan W. Klüver (University of California, Berkeley 1957)
+    - Akio Sasaki — 图内师承记录显示师从Theodore Van Duzer（University of California, Berkeley… (University of California, Berkeley 1966)
+    - Niladri R. Mantena (University of California, Berkeley 1966)
+    - Rangaiya A. Rao (University of California, Berkeley 1966)
+    - Raymond Y.-C. Ho (University of California, Berkeley 1967)
+    - Mark A. Meyer (University of California, Berkeley 1968)
+    - Kenneth P. Weller (University of California, Berkeley 1969)
+    - John Y. W. Seto (University of California, Berkeley 1972)
+    - Franz Auracher (University of California, Berkeley 1973)
+    - James S. Greeneich (University of California, Berkeley 1973)
+    - Chiang-Liang Huang (University of California, Berkeley 1975)
+    - Wing Y. Lum (University of California, Berkeley 1975)
+    - Hugo W.-K. Chan (University of California, Berkeley 1977)
+    - Ilesanmi Adesida (University of California, Berkeley 1979)
+    - J. Maah-Sango (University of California, Berkeley 1981)
+    - Chi-Yung Fu (University of California, Berkeley 1983)
+    - John W. Spargo (University of California, Berkeley 1983)
+    - Sang Hoo Dhong (University of California, Berkeley 1983)
+    - Karen E. Irwin (University of California, Berkeley 1984)
+    - Norman F. Raley (University of California, Berkeley 1984)
+    - Richard C. Ruby [顶会5/顶刊2] — Avago/Broadcom Fellow，研究薄膜体声波谐振器（FBAR）滤波器与射频前端，方向含FBAR振荡器和低能量发射… (University of California, Berkeley 1984)
+    - David A. Petersen (University of California, Berkeley 1989)
+    - David K. Chin (University of California, Berkeley 1990)
+    - Guo C. Liang (University of California, Berkeley 1990)
+    - Vallath Nandakumar (University of California, Berkeley 1990)
+    - Emerson S. Fang [顶会2/顶刊0] — 在图内以32-nm SOI数字锁相环与45-nm SOI双锁相环处理器时钟论文出现，研究方向包括bang-bang锁相环与电荷… (University of California, Berkeley 1991)
+    - David A. Feld (University of California, Berkeley 1993)
+    - Jay E. Fleischman (University of California, Berkeley 1993)
+    - Hong Xiao (University of California, Berkeley 1994)
+    - Howard C. Luong [顶会24/顶刊12] — 香港科技大学电子及计算机工程学系教授，研究射频与模拟集成电路及无线系统，代表方向包括低压射频 CMOS 频率综合器与全数字锁相… (University of California, Berkeley 1994)
+    - Uttam S. Ghoshal (University of California, Berkeley 1995)
+    - Kishore V. Seendripu (University of California, Berkeley 1996)
+    - Zhong Deng (University of California, Berkeley 1997)
+    - Paul J.-S. Hung (University of California, Berkeley 2005)
+    - Lizhen Zheng (University of California, Berkeley 2007)
+    - Qingguo Liu (University of California, Berkeley 2007)
+  - Martin A. Pollack (University of California, Berkeley 1963)
+  - Erich P. Ippen (University of California, Berkeley 1968)
+  - Gay W. Hong (University of California, Berkeley 1968)
+  - William M. Clark, Jr. (University of California, Berkeley 1968)
+  - Franklin W. Dabby (University of California, Berkeley 1969)
+  - Marvin B. Klein (University of California, Berkeley 1969)
+  - Ronald V. Schmidt (University of California, Berkeley 1971)
+  - Thomas A. DeTemple (University of California, Berkeley 1972)
   - 胡正明 (Chenming Hu) [顶会8/顶刊28] — 加州大学伯克利分校 EECS 系 TSMC 杰出荣休教授，研究微电子器件，代表方向包括 MOS 可靠性、BSIM 紧凑模型与 … (University of California, Berkeley 1973)
     - Clifford I. Drowley (University of California, Berkeley 1982)
     - Min-hwa Chi (University of California, Berkeley 1982)
     - Mong-Song Liang (University of California, Berkeley 1984)
     - Simon M.-K. Tam (University of California, Berkeley 1984)
-    - Bing J. Sheu (University of California, Berkeley 1985)
+    - Bing J. Sheu — 图内师承记录显示师从Chenming Hu（University of California, Berkeley，1985 年… (University of California, Berkeley 1985)
     - Kyle W. Terrill (University of California, Berkeley 1985)
     - Di-Son Kuo (University of California, Berkeley 1986)
     - Ih-Chin Chen (University of California, Berkeley 1986)
@@ -3051,7 +3133,7 @@ John R. Whinnery — 加州大学伯克利分校电气工程教授、荣休教�
     - Chih-chieh King (University of California, Berkeley 1996)
     - Hsing-Jen C. Wann (University of California, Berkeley 1996)
     - Robert H. Tu (University of California, Berkeley 1996)
-    - Bin Yu (University of California, Berkeley 1997)
+    - Bin Yu — 图内师承记录显示师从Chenming Hu（University of California, Berkeley，1997 年… (University of California, Berkeley 1997)
       - Reza Abbasi Asl (University of California, Berkeley 2018)
       - Raaz Dwivedi (University of California, Berkeley 2021)
       - Chandan Singh (University of California, Berkeley 2022)
@@ -3096,6 +3178,24 @@ John R. Whinnery — 加州大学伯克利分校电气工程教授、荣休教�
     - Yen-Kai Lin (University of California, Berkeley 2019)
     - Ming-Yen Kao [顶会0/顶刊4] — 与 Chenming Hu 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括半导体器件。 (University of California, Berkeley 2022)
     - 董建廷 (Chien-Ting Tung) [顶会0/顶刊7] — 加州大学伯克利分校电气工程与计算机科学系博士研究者，研究器件紧凑模型与NeuroSPICE。 (University of California, Berkeley 2025)
+  - Roderick E. Thorne (University of California, Berkeley 1973)
+  - Suachun Chang (University of California, Berkeley 1973)
+  - Youssef Kohanzadeh (University of California, Berkeley 1973)
+  - Leonard W. Braverman (University of California, Berkeley 1975)
+  - Omar Teschke (University of California, Berkeley 1975)
+  - Sang K. Sheem (University of California, Berkeley 1975)
+  - Shih Yuan Wang (University of California, Berkeley 1977)
+  - Young S. Kwon (University of California, Berkeley 1977)
+  - Mordehai Heiblum (University of California, Berkeley 1978)
+  - Etan Bourkoff (University of California, Berkeley 1979)
+  - John A. Buck (University of California, Berkeley 1982)
+  - Gnanalingam Arjavalingam (University of California, Berkeley 1983)
+  - Yihjye Twu (University of California, Berkeley 1985)
+  - Constance J.-H. Chang-Hasnain (University of California, Berkeley 1987)
+  - Ghulam Hasnain (University of California, Berkeley 1987)
+  - Homayoon Ansari (University of California, Berkeley 1988)
+  - Wei Hsin (University of California, Berkeley 1990)
+  - Xin Xin Wu (University of California, Berkeley 1993)
 John Wawrzynek — 加州大学伯克利分校 EECS 系教授、伯克利无线研究中心联合主任，研究计算机体系结构、可重构计算、无线系统以及集成电路与系统设…
   - Paul C. de Dood (University of California, Berkeley 1992)
   - Thorsten H. von Eicken (University of California, Berkeley 1993) [co-advised]
@@ -3108,7 +3208,7 @@ John Wawrzynek — 加州大学伯克利分校 EECS 系教授、伯克利无线�
     - Henry Cook (University of California, Berkeley 2016) [co-advised]
     - Scott Beamer (University of California, Berkeley 2016) [co-advised]
     - Yunsup Lee (University of California, Berkeley 2016)
-    - Ben Keller (University of California, Berkeley 2017) [co-advised]
+    - Ben Keller — 图内师承记录显示师从Borivoje Nikolic（University of California, Berkeley，2… (University of California, Berkeley 2017) [co-advised]
     - Martin Maas (University of California, Berkeley 2017) [co-advised]
     - Adam Izraelevitz [顶会1/顶刊0] — 与 Borivoje Nikolic 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括数字电路与 EDA。 (University of California, Berkeley 2019) [co-advised]
     - Donggyu Kim (University of California, Berkeley 2019) [co-advised]
@@ -3143,7 +3243,7 @@ John Wawrzynek — 加州大学伯克利分校 EECS 系教授、伯克利无线�
   - Joshua Adkins (University of California, Berkeley 2022) [co-advised]
   - Tan Nguyen (University of California, Berkeley 2023)
   - Yukio Miyasaka [顶会1/顶刊0] — 与 Aditya Lohana 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括数字电路与 EDA。 (University of California, Berkeley 2025)
-  - Arya Reais-Parsi (University of California, Berkeley 2026)
+  - Arya Reais-Parsi — 图内师承记录显示师从John Wawrzynek（University of California, Berkeley，202… (University of California, Berkeley 2026)
   - Josh Kang (University of California, Berkeley 2026)
 Jonathan Shewchuk
   - Ravikrishna B. Kolluri (University of California, Berkeley 2005)
@@ -3177,7 +3277,7 @@ Joseph M. Hellerstein
   - Megan C. Thomas (University of California, Berkeley 2003)
   - Amol V. Deshpande — 图内师承记录显示师从Joseph M. Hellerstein（University of California, Berke… (University of California, Berkeley 2004)
   - Mehul A. Shah (University of California, Berkeley 2004)
-  - Boon Thau Loo (University of California, Berkeley 2006)
+  - Boon Thau Loo — 图内师承记录显示师从Ion Stoica（University of California, Berkeley，2006 年，… (University of California, Berkeley 2006)
   - Frederick Ralph Reiss (University of California, Berkeley 2007)
   - Ryan Jay Huebsch (University of California, Berkeley 2008)
   - Alexandra Meliou — 图内师承记录显示师从Joseph M. Hellerstein（University of California, Berke… (University of California, Berkeley 2009)
@@ -3201,7 +3301,7 @@ Joseph T. Rahmeh
 Joy Laskar — AttoTude 联合创始人兼 CTO，曾任佐治亚理工学院 Schlumberger 讲席教授并创办 Georgia Elec…
   - Deukhyoun Heo [顶会0/顶刊1] — 与 Jong-Hoon Kim 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括CPPLL。 (Georgia Institute of Technology 2000)
   - Albert Sutono — 图内师承记录显示师从Joy Laskar（Georgia Institute of Technology，2001 年，博士学… (Georgia Institute of Technology 2001)
-  - Babak Matinpour (Georgia Institute of Technology 2001)
+  - Babak Matinpour — 图内师承记录显示师从Joy Laskar（Georgia Institute of Technology，2001 年，博士学… (Georgia Institute of Technology 2001)
   - Chang-Ho Lee (Georgia Institute of Technology 2001)
   - 陳怡然 (Yi-Jan Emery Chen) [顶会0/顶刊2] — 与 Chi-Hung Evelyn Wu 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括CPPLL、LTP… (Georgia Institute of Technology 2001)
   - Sudipto Chakraborty [顶会18/顶刊6] — IBM Watson研究中心低功耗电路设计负责人，曾在德州仪器从事汽车、无线、医疗与微控制器低功耗集成电路，研究方向含分数N频… (Georgia Institute of Technology 2002)
@@ -3244,7 +3344,7 @@ Kam Y. Lau
   - N.K. Shankaranarayanan (University of California, Berkeley 1992)
   - Petar K. Pepelijugoski (University of California, Berkeley 1993)
   - John B. Georges (University of California, Berkeley 1994)
-  - Bin Wu (University of California, Berkeley 1995)
+  - Bin Wu — 图内师承记录显示师从Kam Y. Lau（University of California, Berkeley，1995 年，… (University of California, Berkeley 1995)
   - Ta-Chung Wu (University of California, Berkeley 1995)
   - Dan Vassilovski (University of California, Berkeley 1996)
   - Lisa A. Buckman (University of California, Berkeley 1996)
@@ -3256,7 +3356,7 @@ Kam Y. Lau
   - Janice A. Hudgings (University of California, Berkeley 1999)
   - Jocelyn T. Nee (University of California, Berkeley 2001)
 Kameshwar Poolla
-  - Ashok A. Tikku (University of California, Berkeley 1994)
+  - Ashok A. Tikku — 图内师承记录显示师从Kameshwar Poolla（University of California, Berkeley，1… (University of California, Berkeley 1994)
   - Gregory J. Wolodkin (University of California, Berkeley 1996)
   - Sundeep Rangan (University of California, Berkeley 1997)
   - Mason L. Freed (University of California, Berkeley 2001)
@@ -3291,7 +3391,7 @@ Kannan Ramchandran
   - Nihar Shah (University of California, Berkeley 2017)
   - Dong Yin (University of California, Berkeley 2019)
   - Orhan Ocal (University of California, Berkeley 2020)
-  - Avishek Ghosh (University of California, Berkeley 2021)
+  - Avishek Ghosh — 图内师承记录显示师从Kannan Ramchandran（University of California, Berkeley… (University of California, Berkeley 2021)
   - Mohini Bariya (University of California, Berkeley 2021)
   - Vipul Gupta (University of California, Berkeley 2021)
   - Jichan Chung (University of California, Berkeley 2025)
@@ -3319,7 +3419,7 @@ Katherine A. Yelick
   - Michael Driscoll (University of California, Berkeley 2018)
   - Phitchaya Phothilimthana (University of California, Berkeley 2018)
   - Marquita Ellis (University of California, Berkeley 2020)
-  - Benjamin Brock (University of California, Berkeley 2022)
+  - Benjamin Brock — 图内师承记录显示师从Katherine A. Yelick（University of California, Berkele… (University of California, Berkeley 2022)
   - Giulia Guidi (University of California, Berkeley 2022)
   - Alok Tripathy — 图内师承记录显示师从Katherine A. Yelick（University of California, Berkele… (University of California, Berkeley 2025)
 Kaushik Roy [顶会21/顶刊9] — 普渡大学电子与计算机工程Edward G. Tiedemann Jr.杰出教授。研究方向包括AI算法与硬件、神经形态计算、低功…
@@ -3333,7 +3433,7 @@ Ken Goldberg
   - Michael Laskey (University of California, Berkeley 2018)
   - Sanjay Krishnan (University of California, Berkeley 2018)
   - Daniel Seita (University of California, Berkeley 2021)
-  - Ashwin Balakrishna (University of California, Berkeley 2022)
+  - Ashwin Balakrishna — 图内师承记录显示师从Ken Goldberg（University of California, Berkeley，2022 … (University of California, Berkeley 2022)
   - Brijen Thananjeyan (University of California, Berkeley 2022)
   - Michael Danielczuk (University of California, Berkeley 2022)
   - Ryan Hoque (University of California, Berkeley 2024)
@@ -3342,9 +3442,9 @@ Ken Goldberg
   - Alejandro Escontrela Dieguez — 图内师承记录显示师从Ken Goldberg（University of California, Berkeley，2026 … (University of California, Berkeley 2026)
   - Letian Fu (University of California, Berkeley 2026)
 岡田健一 (Kenichi Okada) [顶会69/顶刊40] — Institute of Science Tokyo 电气电子工程教授，研究毫米波/太赫兹 CMOS 无线收发机、数字 PLL…
-  - 邓伟 (Wei Deng) [顶会97/顶刊46] — 清华大学集成电路学院长聘副教授，曾在Apple从事射频与混合信号集成电路，研究射频、毫米波、太赫兹及混合信号电路与系统，代表方… (Tokyo Institute of Technology 2012)
+  - 邓伟 (Wei Deng) [顶会98/顶刊46] — 清华大学集成电路学院长聘副教授，曾在Apple从事射频与混合信号集成电路，研究射频、毫米波、太赫兹及混合信号电路与系统，代表方… (Tokyo Institute of Technology 2012)
   - 徐祖楽 (Zule Xu) [顶会11/顶刊6] — 徐祖楽为imec荷兰研究员，曾任东京大学系统设计实验室高级助理教授，研究时间数字转换器及其在分数N频率合成器与数字PLL中的应… (Tokyo Institute of Technology 2015) [co-advised]
-  - Teerachot Siriburanon [顶会29/顶刊22] — Teerachot Siriburanon 是都柏林大学学院助理教授，研究 CMOS 无线收发系统以及面向无线/有线通信的时钟… (Tokyo Institute of Technology 2016) [co-advised]
+  - Teerachot Siriburanon [顶会30/顶刊22] — Teerachot Siriburanon 是都柏林大学学院助理教授，研究 CMOS 无线收发系统以及面向无线/有线通信的时钟… (Tokyo Institute of Technology 2016) [co-advised]
     - 胡诣哲 (Yizhe Hu) [顶会15/顶刊11] — 中国科学技术大学特任教授、博士生导师，研究数字化射频与全数字锁相环，方向包括电荷域 ADPLL、相控阵与毫米波数字雷达。 (University College Dublin 2019) [co-advised]
   - Dongsheng Yang [顶会3/顶刊1] — 曾在东京工业大学从事可综合时钟生成电路研究，代表工作为自动布局布线的两级分数N注入锁定PLL，采用软注入技术实现片上时钟生成。 (Tokyo Institute of Technology 2017) [co-advised]
   - Korkut Kaan Tokgoz [顶会2/顶刊2] — Korkut Kaan Tokgoz 任职于东京工业大学，研究带流水线相位插值器的分数 N 亚采样锁相环与毫米波 CMOS 电… (Tokyo Institute of Technology 2018)
@@ -3387,7 +3487,7 @@ Klaas Bult — 现任 Ethernovia 荷兰总经理兼数据采集工程副总裁�
   - Ugur Sonmez (Delft University of Technology 2020) [co-advised]
   - Md Shakil Akter (Delft University of Technology 2021) [co-advised]
   - Rohan Sehgal (Delft University of Technology 2021) [co-advised]
-  - Bahman Yousefzadeh (Delft University of Technology 2024)
+  - Bahman Yousefzadeh — 图内师承记录显示师从Kofi A. A. Makinwa（Delft University of Technology，202… (Delft University of Technology 2024)
 Krishna C. Saraswat [顶会0/顶刊2] — 斯坦福大学工程学科Rickey/Nielsen荣休讲席教授，电气工程与材料科学与工程荣休教授。研究兴趣为面向纳米电子学与太阳能…
   - Tejas Krishnamohan (Stanford University 2006)
 张狂 (Kuang Zhang) — 哈尔滨工业大学电子与信息工程学院教授，研究电磁超构表面极化与波前调控，成果多次发表于Nature Communications。
@@ -3395,7 +3495,7 @@ Krishna C. Saraswat [顶会0/顶刊2] — 斯坦福大学工程学科Rickey/Niel
 Kunle Olukotun — 斯坦福大学电气工程与计算机科学系 Cadence Design 教授、Pervasive Parallel Lab 主任，是多…
   - Lance Stirling Hammond (Stanford University 2001)
   - Valeria Bertacco (Stanford University 2003)
-  - Brian David Carlstrom (Stanford University 2008) [co-advised]
+  - Brian David Carlstrom — 图内师承记录显示师从Kunle Olukotun（Stanford University，2008 年，共同指导记录）（现职机… (Stanford University 2008) [co-advised]
   - Woongki Baek (Stanford University 2010) [co-advised]
   - Chris De Sa (Stanford University 2017) [co-advised]
   - Olivia Hsu [顶会2/顶刊2] — 与 Akhilesh Balasingam 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频… (Stanford University 2026) [co-advised]
@@ -3412,7 +3512,7 @@ Kurt Keutzer [顶会1/顶刊0] — 与 Chenyu Wang 等合作的论文作者（�
   - Jike Chong (University of California, Berkeley 2010)
   - Bryan Catanzaro (University of California, Berkeley 2011)
   - Mark Murphy (University of California, Berkeley 2011) [co-advised]
-  - Bor-Yiing Su (University of California, Berkeley 2012)
+  - Bor-Yiing Su — 图内师承记录显示师从Kurt Keutzer（University of California, Berkeley，2012 … (University of California, Berkeley 2012)
   - Narayanan Sundaram (University of California, Berkeley 2012)
   - David Sheffield (University of California, Berkeley 2013)
   - Ekaterina I. Gonina (University of California, Berkeley 2013)
@@ -3420,7 +3520,7 @@ Kurt Keutzer [顶会1/顶刊0] — 与 Chenyu Wang 等合作的论文作者（�
   - Forrest Iandola (University of California, Berkeley 2016)
   - Matthew Walter Moskewicz (University of California, Berkeley 2017)
   - Peter Jin (University of California, Berkeley 2018)
-  - Bichen Wu (University of California, Berkeley 2019)
+  - Bichen Wu — 图内师承记录显示师从Kurt Keutzer（University of California, Berkeley，2019 … (University of California, Berkeley 2019)
   - Zhen Dong [顶会1/顶刊0] — 与 Chenyu Wang 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括数字电路与 EDA。 (University of California, Berkeley 2022)
   - Colorado Reed (University of California, Berkeley 2023) [co-advised]
   - Sehoon Kim (University of California, Berkeley 2024)
@@ -3515,7 +3615,7 @@ Laurent El Ghaoui
   - Pierre Jerome Garrigues (University of California, Berkeley 2009)
   - Josh Hug (University of California, Berkeley 2011)
   - Youwei Zhang (University of California, Berkeley 2011)
-  - Brian Christopher Gawalt (University of California, Berkeley 2012)
+  - Brian Christopher Gawalt — 图内师承记录显示师从Laurent El Ghaoui（University of California, Berkeley，… (University of California, Berkeley 2012)
   - Dapo Omidiran (University of California, Berkeley 2013)
   - Andrew Godbehere — 图内师承记录显示师从Laurent El Ghaoui（University of California, Berkeley，… (University of California, Berkeley 2015)
   - Gia Vinh Anh Pham (University of California, Berkeley 2015)
@@ -3569,24 +3669,24 @@ Leon O. Chua
   - Michael P. Kennedy (University of California, Berkeley 1991)
   - Orla C. Feely (University of California, Berkeley 1992)
   - Christopher P. Silva (University of California, Berkeley 1993)
-  - Bertram E. Shi (University of California, Berkeley 1994)
+  - Bertram E. Shi — 图内师承记录显示师从Leon O. Chua（University of California, Berkeley，1994 … (University of California, Berkeley 1994)
   - Chai W. Wu (University of California, Berkeley 1995)
   - Jose M. Cruz-Moreno (University of California, Berkeley 1996)
   - Kenneth R. Crounse (University of California, Berkeley 1997)
-  - Bharathwaj Muthuswamy (University of California, Berkeley 2009)
+  - Bharathwaj Muthuswamy — 图内师承记录显示师从Leon O. Chua（University of California, Berkeley，2009 … (University of California, Berkeley 2009)
 Leung Tsang
   - Shurun Tan (University of Michigan 2017)
 甄良 (Liang Zhen) — 哈尔滨工业大学材料学院教授，为朱成义、李东博士学位论文导师（秦敬凯任副导师）。
   - 朱成义 (Chengyi Zhu) — 哈尔滨工业大学材料科学与工程博士，导师甄良、副导师秦敬凯，二维半导体高κ栅介质Nature Electronics论文第一作者。 (Harbin Institute of Technology 2024)
   - 李东 (Dong Li (HIT)) — 哈尔滨工业大学材料与化工博士，导师甄良、副导师秦敬凯，学位论文入选第195次会议优秀博士学位论文（2025）。 (Harbin Institute of Technology 2025)
 Lotfi A. Zadeh
-  - Barry H. Whalen (University of California, Berkeley 1963)
+  - Barry H. Whalen — 图内师承记录显示师从Lotfi A. Zadeh（University of California, Berkeley，196… (University of California, Berkeley 1963)
   - Glenn C. Bacon (University of California, Berkeley 1963)
   - James H. Eaton (University of California, Berkeley 1963)
   - Joseph F. A. Ormsby (University of California, Berkeley 1963)
   - Albert Chang — 图内师承记录显示师从Lotfi A. Zadeh（University of California, Berkeley，196… (University of California, Berkeley 1964)
   - Josef Raviv (University of California, Berkeley 1964)
-  - Brian Gluss (University of California, Berkeley 1965)
+  - Brian Gluss — 图内师承记录显示师从Lotfi A. Zadeh（University of California, Berkeley，196… (University of California, Berkeley 1965)
   - Pravin P. Varaiya (University of California, Berkeley 1966)
   - Richard E. Mortensen (University of California, Berkeley 1966)
   - Chin-Liang Chang (University of California, Berkeley 1967)
@@ -3602,7 +3702,7 @@ Lotfi A. Zadeh
   - Jeff N. Yang (University of California, Berkeley 1974)
   - Kwang-hae Kim (University of California, Berkeley 1974)
   - Rowland R. Johnson (University of California, Berkeley 1976)
-  - Azad Bolour (University of California, Berkeley 1977)
+  - Azad Bolour — 图内师承记录显示师从Lotfi A. Zadeh（University of California, Berkeley，197… (University of California, Berkeley 1977)
   - Donald P. Clements (University of California, Berkeley 1977)
   - Piero P. Bonissone (University of California, Berkeley 1979)
   - Han-Shing Liu (University of California, Berkeley 1980)
@@ -3655,7 +3755,7 @@ Manos M. Tentzeris [顶会0/顶刊13] — 佐治亚理工学院 ECE 系教授、
     - Trang Thuy Thai (Georgia Institute of Technology 2013) [co-advised]
   - Jong-Hoon Lee (Georgia Institute of Technology 2007)
   - Symeon Nikolaou (Georgia Institute of Technology 2007) [co-advised]
-  - Bo Pan (Georgia Institute of Technology 2008) [co-advised]
+  - Bo Pan — 图内师承记录显示师从John Papapolymerou（Georgia Institute of Technology，20… (Georgia Institute of Technology 2008) [co-advised]
   - Lara J. Martin (Georgia Institute of Technology 2008) [co-advised]
   - Anya N. Traille — 图内师承记录显示师从Manos M. Tentzeris（Georgia Institute of Technology，20… (Georgia Institute of Technology 2009) [ms]
   - Li Yang [顶会0/顶刊1] — 与 Baoyong Chi 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路。 (Georgia Institute of Technology 2009)
@@ -3684,7 +3784,7 @@ Manos M. Tentzeris [顶会0/顶刊13] — 佐治亚理工学院 ECE 系教授、
   - Wenjing Su (Georgia Institute of Technology 2018)
   - Jimmy G. D. Hester [顶会0/顶刊4] — 佐治亚理工学院 ATHENA 实验室高级实验室顾问、Atheraxon 联合创始人兼 CTO（公开报道口径），研究能量采集、无… (Georgia Institute of Technology 2019)
   - Syed Abdullah Nauroze (Georgia Institute of Technology 2019)
-  - Bijan Tehrani (Georgia Institute of Technology 2020)
+  - Bijan Tehrani — 图内师承记录显示师从Manos M. Tentzeris（Georgia Institute of Technology，20… (Georgia Institute of Technology 2020)
   - Ryan Bahr — 与 Manos M. Tentzeris 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电… (Georgia Institute of Technology 2020)
   - Salem A. Alotaibi (Georgia Institute of Technology 2020)
   - Soyeon Jeong — 与 Jimmy Hester 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路。 (Georgia Institute of Technology 2020)
@@ -3727,7 +3827,7 @@ Manuel Blum
   - Hal Wasserman (University of California, Berkeley 1997)
   - Troy A. Shahoumian (University of California, Berkeley 1998)
 Mark A. Horowitz — 斯坦福大学电气工程教授，2023年起任电气工程系主任。研究结合计算机辅助设计工具、电路设计与系统架构从事高性能数字系统、早期R…
-  - Bharadwaj S. Amrutur (Stanford University 1999) [co-advised]
+  - Bharadwaj S. Amrutur — 图内师承记录显示师从Bruce A. Wooley（Stanford University，1999 年，共同指导记录）、Ma… (Stanford University 1999) [co-advised]
 Mark Horowitz [顶会5/顶刊3] — 斯坦福大学电气工程系 Fortinet Founders 讲席教授、Yahoo! Founders 教授兼计算机科学教授，研究…
   - Kun-Yung Chang (Stanford University 1999)
   - Daniel K. Weinlader (Stanford University 2001)
@@ -3753,7 +3853,7 @@ Mark Horowitz [顶会5/顶刊3] — 斯坦福大学电气工程系 Fortinet Foun
     - Pengpeng Lu (University of California, Berkeley 2018)
     - Seobin Jung (University of California, Berkeley 2018)
     - Ali Moin — 图内师承记录显示师从Elad Alon（University of California, Berkeley，2019 年，共… (University of California, Berkeley 2019) [co-advised]
-    - Bonjern Yang (University of California, Berkeley 2019)
+    - Bonjern Yang — 图内师承记录显示师从Elad Alon（University of California, Berkeley，2019 年，博… (University of California, Berkeley 2019)
     - Nick Sutardja (University of California, Berkeley 2019) [co-advised]
     - Richard Lin (University of California, Berkeley 2021) [co-advised]
     - Zhongkai Wang [顶会6/顶刊3] — 加州大学伯克利分校研究者，研究混合亚采样PLL、生成器式设计与高速发射机。 (University of California, Berkeley 2021)
@@ -3844,7 +3944,7 @@ Martin Wainwright
   - Yuchen Zhang (University of California, Berkeley 2016)
   - Nihar Shah (University of California, Berkeley 2017)
   - Fanny Yang (University of California, Berkeley 2018)
-  - Ashwin Pananjady Martin (University of California, Berkeley 2020)
+  - Ashwin Pananjady Martin — 图内师承记录显示师从Martin Wainwright（University of California, Berkeley，… (University of California, Berkeley 2020)
   - Raaz Dwivedi (University of California, Berkeley 2021)
   - Wenlong Mou (University of California, Berkeley 2023)
   - Reese Pathak (University of California, Berkeley 2025)
@@ -3876,27 +3976,27 @@ Michael A. Harrison
   - Mario Schkolnick (University of California, Berkeley 1969)
   - Ivan M. Havel (University of California, Berkeley 1972)
   - Matthew M Geller (University of California, Berkeley 1975)
-  - Amiram Yehudai (University of California, Berkeley 1977)
+  - Amiram Yehudai — 图内师承记录显示师从Michael A. Harrison（University of California, Berkele… (University of California, Berkeley 1977)
   - John C. Beatty (University of California, Berkeley 1978)
   - Walter L. Ruzzo (University of California, Berkeley 1978)
-  - Arnaldo V. Moura (University of California, Berkeley 1980)
+  - Arnaldo V. Moura — 图内师承记录显示师从Michael A. Harrison（University of California, Berkele… (University of California, Berkeley 1980)
   - Kimberly N. King (University of California, Berkeley 1980)
   - Pehong Chen (University of California, Berkeley 1988)
   - Ethan Vincent Munson (University of California, Berkeley 1994)
   - Wayne Alfred Christopher (University of California, Berkeley 1994)
   - Vance Maverick (University of California, Berkeley 1997)
-  - Brian M. Dennis (University of California, Berkeley 1998)
+  - Brian M. Dennis — 图内师承记录显示师从Michael A. Harrison（University of California, Berkele… (University of California, Berkeley 1998)
 Michael I. Jordan [顶会1/顶刊1] — 与 Adelson Chua 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括模拟与混合信号电路。
   - Andrew Y. Ng — 图内师承记录显示师从Michael I. Jordan（University of California, Berkeley，… (University of California, Berkeley 2003)
   - David M. Blei (University of California, Berkeley 2004)
   - Eric Poe Xing (University of California, Berkeley 2004)
   - Alice X. Zheng — 图内师承记录显示师从Michael I. Jordan（University of California, Berkeley，… (University of California, Berkeley 2005)
-  - Brian K. Vogel (University of California, Berkeley 2005)
+  - Brian K. Vogel — 图内师承记录显示师从Michael I. Jordan（University of California, Berkeley，… (University of California, Berkeley 2005)
   - Francis R. Bach (University of California, Berkeley 2005)
   - Patrick Joseph Flaherty (University of California, Berkeley 2006)
-  - Barbara Elizabeth Engelhardt (University of California, Berkeley 2007)
+  - Barbara Elizabeth Engelhardt — 图内师承记录显示师从Michael I. Jordan（University of California, Berkeley，… (University of California, Berkeley 2007)
   - Xuanlong Nguyen (University of California, Berkeley 2007)
-  - Benjamin Norman Blum (University of California, Berkeley 2008)
+  - Benjamin Norman Blum — 图内师承记录显示师从Michael I. Jordan（University of California, Berkeley，… (University of California, Berkeley 2008)
   - Romain Jean Thibaux (University of California, Berkeley 2008)
   - Simon Lacoste-Julien (University of California, Berkeley 2009)
   - Aleksandr Simma — 图内师承记录显示师从Michael I. Jordan（University of California, Berkeley，… (University of California, Berkeley 2010)
@@ -3944,12 +4044,27 @@ Michael I. Jordan [顶会1/顶刊1] — 与 Adelson Chua 等合作的论文作�
   - Mariel Werner (University of California, Berkeley 2024)
   - Serena Lutong Wang (University of California, Berkeley 2024)
   - Yaodong Yu (University of California, Berkeley 2024)
-  - Banghua Zhu (University of California, Berkeley 2025)
+  - Banghua Zhu — 图内师承记录显示师从Michael I. Jordan（University of California, Berkeley，… (University of California, Berkeley 2025)
   - Meena Jagadeesan (University of California, Berkeley 2025)
   - Reese Pathak (University of California, Berkeley 2025)
-  - Baihe Huang (University of California, Berkeley 2026)
+  - Baihe Huang — 图内师承记录显示师从Michael I. Jordan（University of California, Berkeley，… (University of California, Berkeley 2026)
   - Ezinne Nwankwo (University of California, Berkeley 2026)
   - Paula Gradu (University of California, Berkeley 2026)
+Michael Lustig [顶会1/顶刊0] — 与 Alexander Chou 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路。
+  - Mark Murphy (University of California, Berkeley 2011)
+  - Joseph Corea (University of California, Berkeley 2016)
+  - Frank Ong (University of California, Berkeley 2018)
+  - Jonathan Tamir (University of California, Berkeley 2018)
+  - Pat Virtue (University of California, Berkeley 2019)
+  - Michael Kellman (University of California, Berkeley 2020)
+  - Karthik Gopalan [顶会1/顶刊0] — 与 Alexander Chou 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路。 (University of California, Berkeley 2022)
+  - Ke Wang (University of California, Berkeley 2023)
+  - Alan Dong (University of California, Berkeley 2024)
+  - Ekin Karasan (University of California, Berkeley 2024)
+  - Suma Anand (University of California, Berkeley 2024)
+  - Biqi Rebekah Zhao [顶会1/顶刊0] — 与 Rikky Muller 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路。 (University of California, Berkeley 2025)
+  - Alfredo De Goyeneche Macaya — 图内师承记录显示师从Stella Yu（University of California, Berkeley，2026 年，博… (University of California, Berkeley 2026)
+  - Shreya Ramachandran (University of California, Berkeley 2026)
 Michael P. Flynn [顶会26/顶刊18] — 密歇根大学电气与计算机工程系 Fawwaz T. Ulaby 学院教授，研究模数转换器，包括噪声整形 SAR ADC、SAR …
   - Fatih Kocer (University of Michigan 2005)
   - David T. Lin [顶会1/顶刊0] — 密歇根大学博士（2012），学位论文为纳米 CMOS 灵活数字密集型无线接收机，导师 Michael P. Flynn。 (University of Michigan 2012)
@@ -4026,7 +4141,7 @@ Michel Maharbiz
   - Jose Silva-Martinez [顶会1/顶刊0] — Texas A&M 大学 ECE 系 TI 模拟工程讲席教授、IEEE Fellow，1992 年在 KU Leuven 获博… (KU Leuven 1992) [co-advised]
     - Mingdeng Chen (Texas A&M University 2003)
     - Artur Lewinski — 图内师承记录显示师从Jose Silva-Martinez（Texas A&M University，2006 年，博士学位记… (Texas A&M University 2006)
-    - Bharath Kumar Thandri (Texas A&M University 2006)
+    - Bharath Kumar Thandri — 图内师承记录显示师从Jose Silva-Martinez（Texas A&M University，2006 年，博士学位记… (Texas A&M University 2006)
     - David Hernandez Garduno (Texas A&M University 2006)
     - Shanfeng Cheng (Texas A&M University 2006)
     - Jianhong Xiao [顶会1/顶刊1] — 与 Danping Li 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路。 (Texas A&M University 2007)
@@ -4044,7 +4159,7 @@ Michel Maharbiz
     - Yung-Chung Lo (Texas A&M University)
   - Peter R. Kinget [顶会9/顶刊10] — 哥伦比亚大学电气工程系 Bernard J. Lechner 讲席教授，研究纳米 CMOS 中的模拟与射频集成电路，方向包括超… (Katholieke Universiteit Leuven 1996)
     - Shouri Chatterjee (Columbia University 2005)
-    - Babak Soltanian (Columbia University 2006)
+    - Babak Soltanian — 图内师承记录显示师从Peter R. Kinget（Columbia University，2006 年，博士学位记录）（现职… (Columbia University 2006)
     - Anuranjan Jha [顶会1/顶刊0] — 与 Arvind Anumula Paramanandam 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。图内论文署名… (Columbia University 2008)
     - Frank Zhang [顶会1/顶刊0] — 与 Danielle Griffith 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括DPLL。 (Columbia University 2008)
     - Ajay Balankutty [顶会1/顶刊1] — 与 Ahmad Khairi 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括有线/光通信接口。 (Columbia University 2010)
@@ -4052,7 +4167,7 @@ Michel Maharbiz
     - Yiping Feng (Columbia University 2010)
     - Kshitij Yadav (Columbia University 2012) [co-advised]
     - Shih-An Yu [顶会1/顶刊1] — Shih-An Yu 为哥伦比亚大学博士（Kinget 组），从事亚采样辅助鉴频鉴相 PLL 与低噪声、超低压 RF 频率合成… (Columbia University 2012)
-    - Baradwaj Vigraham (Columbia University 2014)
+    - Baradwaj Vigraham — 图内师承记录显示师从Peter R. Kinget（Columbia University，2014 年，博士学位记录）（现职… (Columbia University 2014)
     - Jayanth Kuppambatti (Columbia University 2014)
     - Karthik Tripurari [顶会1/顶刊1] — 哥伦比亚大学电气工程系Peter Kinget组研究者，研究低噪声锁相环的亚采样辅助鉴频鉴相器，兼及射频信道化与移相器。 (Columbia University 2014)
     - Chun-Wei Hsu [顶会1/顶刊1] — 曾为哥伦比亚大学CISL博士生（导师Peter R. Kinget），研究模拟与混合信号电路，方向含滤波器、锁相环、数据转换器… (Columbia University 2015)
@@ -4092,7 +4207,7 @@ Michel Maharbiz
   - Jan Crols (KU Leuven 1997)
   - Jose Bastos (KU Leuven 1998) [co-advised]
   - Vincenzo Peluso (KU Leuven 1998) [co-advised]
-  - Augusto Marques (KU Leuven 1999) [co-advised]
+  - Augusto Marques — 图内师承记录显示师从Michiel S. J. Steyaert（KU Leuven，1999 年，共同指导记录）（现职机构与… (KU Leuven 1999) [co-advised]
   - Mark Ingels [顶会4/顶刊1] — 与 Patrick Reynaert 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路。 (KU Leuven 2000)
   - Johan Janssens (KU Leuven 2001)
   - Yves Geerts (KU Leuven 2001)
@@ -4112,24 +4227,24 @@ Michel Maharbiz
   - Libin Yao (KU Leuven 2005) [co-advised]
   - 帕特克·雷纳尔特（译） (Patrick Reynaert) [顶会16/顶刊19] — 鲁汶大学 ESAT-MICAS 教授，研究射频功率放大器、毫米波/太赫兹收发机与聚合物微波光纤通信；指导 20 余名博士，发表… (KU Leuven 2006)
     - 李连鸣 (Lianming Li) [顶会1/顶刊5] — 东南大学研究人员，研究嵌套锁相环与FMCW调制/啁啾产生，代表方向为毫米波频率合成与低噪声本振。 (KU Leuven 2011)
-    - Brecht Machiels (KU Leuven 2012) [co-advised]
+    - Brecht Machiels — 图内师承记录显示师从Michiel S. J. Steyaert（KU Leuven，2012 年，共同指导记录）、Patri… (KU Leuven 2012) [co-advised]
     - Pieter Nuyts (KU Leuven 2013)
     - Ercan Kaymaksut (KU Leuven 2014)
     - Maarten Tytgat (KU Leuven 2014) [co-advised]
     - Noel Deferm (KU Leuven 2014)
-    - Brecht Francois (KU Leuven 2015)
+    - Brecht Francois — 图内师承记录显示师从Patrick Reynaert（KU Leuven，2015 年，博士学位记录）（现职机构与头衔未核）。… (KU Leuven 2015)
     - 赵涤燹 (Dixian Zhao) [顶会2/顶刊1] — 复旦大学本科期间进入闵昊实验室负责RFID芯片非挥发性存储器设计，后于代尔夫特理工大学获硕士、鲁汶大学获博士，研究毫米波芯片，… (KU Leuven 2015)
     - Maarten Strackx (KU Leuven 2015)
     - Wouter Volkaerts — 鲁汶大学博士（2015），论文研究纳米 CMOS 毫米波振荡器与收发机。 (KU Leuven 2015) [co-advised]
     - Nico De Clercq — 鲁汶大学博士（2016），论文研究面向高精度定位的全集成 CMOS 接收机。 (KU Leuven 2016)
-    - Bram Faes (KU Leuven 2017)
+    - Bram Faes — 图内师承记录显示师从Patrick Reynaert（KU Leuven，2017 年，博士学位记录）（现职机构与头衔未核）。… (KU Leuven 2017)
     - Marco Vigilante — 鲁汶大学博士（2017），论文研究面向未来 5G 收发机的深缩放 CMOS 毫米波电路模块。 (KU Leuven 2017)
     - Paramartha Indirayanti (KU Leuven 2017)
     - Shailesh Kulkarni (KU Leuven 2017)
     - Wouter Steyaert (KU Leuven 2017)
     - Niels Van Thienen (KU Leuven 2018)
   - Philippe Coppejans (KU Leuven 2006)
-  - Bert Serneels (KU Leuven 2007) [co-advised]
+  - Bert Serneels — 图内师承记录显示师从Michiel S. J. Steyaert（KU Leuven，2007 年，共同指导记录）（现职机构与… (KU Leuven 2007) [co-advised]
   - Carolien Hermans (KU Leuven 2007)
   - Raf Schoofs (KU Leuven 2007) [co-advised]
   - Willem Laflere (KU Leuven 2007)
@@ -4144,7 +4259,7 @@ Michel Maharbiz
   - Jorg Daniels (KU Leuven 2011) [co-advised]
   - 李连鸣 (Lianming Li) [顶会1/顶刊5] — 东南大学研究人员，研究嵌套锁相环与FMCW调制/啁啾产生，代表方向为毫米波频率合成与低噪声本振。 (KU Leuven 2011) [co-advised]
   - Pieter Palmers (KU Leuven 2011)
-  - Brecht Machiels (KU Leuven 2012) [co-advised]
+  - Brecht Machiels — 图内师承记录显示师从Michiel S. J. Steyaert（KU Leuven，2012 年，共同指导记录）、Patri… (KU Leuven 2012) [co-advised]
   - Hagen Marien (KU Leuven 2012) [co-advised]
   - Tom Van Breussegem (KU Leuven 2012)
   - Xu Wu [顶会0/顶刊2] — 与 Lianming Li 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括振荡器、射频收发机与射频电路。 (KU Leuven 2012)
@@ -4157,7 +4272,7 @@ Michel Maharbiz
   - Piet Callemeyn (KU Leuven 2015)
   - Wouter Volkaerts — 鲁汶大学博士（2015），论文研究纳米 CMOS 毫米波振荡器与收发机。 (KU Leuven 2015) [co-advised]
   - Hans Meyvaert (KU Leuven 2016)
-  - Athanasios Sarafianos (KU Leuven 2017)
+  - Athanasios Sarafianos — 图内师承记录显示师从Michiel S. J. Steyaert（KU Leuven，2017 年，博士学位记录）（现职机构与… (KU Leuven 2017)
   - Jeffrey Prinzie [顶会3/顶刊2] — Jeffrey Prinzie 为 KU Leuven 研究者，从事抗辐射时间域混合信号与 RF 集成电路，代表方向为 PLL… (KU Leuven 2017) [co-advised]
   - Filipe Baumgratz [顶会0/顶刊1] — 与 Robert Bogdan Staszewski 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收… (KU Leuven 2018) [co-advised]
   - Nicolas Butzen (KU Leuven 2018)
@@ -4167,7 +4282,7 @@ Michel Maharbiz
   - Elly De Pelecijn — KU Leuven 博士（2021，导师 Michiel Steyaert），论文研究面向市电待机转换器的全集成高压功率转换。 (KU Leuven 2021)
   - Ruben Windey (KU Leuven 2025) [co-advised]
 Mina Rais-Zadeh [顶会0/顶刊1] — 任美国喷气推进实验室（JPL）组主管，领导先进微型仪器开发，此前任密歇根大学电气工程与计算机科学副教授。研究聚焦面向空间与恶劣…
-  - Azadeh Ansari (University of Michigan 2016)
+  - Azadeh Ansari — 图内师承记录显示师从Mina Rais-Zadeh（University of Michigan，2016 年，博士学位记录）… (University of Michigan 2016)
 Ming C. Wu
   - Pei-Yu Chiou (University of California, Berkeley 2005)
   - Erwin K Lau (University of California, Berkeley 2006)
@@ -4214,7 +4329,7 @@ Mingyan Liu
 Mitchell D. Trott — 曾任 MIT 电气工程与计算机科学助理教授/副教授，后转入工业界（ArrayComm、HP Laboratories），201…
   - Michael H. Perrott [顶会3/顶刊0] — 曾任 Masdar Institute 微系统工程教授，此前为 MIT 电气工程与计算机科学助理/副教授，并曾任 SiTime… (Massachusetts Institute of Technology 1997) [co-advised]
     - Scott Edward Meninger (Massachusetts Institute of Technology 2005)
-    - Belal Moheedin Helal (Massachusetts Institute of Technology 2008)
+    - Belal Moheedin Helal — 图内师承记录显示师从Michael H. Perrott（Massachusetts Institute of Technol… (Massachusetts Institute of Technology 2008)
     - Chun-Ming Hsu (Massachusetts Institute of Technology 2008)
     - Matthew A. Z. Straayer (Massachusetts Institute of Technology 2008)
     - Matthew Jeremiah Park (Massachusetts Institute of Technology 2009)
@@ -4237,7 +4352,7 @@ Muhammad Ashraful Alam — 普渡大学 Jai N. Gupta 讲席教授，研究半导
   - Changwook Jeong (Purdue University 2012)
   - Jonghyun Go (Purdue University 2012)
   - Muhammad Masuduzzaman (Purdue University 2012)
-  - Biswajit Ray (Purdue University 2013)
+  - Biswajit Ray — 图内师承记录显示师从Muhammad Ashraful Alam（Purdue University，2013 年，博士学位记… (Purdue University 2013)
   - Ruiyi Chen (Purdue University 2013)
   - Sourabh Dongaonkar (Purdue University 2013)
   - Ankit Jain — 图内师承记录显示师从Muhammad Ashraful Alam（Purdue University，2014 年，博士学位记… (Purdue University 2014)
@@ -4283,19 +4398,19 @@ Nathan W. Cheung
   - Peter F. Byrne (University of California, Berkeley 1984)
   - Gary M. Atkinson (University of California, Berkeley 1985)
   - Hing Wong (University of California, Berkeley 1989)
-  - Boon-Khim Liew (University of California, Berkeley 1990)
+  - Boon-Khim Liew — 图内师承记录显示师从Nathan W. Cheung（University of California, Berkeley，1… (University of California, Berkeley 1990)
   - Chunlin Liang (University of California, Berkeley 1990)
   - James S. Chan (University of California, Berkeley 1995)
   - Erin C. Jones (University of California, Berkeley 1996)
   - William G. En (University of California, Berkeley 1996)
-  - Barry P. Linder (University of California, Berkeley 1999)
+  - Barry P. Linder — 图内师承记录显示师从Nathan W. Cheung（University of California, Berkeley，1… (University of California, Berkeley 1999)
 Necmiye Ozay
   - Liren Yang (University of Michigan 2020)
   - Glen Chou (University of Michigan 2022) [co-advised]
 Nelson Morgan
   - Chuck Wooters (University of California, Berkeley 1993)
   - Yochai Konig (University of California, Berkeley 1996)
-  - Brian E. D. Kingsbury (University of California, Berkeley 1998)
+  - Brian E. D. Kingsbury — 图内师承记录显示师从Nelson Morgan（University of California, Berkeley，1998… (University of California, Berkeley 1998)
   - Naghmeh N. Mirghafori (University of California, Berkeley 1998)
   - Su-Lin Wu (University of California, Berkeley 1998)
   - Jeff A. Bilmes (University of California, Berkeley 1999)
@@ -4305,7 +4420,7 @@ Nelson Morgan
   - Daniel J. Gildea (University of California, Berkeley 2001)
   - Shuangyu Chang (University of California, Berkeley 2002)
   - Adam L. Janin — 图内师承记录显示师从Nelson Morgan（University of California, Berkeley，2004… (University of California, Berkeley 2004)
-  - Barry Yue Chen (University of California, Berkeley 2005)
+  - Barry Yue Chen — 图内师承记录显示师从Nelson Morgan（University of California, Berkeley，2005… (University of California, Berkeley 2005)
   - Andrew Oliver Hatch — 图内师承记录显示师从Nelson Morgan（University of California, Berkeley，2006… (University of California, Berkeley 2006)
   - David Gelbart (University of California, Berkeley 2008)
   - Kofi Agyeman Boakye (University of California, Berkeley 2008)
@@ -4324,7 +4439,7 @@ Nelson Morgan
 Noboru Ishihara [顶会5/顶刊1] — Noboru Ishihara 任职于东京工业大学 Solutions Research Laboratory，研究环形压控振…
   - Sho Ikeda [顶会5/顶刊1] — 东京工业大学创新研究所方向研究者，研究级联分数分频锁相环，代表工作结合高频压电谐振器实现低相位波动频率合成。 (Tokyo Institute of Technology 2017) [co-advised]
 Paul N. Hilfinger
-  - Benjamin G. Zorn (University of California, Berkeley 1989)
+  - Benjamin G. Zorn — 图内师承记录显示师从Paul N. Hilfinger（University of California, Berkeley，… (University of California, Berkeley 1989)
   - James Richard Larus (University of California, Berkeley 1989)
   - Kenneth Edward Rimey (University of California, Berkeley 1989)
   - Alan Dain Samples — 图内师承记录显示师从Paul N. Hilfinger（University of California, Berkeley，… (University of California, Berkeley 1991)
@@ -4399,10 +4514,10 @@ Peter Asbeck — 加州大学圣地亚哥分校荣休教授，化合物半导体
   - Paul J. Draxler (University of California, San Diego 2013)
   - Hayg-Taniel Dabag (University of California, San Diego 2014)
   - Varish Diddi (University of California, San Diego 2017)
-  - Bagher Rabet (University of California, San Diego 2019)
+  - Bagher Rabet — 图内师承记录显示师从Peter Asbeck（University of California, San Diego，2019… (University of California, San Diego 2019)
 Peter Bartlett
   - Ambuj Tewari — 图内师承记录显示师从Peter Bartlett（University of California, Berkeley，200… (University of California, Berkeley 2007)
-  - Benjamin I. P. Rubinstein (University of California, Berkeley 2010)
+  - Benjamin I. P. Rubinstein — 图内师承记录显示师从Peter Bartlett（University of California, Berkeley，201… (University of California, Berkeley 2010)
   - Jacob Abernethy (University of California, Berkeley 2011)
   - Alekh Agarwal — 图内师承记录显示师从Martin Wainwright（University of California, Berkeley，… (University of California, Berkeley 2012)
   - Fares Hedayati (University of California, Berkeley 2013)
@@ -4423,7 +4538,7 @@ Piet Wambacq [顶会16/顶刊13] — imec Fellow 兼布鲁塞尔自由大学教�
   - Pratap Tumkur Renukaswamy [顶会3/顶刊3] — imec（鲁汶）研究员，研究混合信号频率合成与ADC，博士研究聚焦FMCW雷达频率合成，并著有锁相环调制与FMCW雷达专著。 (Vrije Universiteit Brussel 2023) [co-advised]
   - Anirudh Praveen Kankuppe Raghavendra Swamy [顶会1/顶刊0] — 与 Jan Craninckx 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括SSPLL。 (Vrije Universiteit Brussel 2024)
 Pieter Abbeel [顶会0/顶刊1] — 与 Kourosh Hakhamaneshi 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括传感器接口与基…
-  - Aude Hofleitner (University of California, Berkeley 2013)
+  - Aude Hofleitner — 图内师承记录显示师从Alexandre Bayen（University of California, Berkeley，20… (University of California, Berkeley 2013)
   - Warren Hoburg (University of California, Berkeley 2013)
   - Teodor Moldovan (University of California, Berkeley 2014)
   - Timothy Hunter (University of California, Berkeley 2014)
@@ -4470,6 +4585,20 @@ Pietro Andreani [顶会7/顶刊2] — 隆德大学电气与信息技术系副教
   - Ahmed Mahmoud — 隆德大学博士（2017，导师 Pietro Andreani），论文研究面向射频频率合成的数字锁相环。 (Lund University 2017)
 Pinaki Mazumder
   - Soumitra R. Joy (University of Michigan 2020)
+Prabal Dutta
+  - Branden Ghena (University of California, Berkeley 2020)
+  - Patrick Pannuto (University of California, Berkeley 2020)
+  - William Huang (University of California, Berkeley 2020)
+  - Meghan Clark (University of California, Berkeley 2021)
+  - Noah Klugman (University of California, Berkeley 2021)
+  - Joshua Adkins (University of California, Berkeley 2022)
+  - Neal Jackson (University of California, Berkeley 2022)
+  - Rohit Ramesh (University of California, Berkeley 2023)
+  - Romil Bhardwaj (University of California, Berkeley 2023)
+  - Thomas Zachariah (University of California, Berkeley 2023)
+  - Jean-Luc Watson (University of California, Berkeley 2024)
+  - Shishir Patil (University of California, Berkeley 2024)
+  - Alvin Tan (University of California, Berkeley 2026)
 Prasad S. Gudem — 加州大学圣迭戈分校电气与计算机工程兼职教授（2014年起），曾任Qualcomm工程副总裁（2014–2018年），研究射频集…
   - Hayg-Taniel Dabag (University of California, San Diego 2014) [co-advised]
 Pravin Varaiya
@@ -4510,7 +4639,7 @@ Pravin Varaiya
     - Libin Jiang (University of California, Berkeley 2009)
     - Ji Woong Lee (University of California, Berkeley 2010)
     - Nikhil Gopinath Shetty (University of California, Berkeley 2010)
-    - Assane Gueye (University of California, Berkeley 2011)
+    - Assane Gueye — 图内师承记录显示师从Jean C. Walrand（University of California, Berkeley，20… (University of California, Berkeley 2011)
     - Ramtin Pedarsani (University of California, Berkeley 2015)
     - Vijay Kamble (University of California, Berkeley 2015)
   - Vivek S. Borkar (University of California, Berkeley 1980)
@@ -4521,7 +4650,7 @@ Pravin Varaiya
   - Cagatay Buyukkoc (University of California, Berkeley 1984)
   - Lester F. Ludwig (University of California, Berkeley 1986)
   - Rong-Liang Chen (University of California, Berkeley 1987)
-  - Ayman S. Fawaz (University of California, Berkeley 1988)
+  - Ayman S. Fawaz — 图内师承记录显示师从Pravin Varaiya（University of California, Berkeley，198… (University of California, Berkeley 1988)
   - Randall A. Cieslak (University of California, Berkeley 1988)
   - Chin-Woo Tan (University of California, Berkeley 1990)
   - Thomas W. Gedra (University of California, Berkeley 1991)
@@ -4590,13 +4719,13 @@ Ray Chen — 得克萨斯大学奥斯汀分校 Keys and Joan Curry/Cullen Trust 
   - Shupeng Ning [顶会1/顶刊0] — 与 David Z. Pan 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括有线/光通信接口。 (The University of Texas at Austin 2026) [co-advised]
 Ren Ng
   - Lingqi Yan (University of California, Berkeley 2018)
-  - Benjamin Mildenhall (University of California, Berkeley 2020)
+  - Benjamin Mildenhall — 图内师承记录显示师从Ren Ng（University of California, Berkeley，2020 年，博士学位… (University of California, Berkeley 2020)
   - Cecilia Zhang (University of California, Berkeley 2020)
   - Grace Kuo (University of California, Berkeley 2020)
   - Pratul Srinivasan (University of California, Berkeley 2020)
   - Matthew Tancik (University of California, Berkeley 2023)
   - Utkarsh Singhal (University of California, Berkeley 2025)
-  - Atsunobu Kotani (University of California, Berkeley 2026)
+  - Atsunobu Kotani — 图内师承记录显示师从Ren Ng（University of California, Berkeley，2026 年，博士学位… (University of California, Berkeley 2026)
   - Hannah Doyle (University of California, Berkeley 2026)
 Reza Lotfi — Reza Lotfi 是马什哈德菲尔多西大学副教授、代尔夫特理工大学访问教授，研究低功耗模拟/混合信号集成电路、生物医学应用与…
   - Yao Liu [顶会0/顶刊1] — 与 Bo Li 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括有线/光通信接口、模拟与混合信号电路。 (Delft University of Technology 2017) [co-advised]
@@ -4621,7 +4750,7 @@ Richard M. Karp
   - Kellogg S. Booth (University of California, Berkeley 1975)
   - Reiji Nakajima (University of California, Berkeley 1975)
   - Robert M. MacGregor (University of California, Berkeley 1978)
-  - Barbara B. Simons (University of California, Berkeley 1981)
+  - Barbara B. Simons — 图内师承记录显示师从Richard M. Karp（University of California, Berkeley，19… (University of California, Berkeley 1981)
   - Faith E. Fich (University of California, Berkeley 1982)
   - Michael G. Luby (University of California, Berkeley 1983)
   - Narendra K. Karmarkar (University of California, Berkeley 1983)
@@ -4648,7 +4777,7 @@ Richard M. Karp
   - Sourav Chatterji (University of California, Berkeley 2006)
   - Manikandan Narayanan (University of California, Berkeley 2007)
   - Samantha J. Riesenfeld (University of California, Berkeley 2007)
-  - Bonnie Kirkpatrick (University of California, Berkeley 2011)
+  - Bonnie Kirkpatrick — 图内师承记录显示师从Richard M. Karp（University of California, Berkeley，20… (University of California, Berkeley 2011)
   - Luqman Hodgkinson (University of California, Berkeley 2013)
 Richard M. White
   - Chin-Chong Tseng (University of California, Berkeley 1966)
@@ -4708,7 +4837,7 @@ Richard S. Muller
   - Patrick S. Riehl (University of California, Berkeley 2002)
   - Robert A. Conant (University of California, Berkeley 2002)
   - Hyuck Choo (University of California, Berkeley 2007)
-  - Blake Ching-Yu Lin (University of California, Berkeley 2008)
+  - Blake Ching-Yu Lin — 图内师承记录显示师从Richard S. Muller（University of California, Berkeley，… (University of California, Berkeley 2008)
 Rob Rutenbar — 匹兹堡大学研究高级副校长，曾任卡内基梅隆大学 ECE 系教授与伊利诺伊大学厄巴纳-香槟分校计算机科学系主任，研究模拟与混合信号…
   - Dorothy Setliff (Carnegie Mellon University 1989)
   - Erik Carlson (Carnegie Mellon University 1989)
@@ -4718,7 +4847,7 @@ Rob Rutenbar — 匹兹堡大学研究高级副校长，曾任卡内基梅隆大
   - David Garrod (Carnegie Mellon University 1991)
   - John Cohn [顶会2/顶刊1] — 与 Anantha P. Chandrakasan 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括数字电路… (Carnegie Mellon University 1991)
   - Rajeev Jayaraman (Carnegie Mellon University 1991)
-  - Balsha Robert Stanisic (Carnegie Mellon University 1993)
+  - Balsha Robert Stanisic — 图内师承记录显示师从Rob Rutenbar（Carnegie Mellon University，1993 年，博士学位记录… (Carnegie Mellon University 1993)
   - Emil Ochotta (Carnegie Mellon University 1994)
   - Sudip Nag (Carnegie Mellon University 1995)
   - Sujoy Mitra (Carnegie Mellon University 1995)
@@ -4749,7 +4878,7 @@ Rob Rutenbar — 匹兹堡大学研究高级副校长，曾任卡内基梅隆大
   - Tianqi Gao (University of Illinois at Urbana-Champaign 2020)
   - Adel Ejjeh — 图内师承记录显示师从Rob Rutenbar（University of Illinois at Urbana-Champai… (University of Illinois at Urbana-Champaign 2022)
   - Sunwoong Kim (University of Illinois at Urbana-Champaign) [postdoc]
-Robert Bogdan Staszewski [顶会62/顶刊60] — 都柏林大学学院全职教授、Equal1 Labs 联合创始人，研究纳米 CMOS 架构、频率合成器/发射机/接收机电路及单芯片 …
+Robert Bogdan Staszewski [顶会63/顶刊60] — 都柏林大学学院全职教授、Equal1 Labs 联合创始人，研究纳米 CMOS 架构、频率合成器/发射机/接收机电路及单芯片 …
   - Wanghua Wu [顶会14/顶刊4] — 三星半导体美国公司高级首席工程师兼设计经理，从事先进蜂窝射频集成电路设计，研究面向无线应用的CMOS频率综合与分数N锁相环。 (Delft University of Technology 2013) [co-advised]
   - David Calvillo-Cortes (Delft University of Technology 2014) [co-advised]
   - Seyed Morteza Alavi (Delft University of Technology 2014)
@@ -4759,7 +4888,7 @@ Robert Bogdan Staszewski [顶会62/顶刊60] — 都柏林大学学院全职教�
   - Iman Madadi (Delft University of Technology 2015)
   - S.A.R. Ahmadi Mehr (Delft University of Technology 2015)
   - Masoud Babaie [顶会35/顶刊25] — 代尔夫特理工大学微电子系副教授，研究面向无线通信的模拟与射频/毫米波集成电路与系统，以及量子计算用低温电子学。 (Delft University of Technology 2016)
-    - Bishnu Prasad Patra (Delft University of Technology 2021) [co-advised]
+    - Bishnu Prasad Patra — 图内师承记录显示师从Masoud Babaie（Delft University of Technology，2021 年，共… (Delft University of Technology 2021) [co-advised]
     - Yue Chen [顶会0/顶刊3] — TU Delft ELCA 博士研究者，研究全数字 PLL、开关电容 DC-DC 与 LC 振荡器供电。 (Delft University of Technology 2022) [co-advised]
     - 龚江 (Jiang Gong) [顶会8/顶刊7] — 电子科技大学深圳高等研究院课题组负责人，曾任代尔夫特理工大学博士后、SiTime 高级模拟混合信号设计师与苏黎世联邦理工学院博… (Delft University of Technology 2023) [co-advised]
     - Zhong Gao [顶会4/顶刊3] — 代尔夫特理工大学博士候选研究员，曾从事无线收发机设计，研究分数 N 数字锁相环与相位调制，代表工作为基于时间模式运算单元的低杂… (Delft University of Technology 2023) [co-advised]
@@ -4831,7 +4960,7 @@ Robert Pilawa-Podgurski [顶会1/顶刊1] — 加州大学伯克利分校电气�
   - Rod Bayliss (University of California, Berkeley 2026)
   - Sahana Krishnan (University of California, Berkeley 2026)
 Robert W. Brodersen — 曾任加州大学伯克利分校电气工程与计算机科学教授（后为荣休教授），2024年2月1日逝世，享年78岁。研究射频与数字无线通信、低…
-  - Bedrich J. Hosticka (University of California, Berkeley 1977)
+  - Bedrich J. Hosticka — 图内师承记录显示师从Robert W. Brodersen（University of California, Berkele… (University of California, Berkeley 1977)
   - David J. Allstot [顶会2/顶刊3] — 卡内基梅隆大学 ECE 杰出特聘教授，研究 CMOS 混合信号与射频集成电路设计。 (University of California, Berkeley 1979) [co-advised]
     - Subhanshu Gupta [顶会1/顶刊1] — 华盛顿州立大学副教授，华盛顿大学博士、曾任MaxLinear射频/混合信号设计工程师，研究数据转换与射频/混合信号电路，代表方… (University of Washington 2010) [co-advised]
   - Nelson H. Morgan (University of California, Berkeley 1980)
@@ -4863,7 +4992,7 @@ Robert W. Brodersen — 曾任加州大学伯克利分校电气工程与计算�
     - Vadim Gutnik (Massachusetts Institute of Technology 2000)
     - Seong Hwan Cho (Massachusetts Institute of Technology 2002)
     - Nisha Checka (Massachusetts Institute of Technology 2005)
-    - Brian P. Ginsburg (Massachusetts Institute of Technology 2007)
+    - Brian P. Ginsburg — 图内师承记录显示师从Anantha P. Chandrakasan（Massachusetts Institute of Te… (Massachusetts Institute of Technology 2007)
     - David D. Wentzloff [顶会21/顶刊8] — 密歇根大学电气工程与计算机科学副教授，研究射频集成电路与超低功耗设计，代表性工作包括可综合混合信号电路如 ADPLL。 (Massachusetts Institute of Technology 2007)
       - Jose Almodovar-Faria (University of Michigan 2009) [ms]
       - Youngmin Park [顶会1/顶刊1] — Youngmin Park 曾隶属密歇根大学安娜堡分校，研究由数字标准单元库综合的全数字锁相环与循环游标TDC。 (University of Michigan 2011)
@@ -4881,7 +5010,7 @@ Robert W. Brodersen — 曾任加州大学伯克利分校电气工程与计算�
       - David Moore (University of Michigan 2018)
       - Hyeongseok Kim [顶会1/顶刊0] — 与 David D. Wentzloff 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电… (University of Michigan 2018)
       - Yao Shi [顶会0/顶刊1] — 与 Abdullah Alghaihab 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电… (University of Michigan 2018)
-      - Avish Kosari (University of Michigan 2019)
+      - Avish Kosari — 图内师承记录显示师从David D. Wentzloff（University of Michigan，2019 年，博士学位… (University of Michigan 2019)
       - Xing Chen [顶会1/顶刊2] — Xing Chen 任职于密歇根大学电气工程与计算机科学系，研究采用环形振荡器全数字锁相环的超低功耗蓝牙低功耗发射机。 (University of Michigan 2019)
       - Abdullah Alghaihab [顶会1/顶刊1] — 与 Benton H. Calhoun 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路。 (University of Michigan 2020)
       - Jaeho Im [顶会4/顶刊1] — 与 David D. Wentzloff 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电… (University of Michigan 2020)
@@ -4892,7 +5021,7 @@ Robert W. Brodersen — 曾任加州大学伯克利分校电气工程与计算�
       - Yaswanth Kumar Cherivirala [顶会1/顶刊1] — 与 David D. Wentzloff 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括振荡器、电源管理与… (University of Michigan 2023)
       - Christine Weston [顶会0/顶刊1] — 与 Daniel Lambalot 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路。 (University of Michigan 2024) [co-advised]
       - Trevor Odelberg [顶会1/顶刊0] — 与 David D. Wentzloff 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电… (University of Michigan 2024)
-      - Bao Vo (University of Michigan 2025) [ms]
+      - Bao Vo — 图内师承记录显示师从David D. Wentzloff（University of Michigan，2025 年，硕士学位… (University of Michigan 2025) [ms]
     - Fred S. Lee [顶会1/顶刊0] — 与 Benjamin Soto 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括CPPLL。 (Massachusetts Institute of Technology 2007)
     - Denis C. Daly (Massachusetts Institute of Technology 2009)
     - Yogesh K. Ramadass (Massachusetts Institute of Technology 2009)
@@ -4908,7 +5037,7 @@ Robert W. Brodersen — 曾任加州大学伯克利分校电气工程与计算�
     - Arun Paidimarri [顶会4/顶刊3] — 与 Bodhisatwa Sadhu 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路。 (Massachusetts Institute of Technology 2016)
     - Gilad Yahalom (Massachusetts Institute of Technology 2016)
     - Phillip Nadeau [顶会1/顶刊1] — 与 Anantha P. Chandrakasan 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括传感器接… (Massachusetts Institute of Technology 2016)
-    - Bonnie K. Y. Lam (Massachusetts Institute of Technology 2017)
+    - Bonnie K. Y. Lam — 图内师承记录显示师从Anantha P. Chandrakasan（Massachusetts Institute of Te… (Massachusetts Institute of Technology 2017)
     - Nachiket Desai (Massachusetts Institute of Technology 2017)
     - Preetinder Garcha [顶会1/顶刊0] — 与 Anantha P. Chandrakasan 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括传感器接… (Massachusetts Institute of Technology 2020)
     - Harneet Singh Khurana (Massachusetts Institute of Technology 2021) [co-advised]
@@ -4931,7 +5060,7 @@ Robert W. Brodersen — 曾任加州大学伯克利分校电气工程与计算�
   - William R. Davis (University of California, Berkeley 2002)
   - Haiyun Tang (University of California, Berkeley 2003)
   - Ada S. Y. Poon [顶会1/顶刊0] — 与 Kamal Aggarwal 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括振荡器。 (University of California, Berkeley 2004)
-  - Brian N. Limketkai (University of California, Berkeley 2004)
+  - Brian N. Limketkai — 图内师承记录显示师从Robert W. Brodersen（University of California, Berkele… (University of California, Berkeley 2004)
   - Changchun Shi (University of California, Berkeley 2004)
   - Chen Chang (University of California, Berkeley 2005)
   - Johan P. Vanderhaegen (University of California, Berkeley 2005)
@@ -4942,18 +5071,18 @@ Robert W. Brodersen — 曾任加州大学伯克利分校电气工程与计算�
     - Tsung-Han Yu (University of California, Los Angeles 2013) [co-advised]
     - Uneeb Yaqub Rathore (University of California, Los Angeles 2018) [ms]
   - Ian David O'Donnell (University of California, Berkeley 2006)
-  - 陳碩偉 (Mike Shuo-Wei Chen) [顶会26/顶刊10] — 南加州大学电气工程副教授，研究模拟混合信号电路，包括高速低功耗数据转换器、时钟生成与射频功率放大器，并提出异步 SAR ADC。 (University of California, Berkeley 2006)
+  - 陳碩偉 (Mike Shuo-Wei Chen) [顶会26/顶刊12] — 南加州大学电气工程副教授，研究模拟混合信号电路，包括高速低功耗数据转换器、时钟生成与射频功率放大器，并提出异步 SAR ADC。 (University of California, Berkeley 2006)
     - Cheng-Ru Ho [顶会4/顶刊3] — 曾在南加州大学Ming Hsieh电气工程系从事数字锁相环研究，代表方向为面向5G通信的超低杂散DPLL架构与DSP杂散抵消。 (University of Southern California 2017)
     - Jaewon Nam (University of Southern California 2019)
-    - Shiyu Su [顶会16/顶刊7] — 图内记录为滑铁卢大学作者，研究分数N数字倍频延迟锁相环（MDLL）与注入误差校准。 (University of Southern California 2019)
-    - 张奥扬 (Aoyang Zhang) [顶会3/顶刊0] — 与 Mike Shuo-Wei Chen 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电… (University of Southern California 2020)
+    - Shiyu Su [顶会17/顶刊9] — 图内记录为滑铁卢大学作者，研究分数N数字倍频延迟锁相环（MDLL）与注入误差校准。 (University of Southern California 2019)
+    - 张奥扬 (Aoyang Zhang) [顶会3/顶刊1] — 与 Mike Shuo-Wei Chen 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电… (University of Southern California 2020)
     - Mohsen Hassanpourghadi [顶会5/顶刊1] — 与 Juzheng Liu 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括数字电路与 EDA、模数/数模转… (University of Southern California 2022)
-    - Mostafa Ayesh [顶会5/顶刊0] — 南加州大学电气工程博士生/硕士（2022），师从 Mike Shuo-Wei Chen，研究非均匀采样毫米波接收机与毫米波数字… (University of Southern California 2022) [ms]
+    - Mostafa Ayesh [顶会5/顶刊2] — 南加州大学电气工程博士生/硕士（2022），师从 Mike Shuo-Wei Chen，研究非均匀采样毫米波接收机与毫米波数字… (University of Southern California 2022) [ms]
     - Juzheng Liu [顶会7/顶刊1] — 与 Mike Shuo-Wei Chen（Ming Hsieh Department of Electrical and Co… (University of Southern California 2023)
-    - Ce Yang [顶会6/顶刊1] — 与 Mike Shuo-Wei Chen（Ming Hsieh Department of Electrical and Co… (University of Southern California 2024)
+    - Ce Yang [顶会6/顶刊3] — 与 Mike Shuo-Wei Chen（Ming Hsieh Department of Electrical and Co… (University of Southern California 2024)
     - Qiaochu Zhang [顶会12/顶刊4] — 弗吉尼亚大学电气与计算机工程系研究人员，研究分数N数字倍频延迟锁定环与时间数字转换，代表方向含注入误差扰动与DTC后台校准。 (University of Southern California 2024)
     - Rezwan A. Rasul [顶会4/顶刊0] — 与 Mike Shuo-Wei Chen 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括数字电路与 EDA… (University of Southern California 2024)
-    - Soumya Mahapatra [顶会5/顶刊0] — 与 Mike Shuo-Wei Chen 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电… (University of Southern California 2025)
+    - Soumya Mahapatra [顶会5/顶刊2] — 与 Mike Shuo-Wei Chen 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电… (University of Southern California 2025)
     - Tzu-Fan Wu (University of Southern California)
   - Danijela Cabric [顶会0/顶刊1] — 与 Ali H. Sayed 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括ADC DPLL。 (University of California, Berkeley 2007)
   - Hayden Kwok-Hay So (University of California, Berkeley 2007)
@@ -4978,7 +5107,7 @@ Robert Wilensky
   - Marti A. Hearst (University of California, Berkeley 1994)
   - Michael Schiff (University of California, Berkeley 1998)
   - Thomas Arthur Phelps (University of California, Berkeley 1998)
-  - Brent ByungHoon Kang (University of California, Berkeley 2004)
+  - Brent ByungHoon Kang — 图内师承记录显示师从Robert Wilensky（University of California, Berkeley，20… (University of California, Berkeley 2004)
 Rolando Burgos — 弗吉尼亚理工大学 ECE 教授，研究多相多电平模块化功率变换、电网电力电子、高功率密度变换器与交直流电力系统稳定性。
   - Sungjae Ohn (Virginia Tech 2019) [co-advised]
   - Keyao Sun (Virginia Tech 2021) [co-advised]
@@ -4988,13 +5117,13 @@ Ronald S. Fearing
   - Kristofer S. J. Pister [顶会1/顶刊0] — 与 Richard Su 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括ADPLL。 (University of California, Berkeley 1992)
     - Ezekiel J. J. Kruglick (University of California, Berkeley 1999)
     - Richard Yeh (University of California, Berkeley 2001)
-    - Brett A. Warneke (University of California, Berkeley 2003)
-    - Brian S. Leibowitz (University of California, Berkeley 2004)
+    - Brett A. Warneke — 图内师承记录显示师从Kristofer S. J. Pister（University of California, Berk… (University of California, Berkeley 2003)
+    - Brian S. Leibowitz — 图内师承记录显示师从Kristofer S. J. Pister（University of California, Berk… (University of California, Berkeley 2004)
     - Lance R. Doherty (University of California, Berkeley 2004)
     - Lixia Zhou (University of California, Berkeley 2004)
     - Matthew E. Last (University of California, Berkeley 2005)
     - Alyosha Christopher Molnar — 图内师承记录显示师从Kristofer S. J. Pister（University of California, Berk… (University of California, Berkeley 2007)
-    - Ben Walter Cook (University of California, Berkeley 2007)
+    - Ben Walter Cook — 图内师承记录显示师从Kristofer S. J. Pister（University of California, Berk… (University of California, Berkeley 2007)
     - Frank Zendejas (University of California, Berkeley 2007)
     - Sarah Elizabeth Bergbreiter (University of California, Berkeley 2007)
     - Steven Michael Lanzisera (University of California, Berkeley 2009)
@@ -5007,10 +5136,10 @@ Ronald S. Fearing
     - Filip Maksimovic [顶会0/顶刊1] — 与 Ali M. Niknejad 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路。 (University of California, Berkeley 2018)
     - Joseph Greenspun (University of California, Berkeley 2018)
     - Travis Massey (University of California, Berkeley 2018)
-    - Bradley Wheeler (University of California, Berkeley 2019)
+    - Bradley Wheeler — 图内师承记录显示师从Kristofer S. J. Pister（University of California, Berk… (University of California, Berkeley 2019)
     - David Burnett (University of California, Berkeley 2019)
     - Nishita Deka (University of California, Berkeley 2019)
-    - Brian Kilberg (University of California, Berkeley 2020)
+    - Brian Kilberg — 图内师承记录显示师从Kristofer S. J. Pister（University of California, Berk… (University of California, Berkeley 2020)
     - Craig Schindler (University of California, Berkeley 2020)
     - Hani Gomez (University of California, Berkeley 2020)
     - Nathan Lambert (University of California, Berkeley 2022)
@@ -5035,7 +5164,7 @@ Ronald S. Fearing
   - Kevin Peterson (University of California, Berkeley 2013)
   - Paul Birkmeyer (University of California, Berkeley 2013)
   - Cameron Rose (University of California, Berkeley 2015)
-  - Austin Buchan (University of California, Berkeley 2017)
+  - Austin Buchan — 图内师承记录显示师从Ronald S. Fearing（University of California, Berkeley，… (University of California, Berkeley 2017)
   - Ethan Schaler (University of California, Berkeley 2018)
   - Anusha Nagabandi — 图内师承记录显示师从Ronald S. Fearing（University of California, Berkeley，… (University of California, Berkeley 2020)
   - Justin Yim (University of California, Berkeley 2020)
@@ -5109,7 +5238,7 @@ Ronan van der Zee [顶会1/顶刊1] — 特温特大学集成电路设计组副�
   - Chak Fong Cheang (University of Macau 2018) [co-advised]
   - 亓庚湞 (Gengzhen Qi) [顶会5/顶刊8] — 中山大学（珠海）微电子科学与技术学院研究者，研究分数-N bang-bang锁相环与多频段射频发射机。 (University of Macau 2018) [co-advised]
   - 于維翰 (Weihan Yu) (University of Macau 2018) [co-advised]
-  - 陳之原 (Zhiyuan Chen) [顶会0/顶刊1] — 与 Chao Fan 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括模拟与混合信号电路。 (University of Macau 2018)
+  - 陳之原 (Zhiyuan Chen) [顶会1/顶刊2] — 与 Chao Fan 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括模拟与混合信号电路。 (University of Macau 2018)
   - 江洋 (Yang Jiang) [顶会17/顶刊17] — 澳门大学模拟与混合信号超大规模集成电路国家重点实验室助理教授，研究集成电源变换器与栅极驱动。 (University of Macau 2019)
 丁瑞雪 (Ruixue Ding) [顶会18/顶刊30] — Ruixue Ding 任职于西安电子科技大学模拟集成电路与系统教育部重点实验室，研究两步 SAR ADC 等模拟集成电路。
   - 步枫 (Bu Feng) (Xidian University 2025)
@@ -5131,7 +5260,7 @@ Ruzena Bajcsy
   - Isabella Huang (University of California, Berkeley 2023)
 S. Shankar Sastry
   - Ramon I. Silva-Madriz (University of California, Berkeley 1984)
-  - Bradley E. Paden (University of California, Berkeley 1986)
+  - Bradley E. Paden — 图内师承记录显示师从S. Shankar Sastry（University of California, Berkeley，… (University of California, Berkeley 1986)
   - Efthimios Kappos (University of California, Berkeley 1986)
   - Marc Bodson (University of California, Berkeley 1986)
   - Er-Wei Bai (University of California, Berkeley 1987)
@@ -5146,13 +5275,13 @@ S. Shankar Sastry
   - Kristofer S. J. Pister [顶会1/顶刊0] — 与 Richard Su 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括ADPLL。 (University of California, Berkeley 1992)
     - Ezekiel J. J. Kruglick (University of California, Berkeley 1999)
     - Richard Yeh (University of California, Berkeley 2001)
-    - Brett A. Warneke (University of California, Berkeley 2003)
-    - Brian S. Leibowitz (University of California, Berkeley 2004)
+    - Brett A. Warneke — 图内师承记录显示师从Kristofer S. J. Pister（University of California, Berk… (University of California, Berkeley 2003)
+    - Brian S. Leibowitz — 图内师承记录显示师从Kristofer S. J. Pister（University of California, Berk… (University of California, Berkeley 2004)
     - Lance R. Doherty (University of California, Berkeley 2004)
     - Lixia Zhou (University of California, Berkeley 2004)
     - Matthew E. Last (University of California, Berkeley 2005)
     - Alyosha Christopher Molnar — 图内师承记录显示师从Kristofer S. J. Pister（University of California, Berk… (University of California, Berkeley 2007)
-    - Ben Walter Cook (University of California, Berkeley 2007)
+    - Ben Walter Cook — 图内师承记录显示师从Kristofer S. J. Pister（University of California, Berk… (University of California, Berkeley 2007)
     - Frank Zendejas (University of California, Berkeley 2007)
     - Sarah Elizabeth Bergbreiter (University of California, Berkeley 2007)
     - Steven Michael Lanzisera (University of California, Berkeley 2009)
@@ -5165,10 +5294,10 @@ S. Shankar Sastry
     - Filip Maksimovic [顶会0/顶刊1] — 与 Ali M. Niknejad 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路。 (University of California, Berkeley 2018)
     - Joseph Greenspun (University of California, Berkeley 2018)
     - Travis Massey (University of California, Berkeley 2018)
-    - Bradley Wheeler (University of California, Berkeley 2019)
+    - Bradley Wheeler — 图内师承记录显示师从Kristofer S. J. Pister（University of California, Berk… (University of California, Berkeley 2019)
     - David Burnett (University of California, Berkeley 2019)
     - Nishita Deka (University of California, Berkeley 2019)
-    - Brian Kilberg (University of California, Berkeley 2020)
+    - Brian Kilberg — 图内师承记录显示师从Kristofer S. J. Pister（University of California, Berk… (University of California, Berkeley 2020)
     - Craig Schindler (University of California, Berkeley 2020)
     - Hani Gomez (University of California, Berkeley 2020)
     - Nathan Lambert (University of California, Berkeley 2022)
@@ -5250,7 +5379,7 @@ S. Shankar Sastry
   - Todd Templeton (University of California, Berkeley 2009)
   - Milosh Drezgich (University of California, Berkeley 2011)
   - Tolga Gokce Goktekin (University of California, Berkeley 2011)
-  - Bonnie Xia Zhu (University of California, Berkeley 2012)
+  - Bonnie Xia Zhu — 图内师承记录显示师从S. Shankar Sastry（University of California, Berkeley，… (University of California, Berkeley 2012)
   - Humberto Gonzalez (University of California, Berkeley 2012)
   - Nikhil Naikal (University of California, Berkeley 2014)
   - Samuel Burden (University of California, Berkeley 2014)
@@ -5276,7 +5405,7 @@ S. Shankar Sastry
   - Marsalis Gibson (University of California, Berkeley 2026)
 Saibal Mukhopadhyay [顶会17/顶刊2] — 佐治亚理工学院电气与计算机工程系 Joseph M. Pettit 教授，研究低功耗、容变异与可靠的 VLSI 系统、存储器设…
   - Francesco Barale (Georgia Institute of Technology 2010)
-  - Borislav P. Alexandrov (Georgia Institute of Technology 2015)
+  - Borislav P. Alexandrov — 图内师承记录显示师从Saibal Mukhopadhyay（Georgia Institute of Technology，2… (Georgia Institute of Technology 2015)
   - Denny Lie (Georgia Institute of Technology 2015)
   - Mohammad Faisal Amir (Georgia Institute of Technology 2018)
   - Arvind Singh [顶会1/顶刊0] — 与 Nael Mizanur Rahman 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括传感器接口与基准… (Georgia Institute of Technology 2019)
@@ -5310,7 +5439,7 @@ Sanjit A. Seshia
   - Daniel J. Fremont (University of California, Berkeley 2019)
   - Eric Kim (University of California, Berkeley 2019)
   - Shromona Ghosh (University of California, Berkeley 2019)
-  - Benjamin Caulfield (University of California, Berkeley 2021)
+  - Benjamin Caulfield — 图内师承记录显示师从Sanjit A. Seshia（University of California, Berkeley，2… (University of California, Berkeley 2021)
   - Gil Lederman (University of California, Berkeley 2021)
   - Marcell Vazquez-Chanlatte (University of California, Berkeley 2022)
   - Edward Kim (University of California, Berkeley 2023)
@@ -5346,13 +5475,13 @@ Satish Rao
 Sayeef Salahuddin [顶会1/顶刊15] — 加州大学伯克利分校电气工程与计算机科学系 TSMC 杰出教授，研究负电容与低功耗器件。
   - Kartik Ganapathi (University of California, Berkeley 2013)
   - Khalid Md Ashraf (University of California, Berkeley 2013)
-  - Asif Islam Khan (University of California, Berkeley 2015)
+  - Asif Islam Khan — 图内师承记录显示师从Sayeef Salahuddin（University of California, Berkeley，… (University of California, Berkeley 2015)
   - Debanjan Bhowmik (University of California, Berkeley 2015)
   - Dominic Labanowski (University of California, Berkeley 2017)
   - Varun Mishra (University of California, Berkeley 2017)
   - Justin Wong (University of California, Berkeley 2018)
   - Korok Chatterjee (University of California, Berkeley 2018)
-  - Ava Tan (University of California, Berkeley 2021)
+  - Ava Tan — 图内师承记录显示师从Sayeef Salahuddin（University of California, Berkeley，… (University of California, Berkeley 2021)
   - Yu-Hung Liao [顶会0/顶刊2] — 与 Chenming Hu 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括半导体器件。 (University of California, Berkeley 2021)
   - Adi Jung — 图内师承记录显示师从Sayeef Salahuddin（University of California, Berkeley，… (University of California, Berkeley 2023)
   - Jason Cheng-Hsiang Hsu (University of California, Berkeley 2023)
@@ -5373,7 +5502,7 @@ Scott Shenker
   - Matei Zaharia (University of California, Berkeley 2013)
   - Yahel Ben David (University of California, Berkeley 2015)
   - Robert Colin Butler Scott (University of California, Berkeley 2016)
-  - Aurojit Panda (University of California, Berkeley 2017)
+  - Aurojit Panda — 图内师承记录显示师从Scott Shenker（University of California, Berkeley，2017… (University of California, Berkeley 2017)
   - 李浩源 (Haoyuan Li) (University of California, Berkeley 2018)
   - Radhika Mittal (University of California, Berkeley 2018)
   - 高翔 (Xiang Gao) [顶会9/顶刊6] — 浙江大学微纳电子学院“百人计划”研究员，研究集成电路设计，代表方向为面向产品需求的亚采样锁相环，曾在ISSCC发表相关成果。 (University of California, Berkeley 2018)
@@ -5399,17 +5528,17 @@ Sergey Levine
   - Gregory Kahn (University of California, Berkeley 2020)
   - Kate Rakelly (University of California, Berkeley 2020)
   - Abhishek Gupta — 图内师承记录显示师从Pieter Abbeel（University of California, Berkeley，2021… (University of California, Berkeley 2021)
-  - Avi Singh (University of California, Berkeley 2021)
+  - Avi Singh — 图内师承记录显示师从Sergey Levine（University of California, Berkeley，2021… (University of California, Berkeley 2021)
   - JD Co-Reyes (University of California, Berkeley 2021)
   - Justin Fu (University of California, Berkeley 2021)
   - Marvin Zhang (University of California, Berkeley 2021)
   - Vitchyr Pong (University of California, Berkeley 2021)
   - Xue Bin Peng (University of California, Berkeley 2021)
-  - Ashvin Nair (University of California, Berkeley 2022)
+  - Ashvin Nair — 图内师承记录显示师从Sergey Levine（University of California, Berkeley，2022… (University of California, Berkeley 2022)
   - Frederik Ebert (University of California, Berkeley 2022)
   - Kelvin Xu (University of California, Berkeley 2022)
   - Siddharth Reddy (University of California, Berkeley 2022)
-  - Aviral Kumar (University of California, Berkeley 2023)
+  - Aviral Kumar — 图内师承记录显示师从Sergey Levine（University of California, Berkeley，2023… (University of California, Berkeley 2023)
   - Michael Chang (University of California, Berkeley 2023)
   - Michael Janner (University of California, Berkeley 2023)
   - Xinyang Geng (University of California, Berkeley 2023)
@@ -5459,7 +5588,7 @@ Shafi Goldwasser
   - Orr Paradise (University of California, Berkeley 2025)
 Shai Revzen
   - Matthew Kvalheim (University of Michigan 2018)
-  - Brian Bittner (University of Michigan 2021)
+  - Brian Bittner — 图内师承记录显示师从Shai Revzen（University of Michigan，2021 年，博士学位记录）（现职机… (University of Michigan 2021)
 Shan X. Wang [顶会2/顶刊0] — Stanford 教授，Drew Hall 博士导师（与 Boris Murmann 共同指导），研究磁性器件与生物传感。
   - Drew Hall [顶会9/顶刊5] — 加州大学圣地亚哥分校电气与计算机工程教授，研究生物传感器接口电路与低功耗模拟/混合信号集成电路，博士毕业于斯坦福大学。 (Stanford University 2011) [co-advised]
     - Saurabh Uday Kulkarni (University of California, San Diego 2017) [ms]
@@ -5658,7 +5787,7 @@ Stella Yu
   - Pat Virtue (University of California, Berkeley 2019)
   - Ke Wang (University of California, Berkeley 2023)
   - Utkarsh Singhal (University of California, Berkeley 2025)
-  - Alfredo De Goyeneche Macaya (University of California, Berkeley 2026)
+  - Alfredo De Goyeneche Macaya — 图内师承记录显示师从Stella Yu（University of California, Berkeley，2026 年，博… (University of California, Berkeley 2026)
 Stephen Forrest
   - Guodan Wei (University of Michigan 2012)
   - Jae Sang Lee (University of Michigan 2017)
@@ -5684,7 +5813,7 @@ Stuart J. Russell
   - Vassilis A. Papavassiliou (University of California, Berkeley 2003)
   - Eric Poe Xing (University of California, Berkeley 2004)
   - Mark A. Paskin (University of California, Berkeley 2004)
-  - Brian Christopher Milch (University of California, Berkeley 2006)
+  - Brian Christopher Milch — 图内师承记录显示师从Stuart J. Russell（University of California, Berkeley，… (University of California, Berkeley 2006)
   - Gregory Donnell Lawrence (University of California, Berkeley 2009)
   - Jason Wolfe (University of California, Berkeley 2011)
   - Kevin Canini (University of California, Berkeley 2011)
@@ -5715,8 +5844,8 @@ Sudhakar Yalamanchili — 佐治亚理工学院电气与计算机工程系 Regen
   - Eric Anger (Georgia Institute of Technology 2016)
   - Syed Minhaj Hassan (Georgia Institute of Technology 2016)
   - Suk Chan Kang (Georgia Institute of Technology 2019)
-  - Bahar Asgari (Georgia Institute of Technology 2021) [co-advised]
-  - Blaise-Pascal Tine (Georgia Institute of Technology 2024) [co-advised]
+  - Bahar Asgari — 图内师承记录显示师从Sudhakar Yalamanchili（Georgia Institute of Technology… (Georgia Institute of Technology 2021) [co-advised]
+  - Blaise-Pascal Tine — 图内师承记录显示师从Sudhakar Yalamanchili（Georgia Institute of Technology… (Georgia Institute of Technology 2024) [co-advised]
 Susan L. Graham
   - Steven P. Rhodes (University of California, Berkeley 1973)
   - Jeffrey M. Barth (University of California, Berkeley 1977)
@@ -5784,7 +5913,7 @@ Theodore S. Rappaport
     - Christopher Valenta — 佐治亚理工博士（2014），曾任佐治亚理工研究所（GTRI）研究科学家，研究 5.8 GHz 微波能量收集与无源反向散射器件。 (Georgia Institute of Technology 2014)
     - Rajib Bhattacharjea (Georgia Institute of Technology 2014)
     - Francesco Amato — 佐治亚理工电气工程博士（2017，导师 Gregory D. Durgin），曾在罗马大学从事博士后研究，方向为量子隧穿反射器… (Georgia Institute of Technology 2017)
-    - Blake Marshall (Georgia Institute of Technology)
+    - Blake Marshall — 图内师承记录显示师从Gregory D. Durgin（Georgia Institute of Technology，博士学… (Georgia Institute of Technology)
     - Jacob Schodowski (Georgia Institute of Technology) [ms]
     - Marcin M. Morys (Georgia Institute of Technology)
     - Michael Varner (Georgia Institute of Technology) [ms]
@@ -5792,45 +5921,18 @@ Theodore S. Rappaport
     - Robert Corless (Georgia Institute of Technology) [ms]
     - Tianchong Jiang (Georgia Institute of Technology) [ms]
     - Yuanyuan Zhao (Georgia Institute of Technology) [ms]
-Theodore Van Duzer
-  - Johan W. Klüver (University of California, Berkeley 1957)
-  - Akio Sasaki — 图内师承记录显示师从Theodore Van Duzer（University of California, Berkeley… (University of California, Berkeley 1966)
-  - Niladri R. Mantena (University of California, Berkeley 1966)
-  - Rangaiya A. Rao (University of California, Berkeley 1966)
-  - Raymond Y.-C. Ho (University of California, Berkeley 1967)
-  - Mark A. Meyer (University of California, Berkeley 1968)
-  - Kenneth P. Weller (University of California, Berkeley 1969)
-  - John Y. W. Seto (University of California, Berkeley 1972)
-  - Franz Auracher (University of California, Berkeley 1973)
-  - James S. Greeneich (University of California, Berkeley 1973)
-  - Chiang-Liang Huang (University of California, Berkeley 1975)
-  - Wing Y. Lum (University of California, Berkeley 1975)
-  - Hugo W.-K. Chan (University of California, Berkeley 1977)
-  - Ilesanmi Adesida (University of California, Berkeley 1979)
-  - J. Maah-Sango (University of California, Berkeley 1981)
-  - Chi-Yung Fu (University of California, Berkeley 1983)
-  - John W. Spargo (University of California, Berkeley 1983)
-  - Sang Hoo Dhong (University of California, Berkeley 1983)
-  - Karen E. Irwin (University of California, Berkeley 1984)
-  - Norman F. Raley (University of California, Berkeley 1984)
-  - Richard C. Ruby [顶会5/顶刊2] — Avago/Broadcom Fellow，研究薄膜体声波谐振器（FBAR）滤波器与射频前端，方向含FBAR振荡器和低能量发射… (University of California, Berkeley 1984)
-  - David A. Petersen (University of California, Berkeley 1989)
-  - David K. Chin (University of California, Berkeley 1990)
-  - Guo C. Liang (University of California, Berkeley 1990)
-  - Vallath Nandakumar (University of California, Berkeley 1990)
-  - Emerson S. Fang [顶会2/顶刊0] — 在图内以32-nm SOI数字锁相环与45-nm SOI双锁相环处理器时钟论文出现，研究方向包括bang-bang锁相环与电荷… (University of California, Berkeley 1991)
-  - David A. Feld (University of California, Berkeley 1993)
-  - Jay E. Fleischman (University of California, Berkeley 1993)
-  - Hong Xiao (University of California, Berkeley 1994)
-  - Howard C. Luong [顶会24/顶刊12] — 香港科技大学电子及计算机工程学系教授，研究射频与模拟集成电路及无线系统，代表方向包括低压射频 CMOS 频率综合器与全数字锁相… (University of California, Berkeley 1994)
-  - Uttam S. Ghoshal (University of California, Berkeley 1995)
-  - Kishore V. Seendripu (University of California, Berkeley 1996)
-  - Zhong Deng (University of California, Berkeley 1997)
-  - Paul J.-S. Hung (University of California, Berkeley 2005)
-  - Lizhen Zheng (University of California, Berkeley 2007)
-  - Qingguo Liu (University of California, Berkeley 2007)
 Thomas A. Henzinger — Thomas A. Henzinger 是计算机科学家，曾任奥地利科学技术研究所院长，研究形式化方法对程序与系统的验证以及并发…
+  - Shaz Qadeer (University of California, Berkeley 1999)
+  - Sriram K. Rajamani (University of California, Berkeley 1999)
+  - Freddy Y. C. Mang (University of California, Berkeley 2002)
+  - Benjamin Horowitz (University of California, Berkeley 2003)
+  - Rupak Majumdar (University of California, Berkeley 2003)
+  - Ranjit Jhala (University of California, Berkeley 2004)
+  - Arindam Chakrabarti (University of California, Berkeley 2007)
+  - Krishnendu Chatterjee (University of California, Berkeley 2007)
   - Arkadeb Ghosal — 图内师承记录显示师从Alberto L. Sangiovanni-Vincentelli（University of Cali… (University of California, Berkeley 2008) [co-advised]
+  - Slobodan Matic (University of California, Berkeley 2008)
+  - Vinayak Prabhu (University of California, Berkeley 2008)
 Thomas F. Budinger
   - William L. Greenberg (University of California, Berkeley 1980)
   - Violet Barghe-Sharghi (University of California, Berkeley 1985)
@@ -5845,7 +5947,7 @@ Thomas F. Budinger
   - 田禾 (He Tian) (Tsinghua University 2015)
   - 陈晓 (Xiao Chen) (Tsinghua University 2015)
 Tomás Palacios [顶会11/顶刊7] — MIT 电气工程与计算机科学系 Clarence J. LeBel 讲席教授、微系统技术实验室（MTL）主任，研究宽禁带半导体…
-  - Bin Lu (Massachusetts Institute of Technology 2013)
+  - Bin Lu — 图内师承记录显示师从Tomás Palacios（Massachusetts Institute of Technology，… (Massachusetts Institute of Technology 2013)
   - Dong Seup Lee (Massachusetts Institute of Technology 2014)
   - Feng Gao [顶会2/顶刊0] — 与 Hao Min 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括振荡器、射频收发机与射频电路。 (Massachusetts Institute of Technology 2014)
   - Han Wang [顶会6/顶刊1] — 与 H.-S. Philip Wong 等合作的论文作者（图内合著聚类，现职机构与头衔未核），研究传感器读出与基准、半导体器件… (Massachusetts Institute of Technology 2014)
@@ -5874,7 +5976,7 @@ Tomás Palacios [顶会11/顶刊7] — MIT 电气工程与计算机科学系 Cla
   - John Niroula [顶会3/顶刊2] — 与 Tomás Palacios 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括半导体器件、射频收发机与射… (Massachusetts Institute of Technology 2025)
   - Joshua Perozek (Massachusetts Institute of Technology 2025)
 Trevor Darrell
-  - Ashley Michelle Eden (University of California, Berkeley 2010)
+  - Ashley Michelle Eden — 图内师承记录显示师从Jitendra Malik（University of California, Berkeley，201… (University of California, Berkeley 2010)
   - Hyun Oh Song (University of California, Berkeley 2014)
   - Sergey Karayev (University of California, Berkeley 2014)
   - Yangqing Jia (University of California, Berkeley 2014)
@@ -5908,7 +6010,7 @@ Trevor Darrell
   - Norman Mu (University of California, Berkeley 2025)
   - Ritwik Gupta (University of California, Berkeley 2025)
   - Xudong Wang (University of California, Berkeley 2025)
-  - Baifeng Shi (University of California, Berkeley 2026)
+  - Baifeng Shi — 图内师承记录显示师从Trevor Darrell（University of California, Berkeley，202… (University of California, Berkeley 2026)
   - Devin Guillory (University of California, Berkeley 2026)
   - Grace Luo (University of California, Berkeley 2026)
   - Lisa Dunlap (University of California, Berkeley 2026)
@@ -5930,7 +6032,7 @@ Trevor Darrell
   - Varadarajan Vidya (University of California, Berkeley 2007)
   - Alvaro Padilla — 图内师承记录显示师从Tsu-Jae King Liu（University of California, Berkeley，2… (University of California, Berkeley 2008)
   - Andrew Evert Carlson — 图内师承记录显示师从Tsu-Jae King Liu（University of California, Berkeley，2… (University of California, Berkeley 2008)
-  - Blake Ching-Yu Lin (University of California, Berkeley 2008)
+  - Blake Ching-Yu Lin — 图内师承记录显示师从Richard S. Muller（University of California, Berkeley，… (University of California, Berkeley 2008)
   - Joanna Lai (University of California, Berkeley 2008)
   - Pankaj Kalra (University of California, Berkeley 2008)
   - Hei Kam (University of California, Berkeley 2009)
@@ -5955,7 +6057,7 @@ Trevor Darrell
   - Thomas Rembert (University of California, Berkeley 2019)
   - Xi Zhang (University of California, Berkeley 2019)
   - Alice Ye — 图内师承记录显示师从Tsu-Jae King Liu（University of California, Berkeley，2… (University of California, Berkeley 2020)
-  - Benjamin Osoba (University of California, Berkeley 2020)
+  - Benjamin Osoba — 图内师承记录显示师从Tsu-Jae King Liu（University of California, Berkeley，2… (University of California, Berkeley 2020)
   - Fei Ding [顶会0/顶刊1] — 与 Jone F. Chen 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括半导体器件。 (University of California, Berkeley 2020)
   - Urmita Sikder [顶会0/顶刊2] — 与 Tsu-Jae King Liu 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括半导体器件。 (University of California, Berkeley 2021)
   - Xiaoer Hu [顶会1/顶刊0] — 与 Tsu-Jae King Liu 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括半导体器件。 (University of California, Berkeley 2022)
@@ -5972,14 +6074,14 @@ Umesh Vazirani
   - Sanjeev Arora (University of California, Berkeley 1994)
   - Sridhar Rajagopalan (University of California, Berkeley 1994)
   - Ethan J. Bernstein (University of California, Berkeley 1997)
-  - Ashwin V. Nayak (University of California, Berkeley 1999)
+  - Ashwin V. Nayak — 图内师承记录显示师从Umesh Vazirani（University of California, Berkeley，199… (University of California, Berkeley 1999)
   - Sanjoy Dasgupta (University of California, Berkeley 2000)
   - Sean J. Hallgren (University of California, Berkeley 2000)
   - Andris Ambainis — 图内师承记录显示师从Umesh Vazirani（University of California, Berkeley，200… (University of California, Berkeley 2001)
   - Iordanis Kerenidis (University of California, Berkeley 2004)
   - Lawrence P. H. Ip (University of California, Berkeley 2004)
   - Scott J. Aaronson (University of California, Berkeley 2004)
-  - Benjamin W. Reichardt (University of California, Berkeley 2006)
+  - Benjamin W. Reichardt — 图内师承记录显示师从Umesh Vazirani（University of California, Berkeley，200… (University of California, Berkeley 2006)
   - Alexandra Kolla — 图内师承记录显示师从Umesh Vazirani（University of California, Berkeley，200… (University of California, Berkeley 2009)
   - Daniel Ciprian Preda (University of California, Berkeley 2011)
   - Thomas Vidick (University of California, Berkeley 2011)
@@ -5994,7 +6096,7 @@ Umesh Vazirani
   - Bryan O'Gorman (University of California, Berkeley 2021)
   - Chinmay Nirkhe (University of California, Berkeley 2022)
   - Yunchao Liu (University of California, Berkeley 2024)
-  - Bhaskar Roberts (University of California, Berkeley 2026)
+  - Bhaskar Roberts — 图内师承记录显示师从Umesh Vazirani（University of California, Berkeley，202… (University of California, Berkeley 2026)
   - Thiago Bergamaschi (University of California, Berkeley 2026)
 Un-Ku Moon [顶会13/顶刊9] — 任职于俄勒冈州立大学，研究以 SAR 与 Delta-Sigma 架构为代表的数据转换器，代表性工作包括环形放大器等电路技术。
   - Benjamin Hershberg [顶会2/顶刊5] — Intel 先进设计组模拟工程师（此前任 imec 首席科学家），专长高速 ADC 与环放大器，方向包括 SerDes 探路与… (Oregon State University 2012)
@@ -6013,7 +6115,7 @@ Venkat Anantharam
   - Lara Dolecek (University of California, Berkeley 2007)
   - Libin Jiang (University of California, Berkeley 2009)
   - Amin Aminzadeh Gohari — 图内师承记录显示师从Venkat Anantharam（University of California, Berkeley，… (University of California, Berkeley 2010)
-  - Barlas Oguz (University of California, Berkeley 2012)
+  - Barlas Oguz — 图内师承记录显示师从Venkat Anantharam（University of California, Berkeley，… (University of California, Berkeley 2012)
   - Sudeep Kamath (University of California, Berkeley 2013)
   - Varun Jog (University of California, Berkeley 2015)
   - Payam Delgosha (University of California, Berkeley 2020)
@@ -6032,7 +6134,7 @@ Vijay Subramanian
   - Mehrdad Moharrami (University of Michigan 2020) [co-advised]
 Vivek Subramanian
   - Paul C.-M. Chang (University of California, Berkeley 2005)
-  - Brian Alexander Mattis (University of California, Berkeley 2006)
+  - Brian Alexander Mattis — 图内师承记录显示师从Vivek Subramanian（University of California, Berkeley，… (University of California, Berkeley 2006)
   - David Howard Redinger (University of California, Berkeley 2006)
   - Josephine Bea Chang (University of California, Berkeley 2006)
   - Steven Edward Molesa (University of California, Berkeley 2006)
@@ -6154,7 +6256,7 @@ W. Fichtner — 苏黎世联邦理工学院荣休教授，1985 至 2011 年任�
   - 申山 (Shan Shen) (Tsinghua University) [postdoc]
 William G. Oldham — William G. Oldham 是加州大学伯克利分校电气工程与计算机科学系 Robert S. Pepper 杰出荣休教授…
   - Reid R. Samuelson (University of California, Berkeley 1969)
-  - Ali Bahraman (University of California, Berkeley 1970)
+  - Ali Bahraman — 图内师承记录显示师从William G. Oldham（University of California, Berkeley，… (University of California, Berkeley 1970)
   - Hirohisa Kawamoto (University of California, Berkeley 1970)
   - Madan M. Sanga (University of California, Berkeley 1973)
   - Eng T. Gaw (University of California, Berkeley 1975)
@@ -6164,7 +6266,7 @@ William G. Oldham — William G. Oldham 是加州大学伯克利分校电气工�
   - 蘇東來 (Charles G. Sodini) — 麻省理工学院 LeBel 电气工程教授，创办并领导医疗电子器件实现中心，研究医疗电子系统（监测与成像）及极低能耗混合信号集成电… (University of California, Berkeley 1982) [co-advised]
     - Michael H. Perrott [顶会3/顶刊0] — 曾任 Masdar Institute 微系统工程教授，此前为 MIT 电气工程与计算机科学助理/副教授，并曾任 SiTime… (Massachusetts Institute of Technology 1997) [co-advised]
       - Scott Edward Meninger (Massachusetts Institute of Technology 2005)
-      - Belal Moheedin Helal (Massachusetts Institute of Technology 2008)
+      - Belal Moheedin Helal — 图内师承记录显示师从Michael H. Perrott（Massachusetts Institute of Technol… (Massachusetts Institute of Technology 2008)
       - Chun-Ming Hsu (Massachusetts Institute of Technology 2008)
       - Matthew A. Z. Straayer (Massachusetts Institute of Technology 2008)
       - Matthew Jeremiah Park (Massachusetts Institute of Technology 2009)
@@ -6206,7 +6308,7 @@ William G. Oldham — William G. Oldham 是加州大学伯克利分校电气工�
   - Andrew Chang — 图内师承记录显示师从William J. Dally（Stanford University，2004 年，博士学位记录）（现… (Stanford University 2004)
   - Ujval Kapasi (Stanford University 2004)
   - Arjun Singh — 图内师承记录显示师从Pieter Abbeel（University of California, Berkeley，2016… (Stanford University 2005)
-  - Brian Towles (Stanford University 2005)
+  - Brian Towles — 图内师承记录显示师从William J. Dally（Stanford University，2005 年，博士学位记录）（现… (Stanford University 2005)
   - Kelly Shaw (Stanford University 2005)
   - Nuwan Jayasena (Stanford University 2005)
   - Sarah Harris (Stanford University 2005)

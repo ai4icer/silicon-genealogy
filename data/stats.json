@@ -1,41 +1,41 @@
 {
  "seed_rows": 1295,
  "attempted": 1295,
- "matched_papers": 7338,
- "persons": 17224,
- "coauthor_edges": 89330,
- "advisor_edges_verified": 5873,
- "stub_persons": 4596,
- "persons_ge2_papers": 6154,
+ "matched_papers": 7349,
+ "persons": 17321,
+ "coauthor_edges": 89416,
+ "advisor_edges_verified": 5974,
+ "stub_persons": 4679,
+ "persons_ge2_papers": 6160,
  "institutions_covered": 231,
- "name_zh_count": 968,
+ "name_zh_count": 971,
  "name_zh_transliteration_count": 18,
  "field_counts": {
-  "adc": 820,
-  "analog": 3030,
-  "pll": 1785,
+  "adc": 823,
+  "analog": 3049,
+  "pll": 1797,
   "trx": 722,
-  "power": 769,
-  "rf": 2797,
-  "rfic": 2313,
+  "power": 777,
+  "rf": 2814,
+  "rfic": 2330,
   "rfid": 66,
-  "digital": 1768,
+  "digital": 1775,
   "serdes": 690,
   "device": 1262,
-  "eda": 1528
+  "eda": 1534
  },
- "name_zh_endpoint_count": 532,
- "bio_count": 7081,
+ "name_zh_endpoint_count": 533,
+ "bio_count": 7301,
  "bio_evidence_count": 1863,
- "bio_advisor_count": 323,
- "advisor_endpoint_count": 442,
- "venue_tier_persons": 11247,
- "venue_tier_papers": 6204,
- "hindex_records": 2755,
- "hindex_nodes": 2756,
- "weighted_persons": 12596,
+ "bio_advisor_count": 331,
+ "advisor_endpoint_count": 445,
+ "venue_tier_persons": 11260,
+ "venue_tier_papers": 6211,
+ "hindex_records": 2772,
+ "hindex_nodes": 2773,
+ "weighted_persons": 12611,
  "corresponding_coverage": {
-  "papers": 7338,
+  "papers": 7349,
   "doi_matched": 0,
   "with_corr_flag": 0
  },
@@ -46,17 +46,17 @@
   "concern": 0,
   "checked_date": "2026-12-30"
  },
- "unlabeled_persons": 9110,
+ "unlabeled_persons": 9172,
  "paper_venue_counts": {
-  "JSSC": 1085,
+  "JSSC": 1089,
   "ISSCC": 620,
   "TCAS-I": 510,
   "ISCAS": 464,
   "TCAS-II": 413,
   "CICC": 382,
-  "VLSI": 367,
+  "VLSI": 368,
   "TMTT": 360,
-  "ESSCIRC": 347,
+  "ESSCIRC": 348,
   "RFIC": 345,
   "A-SSCC": 246,
   "TED": 217,
@@ -65,7 +65,7 @@
   "DAC": 177,
   "MWTL": 175,
   "IMS": 139,
-  "SSCL": 133,
+  "SSCL": 135,
   "TPEL": 111,
   "TBioCAS": 110,
   "EDL": 97,
@@ -73,9 +73,9 @@
   "ASP-DAC": 78,
   "DATE": 74,
   "Sensors": 70,
-  "OJ-SSCS": 60,
+  "OJ-SSCS": 62,
+  "IEDM": 50,
   "TAP": 50,
-  "IEDM": 49,
   "JEDS": 25,
   "BioCAS": 19,
   "Nature Electronics": 17,
@@ -149,12 +149,12 @@
   "2018": 67,
   "2019": 65,
   "2020": 57,
-  "2021": 887,
+  "2021": 888,
   "2022": 986,
   "2023": 968,
-  "2024": 1021,
-  "2025": 1150,
-  "2026": 1339,
+  "2024": 1022,
+  "2025": 1156,
+  "2026": 1342,
   "None": 83
  },
  "top_weighted": [
@@ -181,36 +181,36 @@
   },
   {
    "name": "Wei Deng",
-   "score": 498.8,
-   "recent": 398.0,
+   "score": 501.8,
+   "recent": 401.0,
    "first_corr": 91.0,
    "corr": 0
   },
   {
    "name": "Zhihua Wang",
-   "score": 399.3,
-   "recent": 346.5,
+   "score": 401.7,
+   "recent": 348.9,
    "first_corr": 0,
    "corr": 0
   },
   {
    "name": "Haikun Jia",
-   "score": 362.4,
-   "recent": 356.9,
+   "score": 363.9,
+   "recent": 358.4,
    "first_corr": 31.0,
    "corr": 0
   },
   {
    "name": "Robert Bogdan Staszewski",
-   "score": 349.3,
-   "recent": 233.4,
+   "score": 352.3,
+   "recent": 236.4,
    "first_corr": 34.0,
    "corr": 0
   },
   {
    "name": "Baoyong Chi",
-   "score": 305.0,
-   "recent": 290.4,
+   "score": 305.9,
+   "recent": 291.3,
    "first_corr": 0,
    "corr": 0
   },
@@ -279,7 +279,7 @@
   },
   {
    "name": "Zhihua Wang",
-   "papers": 188
+   "papers": 190
   },
   {
    "name": "Xiaohua Ma",
@@ -287,19 +287,19 @@
   },
   {
    "name": "Wei Deng",
-   "papers": 148
+   "papers": 150
   },
   {
    "name": "Baoyong Chi",
-   "papers": 143
+   "papers": 144
   },
   {
    "name": "Robert Bogdan Staszewski",
-   "papers": 131
+   "papers": 133
   },
   {
    "name": "Haikun Jia",
-   "papers": 126
+   "papers": 127
   },
   {
    "name": "Yue Hao",
