@@ -16,7 +16,8 @@ import math
 import os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SRC = os.path.join(ROOT, "site", "graph-data.js")
+import sys
+SRC = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "site", "graph-data.js")
 DST = os.path.join(ROOT, "site", "overview-data.js")
 FIELDS = ["pll", "analog", "rf", "rfic", "rfid", "trx", "adc", "power",
           "serdes", "digital", "eda", "device"]
