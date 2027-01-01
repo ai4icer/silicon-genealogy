@@ -1,14 +1,14 @@
 {
  "seed_rows": 1295,
  "attempted": 1295,
- "matched_papers": 8600,
- "persons": 22583,
- "coauthor_edges": 108104,
- "advisor_edges_verified": 8952,
- "stub_persons": 7462,
- "persons_ge2_papers": 7332,
+ "matched_papers": 8608,
+ "persons": 22694,
+ "coauthor_edges": 108235,
+ "advisor_edges_verified": 9052,
+ "stub_persons": 7564,
+ "persons_ge2_papers": 7338,
  "institutions_covered": 231,
- "name_zh_count": 1005,
+ "name_zh_count": 1007,
  "name_zh_transliteration_count": 18,
  "field_counts": {
   "adc": 885,
@@ -25,17 +25,17 @@
   "eda": 1745
  },
  "name_zh_endpoint_count": 535,
- "bio_count": 13681,
+ "bio_count": 13901,
  "bio_evidence_count": 1863,
- "bio_advisor_count": 632,
- "advisor_endpoint_count": 688,
- "venue_tier_persons": 13189,
- "venue_tier_papers": 7101,
- "hindex_records": 3056,
- "hindex_nodes": 3057,
- "weighted_persons": 15089,
+ "bio_advisor_count": 639,
+ "advisor_endpoint_count": 691,
+ "venue_tier_persons": 13192,
+ "venue_tier_papers": 7104,
+ "hindex_records": 3059,
+ "hindex_nodes": 3060,
+ "weighted_persons": 15098,
  "corresponding_coverage": {
-  "papers": 8600,
+  "papers": 8608,
   "doi_matched": 152,
   "with_corr_flag": 152
  },
@@ -46,25 +46,25 @@
   "concern": 0,
   "checked_date": "2026-12-30"
  },
- "unlabeled_persons": 13441,
+ "unlabeled_persons": 13552,
  "paper_venue_counts": {
   "JSSC": 1192,
-  "ISSCC": 681,
+  "ISSCC": 682,
   "TCAS-I": 586,
   "ISCAS": 527,
   "TCAS-II": 493,
   "TMTT": 431,
-  "CICC": 406,
-  "VLSI": 405,
+  "CICC": 407,
+  "VLSI": 406,
   "ESSCIRC": 387,
   "RFIC": 366,
   "TED": 304,
   "A-SSCC": 287,
-  "MWTL": 234,
+  "MWTL": 237,
   "TCAD": 226,
   "TVLSI": 222,
   "DAC": 204,
-  "IMS": 166,
+  "IMS": 167,
   "EDL": 164,
   "SSCL": 154,
   "TPEL": 146,
@@ -92,11 +92,11 @@
   "TSP": 7,
   "MWSCAS": 6,
   "TII": 5,
+  "TIFS": 5,
   "TITS": 5,
   "TCASAI": 5,
   "TGRS": 5,
   "TEMC": 4,
-  "TIFS": 4,
   "JESTPE": 3,
   "TMC": 3,
   "IEEE 17th Topical Meeting on Silicon Monolithic Integrated Circuits in RF Systems (SiRF) 2017": 2,
@@ -151,18 +151,18 @@
   "2019": 65,
   "2020": 57,
   "2021": 1075,
-  "2022": 1211,
-  "2023": 1148,
-  "2024": 1205,
+  "2022": 1213,
+  "2023": 1151,
+  "2024": 1207,
   "2025": 1379,
-  "2026": 1595,
+  "2026": 1596,
   "None": 83
  },
  "top_weighted": [
   {
    "name": "Rui P. Martins",
-   "score": 705.6,
-   "recent": 681.3,
+   "score": 706.2,
+   "recent": 681.9,
    "first_corr": 0,
    "corr": 0
   },
@@ -175,8 +175,8 @@
   },
   {
    "name": "Pui-In Mak",
-   "score": 564.4,
-   "recent": 543.2,
+   "score": 565.0,
+   "recent": 543.8,
    "first_corr": 60.0,
    "corr": 60.0
   },
@@ -224,8 +224,8 @@
   },
   {
    "name": "Kenichi Okada",
-   "score": 284.1,
-   "recent": 230.4,
+   "score": 285.6,
+   "recent": 231.9,
    "first_corr": 3.0,
    "corr": 3.0
   },
@@ -272,7 +272,7 @@
   },
   {
    "name": "Rui P. Martins",
-   "papers": 306
+   "papers": 307
   },
   {
    "name": "Yue Hao",
@@ -280,7 +280,7 @@
   },
   {
    "name": "Pui-In Mak",
-   "papers": 228
+   "papers": 229
   },
   {
    "name": "Zhihua Wang",
