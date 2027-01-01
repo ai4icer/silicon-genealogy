@@ -119,3 +119,5 @@ body.fx-showcase header .stats,body.fx-showcase #sixBanner{opacity:.32}
   .fx-story .fx-step{opacity:1;transform:none;transition:none}
   .fx-wave{display:none}#graph .edge.fx-pulse-edge{animation:none}
 }
+@media(max-width:820px){main{grid-template-columns:minmax(0,1fr)!important}
+  main>section,main>aside{min-width:0}#graph{max-width:100%}}
