@@ -1,6 +1,6 @@
 # 芯谱 Silicon Genealogy — 师承文本树
 
-已证实师承边 8554 条（每条证据见 data/advisor_edges.csv）。
+已证实师承边 8654 条（每条证据见 data/advisor_edges.csv）。
 缩进表示导师→学生；非 phd 关系显式标注。
 [顶会X/顶刊Y] 为本库入图论文内的顶会顶刊计数（口径见 docs/data-model.md），非全生涯发表记录。
 
@@ -122,7 +122,7 @@ Alberto L. Sangiovanni-Vincentelli [顶会0/顶刊1] — 加州大学伯克利�
     - Andrea Costamagna — 图内师承记录显示师从Giovanni De Micheli（École Polytechnique Fédérale de L… (École Polytechnique Fédérale de Lausanne 2026)
   - Jacob K. White — 图内师承记录显示师从Alberto L. Sangiovanni-Vincentelli（University of Cali… (University of California, Berkeley 1985)
   - Howard F.-H. Ko — 图内师承记录显示师从Alberto L. Sangiovanni-Vincentelli（University of Cali… (University of California, Berkeley 1986)
-  - Ruey-Sing Wei (University of California, Berkeley 1986)
+  - Ruey-Sing Wei — 图内师承记录显示师从Alberto L. Sangiovanni-Vincentelli（University of Cali… (University of California, Berkeley 1986)
   - Carl M. Sechen — 图内师承记录显示师从Alberto L. Sangiovanni-Vincentelli（University of Cali… (University of California, Berkeley 1987)
   - Hyungchul Shin — 图内师承记录显示师从Alberto L. Sangiovanni-Vincentelli（University of Cali… (University of California, Berkeley 1987)
   - David C. Riley — 图内师承记录显示师从Alberto L. Sangiovanni-Vincentelli（University of Cali… (University of California, Berkeley 1988)
@@ -208,7 +208,7 @@ Alberto L. Sangiovanni-Vincentelli [顶会0/顶刊1] — 加州大学伯克利�
   - Roberto Passerone — 图内师承记录显示师从Alberto L. Sangiovanni-Vincentelli（University of Cali… (University of California, Berkeley 2004)
   - Farinaz Koushanfar [顶会0/顶刊1] — 与 David Z. Pan 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括数字电路与 EDA。 (University of California, Berkeley 2005)
   - Fernando De Bernardinis [顶会0/顶刊2] — 与 Antonio Liscidini 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括DPLL。 (University of California, Berkeley 2005)
-  - Rong Chen (University of California, Berkeley 2005)
+  - Rong Chen — 图内师承记录显示师从Alberto L. Sangiovanni-Vincentelli（University of Cali… (University of California, Berkeley 2005)
   - Cong Liu — 图内师承记录显示师从Alberto L. Sangiovanni-Vincentelli（University of Cali… (University of California, Berkeley 2006)
   - Abhijit Davare [顶会1/顶刊0] — 图内师承记录显示师从Alberto L. Sangiovanni-Vincentelli（University of Cali… (University of California, Berkeley 2007)
   - Alvise Bonivento — 图内师承记录显示师从Alberto L. Sangiovanni-Vincentelli（University of Cali… (University of California, Berkeley 2007)
@@ -290,6 +290,18 @@ Alexandre Bayen — 图内师承记录显示指导过 14 名学生（学位机�
   - Kathy Jang — 图内师承记录显示师从Alexandre Bayen（University of California, Berkeley，20… (University of California, Berkeley 2024)
   - Arwa AlAnqary — 图内师承记录显示师从Alexandre Bayen（University of California, Berkeley，20… (University of California, Berkeley 2025)
   - Nathan Lichtle — 图内师承记录显示师从Alexandre Bayen（University of California, Berkeley，20… (University of California, Berkeley 2025)
+Alexandre Schmid
+  - Milos Stanisavljevic (École Polytechnique Fédérale de Lausanne 2009)
+  - Neil Joye (École Polytechnique Fédérale de Lausanne 2010)
+  - Vahid Majidzadeh Bafar (École Polytechnique Fédérale de Lausanne 2012)
+  - Hossein Afshari (École Polytechnique Fédérale de Lausanne 2013)
+  - Nikola Katic (École Polytechnique Fédérale de Lausanne 2014)
+  - Abdulkadir Akin (École Polytechnique Fédérale de Lausanne 2015)
+  - Mahsa Shoaran [顶会3/顶刊1] — 与 Fei Tan 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括传感器接口与基准电路、数字电路与 EDA。 (École Polytechnique Fédérale de Lausanne 2015)
+  - Wen-Yang Hsu (École Polytechnique Fédérale de Lausanne 2018)
+  - Reza Ranjandish (École Polytechnique Fédérale de Lausanne 2019)
+  - Keyvan Farhang Razi (École Polytechnique Fédérale de Lausanne 2023)
+  - Mohammad Javad Karimi — 图内师承记录显示师从Catherine Dehollain（École Polytechnique Fédérale de L… (École Polytechnique Fédérale de Lausanne 2024)
 Ali Ghodsi — 图内师承记录显示指导过 1 名学生（学位机构包括University of California, Berkeley；现职机构…
   - Peter Bailis — 图内师承记录显示师从Ali Ghodsi（University of California, Berkeley，2015 年，… (University of California, Berkeley 2015)
 Ali H. Nayfeh — 弗吉尼亚理工大学工程学科大学杰出教授，研究非线性动力学、摄动方法、结构动力学及 MEMS/NEMS。2017年3月27日逝世（…
@@ -328,7 +340,7 @@ Alireza Marandi — 图内师承记录显示指导过 6 名学生（学位机构
   - Mingchen Liu — 图内师承记录显示师从Alireza Marandi（California Institute of Technology，20… (California Institute of Technology 2024)
   - James Anthony Williams — 图内师承记录显示师从Alireza Marandi（California Institute of Technology，20… (California Institute of Technology 2025)
   - Robert Matthew Gray — 图内师承记录显示师从Alireza Marandi（California Institute of Technology，20… (California Institute of Technology 2025)
-  - Ryoto Sekine (California Institute of Technology 2025)
+  - Ryoto Sekine — 图内师承记录显示师从Alireza Marandi（California Institute of Technology，20… (California Institute of Technology 2025)
 Alistair Sinclair — 图内师承记录显示指导过 14 名学生（学位机构包括University of California, Berkeley；现职机…
   - Dana J. Randall — 图内师承记录显示师从Alistair Sinclair（University of California, Berkeley，… (University of California, Berkeley 1994)
   - Ari Juels — 图内师承记录显示师从Alistair Sinclair（University of California, Berkeley，… (University of California, Berkeley 1996)
@@ -359,7 +371,7 @@ Alvin Cheung — 图内师承记录显示指导过 4 名学生（学位机构包
   - Linyuan Gong — 图内师承记录显示师从Alvin Cheung（University of California, Berkeley，2025 … (University of California, Berkeley 2025)
   - Shadaj Laddad (University of California, Berkeley 2025)
   - Xiaoxuan Liu (University of California, Berkeley 2025)
-  - Sahil Bhatia (University of California, Berkeley 2026)
+  - Sahil Bhatia — 图内师承记录显示师从Alvin Cheung（University of California, Berkeley，2026 … (University of California, Berkeley 2026)
 Amir Mortazawi — 密歇根大学教授、辐射实验室主任，研究射频/微波/毫米波电路，包括频率捷变声学器件、高效功率放大器、低相噪振荡器与无线能量传输。
   - 傅家相 (Jia-Shiang Fu) — 图内师承记录显示师从Amir Mortazawi（University of Michigan，2009 年，博士学位记录）（… (University of Michigan 2009)
   - Xinen Zhu (University of Michigan 2009)
@@ -418,7 +430,7 @@ Anastasia Ailamaki — 图内师承记录显示指导过 22 名学生（学位�
 Anca Dragan — 图内师承记录显示指导过 13 名学生（学位机构包括University of California, Berkeley；现职机…
   - Jaime Fernandez-Fisac — 图内师承记录显示师从Anca Dragan（University of California, Berkeley，2019 年… (University of California, Berkeley 2019)
   - Sandy Huang (University of California, Berkeley 2019)
-  - Rohin Shah (University of California, Berkeley 2020)
+  - Rohin Shah — 图内师承记录显示师从Anca Dragan（University of California, Berkeley，2020 年… (University of California, Berkeley 2020)
   - Dylan Hadfield-Menell — 图内师承记录显示师从Anca Dragan（University of California, Berkeley，2021 年… (University of California, Berkeley 2021)
   - Andrea Bajcsy — 图内师承记录显示师从Anca Dragan（University of California, Berkeley，2022 年… (University of California, Berkeley 2022)
   - Ellis Ratner — 图内师承记录显示师从Anca Dragan（University of California, Berkeley，2022 年… (University of California, Berkeley 2022)
@@ -702,13 +714,13 @@ Auke Ijspeert — 图内师承记录显示指导过 42 名学生（学位机构�
   - Nicolas Van der Noot — 图内师承记录显示师从Auke Ijspeert（École Polytechnique Fédérale de Lausann… (École Polytechnique Fédérale de Lausanne 2017)
   - Robin Thandiackal — 图内师承记录显示师从Auke Ijspeert（École Polytechnique Fédérale de Lausann… (École Polytechnique Fédérale de Lausanne 2017)
   - Peter Eckert — 图内师承记录显示师从Auke Ijspeert（École Polytechnique Fédérale de Lausann… (École Polytechnique Fédérale de Lausanne 2018)
-  - Salman Faraji (École Polytechnique Fédérale de Lausanne 2018)
+  - Salman Faraji — 图内师承记录显示师从Auke Ijspeert（École Polytechnique Fédérale de Lausann… (École Polytechnique Fédérale de Lausanne 2018)
   - Tomislav Horvat (École Polytechnique Fédérale de Lausanne 2018)
   - Florin Dzeladini — 图内师承记录显示师从Auke Ijspeert（École Polytechnique Fédérale de Lausann… (École Polytechnique Fédérale de Lausanne 2019)
   - Jessica Lanini — 图内师承记录显示师从Auke Ijspeert（École Polytechnique Fédérale de Lausann… (École Polytechnique Fédérale de Lausanne 2019)
   - Mehmet Mutlu — 图内师承记录显示师从Auke Ijspeert（École Polytechnique Fédérale de Lausann… (École Polytechnique Fédérale de Lausanne 2019)
   - Simon Lukas Hauser (École Polytechnique Fédérale de Lausanne 2019)
-  - Romain Baud (École Polytechnique Fédérale de Lausanne 2020)
+  - Romain Baud — 图内师承记录显示师从Auke Ijspeert（École Polytechnique Fédérale de Lausann… (École Polytechnique Fédérale de Lausanne 2020)
   - Miroslav Caban — 图内师承记录显示师从Auke Ijspeert（École Polytechnique Fédérale de Lausann… (École Polytechnique Fédérale de Lausanne 2022)
   - Shravan Tata Ramalingasetty (École Polytechnique Fédérale de Lausanne 2022)
   - Andrea Di Russo — 图内师承记录显示师从Auke Ijspeert（École Polytechnique Fédérale de Lausann… (École Polytechnique Fédérale de Lausanne 2023)
@@ -879,7 +891,7 @@ Babak Hassibi — 图内师承记录显示指导过 23 名学生（学位机构�
 Benjamin Recht — 图内师承记录显示指导过 13 名学生（学位机构包括University of California, Berkeley；现职机…
   - Orianna DeMasi — 图内师承记录显示师从Benjamin Recht（University of California, Berkeley，201… (University of California, Berkeley 2019)
   - Rebecca Roelofs — 图内师承记录显示师从Benjamin Recht（University of California, Berkeley，201… (University of California, Berkeley 2019)
-  - Ross Boczar (University of California, Berkeley 2019)
+  - Ross Boczar — 图内师承记录显示师从Benjamin Recht（University of California, Berkeley，201… (University of California, Berkeley 2019)
   - Stephen Tu (University of California, Berkeley 2019)
   - Horia Mania — 图内师承记录显示师从Benjamin Recht（University of California, Berkeley，202… (University of California, Berkeley 2020)
   - Vaishaal Shankar (University of California, Berkeley 2020)
@@ -1006,7 +1018,7 @@ Boi Faltings — 图内师承记录显示指导过 43 名学生（学位机构�
   - Sunjin Choi [顶会0/顶刊1] — 与 Ahmed ElShater 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路。 (University of California, Berkeley 2026) [co-advised]
 Boubacar Kanté — 图内师承记录显示指导过 7 名学生（学位机构包括University of California, Berkeley；现职机构…
   - Wanwoo Noh (University of California, Berkeley 2022)
-  - Rushin Contractor (University of California, Berkeley 2023)
+  - Rushin Contractor — 图内师承记录显示师从Boubacar Kanté（University of California, Berkeley，202… (University of California, Berkeley 2023)
   - Zhetao Jia (University of California, Berkeley 2023)
   - Christos Papapanos — 图内师承记录显示师从Boubacar Kanté（University of California, Berkeley，202… (University of California, Berkeley 2025)
   - Emma Martin — 图内师承记录显示师从Boubacar Kanté（University of California, Berkeley，202… (University of California, Berkeley 2025)
@@ -1017,7 +1029,7 @@ Bram Nauta [顶会11/顶刊32] — 特文特大学集成电路设计教授，以
   - Yuan-Ching Lien (University of Twente 2018)
   - A. Ghahremani — 图内师承记录显示师从Anne-Johan Annema（University of Twente，2020 年，共同指导记录）… (University of Twente 2020)
   - Bart Thijssen [顶会1/顶刊0] — 与 Arjan Breeschoten 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路。 (University of Twente 2021)
-  - S. S. Golabi Ghezel Ahmad (University of Twente 2022)
+  - S. S. Golabi Ghezel Ahmad — 图内师承记录显示师从Bram Nauta（University of Twente，2022 年，博士学位记录）、Eric A… (University of Twente 2022)
   - Harish Kundur Subramaniyan — 图内师承记录显示师从Bram Nauta（University of Twente，2023 年，博士学位记录）、Eric A… (University of Twente 2023)
   - Joep Zanen [顶会0/顶刊2] — 与 Bram Nauta 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路。 (University of Twente 2023) [co-advised]
   - Vijaya Purushothaman — 特温特大学博士（2024），论文研究面向物联网的抗干扰 CMOS 接收机与低功耗高线性射频前端。 (University of Twente 2024) [co-advised]
@@ -1153,7 +1165,7 @@ Changhuei Yang — 图内师承记录显示指导过 22 名学生（学位机构
   - Jian Xu — 图内师承记录显示师从Changhuei Yang（California Institute of Technology，202… (California Institute of Technology 2021)
   - Eunice Michelle Chua Cua — 图内师承记录显示师从Changhuei Yang（California Institute of Technology，202… (California Institute of Technology 2022)
   - Cheng Shen — 图内师承记录显示师从Changhuei Yang（California Institute of Technology，202… (California Institute of Technology 2023)
-  - Ruizhi Cao (California Institute of Technology 2024)
+  - Ruizhi Cao — 图内师承记录显示师从Changhuei Yang（California Institute of Technology，202… (California Institute of Technology 2024)
   - Mingshu Liang — 图内师承记录显示师从Changhuei Yang（California Institute of Technology，202… (California Institute of Technology 2025)
   - Haowen Zhou — 图内师承记录显示师从Changhuei Yang（California Institute of Technology，202… (California Institute of Technology 2026)
   - Yu Xi (Max) Huang (California Institute of Technology 2026)
@@ -1175,7 +1187,7 @@ Charles A. Desoer — 图内师承记录显示指导过 42 名学生（学位机
     - Olivier R. Pironneau — 图内师承记录显示师从Elijah Polak（University of California, Berkeley，1972 … (University of California, Berkeley 1972)
     - Hiroaki Mukai — 图内师承记录显示师从Elijah Polak（University of California, Berkeley，1974 … (University of California, Berkeley 1974)
     - Ileana T. Gross — 图内师承记录显示师从Elijah Polak（University of California, Berkeley，1976 … (University of California, Berkeley 1976)
-    - Russell E. Trahan, Jr. (University of California, Berkeley 1977)
+    - Russell E. Trahan, Jr. — 图内师承记录显示师从Elijah Polak（University of California, Berkeley，1977 … (University of California, Berkeley 1977)
     - Suriyan Tishyadhigama (University of California, Berkeley 1977)
     - André L. Tits — 图内师承记录显示师从Elijah Polak（University of California, Berkeley，1980 … (University of California, Berkeley 1980)
     - Yorai Y. Wardi (University of California, Berkeley 1982)
@@ -1213,12 +1225,12 @@ Charles A. Desoer — 图内师承记录显示指导过 42 名学生（学位机
     - Khosrow Moslehi — 图内师承记录显示师从Felix F. Wu（University of California, Berkeley，1981 年… (University of California, Berkeley 1981)
     - Yu-Kun Tsai (University of California, Berkeley 1981)
     - Chen-Ching Liu — 图内师承记录显示师从Felix F. Wu（University of California, Berkeley，1983 年… (University of California, Berkeley 1983)
-    - Roland J. Kaye (University of California, Berkeley 1983)
+    - Roland J. Kaye — 图内师承记录显示师从Felix F. Wu（University of California, Berkeley，1983 年… (University of California, Berkeley 1983)
     - Hsiao-Dong Chiang — 图内师承记录显示师从Felix F. Wu（University of California, Berkeley，1986 年… (University of California, Berkeley 1986)
     - Wen-Hsiung E. Liu (University of California, Berkeley 1987)
     - Mesut E. Baran — 图内师承记录显示师从Felix F. Wu（University of California, Berkeley，1988 年… (University of California, Berkeley 1988)
     - Andreas F. Neyer — 图内师承记录显示师从Felix F. Wu（University of California, Berkeley，1989 年… (University of California, Berkeley 1989)
-    - Ross Baldick (University of California, Berkeley 1990)
+    - Ross Baldick — 图内师承记录显示师从Felix F. Wu（University of California, Berkeley，1990 年… (University of California, Berkeley 1990)
     - Shau M. Lun (University of California, Berkeley 1990)
     - Omid Razavi — 图内师承记录显示师从Felix F. Wu（University of California, Berkeley，1991 年… (University of California, Berkeley 1991)
     - Liam Murphy — 图内师承记录显示师从Felix F. Wu（University of California, Berkeley，1992 年… (University of California, Berkeley 1992)
@@ -1284,7 +1296,7 @@ Charles Herach Papas — 图内师承记录显示指导过 39 名学生（学位
   - Tse Chin Mo (California Institute of Technology 1969)
   - Dikran Damlamayan — 图内师承记录显示师从Charles Herach Papas（California Institute of Technolo… (California Institute of Technology 1970)
   - Henry Joel Bilow — 图内师承记录显示师从Charles Herach Papas（California Institute of Technolo… (California Institute of Technology 1970)
-  - Ronald James Pogorzelski (California Institute of Technology 1970)
+  - Ronald James Pogorzelski — 图内师承记录显示师从Charles Herach Papas（California Institute of Technolo… (California Institute of Technology 1970)
   - Charles Elachi — 图内师承记录显示师从Charles Herach Papas（California Institute of Technolo… (California Institute of Technology 1971)
   - George Nick Balanis — 图内师承记录显示师从Charles Herach Papas（California Institute of Technolo… (California Institute of Technology 1972)
   - Patrick Anthony McGovern — 图内师承记录显示师从Charles Herach Papas（California Institute of Technolo… (California Institute of Technology 1972)
@@ -1319,7 +1331,7 @@ Charles K. (Ned) Birdsall — 图内师承记录显示指导过 16 名学生（�
     - Uri Vaughan Cummings (California Institute of Technology 2005)
   - Akira Hasegawa — 图内师承记录显示师从Charles K. (Ned) Birdsall（University of California, B… (University of California, Berkeley 1964)
   - Jeffrey I. Frey — 图内师承记录显示师从Charles K. (Ned) Birdsall（University of California, B… (University of California, Berkeley 1965)
-  - Ronald E. Lundgren (University of California, Berkeley 1965)
+  - Ronald E. Lundgren — 图内师承记录显示师从Charles K. (Ned) Birdsall（University of California, B… (University of California, Berkeley 1965)
   - Jack A. Byers — 图内师承记录显示师从Charles K. (Ned) Birdsall（University of California, B… (University of California, Berkeley 1966)
   - Tao-Yuan Chang (University of California, Berkeley 1966)
   - Hideo Okuda — 图内师承记录显示师从Charles K. (Ned) Birdsall（University of California, B… (University of California, Berkeley 1970)
@@ -1372,7 +1384,7 @@ Chittoor V. Ramamoorthy — 图内师承记录显示指导过 49 名学生（学
   - Paulo M. B. Franca — 图内师承记录显示师从Chittoor V. Ramamoorthy（University of California, Ber… (University of California, Berkeley 1979)
   - Wu-Hon Francis Leung (University of California, Berkeley 1979)
   - Farokh B. Bastani — 图内师承记录显示师从Chittoor V. Ramamoorthy（University of California, Ber… (University of California, Berkeley 1980)
-  - Rooshabh P. Varaiya (University of California, Berkeley 1980)
+  - Rooshabh P. Varaiya — 图内师承记录显示师从Chittoor V. Ramamoorthy（University of California, Ber… (University of California, Berkeley 1980)
   - Chong Woo Nam — 图内师承记录显示师从Chittoor V. Ramamoorthy（University of California, Ber… (University of California, Berkeley 1981)
   - Yuen-Wah Ma (University of California, Berkeley 1981)
   - Chung-Hao Jen — 图内师承记录显示师从Chittoor V. Ramamoorthy（University of California, Ber… (University of California, Berkeley 1982)
@@ -1442,17 +1454,17 @@ Christian Enz [顶会3/顶刊0] — 与 Edoardo Charbon 等合作的论文作者
 Christof Koch — 图内师承记录显示指导过 2 名学生（学位机构包括California Institute of Technology；现职机构…
   - Alberto Pesavento — 图内师承记录显示师从Christof Koch（California Institute of Technology，2002… (California Institute of Technology 2002)
   - Jonathan Harel — 图内师承记录显示师从Christof Koch（California Institute of Technology，2012… (California Institute of Technology 2012)
-Christoph Koch
-  - Aleksandar Vitorovic (École Polytechnique Fédérale de Lausanne 2016)
-  - Immanuel Trummer (École Polytechnique Fédérale de Lausanne 2016)
-  - Milos Nikolic (École Polytechnique Fédérale de Lausanne 2016)
-  - Daniel Lupei (École Polytechnique Fédérale de Lausanne 2017)
-  - Ioannis Klonatos (École Polytechnique Fédérale de Lausanne 2017)
-  - Mohammad Dashti Rahmat Abadi (École Polytechnique Fédérale de Lausanne 2017)
-  - Mohammed El Seidy (École Polytechnique Fédérale de Lausanne 2017)
-  - Amir Shaikhha (École Polytechnique Fédérale de Lausanne 2018)
-  - Lionel Parreaux (École Polytechnique Fédérale de Lausanne 2020)
-  - Sachin Basil John (École Polytechnique Fédérale de Lausanne 2023)
+Christoph Koch — 图内师承记录显示指导过 11 名学生（学位机构包括École Polytechnique Fédérale de Lausan…
+  - Aleksandar Vitorovic — 图内师承记录显示师从Christoph Koch（École Polytechnique Fédérale de Lausan… (École Polytechnique Fédérale de Lausanne 2016)
+  - Immanuel Trummer — 图内师承记录显示师从Christoph Koch（École Polytechnique Fédérale de Lausan… (École Polytechnique Fédérale de Lausanne 2016)
+  - Milos Nikolic — 图内师承记录显示师从Christoph Koch（École Polytechnique Fédérale de Lausan… (École Polytechnique Fédérale de Lausanne 2016)
+  - Daniel Lupei — 图内师承记录显示师从Christoph Koch（École Polytechnique Fédérale de Lausan… (École Polytechnique Fédérale de Lausanne 2017)
+  - Ioannis Klonatos — 图内师承记录显示师从Christoph Koch（École Polytechnique Fédérale de Lausan… (École Polytechnique Fédérale de Lausanne 2017)
+  - Mohammad Dashti Rahmat Abadi — 图内师承记录显示师从Christoph Koch（École Polytechnique Fédérale de Lausan… (École Polytechnique Fédérale de Lausanne 2017)
+  - Mohammed El Seidy — 图内师承记录显示师从Christoph Koch（École Polytechnique Fédérale de Lausan… (École Polytechnique Fédérale de Lausanne 2017)
+  - Amir Shaikhha — 图内师承记录显示师从Christoph Koch（École Polytechnique Fédérale de Lausan… (École Polytechnique Fédérale de Lausanne 2018)
+  - Lionel Parreaux — 图内师承记录显示师从Christoph Koch（École Polytechnique Fédérale de Lausan… (École Polytechnique Fédérale de Lausanne 2020)
+  - Sachin Basil John — 图内师承记录显示师从Christoph Koch（École Polytechnique Fédérale de Lausan… (École Polytechnique Fédérale de Lausanne 2023)
   - Zilu Tian (École Polytechnique Fédérale de Lausanne 2023)
 Christophe Ballif — 图内师承记录显示指导过 50 名学生（学位机构包括École Polytechnique Fédérale de Lausan…
   - Peter Cuony Bühlmann — 图内师承记录显示师从Christophe Ballif（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2011)
@@ -1461,7 +1473,7 @@ Christophe Ballif — 图内师承记录显示指导过 50 名学生（学位机
   - Hengyu Li — 图内师承记录显示师从Christophe Ballif（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2013)
   - Karin Söderström — 图内师承记录显示师从Christophe Ballif（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2013)
   - Laura Ding — 图内师承记录显示师从Christophe Ballif（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2013)
-  - Rémi Biron (École Polytechnique Fédérale de Lausanne 2013)
+  - Rémi Biron — 图内师承记录显示师从Christophe Ballif（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2013)
   - Thomas Andreas Lanz (École Polytechnique Fédérale de Lausanne 2013)
   - Andrea Franco — 图内师承记录显示师从Christophe Ballif（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2014)
   - Bénédicte Demaurex — 图内师承记录显示师从Christophe Ballif（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2014)
@@ -1527,7 +1539,7 @@ Christos Papadimitriou — 图内师承记录显示指导过 20 名学生（学�
   - Rafael Frongillo — 图内师承记录显示师从Christos Papadimitriou（University of California, Berk… (University of California, Berkeley 2013)
   - Aviad Rubinstein — 图内师承记录显示师从Christos Papadimitriou（University of California, Berk… (University of California, Berkeley 2017)
   - Christos-Alexandros Psomas — 图内师承记录显示师从Christos Papadimitriou（University of California, Berk… (University of California, Berkeley 2017)
-  - Sam Wong (University of California, Berkeley 2018)
+  - Sam Wong — 图内师承记录显示师从Christos Papadimitriou（University of California, Berk… (University of California, Berkeley 2018)
 Chunlei Liu [顶会1/顶刊0] — 与 Alexander Chou 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路。
   - Sang Min Han (University of California, Berkeley 2021)
   - Victor Han (University of California, Berkeley 2022)
@@ -1549,7 +1561,7 @@ Clark Nguyen — 加州大学伯克利分校电气工程与计算机科学系教
   - Wei-chang Li (University of California, Berkeley 2015)
   - Turker Beyazoglu (University of California, Berkeley 2016)
   - Jalal Naghsh Nilchi — 图内师承记录显示师从Clark Nguyen（University of California, Berkeley，2017 … (University of California, Berkeley 2017)
-  - Ruonan Liu (University of California, Berkeley 2017)
+  - Ruonan Liu — 图内师承记录显示师从Clark Nguyen（University of California, Berkeley，2017 … (University of California, Berkeley 2017)
   - Alper Ozgurluk — 图内师承记录显示师从Clark Nguyen（University of California, Berkeley，2019 … (University of California, Berkeley 2019)
   - Xintian Liu (University of California, Berkeley 2023)
   - Qiutong Jin — 图内师承记录显示师从Clark Nguyen（University of California, Berkeley，2025 … (University of California, Berkeley 2025)
@@ -1598,7 +1610,7 @@ Costas J. Spanos — 图内师承记录显示指导过 35 名学生（学位机�
   - Haolin Zhang — 图内师承记录显示师从Costas J. Spanos（University of California, Berkeley，2… (University of California, Berkeley 2002)
   - Junwei Bao — 图内师承记录显示师从Costas J. Spanos（University of California, Berkeley，2… (University of California, Berkeley 2003)
   - Jason P. Cain — 图内师承记录显示师从Costas J. Spanos（University of California, Berkeley，2… (University of California, Berkeley 2004)
-  - Runzi Chang (University of California, Berkeley 2004)
+  - Runzi Chang — 图内师承记录显示师从Costas J. Spanos（University of California, Berkeley，2… (University of California, Berkeley 2004)
   - Paul David Friedberg — 图内师承记录显示师从Costas J. Spanos（University of California, Berkeley，2… (University of California, Berkeley 2007)
   - Jing Xue — 图内师承记录显示师从Costas J. Spanos（University of California, Berkeley，2… (University of California, Berkeley 2009)
   - Kedar Patel — 图内师承记录显示师从Costas J. Spanos（University of California, Berkeley，2… (University of California, Berkeley 2010)
@@ -1612,7 +1624,7 @@ Costas J. Spanos — 图内师承记录显示指导过 35 名学生（学位机�
   - Ying Qiao (University of California, Berkeley 2017)
   - Yuxun Zhou (University of California, Berkeley 2017)
   - Ioannis Konstantakopoulos — 图内师承记录显示师从Costas J. Spanos（University of California, Berkeley，2… (University of California, Berkeley 2018)
-  - Ruoxi Jia (University of California, Berkeley 2018)
+  - Ruoxi Jia — 图内师承记录显示师从Costas J. Spanos（University of California, Berkeley，2… (University of California, Berkeley 2018)
   - Lucas Spangher — 图内师承记录显示师从Costas J. Spanos（University of California, Berkeley，2… (University of California, Berkeley 2022)
   - Hari Prasanna Das — 图内师承记录显示师从Costas J. Spanos（University of California, Berkeley，2… (University of California, Berkeley 2023)
   - Utkarsha Agwan (University of California, Berkeley 2023)
@@ -1642,7 +1654,7 @@ Dan Klein — 图内师承记录显示指导过 29 名学生（学位机构包�
   - Kevin Lin — 图内师承记录显示师从Dan Klein（University of California, Berkeley，2024 年，博… (University of California, Berkeley 2024)
   - Eric Wallace — 图内师承记录显示师从Dan Klein（University of California, Berkeley，2025 年，博… (University of California, Berkeley 2025)
   - Nicholas Tomlin — 图内师承记录显示师从Dan Klein（University of California, Berkeley，2025 年，博… (University of California, Berkeley 2025)
-  - Ruiqi Zhong (University of California, Berkeley 2025)
+  - Ruiqi Zhong — 图内师承记录显示师从Dan Klein（University of California, Berkeley，2025 年，博… (University of California, Berkeley 2025)
   - Charlie Snell — 图内师承记录显示师从Dan Klein（University of California, Berkeley，2026 年，博… (University of California, Berkeley 2026)
   - Eve Fleisig — 图内师承记录显示师从Dan Klein（University of California, Berkeley，2026 年，博… (University of California, Berkeley 2026)
   - Jessy Lin — 图内师承记录显示师从Anca Dragan（University of California, Berkeley，2026 年… (University of California, Berkeley 2026)
@@ -1674,7 +1686,7 @@ Dario Floreano — 图内师承记录显示指导过 43 名学生（学位机构
   - Sara Mitri (École Polytechnique Fédérale de Lausanne 2009)
   - Walter Karlen (École Polytechnique Fédérale de Lausanne 2009)
   - Mirko Kovac — 图内师承记录显示师从Dario Floreano（École Polytechnique Fédérale de Lausan… (École Polytechnique Fédérale de Lausanne 2010)
-  - Sabine Hauert (École Polytechnique Fédérale de Lausanne 2010)
+  - Sabine Hauert — 图内师承记录显示师从Dario Floreano（École Polytechnique Fédérale de Lausan… (École Polytechnique Fédérale de Lausanne 2010)
   - James Roberts — 图内师承记录显示师从Dario Floreano（École Polytechnique Fédérale de Lausan… (École Polytechnique Fédérale de Lausanne 2011)
   - Peter Dürr — 图内师承记录显示师从Dario Floreano（École Polytechnique Fédérale de Lausan… (École Polytechnique Fédérale de Lausanne 2011)
   - Severin Leven (École Polytechnique Fédérale de Lausanne 2011)
@@ -1807,7 +1819,7 @@ Daryl Egbert Hooper — 拉筹伯大学教授（1930–1985），1975 年创立�
       - Jongbeom Baek [顶会3/顶刊2] — 与 Ali M. Niknejad 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路。 (University of California, Berkeley 2025)
       - Kunmo Kim [顶会0/顶刊2] — 与 Elad Alon 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括有线/光通信接口、模拟与混合信号电路。 (University of California, Berkeley 2025)
       - Rahul Lall [顶会2/顶刊1] — 与 Ali M. Niknejad 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括模拟与混合信号电路。 (University of California, Berkeley 2025)
-      - Rohit Braganza (University of California, Berkeley 2025)
+      - Rohit Braganza — 图内师承记录显示师从Ali M. Niknejad（University of California, Berkeley，20… (University of California, Berkeley 2025)
       - Yahia Ibrahim [顶会1/顶刊2] — 与 Ali M. Niknejad 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路。 (University of California, Berkeley 2025)
       - Yikuan Chen [顶会1/顶刊1] — 与 Ali M. Niknejad 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路。 (University of California, Berkeley 2025)
       - Averal Kandala — 图内师承记录显示师从Ali M. Niknejad（University of California, Berkeley，20… (University of California, Berkeley 2026)
@@ -1905,7 +1917,7 @@ David Atienza Alonso
   - Shivani Raghav (École Polytechnique Fédérale de Lausanne 2014)
   - Karim Kanoun — 图内师承记录显示师从David Atienza（École Polytechnique Fédérale de Lausann… (École Polytechnique Fédérale de Lausanne 2015)
   - Jeremy Hugues-Felix Constantin — 图内师承记录显示师从Andreas Burg（École Polytechnique Fédérale de Lausanne… (École Polytechnique Fédérale de Lausanne 2016)
-  - Ruben Braojos Lopez (École Polytechnique Fédérale de Lausanne 2016)
+  - Ruben Braojos Lopez — 图内师承记录显示师从David Atienza（École Polytechnique Fédérale de Lausann… (École Polytechnique Fédérale de Lausanne 2016)
   - Loris Gérard Duch — 图内师承记录显示师从David Atienza（École Polytechnique Fédérale de Lausann… (École Polytechnique Fédérale de Lausanne 2018)
   - Ali Pahlevan — 图内师承记录显示师从David Atienza（École Polytechnique Fédérale de Lausann… (École Polytechnique Fédérale de Lausanne 2019)
   - Grégoire Surrel — 图内师承记录显示师从David Atienza（École Polytechnique Fédérale de Lausann… (École Polytechnique Fédérale de Lausanne 2019)
@@ -1924,7 +1936,7 @@ David Atienza Alonso
   - Una Pale (École Polytechnique Fédérale de Lausanne 2023)
   - Joshua Alexander Harrison Klein — 图内师承记录显示师从David Atienza（École Polytechnique Fédérale de Lausann… (École Polytechnique Fédérale de Lausanne 2024)
   - Marco Antonio Rios — 图内师承记录显示师从David Atienza（École Polytechnique Fédérale de Lausann… (École Polytechnique Fédérale de Lausanne 2024)
-  - Saleh Baghersalimi (École Polytechnique Fédérale de Lausanne 2024)
+  - Saleh Baghersalimi — 图内师承记录显示师从David Atienza（École Polytechnique Fédérale de Lausann… (École Polytechnique Fédérale de Lausanne 2024)
   - Alireza Amirshahi — 图内师承记录显示师从David Atienza（École Polytechnique Fédérale de Lausann… (École Polytechnique Fédérale de Lausanne 2025)
   - Darong Huang [顶会0/顶刊1] — 与 Chenghan Wang 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括数字电路与 EDA。 (École Polytechnique Fédérale de Lausanne 2025)
   - Giulio Masinelli — 图内师承记录显示师从David Atienza（École Polytechnique Fédérale de Lausann… (École Polytechnique Fédérale de Lausanne 2025)
@@ -2017,7 +2029,7 @@ David E. Culler — 图内师承记录显示指导过 35 名学生（学位机�
   - Michael P Andersen — 图内师承记录显示师从David E. Culler（University of California, Berkeley，20… (University of California, Berkeley 2019)
   - John Kolb — 图内师承记录显示师从David E. Culler（University of California, Berkeley，20… (University of California, Berkeley 2020)
   - Gabe Fierro — 图内师承记录显示师从David E. Culler（University of California, Berkeley，20… (University of California, Berkeley 2021)
-  - Sam Kumar (University of California, Berkeley 2023)
+  - Sam Kumar — 图内师承记录显示师从David E. Culler（University of California, Berkeley，20… (University of California, Berkeley 2023)
 David G. Messerschmitt — 图内师承记录显示指导过 30 名学生（学位机构包括University of California, Berkeley；现职机…
   - Michael L. Honig — 图内师承记录显示师从David G. Messerschmitt（University of California, Berk… (University of California, Berkeley 1981)
   - Peter L. Chu — 图内师承记录显示师从David G. Messerschmitt（University of California, Berk… (University of California, Berkeley 1981)
@@ -2168,7 +2180,7 @@ Deepak Divan — 佐治亚理工学院教授（荣休）、分布式能源中心
 Demetri Psaltis — 图内师承记录显示指导过 29 名学生（学位机构包括California Institute of Technology；现职机…
   - Yaser Said Abu-Mostafa (California Institute of Technology 1983)
     - Amir Atiya — 图内师承记录显示师从Yaser Said Abu-Mostafa（California Institute of Techno… (California Institute of Technology 1991)
-    - Ruth A. Erlanson (California Institute of Technology 1991)
+    - Ruth A. Erlanson — 图内师承记录显示师从Yaser Said Abu-Mostafa（California Institute of Techno… (California Institute of Technology 1991)
     - Malik Magdon-Ismail — 图内师承记录显示师从Yaser Said Abu-Mostafa（California Institute of Techno… (California Institute of Technology 1998)
     - Xubo Song (California Institute of Technology 1999)
     - Carlos Roberto González Palacios — 图内师承记录显示师从Pietro Perona（California Institute of Technology，2015… (California Institute of Technology 2015)
@@ -2229,6 +2241,27 @@ Demetri Psaltis — 图内师承记录显示指导过 29 名学生（学位机�
   - James Richard Adleman — 图内师承记录显示师从Demetri Psaltis（California Institute of Technology，20… (California Institute of Technology 2009)
   - Chia-Lung Hsieh — 图内师承记录显示师从Demetri Psaltis（California Institute of Technology，20… (California Institute of Technology 2011)
   - Jae-Woo Choi — 图内师承记录显示师从Demetri Psaltis（California Institute of Technology，20… (California Institute of Technology 2011)
+  - Wuzhou Song (École Polytechnique Fédérale de Lausanne 2012)
+  - Alexandre Goy (École Polytechnique Fédérale de Lausanne 2013)
+  - Ioannis Papadopoulos (École Polytechnique Fédérale de Lausanne 2014)
+  - Julien Cuennet (École Polytechnique Fédérale de Lausanne 2014)
+  - Xin Yang [顶会1/顶刊0] — 与 Qiang Li 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括半导体器件。 (École Polytechnique Fédérale de Lausanne 2014)
+  - Grégoire Pierre Jean Laporte (École Polytechnique Fédérale de Lausanne 2016)
+  - Nicolino Stasio (École Polytechnique Fédérale de Lausanne 2017)
+  - Seyyed Mohammad Hosseini Hashemi (École Polytechnique Fédérale de Lausanne 2017)
+  - Thomas Jean Victor Marie Lanvin (École Polytechnique Fédérale de Lausanne 2017)
+  - Morteza Hasani Shoreh (École Polytechnique Fédérale de Lausanne 2018)
+  - Marilisa Romito (École Polytechnique Fédérale de Lausanne 2019)
+  - Eirini Kakkava (École Polytechnique Fédérale de Lausanne 2020)
+  - Joowon Lim (École Polytechnique Fédérale de Lausanne 2020)
+  - Pooria Hadikhani (École Polytechnique Fédérale de Lausanne 2020)
+  - Giulia Panusa (École Polytechnique Fédérale de Lausanne 2021)
+  - Ugur Tegin (École Polytechnique Fédérale de Lausanne 2021)
+  - Ahmed Bassam Sayed Ayoub Mohamed Ayoub (École Polytechnique Fédérale de Lausanne 2022)
+  - Amirhossein Saba (École Polytechnique Fédérale de Lausanne 2023)
+  - Niyazi Ulas Dinç — 图内师承记录显示师从Christophe Moser（École Polytechnique Fédérale de Laus… (École Polytechnique Fédérale de Lausanne 2024)
+  - Ilker Oguz — 图内师承记录显示师从Christophe Moser（École Polytechnique Fédérale de Laus… (École Polytechnique Fédérale de Lausanne 2025)
+  - Leo Hsieh Jih-Liang Hsieh — 图内师承记录显示师从Christophe Moser（École Polytechnique Fédérale de Laus… (École Polytechnique Fédérale de Lausanne 2025)
 Dennis Sylvester [顶会33/顶刊19] — 密歇根大学电气与计算机工程 Edward S. Davidson 学院教授，超低功耗处理器设计领域的领军者，代表性工作包括 M…
   - Matthew R. Guthaus — 图内师承记录显示师从Dennis Sylvester（University of Michigan，2006 年，共同指导记录… (University of Michigan 2006) [co-advised]
   - Youngmin Kim [顶会2/顶刊2] — 与 Jongwoo Lee 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括锁相环与时钟生成、射频收发机与射… (University of Michigan 2007)
@@ -2324,7 +2357,7 @@ Donald O. Pederson — UC Berkeley 电气工程教授，曾任电子研究实验
       - David He — 图内师承记录显示师从Charles G. Sodini（Massachusetts Institute of Technolo… (Massachusetts Institute of Technology)
       - Eric Winokur — 图内师承记录显示师从Charles G. Sodini（Massachusetts Institute of Technolo… (Massachusetts Institute of Technology)
       - Joohyun Seo — 图内师承记录显示师从Charles G. Sodini（Massachusetts Institute of Technolo… (Massachusetts Institute of Technology) [co-advised]
-      - Sabino Pietrangelo (Massachusetts Institute of Technology) [co-advised]
+      - Sabino Pietrangelo — 图内师承记录显示师从Charles G. Sodini（Massachusetts Institute of Technolo… (Massachusetts Institute of Technology) [co-advised]
     - Daniel Senderowicz — 图内师承记录显示师从David A. Hodges（University of California, Berkeley，19… (University of California, Berkeley 1982)
     - James A. Wilmore — 图内师承记录显示师从David A. Hodges（University of California, Berkeley，19… (University of California, Berkeley 1982)
     - Oscar E. Agazzi — 图内师承记录显示师从David A. Hodges（University of California, Berkeley，19… (University of California, Berkeley 1982)
@@ -2349,7 +2382,7 @@ Donald O. Pederson — UC Berkeley 电气工程教授，曾任电子研究实验
       - Hyun Ho Boo — 图内师承记录显示师从Hae-Seung Lee（Massachusetts Institute of Technology，博… (Massachusetts Institute of Technology)
       - Joohyun Seo — 图内师承记录显示师从Charles G. Sodini（Massachusetts Institute of Technolo… (Massachusetts Institute of Technology) [co-advised]
       - Mariana Markova — 图内师承记录显示师从Hae-Seung Lee（Massachusetts Institute of Technology，博… (Massachusetts Institute of Technology)
-      - Sabino Pietrangelo (Massachusetts Institute of Technology) [co-advised]
+      - Sabino Pietrangelo — 图内师承记录显示师从Charles G. Sodini（Massachusetts Institute of Technolo… (Massachusetts Institute of Technology) [co-advised]
       - Sungwon Chung (Massachusetts Institute of Technology)
       - Sushmit Goswami (Massachusetts Institute of Technology)
       - Xi Yang (Massachusetts Institute of Technology)
@@ -2394,7 +2427,7 @@ Donald O. Pederson — UC Berkeley 电气工程教授，曾任电子研究实验
         - Ray Nguyen — 图内师承记录显示师从Boris Murmann（Stanford University，2012 年，博士学位记录）（现职机构… (Stanford University 2012)
         - Alireza Dastgheib — 图内师承记录显示师从Boris Murmann（Stanford University，2013 年，博士学位记录）（现职机构… (Stanford University 2013)
         - Noam Dolev — 图内师承记录显示师从Boris Murmann（Stanford University，2013 年，博士学位记录）（现职机构… (Stanford University 2013)
-        - Ross Walker (Stanford University 2013)
+        - Ross Walker — 图内师承记录显示师从Boris Murmann（Stanford University，2013 年，博士学位记录）（现职机构… (Stanford University 2013)
         - Siddharth Seth (Stanford University 2013)
         - Vaibhav Tripathi (Stanford University 2014)
         - Yang Guo (Stanford University 2014)
@@ -2403,7 +2436,7 @@ Donald O. Pederson — UC Berkeley 电气工程教授，曾任电子研究实验
         - Doug Adams — 图内师承记录显示师从Boris Murmann（Stanford University，2016 年，博士学位记录）（现职机构… (Stanford University 2016)
         - Jonathan Spaulding — 图内师承记录显示师从Boris Murmann（Stanford University，2016 年，博士学位记录）（现职机构… (Stanford University 2016)
         - Man-Chia Chen — 图内师承记录显示师从Boris Murmann（Stanford University，2016 年，博士学位记录）（现职机构… (Stanford University 2016)
-        - Ryan Boesch (Stanford University 2016)
+        - Ryan Boesch — 图内师承记录显示师从Boris Murmann（Stanford University，2016 年，博士学位记录）（现职机构… (Stanford University 2016)
         - Alex Omid-Zohoor — 图内师承记录显示师从Boris Murmann（Stanford University，2017 年，博士学位记录）（现职机构… (Stanford University 2017)
         - Si Chen (Stanford University 2017)
         - Kevin Zheng — 图内师承记录显示师从Boris Murmann（Stanford University，2018 年，博士学位记录）（现职机构… (Stanford University 2018)
@@ -2485,11 +2518,11 @@ Donald O. Pederson — UC Berkeley 电气工程教授，曾任电子研究实验
   - Graeme R. Boyle — 图内师承记录显示师从Donald O. Pederson（University of California, Berkeley… (University of California, Berkeley 1978)
   - Min-Yu Hsueh — 图内师承记录显示师从Donald O. Pederson（University of California, Berkeley… (University of California, Berkeley 1980)
   - Ellis Cohen — 图内师承记录显示师从Donald O. Pederson（University of California, Berkeley… (University of California, Berkeley 1981)
-  - Sally Liu (University of California, Berkeley 1981)
+  - Sally Liu — 图内师承记录显示师从Donald O. Pederson（University of California, Berkeley… (University of California, Berkeley 1981)
   - Andrei Vladimirescu [顶会2/顶刊0] — 与 Fabio Sebastiano 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括半导体器件、数字电路与… (University of California, Berkeley 1982)
   - Ion M. Ratiu — 图内师承记录显示师从Donald O. Pederson（University of California, Berkeley… (University of California, Berkeley 1983)
   - Bing J. Sheu — 图内师承记录显示师从Chenming Hu（University of California, Berkeley，1985 年… (University of California, Berkeley 1985)
-  - Ronald S. Gyurcsik (University of California, Berkeley 1986)
+  - Ronald S. Gyurcsik — 图内师承记录显示师从Donald O. Pederson（University of California, Berkeley… (University of California, Berkeley 1986)
   - George K. Jacob — 图内师承记录显示师从Donald O. Pederson（University of California, Berkeley… (University of California, Berkeley 1987)
   - Kartikeya Mayaram [顶会3/顶刊3] — 俄勒冈州立大学 EECS 荣休教授，研究电路与器件仿真建模、集成仿真环境及模拟/射频设计。 (University of California, Berkeley 1988)
     - Hossein Mirzaie — 图内师承记录显示师从Kartikeya Mayaram（Oregon State University，2018 年，共同指导… (Oregon State University 2018) [co-advised]
@@ -2555,7 +2588,7 @@ Douglas J. Hamilton — 道格拉斯·J·汉密尔顿（1930–2024）曾任亚�
     - Kuo-Chiang Hsieh [顶会1/顶刊0] — 与 Aldo Bottelli 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括SSPLL。 (University of California, Berkeley 1982)
     - Bang-Sup Song — 图内师承记录显示师从Paul R. Gray（University of California, Berkeley，1983 … (University of California, Berkeley 1983)
     - Robert C.-T. Yen — 图内师承记录显示师从David A. Hodges（University of California, Berkeley，19… (University of California, Berkeley 1983) [co-advised]
-    - Ronald T. Kaneshiro (University of California, Berkeley 1983) [co-advised]
+    - Ronald T. Kaneshiro — 图内师承记录显示师从Paul R. Gray（University of California, Berkeley，1983 … (University of California, Berkeley 1983) [co-advised]
     - Ping-Wai Li — 图内师承记录显示师从Paul R. Gray（University of California, Berkeley，1984 … (University of California, Berkeley 1984)
     - Rinaldo Castello [顶会3/顶刊2] — 帕维亚大学正教授、IEEE会士，研究数字辅助模拟电路，方向含全数字锁相环、ADC与无线收发机接口。 (University of California, Berkeley 1984)
       - Arianna Coccia — 图内师承记录显示师从Rinaldo Castello（University of Pavia，博士学位记录）（现职机构与头衔未… (University of Pavia)
@@ -2640,9 +2673,21 @@ Edgar Sanchez-Sinencio
   - Joselyn Torres — 图内师承记录显示师从Edgar Sánchez-Sinencio（Texas A&M University，2013 年，博士… (Texas A&M University 2013)
   - Adrian I. Colli-Menchi — 图内师承记录显示师从Edgar Sánchez-Sinencio（Texas A&M University，2014 年，博士… (Texas A&M University 2014)
   - Jiayi Jin — 图内师承记录显示师从Edgar Sánchez-Sinencio（Texas A&M University，2014 年，博士… (Texas A&M University 2014)
-  - Salvador Carreon Bautista (Texas A&M University 2014)
+  - Salvador Carreon Bautista — 图内师承记录显示师从Edgar Sánchez-Sinencio（Texas A&M University，2014 年，博士… (Texas A&M University 2014)
   - Jorge Edgar Zarate Roldan — 图内师承记录显示师从Edgar Sánchez-Sinencio（Texas A&M University，2016 年，博士… (Texas A&M University 2016)
   - Xiaosen Liu [顶会12/顶刊5] — 与 Yan Wang 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。图内论文署名机构包括 Tsinghua Unive… (Texas A&M University 2016)
+Edouard Bugnion
+  - Stanko Novakovic (École Polytechnique Fédérale de Lausanne 2017)
+  - Alexandros Daglis — 图内师承记录显示师从Babak Falsafi（École Polytechnique Fédérale de Lausann… (École Polytechnique Fédérale de Lausanne 2018)
+  - George Prekas (École Polytechnique Fédérale de Lausanne 2018)
+  - Jonas Fietz — 图内师承记录显示师从Katerina Argyraki（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2019)
+  - Sam David Whitlock (École Polytechnique Fédérale de Lausanne 2019)
+  - Marios Kogias (École Polytechnique Fédérale de Lausanne 2020)
+  - Mia Primorac — 图内师承记录显示师从Katerina Argyraki（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2020)
+  - Adrien Ghosn — 图内师承记录显示师从James Larus（École Polytechnique Fédérale de Lausanne，… (École Polytechnique Fédérale de Lausanne 2021)
+  - Seyedmahyar Emami (École Polytechnique Fédérale de Lausanne 2024)
+  - Konstantinos Prasopoulos (École Polytechnique Fédérale de Lausanne 2025)
+  - Charly Castes (École Polytechnique Fédérale de Lausanne 2026)
 Edward C. Posner — 图内师承记录显示指导过 11 名学生（学位机构包括California Institute of Technology；现职机…
   - James Laurens Latimer — 图内师承记录显示师从Edward C. Posner（California Institute of Technology，1… (California Institute of Technology 1978)
   - Roch Guérin — 图内师承记录显示师从Edward C. Posner（California Institute of Technology，1… (California Institute of Technology 1986)
@@ -2772,7 +2817,7 @@ Eric A. M. Klumperink [顶会5/顶刊16] — 特文特大学集成电路设计�
   - 高翔 (Xiang Gao) [顶会9/顶刊6] — 浙江大学微纳电子学院“百人计划”研究员，研究集成电路设计，代表方向为面向产品需求的亚采样锁相环，曾在ISSCC发表相关成果。 (University of Twente 2010) [co-advised]
   - Yuan-Ching Lien (University of Twente 2018) [co-advised]
   - Bart Thijssen [顶会1/顶刊0] — 与 Arjan Breeschoten 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路。 (University of Twente 2021) [co-advised]
-  - S. S. Golabi Ghezel Ahmad (University of Twente 2022) [co-advised]
+  - S. S. Golabi Ghezel Ahmad — 图内师承记录显示师从Bram Nauta（University of Twente，2022 年，博士学位记录）、Eric A… (University of Twente 2022) [co-advised]
   - Harish Kundur Subramaniyan — 图内师承记录显示师从Bram Nauta（University of Twente，2023 年，博士学位记录）、Eric A… (University of Twente 2023) [co-advised]
   - Joep Zanen [顶会0/顶刊2] — 与 Bram Nauta 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路。 (University of Twente 2023) [co-advised]
   - Vijaya Purushothaman — 特温特大学博士（2024），论文研究面向物联网的抗干扰 CMOS 接收机与低功耗高线性射频前端。 (University of Twente 2024) [co-advised]
@@ -2800,7 +2845,7 @@ Eric Brewer — UC Berkeley 计算机科学荣休教授、Google 基础设施副
   - Sergiu Nedevschi (University of California, Berkeley 2008)
   - Bowei Du — 图内师承记录显示师从Eric Brewer（University of California, Berkeley，2009 年… (University of California, Berkeley 2009)
   - Rabin Krushnachandra Patra — 图内师承记录显示师从Eric Brewer（University of California, Berkeley，2009 年… (University of California, Berkeley 2009)
-  - Russell C Sears (University of California, Berkeley 2009)
+  - Russell C Sears — 图内师承记录显示师从Eric Brewer（University of California, Berkeley，2009 年… (University of California, Berkeley 2009)
   - Sonesh Surana (University of California, Berkeley 2009)
   - Bill McCloskey — 图内师承记录显示师从Eric Brewer（University of California, Berkeley，2010 年… (University of California, Berkeley 2010)
   - Richard Edward Honicky — 图内师承记录显示师从Eric Brewer（University of California, Berkeley，2010 年… (University of California, Berkeley 2010)
@@ -2818,7 +2863,7 @@ Eric Paulos — 图内师承记录显示指导过 7 名学生（学位机构包�
   - Joanne Lo — 图内师承记录显示师从Eric Paulos（University of California, Berkeley，2016 年… (University of California, Berkeley 2016)
   - Cesar Torres — 图内师承记录显示师从Eric Paulos（University of California, Berkeley，2019 年… (University of California, Berkeley 2019)
   - Christine Dierk — 图内师承记录显示师从Eric Paulos（University of California, Berkeley，2020 年… (University of California, Berkeley 2020)
-  - Rundong Tian (University of California, Berkeley 2021)
+  - Rundong Tian — 图内师承记录显示师从Eric Paulos（University of California, Berkeley，2021 年… (University of California, Berkeley 2021)
   - Molly Nicholas — 图内师承记录显示师从Eric Paulos（University of California, Berkeley，2022 年… (University of California, Berkeley 2022)
   - Sarah Sterman (University of California, Berkeley 2022)
   - Katherine Song — 图内师承记录显示师从Eric Paulos（University of California, Berkeley，2024 年… (University of California, Berkeley 2024)
@@ -2842,7 +2887,7 @@ Eric Pop [顶会7/顶刊5] — 斯坦福大学电气工程系教授（兼材料�
   - Saurabh Suryavanshi (Stanford University 2018)
   - Chris Neumann — 图内师承记录显示师从Eric Pop（Stanford University，2019 年，共同指导记录）、H.-S. Phi… (Stanford University 2019) [co-advised]
   - Isha Datye — 图内师承记录显示师从Eric Pop（Stanford University，2020 年，博士学位记录）（现职机构与头衔未核… (Stanford University 2020)
-  - Runjie Xu (Stanford University 2020)
+  - Runjie Xu — 图内师承记录显示师从Eric Pop（Stanford University，2020 年，博士学位记录）（现职机构与头衔未核… (Stanford University 2020)
   - Sanchit Deshmukh (Stanford University 2020)
   - Stephanie Bohaichuk (Stanford University 2020)
   - Alex Gabourie — 图内师承记录显示师从Eric Pop（Stanford University，2021 年，博士学位记录）（现职机构与头衔未核… (Stanford University 2021)
@@ -2977,7 +3022,7 @@ Eugene Wong — 图内师承记录显示指导过 21 名学生（学位机构包
     - Richard Hill — 图内师承记录显示师从Dawn Tilbury（University of Michigan，2017 年，共同指导记录）、St… (University of Michigan 2017) [co-advised]
     - Xiang Yin (University of Michigan 2017)
     - Yiding Ji (University of Michigan 2019)
-    - Rômulo Meira-Góes (University of Michigan 2020)
+    - Rômulo Meira-Góes — 图内师承记录显示师从Stéphane Lafortune（University of Michigan，2020 年，博士学位… (University of Michigan 2020)
   - Yannis E. Ioannidis (University of California, Berkeley 1986)
   - Oliver Gunther — 图内师承记录显示师从Eugene Wong（University of California, Berkeley，1987 年… (University of California, Berkeley 1987)
 Euisik Yoon [顶会3/顶刊1] — 密歇根大学电气工程与计算机科学 William G. Dow 学院教授，MEMS 先驱研究者，工作涵盖集成传感器、RF MEM…
@@ -3059,7 +3104,7 @@ Francis W. Maxstadt — 图内师承记录显示指导过 2 名学生（学位�
     - Zhou Chen (Virginia Tech 2004)
     - Timothy N. Thacker (Virginia Tech 2009) [co-advised]
     - Igor Cvetkovic — 图内师承记录显示师从Dushan Boroyevich（Virginia Tech，2010 年，硕士学位记录）（现职机构与头… (Virginia Tech 2010) [ms]
-    - Ruxi Wang (Virginia Tech 2012) [co-advised]
+    - Ruxi Wang — 图内师承记录显示师从Dushan Boroyevich（Virginia Tech，2012 年，共同指导记录）、Fred W… (Virginia Tech 2012) [co-advised]
     - Zhiyu Shen (Virginia Tech 2012)
     - Hemant Bishnoi — 图内师承记录显示师从Dushan Boroyevich（Virginia Tech，2013 年，博士学位记录）（现职机构与头… (Virginia Tech 2013)
     - Zheng Chen (Virginia Tech 2013)
@@ -3073,13 +3118,13 @@ Francis W. Maxstadt — 图内师承记录显示指导过 2 名学生（学位�
   - Zheqing Li — 与 Qiang Li 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括电源管理与功率电路、模拟与混合信号电路。 (Virginia Tech) [co-advised]
 Fred Wang — 田纳西大学诺克斯维尔分校电力电子 Condra 卓越讲席教授、CURENT 技术主任，此前任职于弗吉尼亚理工 CPES，研究先…
   - Timothy N. Thacker (Virginia Tech 2009) [co-advised]
-  - Ruxi Wang (Virginia Tech 2012) [co-advised]
+  - Ruxi Wang — 图内师承记录显示师从Dushan Boroyevich（Virginia Tech，2012 年，共同指导记录）、Fred W… (Virginia Tech 2012) [co-advised]
 Frederick C. Lindvall — 图内师承记录显示指导过 2 名学生（学位机构包括California Institute of Technology；现职机构…
   - Paul Frank Genachte — 图内师承记录显示师从Frederick C. Lindvall（California Institute of Technol… (California Institute of Technology 1935)
   - Paul Frederick Hawley — 图内师承记录显示师从Frederick C. Lindvall（California Institute of Technol… (California Institute of Technology 1937)
   - Robert Charles McMaster — 图内师承记录显示师从Donald S. Clark（California Institute of Technology，19… (California Institute of Technology 1944)
   - Robert Royce Bennett — 图内师承记录显示师从Frederick C. Lindvall（California Institute of Technol… (California Institute of Technology 1949)
-  - Ruben Fred Mettler (California Institute of Technology 1949)
+  - Ruben Fred Mettler — 图内师承记录显示师从Frederick C. Lindvall（California Institute of Technol… (California Institute of Technology 1949)
   - Robert Kenneth Roney — 图内师承记录显示师从Frederick C. Lindvall（California Institute of Technol… (California Institute of Technology 1950)
 Frederick J. Raab — 图内师承记录显示指导过 1 名学生（学位机构包括California Institute of Technology；现职机构…
   - Martin W. Regehr — 图内师承记录显示师从Amnon Yariv（California Institute of Technology，1995 年… (California Institute of Technology 1995)
@@ -3126,6 +3171,20 @@ Gabriel Rebeiz [顶会17/顶刊43] — 加州大学圣迭戈分校电气与计�
   - Sultan Awad Ali Alqarni (University of California, San Diego 2024)
 Geoffrey C. Fox — 图内师承记录显示指导过 1 名学生（学位机构包括California Institute of Technology；现职机构…
   - Kenneth Rose — 图内师承记录显示师从Edward C. Posner（California Institute of Technology，1… (California Institute of Technology 1991)
+George Candea
+  - Horatiu Jula (École Polytechnique Fédérale de Lausanne 2011)
+  - Cristian Zamfir (École Polytechnique Fédérale de Lausanne 2013)
+  - Silviu Andrica (École Polytechnique Fédérale de Lausanne 2014)
+  - Vitaly Chipounov (École Polytechnique Fédérale de Lausanne 2014)
+  - Baris Can Cengiz Kasikci (École Polytechnique Fédérale de Lausanne 2015)
+  - Radu Banabic (École Polytechnique Fédérale de Lausanne 2015)
+  - Stefan Bucur (École Polytechnique Fédérale de Lausanne 2015)
+  - Volodymyr Kuznetsov (École Polytechnique Fédérale de Lausanne 2016)
+  - Jonas Wagner (École Polytechnique Fédérale de Lausanne 2017)
+  - Arseniy Zaostrovnykh — 图内师承记录显示师从Katerina Argyraki（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2020)
+  - Rishabh Iyer — 图内师承记录显示师从Katerina Argyraki（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2023)
+  - Solal Pirelli (École Polytechnique Fédérale de Lausanne 2024)
+  - Lei Yan (École Polytechnique Fédérale de Lausanne 2025)
 George L. Turin — 图内师承记录显示指导过 29 名学生（学位机构包括University of California, Berkeley；现职机…
   - Albert E. Brooks — 图内师承记录显示师从George L. Turin（University of California, Berkeley，19… (University of California, Berkeley 1963)
   - Henry J. Scudder II — 图内师承记录显示师从George L. Turin（University of California, Berkeley，19… (University of California, Berkeley 1964)
@@ -3236,7 +3295,7 @@ Gopala Krishna Anumanchipalli — 图内师承记录显示指导过 5 名学生�
   - Cheol Jun Cho — 图内师承记录显示师从Jack Gallant（University of California, Berkeley，2026 … (University of California, Berkeley 2026)
   - Peter Wu — 图内师承记录显示师从Gopala Krishna Anumanchipalli（University of Californi… (University of California, Berkeley 2026)
 Gregg W. Hallinan — 图内师承记录显示指导过 2 名学生（学位机构包括California Institute of Technology；现职机构…
-  - Ryan McKay Monroe (California Institute of Technology 2018)
+  - Ryan McKay Monroe — 图内师承记录显示师从Gregg W. Hallinan（California Institute of Technology，… (California Institute of Technology 2018)
   - Kiran Arik Shila — 图内师承记录显示师从Gregg W. Hallinan（California Institute of Technology，… (California Institute of Technology 2025)
 Grigory Tikhomirov — 图内师承记录显示指导过 1 名学生（学位机构包括University of California, Berkeley；现职机构…
   - Benjamin Cary — 图内师承记录显示师从Grigory Tikhomirov（University of California, Berkeley… (University of California, Berkeley 2026)
@@ -3256,7 +3315,7 @@ Grigory Tikhomirov — 图内师承记录显示指导过 1 名学生（学位机
   - Albert Lin — 图内师承记录显示师从H.-S. Philip Wong（Stanford University，2010 年，博士学位记录）（… (Stanford University 2010)
   - Lan Wei [顶会1/顶刊0] — 与 Bingjian Du 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括模拟与混合信号电路。 (Stanford University 2010)
   - Li-Wen Chang — 图内师承记录显示师从H.-S. Philip Wong（Stanford University，2010 年，博士学位记录）（… (Stanford University 2010)
-  - Saeroonter Oh (Stanford University 2010)
+  - Saeroonter Oh — 图内师承记录显示师从H.-S. Philip Wong（Stanford University，2010 年，博士学位记录）（… (Stanford University 2010)
   - SangBum Kim (Stanford University 2010)
   - Arash Hazeghi — 图内师承记录显示师从H.-S. Philip Wong（Stanford University，2011 年，博士学位记录）（… (Stanford University 2011)
   - Byoungil Lee — 图内师承记录显示师从H.-S. Philip Wong（Stanford University，2011 年，博士学位记录）（… (Stanford University 2011)
@@ -3313,7 +3372,7 @@ Grigory Tikhomirov — 图内师承记录显示指导过 1 名学生（学位机
   - Karl-Magnus Persson — 图内师承记录显示师从H.-S. Philip Wong（Stanford University，博士后记录）（现职机构与头衔未… (Stanford University) [postdoc]
   - Kerem Akarvardar — 图内师承记录显示师从H.-S. Philip Wong（Stanford University，博士后记录）（现职机构与头衔未… (Stanford University) [postdoc]
   - Raisul Islam — 图内师承记录显示师从H.-S. Philip Wong（Stanford University，博士后记录）（现职机构与头衔未… (Stanford University) [postdoc]
-  - Rui Yang (Stanford University) [postdoc]
+  - Rui Yang — 图内师承记录显示师从H.-S. Philip Wong（Stanford University，博士后记录）（现职机构与头衔未… (Stanford University) [postdoc]
   - Seunghyun Lee (Stanford University) [postdoc]
   - Shengman Li [顶会9/顶刊1] — 斯坦福大学电气工程博士后研究者，研究高性能碳纳米管FET与氧化物半导体存储器件。 (Stanford University) [postdoc]
   - Stella Tang (Stanford University) [postdoc]
@@ -3323,7 +3382,7 @@ Grigory Tikhomirov — 图内师承记录显示指导过 1 名学生（学位机
 张海峰 (Haifeng Zhang) — 哈尔滨工业大学航天学院教授、博士生导师，长期从事集成传感器、智能微系统和无线传感器网络技术研究。
   - 李照鑫 (Zhaoxin Li) — 哈尔滨工业大学电子科学与技术博士，导师张海峰，学位论文入选第199次会议优秀博士学位论文（2026）。 (Harbin Institute of Technology 2026)
 Hans Wolfgang Liepmann — 图内师承记录显示指导过 1 名学生（学位机构包括California Institute of Technology；现职机构…
-  - Ruben Fred Mettler (California Institute of Technology 1949)
+  - Ruben Fred Mettler — 图内师承记录显示师从Frederick C. Lindvall（California Institute of Technol… (California Institute of Technology 1949)
 Hany Farid — 图内师承记录显示指导过 1 名学生（学位机构包括University of California, Berkeley；现职机构…
   - Shruti Agarwal (University of California, Berkeley 2021)
 闵昊 (Hao Min) [顶会15/顶刊5] — 复旦大学微电子学院教授、AUTO-ID实验室主任，长期从事RFID标签与读写器芯片及无线通信射频芯片研究；2005年联合创立上…
@@ -3444,7 +3503,7 @@ Ion Stoica [顶会1/顶刊0] — 与 Albert Ou 等合作的论文作者（图内
   - Huseyin Elibol — 图内师承记录显示师从Ion Stoica（University of California, Berkeley，2022 年，… (University of California, Berkeley 2022)
   - Zongheng Yang (University of California, Berkeley 2022)
   - Paras Jain — 图内师承记录显示师从Ion Stoica（University of California, Berkeley，2023 年，… (University of California, Berkeley 2023)
-  - Romil Bhardwaj (University of California, Berkeley 2023)
+  - Romil Bhardwaj — 图内师承记录显示师从Ion Stoica（University of California, Berkeley，2023 年，… (University of California, Berkeley 2023)
   - Stephanie Wang (University of California, Berkeley 2023)
   - Abdus Salam Azad — 图内师承记录显示师从Ion Stoica（University of California, Berkeley，2024 年，… (University of California, Berkeley 2024)
   - Emma Dauterman — 图内师承记录显示师从Ion Stoica（University of California, Berkeley，2024 年，… (University of California, Berkeley 2024)
@@ -3475,7 +3534,7 @@ Jacob Steinhardt — 图内师承记录显示指导过 8 名学生（学位机�
   - Frances Ding — 图内师承记录显示师从Jacob Steinhardt（University of California, Berkeley，2… (University of California, Berkeley 2024)
   - Erik Jones — 图内师承记录显示师从Anca Dragan（University of California, Berkeley，2025 年… (University of California, Berkeley 2025)
   - Meena Jagadeesan — 图内师承记录显示师从Jacob Steinhardt（University of California, Berkeley，2… (University of California, Berkeley 2025)
-  - Ruiqi Zhong (University of California, Berkeley 2025)
+  - Ruiqi Zhong — 图内师承记录显示师从Dan Klein（University of California, Berkeley，2025 年，博… (University of California, Berkeley 2025)
   - Alexander Pan — 图内师承记录显示师从Jacob Steinhardt（University of California, Berkeley，2… (University of California, Berkeley 2026)
 Jaijeet Roychowdhury — 图内师承记录显示指导过 4 名学生（学位机构包括University of California, Berkeley；现职机构…
   - Chenjie Gu — 图内师承记录显示师从Jaijeet Roychowdhury（University of California, Berkel… (University of California, Berkeley 2011)
@@ -3538,7 +3597,7 @@ James F. Buckwalter [顶会1/顶刊1] — 加州大学圣巴巴拉分校电气�
   - Luis Valenzuela — 图内师承记录显示师从James Buckwalter（University of California, Santa Barb… (University of California, Santa Barbara 2022)
   - Wonho Lee [顶会0/顶刊1] — 与 Songcheol Hong 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路。 (University of California, Santa Barbara 2022) [postdoc]
   - Andrea Arias — 图内师承记录显示师从James Buckwalter（University of California, Santa Barb… (University of California, Santa Barbara 2023)
-  - Rohit Reddy Karnaty (University of California, Santa Barbara 2023)
+  - Rohit Reddy Karnaty — 图内师承记录显示师从James Buckwalter（University of California, Santa Barb… (University of California, Santa Barbara 2023)
   - Everett O'Malley — 图内师承记录显示师从James Buckwalter（University of California, Santa Barb… (University of California, Santa Barbara 2024)
   - Ghazal Movaghar — 图内师承记录显示师从James Buckwalter（University of California, Santa Barb… (University of California, Santa Barbara 2024)
   - Isaac Rivera — 图内师承记录显示师从James Buckwalter（University of California, Santa Barb… (University of California, Santa Barbara 2024) [ms]
@@ -3549,7 +3608,7 @@ James F. Buckwalter [顶会1/顶刊1] — 加州大学圣巴巴拉分校电气�
   - Joshua Chang — 图内师承记录显示师从James Buckwalter（University of California, Santa Barb… (University of California, Santa Barbara 2026) [ms]
   - Justin Kim (University of California, Santa Barbara 2026)
   - 李俊 (Jun Li) [顶会1/顶刊0] — 与 Hang Lv 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括type-I PLL。 (University of California, San Diego)
-  - Saeid Daneshgar (University of California, San Diego)
+  - Saeid Daneshgar — 图内师承记录显示师从James Buckwalter（University of California, San Diego，… (University of California, San Diego)
 James K. Roberge — 麻省理工学院电气工程教授，自1967年起为MIT教师，以模拟电路教学著称并著有《Operational Amplifiers:…
   - Taylor W. Barton (Massachusetts Institute of Technology 2012)
 James Kerr Roberge — MIT 电气工程教授（1967年起任教，1976年晋升正教授），2014年1月10日逝世，享年75岁。1966年在 MIT 获…
@@ -3641,11 +3700,11 @@ James Kerr Roberge — MIT 电气工程教授（1967年起任教，1976年晋升
       - Baris Volkan Gurses — 图内师承记录显示师从Ali Hajimiri（California Institute of Technology，2026 … (California Institute of Technology 2026)
       - Oren Simon Mizrahi — 图内师承记录显示师从Ali Hajimiri（California Institute of Technology，2026 … (California Institute of Technology 2026)
       - Samir Vahdat Nooshabadi (California Institute of Technology 2026)
-James Larus
+James Larus — 图内师承记录显示指导过 5 名学生（学位机构包括École Polytechnique Fédérale de Lausann…
   - Stuart Anthony Byma (École Polytechnique Fédérale de Lausanne 2020)
-  - Adrien Ghosn (École Polytechnique Fédérale de Lausanne 2021)
-  - David Teksen Aksun (École Polytechnique Fédérale de Lausanne 2021)
-  - Sahand Kashani (École Polytechnique Fédérale de Lausanne 2023)
+  - Adrien Ghosn — 图内师承记录显示师从James Larus（École Polytechnique Fédérale de Lausanne，… (École Polytechnique Fédérale de Lausanne 2021)
+  - David Teksen Aksun — 图内师承记录显示师从James Larus（École Polytechnique Fédérale de Lausanne，… (École Polytechnique Fédérale de Lausanne 2021)
+  - Sahand Kashani — 图内师承记录显示师从James Larus（École Polytechnique Fédérale de Lausanne，… (École Polytechnique Fédérale de Lausanne 2023)
   - Seyedmahyar Emami (École Polytechnique Fédérale de Lausanne 2024)
 James M. Bower — 图内师承记录显示指导过 1 名学生（学位机构包括California Institute of Technology；现职机构…
   - Christopher Assad — 图内师承记录显示师从James M. Bower（California Institute of Technology，199… (California Institute of Technology 1997)
@@ -3661,7 +3720,7 @@ James O'Brien — 图内师承记录显示指导过 8 名学生（学位机构�
 James Oeland McCaldin — 图内师承记录显示指导过 1 名学生（学位机构包括California Institute of Technology；现职机构…
   - Haluk Sankur — 图内师承记录显示师从James Oeland McCaldin（California Institute of Technol… (California Institute of Technology 1975)
 James R. Heath — 图内师承记录显示指导过 1 名学生（学位机构包括California Institute of Technology；现职机构…
-  - Ruo-Gu Huang (California Institute of Technology 2012)
+  - Ruo-Gu Huang — 图内师承记录显示师从James R. Heath（California Institute of Technology，201… (California Institute of Technology 2012)
 James Walter Mayer — 图内师承记录显示指导过 6 名学生（学位机构包括California Institute of Technology；现职机构…
   - Eriabu Lugujjo — 图内师承记录显示师从James Walter Mayer（California Institute of Technology… (California Institute of Technology 1974)
   - Richard Dana Pashley — 图内师承记录显示师从James Walter Mayer（California Institute of Technology… (California Institute of Technology 1974)
@@ -3696,7 +3755,7 @@ James Walter Mayer — 图内师承记录显示指导过 6 名学生（学位机
   - En-Yi Lin — 图内师承记录显示师从Jan M. Rabaey（University of California, Berkeley，2005… (University of California, Berkeley 2005)
   - Rahul C. Shah — 图内师承记录显示师从Jan M. Rabaey（University of California, Berkeley，2005… (University of California, Berkeley 2005)
   - Michael Alan Sheets — 图内师承记录显示师从Jan M. Rabaey（University of California, Berkeley，2006… (University of California, Berkeley 2006)
-  - Roy Allen Sutton (University of California, Berkeley 2006)
+  - Roy Allen Sutton — 图内师承记录显示师从Jan M. Rabaey（University of California, Berkeley，2006… (University of California, Berkeley 2006)
   - Tufan Coskun Karalar (University of California, Berkeley 2006)
   - Yuen Hui Chee (University of California, Berkeley 2006)
   - Huifang Qin — 图内师承记录显示师从Jan M. Rabaey（University of California, Berkeley，2007… (University of California, Berkeley 2007)
@@ -3995,7 +4054,7 @@ Jean-Philippe Thiran — 图内师承记录显示指导过 80 名学生（学位
   - Hatef Otroshi Shahreza — 图内师承记录显示师从Jean-Philippe Thiran（École Polytechnique Fédérale de … (École Polytechnique Fédérale de Lausanne 2024)
   - Juan Pablo Zuluaga Gomez — 图内师承记录显示师从Jean-Philippe Thiran（École Polytechnique Fédérale de … (École Polytechnique Fédérale de Lausanne 2024)
   - Loïc François Andrée Jeanningros — 图内师承记录显示师从Jean-Philippe Thiran（École Polytechnique Fédérale de … (École Polytechnique Fédérale de Lausanne 2024)
-  - Rémy Marc M Gardier (École Polytechnique Fédérale de Lausanne 2024)
+  - Rémy Marc M Gardier — 图内师承记录显示师从Jean-Philippe Thiran（École Polytechnique Fédérale de … (École Polytechnique Fédérale de Lausanne 2024)
   - Samuel Beuret (École Polytechnique Fédérale de Lausanne 2024)
   - Veronica Ravano (École Polytechnique Fédérale de Lausanne 2024)
   - Devavrat Tomar — 图内师承记录显示师从Jean-Philippe Thiran（École Polytechnique Fédérale de … (École Polytechnique Fédérale de Lausanne 2025)
@@ -4006,7 +4065,7 @@ Jean-Philippe Thiran — 图内师承记录显示指导过 80 名学生（学位
   - Thomas Grégoire Stegmüller (École Polytechnique Fédérale de Lausanne 2025)
   - Tobias Löw (École Polytechnique Fédérale de Lausanne 2025)
   - Mutian He — 图内师承记录显示师从Jean-Philippe Thiran（École Polytechnique Fédérale de … (École Polytechnique Fédérale de Lausanne 2026)
-  - Roser Vinals Terres (École Polytechnique Fédérale de Lausanne 2026)
+  - Roser Vinals Terres — 图内师承记录显示师从Jean-Philippe Thiran（École Polytechnique Fédérale de … (École Polytechnique Fédérale de Lausanne 2026)
   - Sandra Maria Marcadent (École Polytechnique Fédérale de Lausanne 2026)
   - Tilak Purohit (École Polytechnique Fédérale de Lausanne 2026)
 Jeffrey Bokor — 图内师承记录显示指导过 18 名学生（学位机构包括University of California, Berkeley；现职机…
@@ -4104,7 +4163,7 @@ Jerome R. Singer — 图内师承记录显示指导过 13 名学生（学位机�
     - Sergei S. Orlov (California Institute of Technology 1996)
     - Boaz Salik — 图内师承记录显示师从Amnon Yariv（California Institute of Technology，1997 年… (California Institute of Technology 1997)
     - Eva M. Peral — 图内师承记录显示师从Amnon Yariv（California Institute of Technology，2000 年… (California Institute of Technology 2000)
-    - Roger Gerard Matthias Koumans (California Institute of Technology 2001)
+    - Roger Gerard Matthias Koumans — 图内师承记录显示师从Amnon Yariv（California Institute of Technology，2001 年… (California Institute of Technology 2001)
     - Shayan Mookherjea (California Institute of Technology 2003)
     - William M. J. Green (California Institute of Technology 2005)
     - John Myun Choi — 图内师承记录显示师从Amnon Yariv（California Institute of Technology，2007 年… (California Institute of Technology 2007)
@@ -4132,7 +4191,7 @@ Jerome R. Singer — 图内师承记录显示指导过 13 名学生（学位机�
 Jerrold Marsden — 图内师承记录显示指导过 1 名学生（学位机构包括University of California, Berkeley；现职机构…
   - Neil H. Getz — 图内师承记录显示师从Jerrold Marsden（University of California, Berkeley，19… (University of California, Berkeley 1995)
 Jesús A. del Alamo — 麻省理工学院电气工程与计算机科学系 Donner 教授，研究 III-V 化合物半导体场效应晶体管的物理、技术、建模与可靠性，…
-  - Roxann Broughton-Blanchard (Massachusetts Institute of Technology 2000)
+  - Roxann Broughton-Blanchard — 图内师承记录显示师从Jesús A. del Alamo（Massachusetts Institute of Technol… (Massachusetts Institute of Technology 2000)
   - James Fiorenza — 图内师承记录显示师从Jesús A. del Alamo（Massachusetts Institute of Technol… (Massachusetts Institute of Technology 2002)
   - Jorg Scholvin — 图内师承记录显示师从Jesús A. del Alamo（Massachusetts Institute of Technol… (Massachusetts Institute of Technology 2006)
   - Joyce Wu — 图内师承记录显示师从Jesús A. del Alamo（Massachusetts Institute of Technol… (Massachusetts Institute of Technology 2006)
@@ -4194,12 +4253,12 @@ Jitendra Malik — 图内师承记录显示指导过 54 名学生（学位机构
     - Mohamed Alaa El-Dien Mahmoud Hussein Aly — 图内师承记录显示师从Pietro Perona（California Institute of Technology，2011… (California Institute of Technology 2011)
     - Carlos Roberto González Palacios — 图内师承记录显示师从Pietro Perona（California Institute of Technology，2015… (California Institute of Technology 2015)
     - David Christopher Hall — 图内师承记录显示师从Pietro Perona（California Institute of Technology，2017… (California Institute of Technology 2017)
-    - Ron Appel (California Institute of Technology 2017)
+    - Ron Appel — 图内师承记录显示师从Pietro Perona（California Institute of Technology，2017… (California Institute of Technology 2017)
     - Serim Ryou (California Institute of Technology 2022)
   - Ziv Gigus (University of California, Berkeley 1991)
   - Clark F. Olson — 图内师承记录显示师从Jitendra Malik（University of California, Berkeley，199… (University of California, Berkeley 1994)
   - Joseph W. Weber — 图内师承记录显示师从Jitendra Malik（University of California, Berkeley，199… (University of California, Berkeley 1994)
-  - Ruth E. Rosenholtz (University of California, Berkeley 1994)
+  - Ruth E. Rosenholtz — 图内师承记录显示师从Jitendra Malik（University of California, Berkeley，199… (University of California, Berkeley 1994)
   - Paul E. Debevec — 图内师承记录显示师从Jitendra Malik（University of California, Berkeley，199… (University of California, Berkeley 1996)
   - Christoph Bregler — 图内师承记录显示师从Jerome A. Feldman（University of California, Berkeley，… (University of California, Berkeley 1998)
   - Jianbo Shi — 图内师承记录显示师从Jitendra Malik（University of California, Berkeley，199… (University of California, Berkeley 1998)
@@ -4231,7 +4290,7 @@ Jitendra Malik — 图内师承记录显示指导过 54 名学生（学位机构
   - Charless C. Fowlkes — 图内师承记录显示师从Jitendra Malik（University of California, Berkeley，200… (University of California, Berkeley 2005)
   - Andrea Lynn Frome — 图内师承记录显示师从Jitendra Malik（University of California, Berkeley，200… (University of California, Berkeley 2007)
   - Hao Zhang [顶会8/顶刊19] — 其研究聚焦超高速前端采样器与 Class-EF 功率放大器等模拟和射频电路。 (University of California, Berkeley 2007)
-  - Ryan White (University of California, Berkeley 2007)
+  - Ryan White — 图内师承记录显示师从Jitendra Malik（University of California, Berkeley，200… (University of California, Berkeley 2007)
   - Tamara Lee Berg (University of California, Berkeley 2007)
   - Michael Randolph Maire — 图内师承记录显示师从Jitendra Malik（University of California, Berkeley，200… (University of California, Berkeley 2009)
   - Ashley Michelle Eden — 图内师承记录显示师从Jitendra Malik（University of California, Berkeley，201… (University of California, Berkeley 2010)
@@ -4274,8 +4333,8 @@ Joel Wakeman Burdick — 图内师承记录显示指导过 3 名学生（学位�
 Johanna Mathieu — 任职于密歇根大学，为Michigan Power and Energy Lab成员并任能源解决方案研究所主任。研究聚焦以运行与…
   - Anna K. Stuhlmacher — 图内师承记录显示师从Johanna Mathieu（University of Michigan，2023 年，博士学位记录）… (University of Michigan 2023)
 John C. Doyle — 图内师承记录显示指导过 14 名学生（学位机构包括California Institute of Technology；现职机…
-  - Russell Lane Dailey (California Institute of Technology 1987)
-  - Roy S.R. Smith (California Institute of Technology 1990)
+  - Russell Lane Dailey — 图内师承记录显示师从John C. Doyle（California Institute of Technology，1987… (California Institute of Technology 1987)
+  - Roy S.R. Smith — 图内师承记录显示师从Hardy Cross Martel（California Institute of Technology… (California Institute of Technology 1990)
   - Peter Michael Young — 图内师承记录显示师从John C. Doyle（California Institute of Technology，1993… (California Institute of Technology 1993)
   - Robert Edward Bodenheimer — 图内师承记录显示师从John C. Doyle（California Institute of Technology，1995… (California Institute of Technology 1995)
   - Wei-Min Lu (California Institute of Technology 1995)
@@ -4328,10 +4387,10 @@ John D. Cressler [顶会0/顶刊17] — 佐治亚理工学院 ECE 系 Regents �
   - Steve Horst (Georgia Institute of Technology 2011)
   - Kurt Moen — 图内师承记录显示师从John D. Cressler（Georgia Institute of Technology，2012… (Georgia Institute of Technology 2012)
   - Rajan Arora — 图内师承记录显示师从John D. Cressler（Georgia Institute of Technology，2012… (Georgia Institute of Technology 2012)
-  - Sachin Seth (Georgia Institute of Technology 2012)
+  - Sachin Seth — 图内师承记录显示师从John D. Cressler（Georgia Institute of Technology，2012… (Georgia Institute of Technology 2012)
   - Stan Phillips (Georgia Institute of Technology 2012)
   - Prabir Saha — 图内师承记录显示师从John D. Cressler（Georgia Institute of Technology，2013… (Georgia Institute of Technology 2013)
-  - Ryan Diestelhorst (Georgia Institute of Technology 2013)
+  - Ryan Diestelhorst — 图内师承记录显示师从John D. Cressler（Georgia Institute of Technology，2013… (Georgia Institute of Technology 2013)
   - Subu Shankar (Georgia Institute of Technology 2013)
   - Duane Howard — 图内师承记录显示师从John D. Cressler（Georgia Institute of Technology，2014… (Georgia Institute of Technology 2014)
   - Farzad Inanlou — 图内师承记录显示师从John D. Cressler（Georgia Institute of Technology，2014… (Georgia Institute of Technology 2014)
@@ -4343,7 +4402,7 @@ John D. Cressler [顶会0/顶刊17] — 佐治亚理工学院 ECE 系 Regents �
   - Ickhyun Song — 图内师承记录显示师从John D. Cressler（Georgia Institute of Technology，2016… (Georgia Institute of Technology 2016)
   - Michael Oakley — 图内师承记录显示师从John D. Cressler（Georgia Institute of Technology，2016… (Georgia Institute of Technology 2016)
   - Nelson Lourenco — 图内师承记录显示师从John D. Cressler（Georgia Institute of Technology，2016… (Georgia Institute of Technology 2016)
-  - Saeed Zeinolabedinzadeh (Georgia Institute of Technology 2017)
+  - Saeed Zeinolabedinzadeh — 图内师承记录显示师从John D. Cressler（Georgia Institute of Technology，2017… (Georgia Institute of Technology 2017)
   - Anup Omprakash — 图内师承记录显示师从John D. Cressler（Georgia Institute of Technology，2018… (Georgia Institute of Technology 2018)
   - Brian Wier — 图内师承记录显示师从John D. Cressler（Georgia Institute of Technology，2018… (Georgia Institute of Technology 2018)
   - Inchan Ju [顶会0/顶刊1] — 与 John D. Cressler 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路、… (Georgia Institute of Technology 2018)
@@ -4413,7 +4472,7 @@ John F. Canny — 图内师承记录显示指导过 40 名学生（学位机构�
   - Jinkyu Kim — 图内师承记录显示师从John F. Canny（University of California, Berkeley，2019… (University of California, Berkeley 2019)
   - Daniel Seita — 图内师承记录显示师从John F. Canny（University of California, Berkeley，2021… (University of California, Berkeley 2021)
   - Philippe Laban — 图内师承记录显示师从John F. Canny（University of California, Berkeley，2021… (University of California, Berkeley 2021)
-  - Roshan Rao (University of California, Berkeley 2021)
+  - Roshan Rao — 图内师承记录显示师从John F. Canny（University of California, Berkeley，2021… (University of California, Berkeley 2021)
   - Forrest Huang — 图内师承记录显示师从John F. Canny（University of California, Berkeley，2022… (University of California, Berkeley 2022)
   - David Chan — 图内师承记录显示师从John F. Canny（University of California, Berkeley，2024… (University of California, Berkeley 2024)
   - Hellina Hailu Nigatu — 图内师承记录显示师从John F. Canny（University of California, Berkeley，2025… (University of California, Berkeley 2025)
@@ -4423,7 +4482,7 @@ John H. Seinfeld — 图内师承记录显示指导过 1 名学生（学位机�
 John J. Hopfield — 图内师承记录显示指导过 1 名学生（学位机构包括California Institute of Technology；现职机构…
   - Douglas A. Kerns — 图内师承记录显示师从John J. Hopfield（California Institute of Technology，1… (California Institute of Technology 1993)
 John Long — 滑铁卢大学电气与计算机工程系教授（曾任代尔夫特理工大学电子研究实验室主任），研究高速有线及高频、低功耗移动收发电路，面向集成无…
-  - S.T. Lim (Delft University of Technology 2010)
+  - S.T. Lim — 图内师承记录显示师从John R. Long（Delft University of Technology，2010 年，博士… (Delft University of Technology 2010)
   - Jawad Hussain Qureshi — 图内师承记录显示师从John R. Long（Delft University of Technology，2012 年，博士… (Delft University of Technology 2012)
   - Mauro Marchetti — 图内师承记录显示师从John R. Long（Delft University of Technology，2013 年，共同… (Delft University of Technology 2013) [co-advised]
   - Wanghua Wu [顶会14/顶刊4] — 三星半导体美国公司高级首席工程师兼设计经理，从事先进蜂窝射频集成电路设计，研究面向无线应用的CMOS频率综合与分数N锁相环。 (Delft University of Technology 2013) [co-advised]
@@ -4488,7 +4547,7 @@ John R. Whinnery — 加州大学伯克利分校电气工程教授、荣休教�
   - William M. Clark, Jr. (University of California, Berkeley 1968)
   - Franklin W. Dabby — 图内师承记录显示师从John R. Whinnery（University of California, Berkeley，1… (University of California, Berkeley 1969)
   - Marvin B. Klein — 图内师承记录显示师从John R. Whinnery（University of California, Berkeley，1… (University of California, Berkeley 1969)
-  - Ronald V. Schmidt (University of California, Berkeley 1971)
+  - Ronald V. Schmidt — 图内师承记录显示师从John R. Whinnery（University of California, Berkeley，1… (University of California, Berkeley 1971)
   - Thomas A. DeTemple (University of California, Berkeley 1972)
   - 胡正明 (Chenming Hu) [顶会8/顶刊28] — 加州大学伯克利分校 EECS 系 TSMC 杰出荣休教授，研究微电子器件，代表方向包括 MOS 可靠性、BSIM 紧凑模型与 … (University of California, Berkeley 1973)
     - Clifford I. Drowley — 图内师承记录显示师从Chenming Hu（University of California, Berkeley，1982 年… (University of California, Berkeley 1982)
@@ -4537,7 +4596,7 @@ John R. Whinnery — 加州大学伯克利分校电气工程教授、荣休教�
     - James C.-T. Chen (University of California, Berkeley 1998)
     - Jone F. Chen [顶会0/顶刊2] — 与 Meng-Hsueh Chiang 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括半导体器件。 (University of California, Berkeley 1998)
     - Kai Chen — 图内师承记录显示师从Chenming Hu（University of California, Berkeley，1998 年… (University of California, Berkeley 1998)
-    - S. Sundar Kumar Iyer (University of California, Berkeley 1998)
+    - S. Sundar Kumar Iyer — 图内师承记录显示师从Chenming Hu（University of California, Berkeley，1998 年… (University of California, Berkeley 1998)
     - Dennis M. Sylvester (University of California, Berkeley 1999)
     - Kaustav Banerjee — 图内师承记录显示师从Chenming Hu（University of California, Berkeley，1999 年… (University of California, Berkeley 1999)
     - Wen-Chin Lee (University of California, Berkeley 1999)
@@ -4612,7 +4671,7 @@ John Wawrzynek — 加州大学伯克利分校 EECS 系教授、伯克利无线�
     - Keertana Settaluri [顶会0/顶刊1] — 与 Arash Mirhaj 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括数字电路与 EDA。 (University of California, Berkeley 2021) [co-advised]
     - Dayeol Lee — 图内师承记录显示师从Krste Asanovic（University of California, Berkeley，202… (University of California, Berkeley 2022)
     - Hasan Genc [顶会2/顶刊0] — 与 Alon Amid 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括数字电路与 EDA。 (University of California, Berkeley 2024)
-    - Sagar Karandikar (University of California, Berkeley 2024)
+    - Sagar Karandikar — 图内师承记录显示师从Krste Asanovic（University of California, Berkeley，202… (University of California, Berkeley 2024)
     - Abraham Gonzalez [顶会1/顶刊0] — 与 Alon Amid 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括数字电路与 EDA。 (University of California, Berkeley 2025) [co-advised]
     - Jerry Zhao [顶会6/顶刊2] — 与 Borivoje Nikolic 等合作的论文作者（图内合著聚类，现职机构与头衔未核），研究AI 加速与处理器、半导体器件… (University of California, Berkeley 2025) [co-advised]
   - John R. Hauser — 图内师承记录显示师从John Wawrzynek（University of California, Berkeley，200… (University of California, Berkeley 2000)
@@ -4666,7 +4725,7 @@ Joseph Gonzalez — 图内师承记录显示指导过 19 名学生（学位机�
   - Francois Belletti — 图内师承记录显示师从Alexandre Bayen（University of California, Berkeley，20… (University of California, Berkeley 2017)
   - Neeraja Yadwadkar — 图内师承记录显示师从Joseph Gonzalez（University of California, Berkeley，20… (University of California, Berkeley 2018)
   - Daniel Crankshaw — 图内师承记录显示师从Joseph Gonzalez（University of California, Berkeley，20… (University of California, Berkeley 2019)
-  - Xin Wang [顶会7/顶刊2] — 与 Ka-Meng Lei 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括振荡器、模数/数模转换器。 (University of California, Berkeley 2020)
+  - Xin Wang [顶会9/顶刊2] — 与 Ka-Meng Lei 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括振荡器、模数/数模转换器。 (University of California, Berkeley 2020)
   - Alvin Wan — 图内师承记录显示师从Joseph Gonzalez（University of California, Berkeley，20… (University of California, Berkeley 2022)
   - Brijen Thananjeyan — 图内师承记录显示师从Joseph Gonzalez（University of California, Berkeley，20… (University of California, Berkeley 2022)
   - Nathan Pemberton — 图内师承记录显示师从Joseph Gonzalez（University of California, Berkeley，20… (University of California, Berkeley 2022)
@@ -4691,7 +4750,7 @@ Joseph M. Hellerstein — 图内师承记录显示指导过 25 名学生（学�
   - Mehul A. Shah — 图内师承记录显示师从Joseph M. Hellerstein（University of California, Berke… (University of California, Berkeley 2004)
   - Boon Thau Loo — 图内师承记录显示师从Ion Stoica（University of California, Berkeley，2006 年，… (University of California, Berkeley 2006)
   - Frederick Ralph Reiss — 图内师承记录显示师从Joseph M. Hellerstein（University of California, Berke… (University of California, Berkeley 2007)
-  - Ryan Jay Huebsch (University of California, Berkeley 2008)
+  - Ryan Jay Huebsch — 图内师承记录显示师从Joseph M. Hellerstein（University of California, Berke… (University of California, Berkeley 2008)
   - Alexandra Meliou — 图内师承记录显示师从Joseph M. Hellerstein（University of California, Berke… (University of California, Berkeley 2009)
   - David Chiyuan Chu — 图内师承记录显示师从Joseph M. Hellerstein（University of California, Berke… (University of California, Berkeley 2009)
   - Daisy Zhe Wang — 图内师承记录显示师从Joseph M. Hellerstein（University of California, Berke… (University of California, Berkeley 2011)
@@ -4705,7 +4764,7 @@ Joseph M. Hellerstein — 图内师承记录显示指导过 25 名学生（学�
   - Michael Whittaker — 图内师承记录显示师从Joseph M. Hellerstein（University of California, Berke… (University of California, Berkeley 2021)
   - Yifan Wu (University of California, Berkeley 2021)
   - Johann Schleier-Smith — 图内师承记录显示师从Joseph M. Hellerstein（University of California, Berke… (University of California, Berkeley 2022)
-  - Rolando Garcia (University of California, Berkeley 2024)
+  - Rolando Garcia — 图内师承记录显示师从Joseph M. Hellerstein（University of California, Berke… (University of California, Berkeley 2024)
   - Conor Power [顶会1/顶刊0] — 与 Dennis M. Andrade Miceli 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括振荡器。 (University of California, Berkeley 2025)
   - Shadaj Laddad (University of California, Berkeley 2025)
 Joseph T. Rahmeh — 图内师承记录显示指导过 1 名学生（现职机构与头衔未核）。图内无论文记录；研究方向图内未标注。
@@ -4818,7 +4877,7 @@ Kannan Ramchandran — 图内师承记录显示指导过 34 名学生（学位�
   - Gene Cheung — 图内师承记录显示师从Kannan Ramchandran（University of California, Berkeley… (University of California, Berkeley 2000)
   - Sandeep Pradhan Sadanandarao (University of California, Berkeley 2001)
   - Jim C. Chou — 图内师承记录显示师从Kannan Ramchandran（University of California, Berkeley… (University of California, Berkeley 2002)
-  - Rohit Puri (University of California, Berkeley 2002)
+  - Rohit Puri — 图内师承记录显示师从Kannan Ramchandran（University of California, Berkeley… (University of California, Berkeley 2002)
   - Abhik Majumdar — 图内师承记录显示师从Kannan Ramchandran（University of California, Berkeley… (University of California, Berkeley 2005)
   - Alyson K. Fletcher — 图内师承记录显示师从Kannan Ramchandran（University of California, Berkeley… (University of California, Berkeley 2005)
   - Dragan R. Petrovic — 图内师承记录显示师从Kannan Ramchandran（University of California, Berkeley… (University of California, Berkeley 2005)
@@ -4898,7 +4957,7 @@ Ken Goldberg — 图内师承记录显示指导过 14 名学生（学位机构�
   - Ashwin Balakrishna — 图内师承记录显示师从Ken Goldberg（University of California, Berkeley，2022 … (University of California, Berkeley 2022)
   - Brijen Thananjeyan — 图内师承记录显示师从Joseph Gonzalez（University of California, Berkeley，20… (University of California, Berkeley 2022)
   - Michael Danielczuk — 图内师承记录显示师从Ken Goldberg（University of California, Berkeley，2022 … (University of California, Berkeley 2022)
-  - Ryan Hoque (University of California, Berkeley 2024)
+  - Ryan Hoque — 图内师承记录显示师从Ken Goldberg（University of California, Berkeley，2024 … (University of California, Berkeley 2024)
   - Yahav Avigal (University of California, Berkeley 2024)
   - Huang Huang — 图内师承记录显示师从Ken Goldberg（University of California, Berkeley，2025 … (University of California, Berkeley 2025)
   - Alejandro Escontrela Dieguez — 图内师承记录显示师从Ken Goldberg（University of California, Berkeley，2026 … (University of California, Berkeley 2026)
@@ -4970,10 +5029,10 @@ Kerry J. Vahala — 图内师承记录显示指导过 4 名学生（学位机构
   - Kiyoul Yang — 图内师承记录显示师从Kerry J. Vahala（California Institute of Technology，20… (California Institute of Technology 2018)
 Klaas Bult — 现任 Ethernovia 荷兰总经理兼数据采集工程副总裁，2024年离开代尔夫特理工大学（此前任该校教授）。IEEE Fel…
   - Md Shakil Akter — 图内师承记录显示师从Klaas Bult（Delft University of Technology，2021 年，共同指导… (Delft University of Technology 2021) [co-advised]
-  - Rohan Sehgal (Delft University of Technology 2021) [co-advised]
+  - Rohan Sehgal — 图内师承记录显示师从Klaas Bult（Delft University of Technology，2021 年，共同指导… (Delft University of Technology 2021) [co-advised]
 科菲·马金瓦（译） (Kofi A. A. Makinwa) [顶会42/顶刊32] — 代尔夫特理工大学 Antoni van Leeuwenhoek 教授、微电子系主任，研究混合信号电路、传感器接口与智能传感器。
   - J. F. Witte — 图内师承记录显示师从Kofi A. A. Makinwa（Delft University of Technology，200… (Delft University of Technology 2008)
-  - Rong Wu (Delft University of Technology 2011)
+  - Rong Wu — 图内师承记录显示师从Kofi A. A. Makinwa（Delft University of Technology，201… (Delft University of Technology 2011)
   - Muhammed Bolatkale [顶会6/顶刊4] — 与 Lucien J. Breems 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括模数/数模转换器、射频… (Delft University of Technology 2013) [co-advised]
   - Qinwen Fan [顶会20/顶刊13] — 隶属代尔夫特理工大学（论文署名单位），研究光伏能量收集与最大功率点跟踪（MPPT）电路。 (Delft University of Technology 2013)
   - Caspar van Vroonhoven — 图内师承记录显示师从Kofi A. A. Makinwa（Delft University of Technology，201… (Delft University of Technology 2015)
@@ -4981,7 +5040,7 @@ Klaas Bult — 现任 Ethernovia 荷兰总经理兼数据采集工程副总裁�
   - Long Xu — 图内师承记录显示师从Kofi A. A. Makinwa（Delft University of Technology，202… (Delft University of Technology 2020)
   - Ugur Sonmez (Delft University of Technology 2020) [co-advised]
   - Md Shakil Akter — 图内师承记录显示师从Klaas Bult（Delft University of Technology，2021 年，共同指导… (Delft University of Technology 2021) [co-advised]
-  - Rohan Sehgal (Delft University of Technology 2021) [co-advised]
+  - Rohan Sehgal — 图内师承记录显示师从Klaas Bult（Delft University of Technology，2021 年，共同指导… (Delft University of Technology 2021) [co-advised]
   - Bahman Yousefzadeh — 图内师承记录显示师从Kofi A. A. Makinwa（Delft University of Technology，202… (Delft University of Technology 2024)
 Koushik Sen — 图内师承记录显示指导过 14 名学生（学位机构包括University of California, Berkeley；现职机…
   - Chang Seo Park — 图内师承记录显示师从Koushik Sen（University of California, Berkeley，2012 年… (University of California, Berkeley 2012)
@@ -4992,9 +5051,9 @@ Koushik Sen — 图内师承记录显示指导过 14 名学生（学位机构包
   - Wonae Choi (University of California, Berkeley 2017)
   - Liang Gong — 图内师承记录显示师从Koushik Sen（University of California, Berkeley，2018 年… (University of California, Berkeley 2018)
   - Rafael Dutra — 图内师承记录显示师从Koushik Sen（University of California, Berkeley，2019 年… (University of California, Berkeley 2019)
-  - Rohan Padhye (University of California, Berkeley 2020)
+  - Rohan Padhye — 图内师承记录显示师从Koushik Sen（University of California, Berkeley，2020 年… (University of California, Berkeley 2020)
   - Caroline Lemieux — 图内师承记录显示师从Koushik Sen（University of California, Berkeley，2021 年… (University of California, Berkeley 2021)
-  - Rohan Bavishi (University of California, Berkeley 2022)
+  - Rohan Bavishi — 图内师承记录显示师从Koushik Sen（University of California, Berkeley，2022 年… (University of California, Berkeley 2022)
   - Kevin Laeufer — 图内师承记录显示师从Koushik Sen（University of California, Berkeley，2024 年… (University of California, Berkeley 2024)
   - Manish Shetty — 图内师承记录显示师从Koushik Sen（University of California, Berkeley，2026 年… (University of California, Berkeley 2026)
   - Naman Jain — 图内师承记录显示师从Koushik Sen（University of California, Berkeley，2026 年… (University of California, Berkeley 2026)
@@ -5047,7 +5106,7 @@ Larry Pileggi
   - Satyamurthy Pullela
   - Byron Krauter — 图内师承记录显示师从Lawrence T. Pileggi（1995 年，博士学位记录）（现职机构与头衔未核）。图内无论文记录…
   - Noel Menezes — 图内师承记录显示师从Lawrence T. Pileggi（1995 年，博士学位记录）（现职机构与头衔未核）。图内无论文记录…
-  - Rohini Gupta
+  - Rohini Gupta — 图内师承记录显示师从Lawrence T. Pileggi（1995 年，博士学位记录）（现职机构与头衔未核）。图内无论文记录…
   - Florentin Dartu — 图内师承记录显示师从Lawrence T. Pileggi（Carnegie Mellon University，1997 年… (Carnegie Mellon University 1997)
   - Altan Odabasioglu — 图内师承记录显示师从Lawrence T. Pileggi（Carnegie Mellon University，1999 年… (Carnegie Mellon University 1999)
   - Frank Liu [顶会2/顶刊0] — 与 Aaron Young 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括ADPLL+divider、数字… (Carnegie Mellon University 1999) [co-advised]
@@ -5223,7 +5282,7 @@ Lotfi A. Zadeh — 图内师承记录显示指导过 46 名学生（学位机构
   - Richard E. Mortensen — 图内师承记录显示师从Lotfi A. Zadeh（University of California, Berkeley，196… (University of California, Berkeley 1966)
   - Chin-Liang Chang — 图内师承记录显示师从Lotfi A. Zadeh（University of California, Berkeley，196… (University of California, Berkeley 1967)
   - Keith L. Doty — 图内师承记录显示师从Lotfi A. Zadeh（University of California, Berkeley，196… (University of California, Berkeley 1967)
-  - Ronald M. Bass (University of California, Berkeley 1969)
+  - Ronald M. Bass — 图内师承记录显示师从Lotfi A. Zadeh（University of California, Berkeley，196… (University of California, Berkeley 1969)
   - Edward T.-Z. Lee — 图内师承记录显示师从Lotfi A. Zadeh（University of California, Berkeley，197… (University of California, Berkeley 1972)
   - Nagib A. Badre — 图内师承记录显示师从Lotfi A. Zadeh（University of California, Berkeley，197… (University of California, Berkeley 1972)
   - Valiollah Tahani (University of California, Berkeley 1972)
@@ -5233,7 +5292,7 @@ Lotfi A. Zadeh — 图内师承记录显示指导过 46 名学生（学位机构
   - David C.-W. Chan — 图内师承记录显示师从Lotfi A. Zadeh（University of California, Berkeley，197… (University of California, Berkeley 1974)
   - Jeff N. Yang — 图内师承记录显示师从Lotfi A. Zadeh（University of California, Berkeley，197… (University of California, Berkeley 1974)
   - Kwang-hae Kim — 图内师承记录显示师从Lotfi A. Zadeh（University of California, Berkeley，197… (University of California, Berkeley 1974)
-  - Rowland R. Johnson (University of California, Berkeley 1976)
+  - Rowland R. Johnson — 图内师承记录显示师从Lotfi A. Zadeh（University of California, Berkeley，197… (University of California, Berkeley 1976)
   - Azad Bolour — 图内师承记录显示师从Lotfi A. Zadeh（University of California, Berkeley，197… (University of California, Berkeley 1977)
   - Donald P. Clements — 图内师承记录显示师从Lotfi A. Zadeh（University of California, Berkeley，197… (University of California, Berkeley 1977)
   - Piero P. Bonissone — 图内师承记录显示师从Lotfi A. Zadeh（University of California, Berkeley，197… (University of California, Berkeley 1979)
@@ -5337,7 +5396,7 @@ Manos M. Tentzeris [顶会0/顶刊13] — 佐治亚理工学院 ECE 系教授、
   - Vasileios Lakafosis (Georgia Institute of Technology 2013)
   - Benjamin S. Cook (Georgia Institute of Technology 2014)
   - James Cooper — 图内师承记录显示师从Manos M. Tentzeris（Georgia Institute of Technology，20… (Georgia Institute of Technology 2014)
-  - Rushi Vyas (Georgia Institute of Technology 2014)
+  - Rushi Vyas — 图内师承记录显示师从Manos M. Tentzeris（Georgia Institute of Technology，20… (Georgia Institute of Technology 2014)
   - Sangkil Kim [顶会0/顶刊1] — 与 Manos M. Tentzeris 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电… (Georgia Institute of Technology 2014)
   - Taoran Le (Georgia Institute of Technology 2016)
   - Jo Bito — 图内师承记录显示师从Manos M. Tentzeris（Georgia Institute of Technology，20… (Georgia Institute of Technology 2017)
@@ -5347,7 +5406,7 @@ Manos M. Tentzeris [顶会0/顶刊13] — 佐治亚理工学院 ECE 系教授、
   - Syed Abdullah Nauroze (Georgia Institute of Technology 2019)
   - Bijan Tehrani — 图内师承记录显示师从Manos M. Tentzeris（Georgia Institute of Technology，20… (Georgia Institute of Technology 2020)
   - Ryan Bahr — 与 Manos M. Tentzeris 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电… (Georgia Institute of Technology 2020)
-  - Salem A. Alotaibi (Georgia Institute of Technology 2020)
+  - Salem A. Alotaibi — 图内师承记录显示师从Manos M. Tentzeris（Georgia Institute of Technology，20… (Georgia Institute of Technology 2020)
   - Soyeon Jeong — 与 Jimmy Hester 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路。 (Georgia Institute of Technology 2020)
   - Tong-Hong Lin (Georgia Institute of Technology 2020)
   - Aline Eid [顶会0/顶刊3] — 密歇根大学安娜堡分校电气与计算机工程系助理教授、Beam Dynamics 组负责人，研究超低功耗无线传感、雷达、反向散射通信… (Georgia Institute of Technology 2021)
@@ -5378,7 +5437,7 @@ Manuel Blum — 图内师承记录显示指导过 28 名学生（学位机构包
   - Nancy M. Amato — 图内师承记录显示师从Manuel Blum（University of California, Berkeley，1988 年… (University of California, Berkeley 1988)
   - Steven Rudich (University of California, Berkeley 1988)
   - Simeon Naor (University of California, Berkeley 1989)
-  - Ronitt A. Rubinfeld (University of California, Berkeley 1990)
+  - Ronitt A. Rubinfeld — 图内师承记录显示师从Manuel Blum（University of California, Berkeley，1990 年… (University of California, Berkeley 1990)
   - Sampath K. Kannan (University of California, Berkeley 1990)
   - Peter S. Gemmell — 图内师承记录显示师从Manuel Blum（University of California, Berkeley，1993 年… (University of California, Berkeley 1993)
   - William S. Evans (University of California, Berkeley 1994)
@@ -5445,7 +5504,7 @@ Mark Horowitz [顶会5/顶刊3] — 斯坦福大学电气工程系 Fortinet Foun
   - James Mao — 图内师承记录显示师从Mark A. Horowitz（Stanford University，2013 年，博士学位记录）（现… (Stanford University 2013)
   - Megan A. Wachs — 图内师承记录显示师从Mark A. Horowitz（Stanford University，2013 年，共同指导记录）（现… (Stanford University 2013) [co-advised]
   - Andrew Danowitz — 图内师承记录显示师从Mark A. Horowitz（Stanford University，2014 年，博士学位记录）（现… (Stanford University 2014)
-  - Sabrina Liao (Stanford University 2014)
+  - Sabrina Liao — 图内师承记录显示师从Mark A. Horowitz（Stanford University，2014 年，博士学位记录）（现… (Stanford University 2014)
   - Mehmet Ozan Kabak — 图内师承记录显示师从Mark A. Horowitz（Stanford University，2015 年，博士学位记录）（现… (Stanford University 2015)
   - Zain Asgar (Stanford University 2015)
   - 韩松 (Song Han) [顶会4/顶刊0] — 与 Hanrui Wang 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括数字电路与 EDA。 (Stanford University 2017) [co-advised]
@@ -5515,11 +5574,11 @@ Marti Hearst — 图内师承记录显示指导过 11 名学生（学位机构�
   - Guannan Guo [顶会3/顶刊2] — 与 Martin D. F. Wong 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括数字电路与 EDA。 (University of Illinois at Urbana-Champaign 2023) [co-advised]
   - Tin-Yin Lai (University of Illinois at Urbana-Champaign 2023)
   - Chen Bai [顶会2/顶刊3] — 与 Bei Yu 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括数字电路与 EDA、模拟与混合信号电路、传… (The Chinese University of Hong Kong 2024) [co-advised]
-  - Ruiqi Tian (University of Texas at Austin)
+  - Ruiqi Tian — 图内师承记录显示师从Martin D. F. Wong（University of Texas at Austin，博士学位记… (University of Texas at Austin)
 Martin H. Graham — 图内师承记录显示指导过 11 名学生（学位机构包括University of California, Berkeley；现职机…
   - Dov Frohman-Bentchkowsky — 图内师承记录显示师从Martin H. Graham（University of California, Berkeley，1… (University of California, Berkeley 1969)
   - Chakravarthi V. Ravi — 图内师承记录显示师从Martin H. Graham（University of California, Berkeley，1… (University of California, Berkeley 1970)
-  - Rudolph S. Langer (University of California, Berkeley 1972)
+  - Rudolph S. Langer — 图内师承记录显示师从Martin H. Graham（University of California, Berkeley，1… (University of California, Berkeley 1972)
   - Bernard L. Peuto — 图内师承记录显示师从Martin H. Graham（University of California, Berkeley，1… (University of California, Berkeley 1974)
   - Barbara J. Grosz — 图内师承记录显示师从Martin H. Graham（University of California, Berkeley，1… (University of California, Berkeley 1977)
   - Ram A. Banin — 图内师承记录显示师从Martin H. Graham（University of California, Berkeley，1… (University of California, Berkeley 1978)
@@ -5528,10 +5587,25 @@ Martin H. Graham — 图内师承记录显示指导过 11 名学生（学位机�
   - Kenneth P. Birman — 图内师承记录显示师从Martin H. Graham（University of California, Berkeley，1… (University of California, Berkeley 1981)
   - Gary W. Schwede — 图内师承记录显示师从Martin H. Graham（University of California, Berkeley，1… (University of California, Berkeley 1983)
   - Thomas J. Conroy (University of California, Berkeley 1987)
+Martin Jaggi
+  - Mario Paulo Drumond Lages De Oliveira — 图内师承记录显示师从Babak Falsafi（École Polytechnique Fédérale de Lausann… (École Polytechnique Fédérale de Lausanne 2020)
+  - Prakhar Gupta (École Polytechnique Fédérale de Lausanne 2021)
+  - Sai Praneeth Reddy Karimireddy (École Polytechnique Fédérale de Lausanne 2021)
+  - Tao Lin (École Polytechnique Fédérale de Lausanne 2022)
+  - Jean-Baptiste Cordonnier (École Polytechnique Fédérale de Lausanne 2023)
+  - Lie He (École Polytechnique Fédérale de Lausanne 2023)
+  - Thijs Vogels (École Polytechnique Fédérale de Lausanne 2023)
+  - Anastasiia Koloskova (École Polytechnique Fédérale de Lausanne 2024)
+  - Amirkeivan Mohtashami (École Polytechnique Fédérale de Lausanne 2025)
+  - Vinitra Swamy (École Polytechnique Fédérale de Lausanne 2025)
+  - Atli Kosson (École Polytechnique Fédérale de Lausanne 2026)
+  - El Mahdi Chayti (École Polytechnique Fédérale de Lausanne 2026)
+  - Matteo Pagliardini (École Polytechnique Fédérale de Lausanne 2026)
+  - Simla Burcu Harma (École Polytechnique Fédérale de Lausanne 2026)
 Martin Vetterli — 图内师承记录显示指导过 4 名学生（学位机构包括University of California, Berkeley；现职机构…
   - Zoran D. Cvetkovic (University of California, Berkeley 1995)
   - Steven Ray McCanne (University of California, Berkeley 1996)
-  - Sai-Hsueh Grace Chang (University of California, Berkeley 1998)
+  - Sai-Hsueh Grace Chang — 图内师承记录显示师从Martin Vetterli（University of California, Berkeley，19… (University of California, Berkeley 1998)
   - Vivek K. Goyal (University of California, Berkeley 1998)
   - Paolo Prandoni — 图内师承记录显示师从Martin Vetterli（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 1999)
   - Claudio Weidmann — 图内师承记录显示师从Martin Vetterli（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2000)
@@ -5552,7 +5626,7 @@ Martin Vetterli — 图内师承记录显示指导过 4 名学生（学位机构
     - Chien-Yi Wang — 图内师承记录显示师从Michael Gastpar（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2015)
     - Jingge Zhu — 图内师承记录显示师从Michael Gastpar（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2016)
     - Giel Op 't Veld — 图内师承记录显示师从Michael Gastpar（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2017)
-    - Saeid Sahraei (École Polytechnique Fédérale de Lausanne 2018)
+    - Saeid Sahraei — 图内师承记录显示师从Michael Gastpar（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2018)
     - Su Li (École Polytechnique Fédérale de Lausanne 2020)
     - Erixhen Sula — 图内师承记录显示师从Michael Gastpar（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2021)
     - Amedeo Roberto Esposito — 图内师承记录显示师从Michael Gastpar（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2022)
@@ -5591,7 +5665,7 @@ Martin Vetterli — 图内师承记录显示指导过 4 名学生（学位机构
   - Reza Parhizkar — 图内师承记录显示师从Martin Vetterli（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2014)
   - Yann Barbotin (École Polytechnique Fédérale de Lausanne 2014)
   - Ivan Dokmanic — 图内师承记录显示师从Martin Vetterli（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2015)
-  - Runwei Zhang (École Polytechnique Fédérale de Lausanne 2015)
+  - Runwei Zhang — 图内师承记录显示师从Martin Vetterli（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2015)
   - Mitra Fatemi — 图内师承记录显示师从Martin Vetterli（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2016)
   - Niranjan Thanikachalam — 图内师承记录显示师从Martin Vetterli（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2016)
   - Zhou Xue (École Polytechnique Fédérale de Lausanne 2016)
@@ -5614,7 +5688,7 @@ Martin Wainwright — 图内师承记录显示指导过 14 名学生（学位机
   - Georgios Alexandros Dimakis — 图内师承记录显示师从Kannan Ramchandran（University of California, Berkeley… (University of California, Berkeley 2008)
   - Arash Ali Amini — 图内师承记录显示师从Martin Wainwright（University of California, Berkeley，… (University of California, Berkeley 2011)
   - Alekh Agarwal — 图内师承记录显示师从Martin Wainwright（University of California, Berkeley，… (University of California, Berkeley 2012)
-  - Sahand N Negahban (University of California, Berkeley 2012)
+  - Sahand N Negahban — 图内师承记录显示师从Martin Wainwright（University of California, Berkeley，… (University of California, Berkeley 2012)
   - Nima Noorshams — 图内师承记录显示师从Martin Wainwright（University of California, Berkeley，… (University of California, Berkeley 2013)
   - John Duchi — 图内师承记录显示师从Martin Wainwright（University of California, Berkeley，… (University of California, Berkeley 2014)
   - Mert Pilanci — 图内师承记录显示师从Laurent El Ghaoui（University of California, Berkeley，… (University of California, Berkeley 2016)
@@ -5666,7 +5740,7 @@ Michael A. Harrison — 图内师承记录显示指导过 17 名学生（学位�
 Michael A. Lieberman — 图内师承记录显示指导过 10 名学生（学位机构包括University of California, Berkeley；现职机…
   - Chung-Lih Hsieh — 图内师承记录显示师从Michael A. Lieberman（University of California, Berkel… (University of California, Berkeley 1972)
   - Jeffrey L. Tennyson — 图内师承记录显示师从Michael A. Lieberman（University of California, Berkel… (University of California, Berkeley 1982)
-  - Ronald V. Bravenec (University of California, Berkeley 1982)
+  - Ronald V. Bravenec — 图内师承记录显示师从Michael A. Lieberman（University of California, Berkel… (University of California, Berkeley 1982)
   - Amy E. Wendt — 图内师承记录显示师从Michael A. Lieberman（University of California, Berkel… (University of California, Berkeley 1988)
   - Harishankar Ramchandran — 图内师承记录显示师从Michael A. Lieberman（University of California, Berkel… (University of California, Berkeley 1988)
   - Wayne E. Wonchoba (University of California, Berkeley 1995)
@@ -5685,7 +5759,7 @@ Michael I. Jordan [顶会1/顶刊1] — 与 Adelson Chua 等合作的论文作�
   - Barbara Elizabeth Engelhardt — 图内师承记录显示师从Michael I. Jordan（University of California, Berkeley，… (University of California, Berkeley 2007)
   - Xuanlong Nguyen (University of California, Berkeley 2007)
   - Benjamin Norman Blum — 图内师承记录显示师从Michael I. Jordan（University of California, Berkeley，… (University of California, Berkeley 2008)
-  - Romain Jean Thibaux (University of California, Berkeley 2008)
+  - Romain Jean Thibaux — 图内师承记录显示师从Michael I. Jordan（University of California, Berkeley，… (University of California, Berkeley 2008)
   - Simon Lacoste-Julien (University of California, Berkeley 2009)
   - Aleksandr Simma — 图内师承记录显示师从Michael I. Jordan（University of California, Berkeley，… (University of California, Berkeley 2010)
   - Alexandre Bouchard-Cote — 图内师承记录显示师从Dan Klein（University of California, Berkeley，2010 年，博… (University of California, Berkeley 2010)
@@ -5715,7 +5789,7 @@ Michael I. Jordan [顶会1/顶刊1] — 与 Adelson Chua 等合作的论文作�
   - Aldo Pacchiano — 图内师承记录显示师从Michael I. Jordan（University of California, Berkeley，… (University of California, Berkeley 2021)
   - Eric Mazumdar — 图内师承记录显示师从Michael I. Jordan（University of California, Berkeley，… (University of California, Berkeley 2021)
   - Max Simchowitz — 图内师承记录显示师从Benjamin Recht（University of California, Berkeley，202… (University of California, Berkeley 2021)
-  - Romain Lopez (University of California, Berkeley 2021)
+  - Romain Lopez — 图内师承记录显示师从Michael I. Jordan（University of California, Berkeley，… (University of California, Berkeley 2021)
   - Erin Grant — 图内师承记录显示师从Michael I. Jordan（University of California, Berkeley，… (University of California, Berkeley 2022)
   - Esther Rolf — 图内师承记录显示师从Benjamin Recht（University of California, Berkeley，202… (University of California, Berkeley 2022)
   - Huseyin Elibol — 图内师承记录显示师从Ion Stoica（University of California, Berkeley，2022 年，… (University of California, Berkeley 2022)
@@ -5987,7 +6061,7 @@ Michelle Effros — 图内师承记录显示指导过 13 名学生（学位机�
   - Wouter Diels (KU Leuven 2020) [co-advised]
   - Athanasios Ramkaj [顶会4/顶刊2] — KU Leuven ESAT-MICAS 博士（2021），论文研究深缩放 CMOS 中多 GHz 带宽、功耗高效的 Nyqu… (KU Leuven 2021) [co-advised]
   - Elly De Pelecijn — KU Leuven 博士（2021，导师 Michiel Steyaert），论文研究面向市电待机转换器的全集成高压功率转换。 (KU Leuven 2021)
-  - Ruben Windey (KU Leuven 2025) [co-advised]
+  - Ruben Windey — 图内师承记录显示师从Michiel S. J. Steyaert（KU Leuven，2025 年，共同指导记录）（现职机构与… (KU Leuven 2025) [co-advised]
 Mihai Adrian Ionescu — 图内师承记录显示指导过 60 名学生（学位机构包括École Polytechnique Fédérale de Lausan…
   - Costin Anghel — 图内师承记录显示师从Mihai Adrian Ionescu（École Polytechnique Fédérale de … (École Polytechnique Fédérale de Lausanne 2004)
   - Nasser Hefiana — 图内师承记录显示师从Mihai Adrian Ionescu（École Polytechnique Fédérale de … (École Polytechnique Fédérale de Lausanne 2005)
@@ -6044,7 +6118,7 @@ Mihai Adrian Ionescu — 图内师承记录显示指导过 60 名学生（学位
   - Fatemeh Qaderi Rahaqi — 图内师承记录显示师从Mihai Adrian Ionescu（École Polytechnique Fédérale de … (École Polytechnique Fédérale de Lausanne 2022)
   - Teodor Rosca (École Polytechnique Fédérale de Lausanne 2022)
   - Luca Capua — 图内师承记录显示师从Mihai Adrian Ionescu（École Polytechnique Fédérale de … (École Polytechnique Fédérale de Lausanne 2023)
-  - Sadegh Kamaei Bahmaei (École Polytechnique Fédérale de Lausanne 2023)
+  - Sadegh Kamaei Bahmaei — 图内师承记录显示师从Mihai Adrian Ionescu（École Polytechnique Fédérale de … (École Polytechnique Fédérale de Lausanne 2023)
   - Fabio Bersano — 图内师承记录显示师从Mihai Adrian Ionescu（École Polytechnique Fédérale de … (École Polytechnique Fédérale de Lausanne 2025)
   - Hung-Wei Li — 图内师承记录显示师从Mihai Adrian Ionescu（École Polytechnique Fédérale de … (École Polytechnique Fédérale de Lausanne 2025)
   - Yann Christophe Sprunger (École Polytechnique Fédérale de Lausanne 2025)
@@ -6070,7 +6144,7 @@ Ming C. Wu — 图内师承记录显示指导过 30 名学生（学位机构包�
   - Karen Grutter — 图内师承记录显示师从Ming C. Wu（University of California, Berkeley，2013 年，… (University of California, Berkeley 2013)
   - Alejandro Grine — 图内师承记录显示师从Ming C. Wu（University of California, Berkeley，2014 年，… (University of California, Berkeley 2014)
   - Michael Eggleston — 图内师承记录显示师从Ming C. Wu（University of California, Berkeley，2015 年，… (University of California, Berkeley 2015)
-  - Ryan Going (University of California, Berkeley 2015)
+  - Ryan Going — 图内师承记录显示师从Ming C. Wu（University of California, Berkeley，2015 年，… (University of California, Berkeley 2015)
   - Shao Ning Pei (University of California, Berkeley 2015)
   - Sangyoon Han (University of California, Berkeley 2016)
   - Phillip Sandborn — 图内师承记录显示师从Ming C. Wu（University of California, Berkeley，2017 年，… (University of California, Berkeley 2017)
@@ -6137,7 +6211,7 @@ Muhammad Ashraful Alam — 普渡大学 Jai N. Gupta 讲席教授，研究半导
   - Jonghyun Go — 图内师承记录显示师从Muhammad Ashraful Alam（Purdue University，2012 年，博士学位记… (Purdue University 2012)
   - Muhammad Masuduzzaman — 图内师承记录显示师从Muhammad Ashraful Alam（Purdue University，2012 年，博士学位记… (Purdue University 2012)
   - Biswajit Ray — 图内师承记录显示师从Muhammad Ashraful Alam（Purdue University，2013 年，博士学位记… (Purdue University 2013)
-  - Ruiyi Chen (Purdue University 2013)
+  - Ruiyi Chen — 图内师承记录显示师从Muhammad Ashraful Alam（Purdue University，2013 年，博士学位记… (Purdue University 2013)
   - Sourabh Dongaonkar (Purdue University 2013)
   - Ankit Jain — 图内师承记录显示师从Muhammad Ashraful Alam（Purdue University，2014 年，博士学位记… (Purdue University 2014)
   - Sambit Palit (Purdue University 2014)
@@ -6238,22 +6312,53 @@ Nicholas George — 图内师承记录显示指导过 13 名学生（学位机�
   - Robert Joseph D'Orazio — 图内师承记录显示师从Nicholas George（California Institute of Technology，19… (California Institute of Technology 1973)
   - Atul Jain — 图内师承记录显示师从Nicholas George（California Institute of Technology，19… (California Institute of Technology 1974)
   - Richard Devern Samuels Melville — 图内师承记录显示师从Nicholas George（California Institute of Technology，19… (California Institute of Technology 1975)
+Nicolas Grandjean
+  - Dobri Simeonov (École Polytechnique Fédérale de Lausanne 2008)
+  - Sylvain Nicolay (École Polytechnique Fédérale de Lausanne 2008)
+  - Gabriel Christmann (École Polytechnique Fédérale de Lausanne 2009)
+  - Tiankai Zhu (École Polytechnique Fédérale de Lausanne 2009)
+  - Anas Mouti (École Polytechnique Fédérale de Lausanne 2011)
+  - Marcus Gonschorek (École Polytechnique Fédérale de Lausanne 2011)
+  - Jacques Levrat (École Polytechnique Fédérale de Lausanne 2012)
+  - Gatien Cosendey (École Polytechnique Fédérale de Lausanne 2013)
+  - Nils Asmus Kristian Kaufmann (École Polytechnique Fédérale de Lausanne 2013)
+  - Georg Rossbach — 图内师承记录显示师从Raphaël Butté（École Polytechnique Fédérale de Lausann… (École Polytechnique Fédérale de Lausanne 2014)
+  - Luca Alex Milo Sulmoni (École Polytechnique Fédérale de Lausanne 2014)
+  - Marlene Glauser — 图内师承记录显示师从Raphaël Butté（École Polytechnique Fédérale de Lausann… (École Polytechnique Fédérale de Lausanne 2014)
+  - Etienne François Olivier Giraud (École Polytechnique Fédérale de Lausanne 2015)
+  - Lorenzo Lugani (École Polytechnique Fédérale de Lausanne 2015)
+  - Marco Malinverni (École Polytechnique Fédérale de Lausanne 2015)
+  - Noelia Vico Triviño (École Polytechnique Fédérale de Lausanne 2015)
+  - Xi Zeng (École Polytechnique Fédérale de Lausanne 2015)
+  - Ian Rousseau — 图内师承记录显示师从Raphaël Butté（École Polytechnique Fédérale de Lausann… (École Polytechnique Fédérale de Lausanne 2018)
+  - Joachim Ciers — 图内师承记录显示师从Raphaël Butté（École Polytechnique Fédérale de Lausann… (École Polytechnique Fédérale de Lausanne 2018)
+  - Camille Haller (École Polytechnique Fédérale de Lausanne 2019)
+  - Pirouz Sohi (École Polytechnique Fédérale de Lausanne 2019)
+  - Sebastian Pascal Tamariz Kaufmann (École Polytechnique Fédérale de Lausanne 2019)
+  - Wei Liu (École Polytechnique Fédérale de Lausanne 2019)
+  - Antoine Maxime Delgoffe (École Polytechnique Fédérale de Lausanne 2020)
+  - Thomas Fjord Kjaersgaard Weatherley (École Polytechnique Fédérale de Lausanne 2023)
+  - Danxuan Chen (École Polytechnique Fédérale de Lausanne 2024)
+  - Hoda Shirzad (École Polytechnique Fédérale de Lausanne 2024)
+  - Johann Stachurski (École Polytechnique Fédérale de Lausanne 2024)
+  - Pierre Lottigier (École Polytechnique Fédérale de Lausanne 2024)
+  - Yao Chen [顶会2/顶刊1] — 与 Deming Chen 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括数字电路与 EDA。 (École Polytechnique Fédérale de Lausanne 2024)
 Nika Haghtalab — 图内师承记录显示指导过 3 名学生（学位机构包括University of California, Berkeley；现职机构…
   - Alexander Wei — 图内师承记录显示师从Michael I. Jordan（University of California, Berkeley，… (University of California, Berkeley 2023)
   - Kunhe Yang — 图内师承记录显示师从Nika Haghtalab（University of California, Berkeley，202… (University of California, Berkeley 2026)
   - Nivasini Ananthakrishnan — 图内师承记录显示师从Nika Haghtalab（University of California, Berkeley，202… (University of California, Berkeley 2026)
 Nilah Ioannidis — 图内师承记录显示指导过 2 名学生（学位机构包括University of California, Berkeley；现职机构…
   - Aniketh Janardhan Reddy — 图内师承记录显示师从Nilah Ioannidis（University of California, Berkeley，20… (University of California, Berkeley 2025)
-  - Ruchir Rastogi (University of California, Berkeley 2026)
+  - Ruchir Rastogi — 图内师承记录显示师从Nilah Ioannidis（University of California, Berkeley，20… (University of California, Berkeley 2026)
 Nilou Salehi — 图内师承记录显示指导过 1 名学生（学位机构包括University of California, Berkeley；现职机构…
   - Samantha Robertson (University of California, Berkeley 2023)
 Nir Yosef — 图内师承记录显示指导过 7 名学生（学位机构包括University of California, Berkeley；现职机构…
   - Ali Sinan Koksal — 图内师承记录显示师从Nir Yosef（University of California, Berkeley，2018 年，博… (University of California, Berkeley 2018)
   - Allon Wagner — 图内师承记录显示师从Nir Yosef（University of California, Berkeley，2021 年，博… (University of California, Berkeley 2021)
   - Alyssa Morrow — 图内师承记录显示师从Anthony D. Joseph（University of California, Berkeley，… (University of California, Berkeley 2021)
-  - Romain Lopez (University of California, Berkeley 2021)
+  - Romain Lopez — 图内师承记录显示师从Michael I. Jordan（University of California, Berkeley，… (University of California, Berkeley 2021)
   - Alex Khodaverdian — 图内师承记录显示师从Nir Yosef（University of California, Berkeley，2022 年，博… (University of California, Berkeley 2022)
-  - Ruchir Rastogi (University of California, Berkeley 2026)
+  - Ruchir Rastogi — 图内师承记录显示师从Nilah Ioannidis（University of California, Berkeley，20… (University of California, Berkeley 2026)
   - Sebastian Prillo (University of California, Berkeley 2026)
 Noboru Ishihara [顶会6/顶刊1] — Noboru Ishihara 任职于东京工业大学 Solutions Research Laboratory，研究环形压控振…
   - Sho Ikeda [顶会5/顶刊1] — 东京工业大学创新研究所方向研究者，研究级联分数分频锁相环，代表工作结合高频压电谐振器实现低相位波动频率合成。 (Tokyo Institute of Technology 2017) [co-advised]
@@ -6358,49 +6463,49 @@ Paolo Ienne — 图内师承记录显示指导过 19 名学生（学位机构包
   - Ayatallah Elakhras — 图内师承记录显示师从Paolo Ienne（École Polytechnique Fédérale de Lausanne，… (École Polytechnique Fédérale de Lausanne 2026)
   - Canberk Sönmez — 图内师承记录显示师从Paolo Ienne（École Polytechnique Fédérale de Lausanne，… (École Polytechnique Fédérale de Lausanne 2026)
   - Louis Coulon — 图内师承记录显示师从Paolo Ienne（École Polytechnique Fédérale de Lausanne，… (École Polytechnique Fédérale de Lausanne 2026)
-Pascal Frossard
-  - Dan Jurca (École Polytechnique Fédérale de Lausanne 2007)
-  - Ivana Radulovic (École Polytechnique Fédérale de Lausanne 2008)
-  - Jean-Paul Wagner (École Polytechnique Fédérale de Lausanne 2008)
-  - Effrosyni Kokiopoulou (École Polytechnique Fédérale de Lausanne 2009)
-  - Ivana Tosic (École Polytechnique Fédérale de Lausanne 2009)
+Pascal Frossard — 图内师承记录显示指导过 42 名学生（学位机构包括École Polytechnique Fédérale de Lausan…
+  - Dan Jurca — 图内师承记录显示师从Pascal Frossard（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2007)
+  - Ivana Radulovic — 图内师承记录显示师从Pascal Frossard（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2008)
+  - Jean-Paul Wagner — 图内师承记录显示师从Pascal Frossard（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2008)
+  - Effrosyni Kokiopoulou — 图内师承记录显示师从Pascal Frossard（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2009)
+  - Ivana Tosic — 图内师承记录显示师从Pascal Frossard（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2009)
   - Zafer Arican (École Polytechnique Fédérale de Lausanne 2010)
   - Luigi Bagnato — 图内师承记录显示师从Pierre Vandergheynst（École Polytechnique Fédérale de … (École Polytechnique Fédérale de Lausanne 2012)
   - Vijayaraghavan Thirumalai (École Polytechnique Fédérale de Lausanne 2012)
-  - Eirina Bourtsoulatze (École Polytechnique Fédérale de Lausanne 2013)
-  - Elif Vural (École Polytechnique Fédérale de Lausanne 2013)
+  - Eirina Bourtsoulatze — 图内师承记录显示师从Pascal Frossard（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2013)
+  - Elif Vural — 图内师承记录显示师从Pascal Frossard（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2013)
   - Tamara Tosic (École Polytechnique Fédérale de Lausanne 2013)
   - Xiaowen Dong (École Polytechnique Fédérale de Lausanne 2014)
-  - Ana Karina De Abreu Goes (École Polytechnique Fédérale de Lausanne 2015)
+  - Ana Karina De Abreu Goes — 图内师承记录显示师从Pascal Frossard（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2015)
   - Sofia Karygianni (École Polytechnique Fédérale de Lausanne 2015)
-  - Alhussein Fawzi (École Polytechnique Fédérale de Lausanne 2016)
-  - Dorina Thanou (École Polytechnique Fédérale de Lausanne 2016)
+  - Alhussein Fawzi — 图内师承记录显示师从Pascal Frossard（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2016)
+  - Dorina Thanou — 图内师承记录显示师从Pascal Frossard（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2016)
   - Stefano D'Aronco (École Polytechnique Fédérale de Lausanne 2018)
-  - Renata Khasanova (École Polytechnique Fédérale de Lausanne 2019)
+  - Renata Khasanova — 图内师承记录显示师从Pascal Frossard（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2019)
   - Seyed Mohsen Moosavi Dezfooli (École Polytechnique Fédérale de Lausanne 2019)
-  - Mattia Rossi (École Polytechnique Fédérale de Lausanne 2020)
-  - Hermina Petric Maretic (École Polytechnique Fédérale de Lausanne 2021)
-  - Angelos Katharopoulos (École Polytechnique Fédérale de Lausanne 2022)
-  - Apostolos Modas (École Polytechnique Fédérale de Lausanne 2022)
-  - Beril Besbinar (École Polytechnique Fédérale de Lausanne 2022)
-  - Effrosyni Simou (École Polytechnique Fédérale de Lausanne 2022)
-  - Isabela Cunha Maia Nobre (École Polytechnique Fédérale de Lausanne 2022)
+  - Mattia Rossi — 图内师承记录显示师从Pascal Frossard（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2020)
+  - Hermina Petric Maretic — 图内师承记录显示师从Pascal Frossard（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2021)
+  - Angelos Katharopoulos — 图内师承记录显示师从Pascal Frossard（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2022)
+  - Apostolos Modas — 图内师承记录显示师从Pascal Frossard（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2022)
+  - Beril Besbinar — 图内师承记录显示师从Pascal Frossard（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2022)
+  - Effrosyni Simou — 图内师承记录显示师从Pascal Frossard（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2022)
+  - Isabela Cunha Maia Nobre — 图内师承记录显示师从Pascal Frossard（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2022)
   - Suraj Srinivas (École Polytechnique Fédérale de Lausanne 2022)
-  - Ahmet Caner Yüzügüler (École Polytechnique Fédérale de Lausanne 2023)
-  - Clément Vignac (École Polytechnique Fédérale de Lausanne 2023)
-  - Clémentine Léa Aguet (École Polytechnique Fédérale de Lausanne 2023)
-  - Guillermo Ortiz Jimenez (École Polytechnique Fédérale de Lausanne 2023)
+  - Ahmet Caner Yüzügüler — 图内师承记录显示师从Pascal Frossard（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2023)
+  - Clément Vignac — 图内师承记录显示师从Pascal Frossard（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2023)
+  - Clémentine Léa Aguet — 图内师承记录显示师从Pascal Frossard（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2023)
+  - Guillermo Ortiz Jimenez — 图内师承记录显示师从Pascal Frossard（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2023)
   - Ádám Dániel Ivánkay (École Polytechnique Fédérale de Lausanne 2023)
-  - Arnaud Pannatier (École Polytechnique Fédérale de Lausanne 2024)
-  - Harshitha Machiraju (École Polytechnique Fédérale de Lausanne 2024)
-  - Javier Alejandro Maroto Morales (École Polytechnique Fédérale de Lausanne 2024)
-  - Jelena Simeunovic (École Polytechnique Fédérale de Lausanne 2024)
+  - Arnaud Pannatier — 图内师承记录显示师从Pascal Frossard（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2024)
+  - Harshitha Machiraju — 图内师承记录显示师从Pascal Frossard（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2024)
+  - Javier Alejandro Maroto Morales — 图内师承记录显示师从Pascal Frossard（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2024)
+  - Jelena Simeunovic — 图内师承记录显示师从Pascal Frossard（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2024)
   - Yamin Sepehri (École Polytechnique Fédérale de Lausanne 2024)
-  - Alessandro Favero (École Polytechnique Fédérale de Lausanne 2025)
-  - Haolin Chen (École Polytechnique Fédérale de Lausanne 2025)
-  - Cem Bilaloglu (École Polytechnique Fédérale de Lausanne 2026)
-  - Nikolaos Dimitriadis (École Polytechnique Fédérale de Lausanne 2026)
-  - Ortal Yona Senouf (École Polytechnique Fédérale de Lausanne 2026)
+  - Alessandro Favero — 图内师承记录显示师从Pascal Frossard（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2025)
+  - Haolin Chen — 图内师承记录显示师从Pascal Frossard（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2025)
+  - Cem Bilaloglu — 图内师承记录显示师从Pascal Frossard（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2026)
+  - Nikolaos Dimitriadis — 图内师承记录显示师从Pascal Frossard（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2026)
+  - Ortal Yona Senouf — 图内师承记录显示师从Pascal Frossard（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2026)
 Paul N. Hilfinger — 图内师承记录显示指导过 9 名学生（学位机构包括University of California, Berkeley；现职机构…
   - Benjamin G. Zorn — 图内师承记录显示师从Paul N. Hilfinger（University of California, Berkeley，… (University of California, Berkeley 1989)
   - James Richard Larus — 图内师承记录显示师从Paul N. Hilfinger（University of California, Berkeley，… (University of California, Berkeley 1989)
@@ -6458,7 +6563,7 @@ Pearl Pu — 图内师承记录显示指导过 15 名学生（学位机构包括
   - Jiyong Zhang — 图内师承记录显示师从Pearl Pu（École Polytechnique Fédérale de Lausanne，200… (École Polytechnique Fédérale de Lausanne 2008)
   - Li Chen [顶会0/顶刊2] — 与 Haotian Lan 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括模数/数模转换器。 (École Polytechnique Fédérale de Lausanne 2008)
   - Nicolas Jones — 图内师承记录显示师从Pearl Pu（École Polytechnique Fédérale de Lausanne，201… (École Polytechnique Fédérale de Lausanne 2010)
-  - Rong Hu (École Polytechnique Fédérale de Lausanne 2012)
+  - Rong Hu — 图内师承记录显示师从Pearl Pu（École Polytechnique Fédérale de Lausanne，201… (École Polytechnique Fédérale de Lausanne 2012)
   - Yu Chen [顶会2/顶刊0] — 与 David T. Blaauw 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括传感器接口与基准电路。 (École Polytechnique Fédérale de Lausanne 2015)
   - Marina Boia — 图内师承记录显示师从Pearl Pu（École Polytechnique Fédérale de Lausanne，201… (École Polytechnique Fédérale de Lausanne 2016)
   - Valentina Sintsova (École Polytechnique Fédérale de Lausanne 2016)
@@ -6485,7 +6590,7 @@ Peide Ye — 普渡大学电气与计算机工程系 Schwartz 教授，研究半
   - Sami AL-Ghamdi (Purdue University)
   - Tian Shen (Purdue University)
   - Wonil Chung (Purdue University)
-  - Yanqing Wu [顶会6/顶刊1] — 与 Aaron D. Franklin 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括半导体器件。 (Purdue University)
+  - Yanqing Wu [顶会9/顶刊1] — 与 Aaron D. Franklin 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括半导体器件。 (Purdue University)
   - Zhuocheng Zhang (Purdue University)
 Peter Asbeck — 加州大学圣地亚哥分校荣休教授，化合物半导体与无线系统功率放大器领域的先驱，工作涵盖 GaAs HBT、GaN/SOI 晶体管与…
   - Sataporn Pornpromlikit (University of California, San Diego 2010)
@@ -6525,7 +6630,7 @@ Philippe Renaud — 图内师承记录显示指导过 59 名学生（学位机�
   - Ralf Longwitz — 图内师承记录显示师从Philippe Renaud（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2004)
   - Shady Didier Gawad (École Polytechnique Fédérale de Lausanne 2004)
   - Sébastien Jiguet (École Polytechnique Fédérale de Lausanne 2004)
-  - Roland Guerre (École Polytechnique Fédérale de Lausanne 2005)
+  - Roland Guerre — 图内师承记录显示师从Philippe Renaud（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2005)
   - Olof Pontus Linderholm — 图内师承记录显示师从Philippe Renaud（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2006)
   - Reto Bruno Schoch — 图内师承记录显示师从Philippe Renaud（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2006)
   - Urban Seger (École Polytechnique Fédérale de Lausanne 2006)
@@ -6581,7 +6686,7 @@ Pierre Vandergheynst — 图内师承记录显示指导过 44 名学生（学位
   - Iva Bogdanova Vandergheynst — 图内师承记录显示师从Pierre Vandergheynst（École Polytechnique Fédérale de … (École Polytechnique Fédérale de Lausanne 2005)
   - Lorenzo Granai — 图内师承记录显示师从Pierre Vandergheynst（École Polytechnique Fédérale de … (École Polytechnique Fédérale de Lausanne 2005)
   - Oscar Divorra Escoda — 图内师承记录显示师从Pierre Vandergheynst（École Polytechnique Fédérale de … (École Polytechnique Fédérale de Lausanne 2005)
-  - Rosa Maria Figueras Ventura (École Polytechnique Fédérale de Lausanne 2005)
+  - Rosa Maria Figueras Ventura — 图内师承记录显示师从Pierre Vandergheynst（École Polytechnique Fédérale de … (École Polytechnique Fédérale de Lausanne 2005)
   - Gianluca Monaci — 图内师承记录显示师从Pierre Vandergheynst（École Polytechnique Fédérale de … (École Polytechnique Fédérale de Lausanne 2007)
   - Lorenzo Peotta — 图内师承记录显示师从Pierre Vandergheynst（École Polytechnique Fédérale de … (École Polytechnique Fédérale de Lausanne 2007)
   - Philippe Jost — 图内师承记录显示师从Pierre Vandergheynst（École Polytechnique Fédérale de … (École Polytechnique Fédérale de Lausanne 2007)
@@ -6634,7 +6739,7 @@ Pierre-André Farine — 图内师承记录显示指导过 17 名学生（学位
   - Aleksandar Jovanovic — 图内师承记录显示师从Pierre-André Farine（École Polytechnique Fédérale de L… (École Polytechnique Fédérale de Lausanne 2014)
   - Ban Wang — 图内师承记录显示师从Pierre-André Farine（École Polytechnique Fédérale de L… (École Polytechnique Fédérale de Lausanne 2014)
   - Jérôme Leclère — 图内师承记录显示师从Pierre-André Farine（École Polytechnique Fédérale de L… (École Polytechnique Fédérale de Lausanne 2014)
-  - Saeed Ghamari (École Polytechnique Fédérale de Lausanne 2016)
+  - Saeed Ghamari — 图内师承记录显示师从Pierre-André Farine（École Polytechnique Fédérale de L… (École Polytechnique Fédérale de Lausanne 2016)
   - Vincenzo Capuano (École Polytechnique Fédérale de Lausanne 2016)
   - Miguel Angel Ribot Sanfelix — 图内师承记录显示师从Pierre-André Farine（École Polytechnique Fédérale de L… (École Polytechnique Fédérale de Lausanne 2018)
   - Milad Ataei Ashtiani — 图内师承记录显示师从Pierre-André Farine（École Polytechnique Fédérale de L… (École Polytechnique Fédérale de Lausanne 2018)
@@ -6664,7 +6769,7 @@ Pieter Abbeel [顶会0/顶刊1] — 与 Kourosh Hakhamaneshi 等合作的论文�
   - Gregory Kahn — 图内师承记录显示师从Pieter Abbeel（University of California, Berkeley，2020… (University of California, Berkeley 2020)
   - Ignasi Clavera Gilaberte — 图内师承记录显示师从Pieter Abbeel（University of California, Berkeley，2020… (University of California, Berkeley 2020)
   - Jonathan Ho — 图内师承记录显示师从Pieter Abbeel（University of California, Berkeley，2020… (University of California, Berkeley 2020)
-  - Rohin Shah (University of California, Berkeley 2020)
+  - Rohin Shah — 图内师承记录显示师从Anca Dragan（University of California, Berkeley，2020 年… (University of California, Berkeley 2020)
   - Abhishek Gupta — 图内师承记录显示师从Pieter Abbeel（University of California, Berkeley，2021… (University of California, Berkeley 2021)
   - Aravind Srinivas Lakshminarayanan — 图内师承记录显示师从Pieter Abbeel（University of California, Berkeley，2021… (University of California, Berkeley 2021)
   - Dylan Hadfield-Menell — 图内师承记录显示师从Anca Dragan（University of California, Berkeley，2021 年… (University of California, Berkeley 2021)
@@ -6700,8 +6805,8 @@ Prabal Dutta — 图内师承记录显示指导过 13 名学生（学位机构�
   - Noah Klugman — 图内师承记录显示师从Eric Brewer（University of California, Berkeley，2021 年… (University of California, Berkeley 2021)
   - Joshua Adkins — 图内师承记录显示师从John Wawrzynek（University of California, Berkeley，202… (University of California, Berkeley 2022)
   - Neal Jackson — 图内师承记录显示师从Prabal Dutta（University of California, Berkeley，2022 … (University of California, Berkeley 2022)
-  - Rohit Ramesh (University of California, Berkeley 2023)
-  - Romil Bhardwaj (University of California, Berkeley 2023)
+  - Rohit Ramesh — 图内师承记录显示师从Prabal Dutta（University of California, Berkeley，2023 … (University of California, Berkeley 2023)
+  - Romil Bhardwaj — 图内师承记录显示师从Ion Stoica（University of California, Berkeley，2023 年，… (University of California, Berkeley 2023)
   - Thomas Zachariah (University of California, Berkeley 2023)
   - Jean-Luc Watson — 图内师承记录显示师从Prabal Dutta（University of California, Berkeley，2024 … (University of California, Berkeley 2024)
   - Shishir Patil (University of California, Berkeley 2024)
@@ -6766,7 +6871,7 @@ Pravin Varaiya — 图内师承记录显示指导过 56 名学生（学位机构
   - Nicholas A. Tsolas — 图内师承记录显示师从Pravin Varaiya（University of California, Berkeley，198… (University of California, Berkeley 1983)
   - Cagatay Buyukkoc — 图内师承记录显示师从Pravin Varaiya（University of California, Berkeley，198… (University of California, Berkeley 1984)
   - Lester F. Ludwig — 图内师承记录显示师从Pravin Varaiya（University of California, Berkeley，198… (University of California, Berkeley 1986)
-  - Rong-Liang Chen (University of California, Berkeley 1987)
+  - Rong-Liang Chen — 图内师承记录显示师从Pravin Varaiya（University of California, Berkeley，198… (University of California, Berkeley 1987)
   - Ayman S. Fawaz — 图内师承记录显示师从Pravin Varaiya（University of California, Berkeley，198… (University of California, Berkeley 1988)
   - Randall A. Cieslak — 图内师承记录显示师从Pravin Varaiya（University of California, Berkeley，198… (University of California, Berkeley 1988)
   - Chin-Woo Tan — 图内师承记录显示师从Pravin Varaiya（University of California, Berkeley，199… (University of California, Berkeley 1990)
@@ -6908,7 +7013,7 @@ Raluca Ada Popa — 图内师承记录显示指导过 14 名学生（学位机�
   - Pratyush Mishra — 图内师承记录显示师从Alessandro Chiesa（University of California, Berkeley，… (University of California, Berkeley 2021)
   - Weikeng Chen (University of California, Berkeley 2022)
   - Yuncong Hu (University of California, Berkeley 2022)
-  - Sam Kumar (University of California, Berkeley 2023)
+  - Sam Kumar — 图内师承记录显示师从David E. Culler（University of California, Berkeley，20… (University of California, Berkeley 2023)
   - Emma Dauterman — 图内师承记录显示师从Ion Stoica（University of California, Berkeley，2024 年，… (University of California, Berkeley 2024)
   - Jean-Luc Watson — 图内师承记录显示师从Prabal Dutta（University of California, Berkeley，2024 … (University of California, Berkeley 2024)
   - Vivian Fang (University of California, Berkeley 2025)
@@ -6991,7 +7096,7 @@ Richard M. Karp — 图内师承记录显示指导过 39 名学生（学位机�
   - Lisa Hellerstein — 图内师承记录显示师从Richard M. Karp（University of California, Berkeley，19… (University of California, Berkeley 1989)
   - Noam Nisan — 图内师承记录显示师从Richard M. Karp（University of California, Berkeley，19… (University of California, Berkeley 1989)
   - Phillip B. Gibbons — 图内师承记录显示师从Richard M. Karp（University of California, Berkeley，19… (University of California, Berkeley 1989)
-  - Sally J. Floyd (University of California, Berkeley 1989)
+  - Sally J. Floyd — 图内师承记录显示师从Richard M. Karp（University of California, Berkeley，19… (University of California, Berkeley 1989)
   - Yanjun Zhang [顶会1/顶刊0] — 与 Bo Yu 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括数字电路与 EDA。 (University of California, Berkeley 1989)
   - Sandra S. Irani (University of California, Berkeley 1991)
   - Lee A. Newberg — 图内师承记录显示师从Richard M. Karp（University of California, Berkeley，19… (University of California, Berkeley 1993)
@@ -7026,7 +7131,7 @@ Richard M. White — 图内师承记录显示指导过 21 名学生（学位机�
   - Richard M. Moroney III — 图内师承记录显示师从Richard M. White（University of California, Berkeley，1… (University of California, Berkeley 1995)
   - Amit Lal — 图内师承记录显示师从Richard M. White（University of California, Berkeley，1… (University of California, Berkeley 1996)
   - Amy W.-Y. Wang — 图内师承记录显示师从Richard M. White（University of California, Berkeley，1… (University of California, Berkeley 1998)
-  - Roger W. Doering (University of California, Berkeley 2001)
+  - Roger W. Doering — 图内师承记录显示师从Richard M. White（University of California, Berkeley，2… (University of California, Berkeley 2001)
   - Justin Phelps Black — 图内师承记录显示师从Richard M. White（University of California, Berkeley，2… (University of California, Berkeley 2006)
 Richard Phillips Feynman — 图内师承记录显示指导过 1 名学生（学位机构包括California Institute of Technology；现职机构…
   - Frank Lee Vernon — 图内师承记录显示师从Richard Phillips Feynman（California Institute of Tech… (California Institute of Technology 1959)
@@ -7130,7 +7235,7 @@ Rob Rutenbar — 匹兹堡大学研究高级副校长，曾任卡内基梅隆大
   - Gary Ellis — 图内师承记录显示师从Rob Rutenbar（Carnegie Mellon University，1997 年，博士学位记录… (Carnegie Mellon University 1997)
   - Mehmet Aktuna — 图内师承记录显示师从Rob Rutenbar（Carnegie Mellon University，1999 年，博士学位记录… (Carnegie Mellon University 1999)
   - Pascal Meier — 图内师承记录显示师从Rob Rutenbar（Carnegie Mellon University，1999 年，博士学位记录… (Carnegie Mellon University 1999)
-  - Rony Kay (Carnegie Mellon University 1999)
+  - Rony Kay — 图内师承记录显示师从Rob Rutenbar（Carnegie Mellon University，1999 年，博士学位记录… (Carnegie Mellon University 1999)
   - Michael Krasnicki — 图内师承记录显示师从Rob Rutenbar（Carnegie Mellon University，2000 年，博士学位记录… (Carnegie Mellon University 2000)
   - Rodney Phelps — 图内师承记录显示师从Rob Rutenbar（Carnegie Mellon University，2001 年，博士学位记录… (Carnegie Mellon University 2001)
   - Prakash Krishnan — 图内师承记录显示师从Rob Rutenbar（Carnegie Mellon University，2003 年，博士学位记录… (Carnegie Mellon University 2003)
@@ -7260,14 +7365,14 @@ Robert Pilawa-Podgurski [顶会1/顶刊1] — 加州大学伯克利分校电气�
   - Kelly Fernandez — 图内师承记录显示师从Robert Pilawa-Podgurski（University of California, Ber… (University of California, Berkeley 2023)
   - Maggie Blackwell — 图内师承记录显示师从Robert Pilawa-Podgurski（University of California, Ber… (University of California, Berkeley 2023)
   - Nathan Brooks — 图内师承记录显示师从Robert Pilawa-Podgurski（University of California, Ber… (University of California, Berkeley 2023)
-  - Sam Coday (University of California, Berkeley 2023)
-  - Rose Abramson (University of California, Berkeley 2024)
+  - Sam Coday — 图内师承记录显示师从Robert Pilawa-Podgurski（University of California, Ber… (University of California, Berkeley 2023)
+  - Rose Abramson — 图内师承记录显示师从Robert Pilawa-Podgurski（University of California, Ber… (University of California, Berkeley 2024)
   - Yicheng Zhu — 与 Robert C. N. Pilawa-Podgurski 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向… (University of California, Berkeley 2024)
   - Logan Horowitz — 图内师承记录显示师从Robert Pilawa-Podgurski（University of California, Ber… (University of California, Berkeley 2025)
   - Rahul Iyer — 图内师承记录显示师从Robert Pilawa-Podgurski（University of California, Ber… (University of California, Berkeley 2025)
   - Francesca Giardine — 图内师承记录显示师从Robert Pilawa-Podgurski（University of California, Ber… (University of California, Berkeley 2026)
   - Rod Bayliss — 图内师承记录显示师从Robert Pilawa-Podgurski（University of California, Ber… (University of California, Berkeley 2026)
-  - Sahana Krishnan (University of California, Berkeley 2026)
+  - Sahana Krishnan — 图内师承记录显示师从Robert Pilawa-Podgurski（University of California, Ber… (University of California, Berkeley 2026)
 Robert Smith MacMillan
   - Willard Van Tuyl Rusch (California Institute of Technology 1959)
 Robert T. Knapp — 图内师承记录显示指导过 1 名学生（学位机构包括California Institute of Technology；现职机构…
@@ -7290,8 +7395,8 @@ Robert V. Langmuir — 图内师承记录显示指导过 4 名学生（学位机
     - Fai Ho Mok — 图内师承记录显示师从Demetri Psaltis（California Institute of Technology，19… (California Institute of Technology 1989)
     - Ricardo Salvador Sánchez Peña — 图内师承记录显示师从Athanasios Sideris（California Institute of Technology… (California Institute of Technology 1989)
     - Wyman Lee Williams (California Institute of Technology 1989)
-    - Roy S.R. Smith (California Institute of Technology 1990)
-  - Roger Morse Golden (California Institute of Technology 1959)
+    - Roy S.R. Smith — 图内师承记录显示师从Hardy Cross Martel（California Institute of Technology… (California Institute of Technology 1990)
+  - Roger Morse Golden — 图内师承记录显示师从Robert V. Langmuir（California Institute of Technology… (California Institute of Technology 1959)
   - Carver A. Mead — 图内师承记录显示指导过 15 名学生（学位机构包括California Institute of Technology；现职机… (California Institute of Technology 1960)
     - Malcolm McColl — 图内师承记录显示师从Carver A. Mead（California Institute of Technology，196… (California Institute of Technology 1964)
     - George Wladimir Lewicki — 图内师承记录显示师从Carver A. Mead（California Institute of Technology，196… (California Institute of Technology 1966)
@@ -7317,11 +7422,11 @@ Robert W. Brodersen — 曾任加州大学伯克利分校电气工程与计算�
   - David J. Allstot [顶会6/顶刊5] — 卡内基梅隆大学 ECE 杰出特聘教授，研究 CMOS 混合信号与射频集成电路设计。 (University of California, Berkeley 1979) [co-advised]
     - Subhanshu Gupta [顶会9/顶刊15] — 华盛顿州立大学副教授，华盛顿大学博士、曾任MaxLinear射频/混合信号设计工程师，研究数据转换与射频/混合信号电路，代表方… (University of Washington 2010) [co-advised]
   - Nelson H. Morgan — 图内师承记录显示师从Robert W. Brodersen（University of California, Berkele… (University of California, Berkeley 1980)
-  - Ronald D. Fellman (University of California, Berkeley 1982)
+  - Ronald D. Fellman — 图内师承记录显示师从Robert W. Brodersen（University of California, Berkele… (University of California, Berkeley 1982)
   - Hyman J. Murveit — 图内师承记录显示师从Robert W. Brodersen（University of California, Berkele… (University of California, Berkeley 1983)
   - Menahem Lowy — 图内师承记录显示师从Robert W. Brodersen（University of California, Berkele… (University of California, Berkeley 1983)
   - Paul J. Hurst — 图内师承记录显示师从Robert W. Brodersen（University of California, Berkele… (University of California, Berkeley 1983)
-  - Ronald T. Kaneshiro (University of California, Berkeley 1983) [co-advised]
+  - Ronald T. Kaneshiro — 图内师承记录显示师从Paul R. Gray（University of California, Berkeley，1983 … (University of California, Berkeley 1983) [co-advised]
   - Tat C. Choi (University of California, Berkeley 1983)
   - Chi Chang — 图内师承记录显示师从Robert W. Brodersen（University of California, Berkele… (University of California, Berkeley 1984)
   - Chia-Chuan Hsiao — 图内师承记录显示师从Robert W. Brodersen（University of California, Berkele… (University of California, Berkeley 1984)
@@ -7353,7 +7458,7 @@ Robert W. Brodersen — 曾任加州大学伯克利分校电气工程与计算�
       - Jonathan Brown — 图内师承记录显示师从David D. Wentzloff（University of Michigan，2012 年，博士学位… (University of Michigan 2012)
       - Sang Wook Han (University of Michigan 2012)
       - Kuo-Ken Huang [顶会3/顶刊0] — 与 Alice Wang 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路、电源管理与功… (University of Michigan 2013)
-      - Ryan Rogel (University of Michigan 2013) [ms]
+      - Ryan Rogel — 图内师承记录显示师从David D. Wentzloff（University of Michigan，2013 年，硕士学位… (University of Michigan 2013) [ms]
       - Seunghyun Oh [顶会17/顶刊6] — 任职于三星电子，研究时钟频率合成电路，图内代表方向为亚采样锁相环、分数 N 环形电荷泵锁相环与参考倍频技术。 (University of Michigan 2013)
       - Muhammad Faisal [顶会1/顶刊0] — 与 David D. Wentzloff 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括SS-DPLL。 (University of Michigan 2014)
       - Nathan Roberts — 图内师承记录显示师从David D. Wentzloff（University of Michigan，2014 年，博士学位… (University of Michigan 2014)
@@ -7488,7 +7593,7 @@ Rolando Burgos — 弗吉尼亚理工大学 ECE 教授，研究多相多电平�
   - Keyao Sun — 图内师承记录显示师从Dushan Boroyevich（Virginia Tech，2021 年，共同指导记录）、Roland… (Virginia Tech 2021) [co-advised]
 Ronald Dreslinski [顶会4/顶刊7] — Ronald Dreslinski 是密歇根大学副教授，研究节能处理器架构、数据移动瓶颈、软硬件协同设计与 CAD/EDA 工…
   - Morteza Fayazi [顶会3/顶刊6] — 与 Ronald Dreslinski 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括数字 SoC 与处理… (University of Michigan 2024) [co-advised]
-Ronald S. Fearing
+Ronald S. Fearing — 图内师承记录显示指导过 21 名学生（学位机构包括University of California, Berkeley；现职机…
   - Kristofer S. J. Pister [顶会1/顶刊1] — 与 Richard Su 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括ADPLL。 (University of California, Berkeley 1992)
     - Ezekiel J. J. Kruglick — 图内师承记录显示师从Kristofer S. J. Pister（University of California, Berk… (University of California, Berkeley 1999)
     - Richard Yeh — 图内师承记录显示师从Kristofer S. J. Pister（University of California, Berk… (University of California, Berkeley 2001)
@@ -7543,7 +7648,7 @@ Ronald S. Fearing
   - Ethan Schaler — 图内师承记录显示师从Ronald S. Fearing（University of California, Berkeley，… (University of California, Berkeley 2018)
   - Anusha Nagabandi — 图内师承记录显示师从Ronald S. Fearing（University of California, Berkeley，… (University of California, Berkeley 2020)
   - Justin Yim — 图内师承记录显示师从Ronald S. Fearing（University of California, Berkeley，… (University of California, Berkeley 2020)
-Ronald W. P. Drever
+Ronald W. P. Drever — 图内师承记录显示指导过 1 名学生（学位机构包括California Institute of Technology；现职机构…
   - Martin W. Regehr — 图内师承记录显示师从Amnon Yariv（California Institute of Technology，1995 年… (California Institute of Technology 1995)
 Ronan van der Zee [顶会1/顶刊1] — 特温特大学集成电路设计组副教授，研究射频接收机与混频器优先型接收机等无线前端电路。
   - Stef van Zanten [顶会1/顶刊3] — 与 Bram Nauta 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路、模拟与混合信… (University of Twente 2025) [co-advised]
@@ -7551,7 +7656,7 @@ Ronan van der Zee [顶会1/顶刊1] — 特温特大学集成电路设计组副�
   - 夏立雪 (Lixue Xia) [顶会0/顶刊1] — 与 Dimin Niu 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括数字电路与 EDA。 (Tsinghua University 2018) [co-advised]
 金荣洪 (Ronghong Jin) — Ronghong Jin 是上海交通大学电子信息与电气工程学院电子工程系教授，研究现代天线理论与技术、相控阵与时间调制阵列以及…
   - 丁子恒 (Ziheng Ding) (Shanghai Jiao Tong University 2021)
-Roy W. Gould
+Roy W. Gould — 图内师承记录显示指导过 17 名学生（学位机构包括California Institute of Technology；现职机…
   - William W. Buchman (California Institute of Technology 1956)
   - Alvin William Trivelpiece — 图内师承记录显示师从Lester M. Field（California Institute of Technology，19… (California Institute of Technology 1958)
   - James Walter Sedin — 图内师承记录显示师从Lester M. Field（California Institute of Technology，19… (California Institute of Technology 1958)
@@ -7569,14 +7674,14 @@ Roy W. Gould
   - John Bernard Wilgen — 图内师承记录显示师从Roy W. Gould（California Institute of Technology，1975 … (California Institute of Technology 1975)
   - Bruce Stephen Levine — 图内师承记录显示师从Roy W. Gould（California Institute of Technology，1980 … (California Institute of Technology 1980)
   - N. Sateesh Pillai — 图内师承记录显示师从Roy W. Gould（California Institute of Technology，1995 … (California Institute of Technology 1995)
-Royal Wasson Sorensen
+Royal Wasson Sorensen — 图内师承记录显示指导过 6 名学生（学位机构包括California Institute of Technology；现职机构…
   - Jesse Edward Hobson — 图内师承记录显示师从Royal Wasson Sorensen（California Institute of Technol… (California Institute of Technology 1935)
   - Simon Ramo (California Institute of Technology 1936)
   - Raymond Howard Griest — 图内师承记录显示师从Royal Wasson Sorensen（California Institute of Technol… (California Institute of Technology 1937)
   - Arthur Elliot Harrison — 图内师承记录显示师从Royal Wasson Sorensen（California Institute of Technol… (California Institute of Technology 1940)
   - Robert Charles McMaster — 图内师承记录显示师从Donald S. Clark（California Institute of Technology，19… (California Institute of Technology 1944)
   - Peilin Luo — 图内师承记录显示师从Royal Wasson Sorensen（California Institute of Technol… (California Institute of Technology 1952)
-黄如 (Ru Huang) [顶会8/顶刊4] — 中国科学院院士，国家发展和改革委员会党组成员、副主任（兼职），东南大学党委副书记；曾任北京大学教授，2022至2025年任东南…
+黄如 (Ru Huang) [顶会11/顶刊4] — 中国科学院院士，国家发展和改革委员会党组成员、副主任（兼职），东南大学党委副书记；曾任北京大学教授，2022至2025年任东南…
   - 蔡溥阳 (Puyang Cai) — 图内师承记录显示师从Ru Huang（Peking University，2024 年，博士学位记录）（现职机构与头衔未核）。… (Peking University 2024)
   - 符芷源 (Zhiyuan Fu) (Peking University 2024)
 马许愿（译） (Rui P. Martins) [顶会126/顶刊170] — 澳门大学电气与计算机工程系讲席教授、微电子研究院院长，模拟与混合信号 VLSI 国家重点实验室创始主任，研究模拟与混合信号 V…
@@ -7645,7 +7750,7 @@ Royal Wasson Sorensen
 丁瑞雪 (Ruixue Ding) [顶会18/顶刊30] — Ruixue Ding 任职于西安电子科技大学模拟集成电路与系统教育部重点实验室，研究两步 SAR ADC 等模拟集成电路。
   - 步枫 (Bu Feng) (Xidian University 2025)
   - 步枫 (Feng Bu) [顶会4/顶刊8] — 步枫为西安电子科技大学集成电路科学与工程博士研究生，研究高性能锁相环集成电路，方向为高性能时钟源与频率合成电路设计。 (Xidian University)
-Ruzena Bajcsy
+Ruzena Bajcsy — 图内师承记录显示指导过 14 名学生（学位机构包括University of California, Berkeley；现职机…
   - Cynthia Maxwell — 图内师承记录显示师从Ruzena Bajcsy（University of California, Berkeley，2008… (University of California, Berkeley 2008)
   - Sumitra Ganesh (University of California, Berkeley 2009)
   - Alexandra Constantin — 图内师承记录显示师从Ruzena Bajcsy（University of California, Berkeley，2012… (University of California, Berkeley 2012)
@@ -7660,7 +7765,7 @@ Ruzena Bajcsy
   - Carolyn Matl — 图内师承记录显示师从Ruzena Bajcsy（University of California, Berkeley，2021… (University of California, Berkeley 2021)
   - Laura Hallock — 图内师承记录显示师从Ruzena Bajcsy（University of California, Berkeley，2021… (University of California, Berkeley 2021)
   - Isabella Huang — 图内师承记录显示师从Ruzena Bajcsy（University of California, Berkeley，2023… (University of California, Berkeley 2023)
-Rüdiger Urbanke
+Rüdiger Urbanke — 图内师承记录显示指导过 24 名学生（学位机构包括École Polytechnique Fédérale de Lausan…
   - Xiao-Yu Hu (École Polytechnique Fédérale de Lausanne 2002)
   - Changyan Di — 图内师承记录显示师从Rüdiger Urbanke（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2004)
   - Frédérique Oggier — 图内师承记录显示师从Rüdiger Urbanke（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2005)
@@ -7685,7 +7790,7 @@ Rüdiger Urbanke
   - Andreas Maggiori — 图内师承记录显示师从Rüdiger Urbanke（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2023)
   - Grzegorz Adam Gluch — 图内师承记录显示师从Rüdiger Urbanke（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2024)
   - Dina Khaled Sayed Abdelhadi — 图内师承记录显示师从Rüdiger Urbanke（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2025)
-S. Shankar Sastry
+S. Shankar Sastry — 图内师承记录显示指导过 74 名学生（学位机构包括University of California, Berkeley；现职机…
   - Ramon I. Silva-Madriz — 图内师承记录显示师从S. Shankar Sastry（University of California, Berkeley，… (University of California, Berkeley 1984)
   - Bradley E. Paden — 图内师承记录显示师从S. Shankar Sastry（University of California, Berkeley，… (University of California, Berkeley 1986)
   - Efthimios Kappos — 图内师承记录显示师从S. Shankar Sastry（University of California, Berkeley，… (University of California, Berkeley 1986)
@@ -7693,7 +7798,7 @@ S. Shankar Sastry
   - Er-Wei Bai — 图内师承记录显示师从S. Shankar Sastry（University of California, Berkeley，… (University of California, Berkeley 1987)
   - Li-Chen Fu — 图内师承记录显示师从S. Shankar Sastry（University of California, Berkeley，… (University of California, Berkeley 1987)
   - Ping Hsu — 图内师承记录显示师从S. Shankar Sastry（University of California, Berkeley，… (University of California, Berkeley 1988)
-  - Saman Behtash (University of California, Berkeley 1988)
+  - Saman Behtash — 图内师承记录显示师从S. Shankar Sastry（University of California, Berkeley，… (University of California, Berkeley 1988)
   - Arlene A. Cole — 图内师承记录显示师从S. Shankar Sastry（University of California, Berkeley，… (University of California, Berkeley 1989)
   - John E. Hauser — 图内师承记录显示师从S. Shankar Sastry（University of California, Berkeley，… (University of California, Berkeley 1989)
   - Zexiang Li [顶会0/顶刊1] — 与 Chong Wang 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括传感器接口与基准电路。 (University of California, Berkeley 1989)
@@ -7819,7 +7924,7 @@ S. Shankar Sastry
   - Chi Pang Lam — 图内师承记录显示师从S. Shankar Sastry（University of California, Berkeley，… (University of California, Berkeley 2017)
   - Daniel Calderone — 图内师承记录显示师从S. Shankar Sastry（University of California, Berkeley，… (University of California, Berkeley 2017)
   - Dorsa Sadigh — 图内师承记录显示师从S. Shankar Sastry（University of California, Berkeley，… (University of California, Berkeley 2017)
-  - Roy Dong (University of California, Berkeley 2017)
+  - Roy Dong — 图内师承记录显示师从S. Shankar Sastry（University of California, Berkeley，… (University of California, Berkeley 2017)
   - Dexter Scobee — 图内师承记录显示师从S. Shankar Sastry（University of California, Berkeley，… (University of California, Berkeley 2019)
   - Jaime Fernandez-Fisac — 图内师承记录显示师从Anca Dragan（University of California, Berkeley，2019 年… (University of California, Berkeley 2019)
   - Joseph Menke — 图内师承记录显示师从S. Shankar Sastry（University of California, Berkeley，… (University of California, Berkeley 2020)
@@ -7835,7 +7940,7 @@ S. Shankar Sastry
   - Ritwik Gupta — 图内师承记录显示师从S. Shankar Sastry（University of California, Berkeley，… (University of California, Berkeley 2025)
   - Victoria Tuck (University of California, Berkeley 2025)
   - Marsalis Gibson — 图内师承记录显示师从Claire J. Tomlin（University of California, Berkeley，2… (University of California, Berkeley 2026)
-Sabine Süsstrunk
+Sabine Süsstrunk — 图内师承记录显示指导过 27 名学生（学位机构包括École Polytechnique Fédérale de Lausan…
   - David Hasler — 图内师承记录显示师从Martin Vetterli（École Polytechnique Fédérale de Lausa… (École Polytechnique Fédérale de Lausanne 2001)
   - Silvio Borer (École Polytechnique Fédérale de Lausanne 2003)
   - Peggy Gerardin — 图内师承记录显示师从Sabine Süsstrunk（École Polytechnique Fédérale de Laus… (École Polytechnique Fédérale de Lausanne 2005)
@@ -7853,7 +7958,7 @@ Sabine Süsstrunk
   - Edo Collins — 图内师承记录显示师从Sabine Süsstrunk（École Polytechnique Fédérale de Laus… (École Polytechnique Fédérale de Lausanne 2019)
   - Sami Arpa (École Polytechnique Fédérale de Lausanne 2019)
   - Marjan Shahpaski — 图内师承记录显示师从Sabine Süsstrunk（École Polytechnique Fédérale de Laus… (École Polytechnique Fédérale de Lausanne 2020)
-  - Ruofan Zhou (École Polytechnique Fédérale de Lausanne 2020)
+  - Ruofan Zhou — 图内师承记录显示师从Sabine Süsstrunk（École Polytechnique Fédérale de Laus… (École Polytechnique Fédérale de Lausanne 2020)
   - Leonardo Laurence Impett — 图内师承记录显示师从Sabine Süsstrunk（École Polytechnique Fédérale de Laus… (École Polytechnique Fédérale de Lausanne 2021)
   - Majed El Helou — 图内师承记录显示师从Sabine Süsstrunk（École Polytechnique Fédérale de Laus… (École Polytechnique Fédérale de Lausanne 2021)
   - Chen Liu [顶会3/顶刊0] — 与 Bernhard Vogginger 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电… (École Polytechnique Fédérale de Lausanne 2022)
@@ -7941,7 +8046,7 @@ Sanjit A. Seshia
   - Daniel Holcomb — 图内师承记录显示师从Sanjit A. Seshia（University of California, Berkeley，2… (University of California, Berkeley 2013)
   - Wenchao Li (University of California, Berkeley 2013)
   - Dorsa Sadigh — 图内师承记录显示师从S. Shankar Sastry（University of California, Berkeley，… (University of California, Berkeley 2017)
-  - Rohit Sinha (University of California, Berkeley 2017)
+  - Rohit Sinha — 图内师承记录显示师从Sanjit A. Seshia（University of California, Berkeley，2… (University of California, Berkeley 2017)
   - Ankush Desai — 图内师承记录显示师从Sanjit A. Seshia（University of California, Berkeley，2… (University of California, Berkeley 2019)
   - Daniel J. Fremont — 图内师承记录显示师从Sanjit A. Seshia（University of California, Berkeley，2… (University of California, Berkeley 2019)
   - Eric Kim — 图内师承记录显示师从Murat Arcak（University of California, Berkeley，2019 年… (University of California, Berkeley 2019)
@@ -7957,7 +8062,7 @@ Sanjit A. Seshia
   - Ameesh Shah — 图内师承记录显示师从Sanjit A. Seshia（University of California, Berkeley，2… (University of California, Berkeley 2026)
   - Justin Wong — 图内师承记录显示师从Joseph Gonzalez（University of California, Berkeley，20… (University of California, Berkeley 2026)
   - Niklas Lauffer — 图内师承记录显示师从Sanjit A. Seshia（University of California, Berkeley，2… (University of California, Berkeley 2026)
-  - Sahil Bhatia (University of California, Berkeley 2026)
+  - Sahil Bhatia — 图内师承记录显示师从Alvin Cheung（University of California, Berkeley，2026 … (University of California, Berkeley 2026)
   - Shaokai Lin (University of California, Berkeley 2026)
 Satish Rao
   - Jittat Fakcharoenphol — 图内师承记录显示师从Satish Rao（University of California, Berkeley，2003 年，… (University of California, Berkeley 2003)
@@ -7992,7 +8097,7 @@ Sayeef Salahuddin [顶会1/顶刊15] — 加州大学伯克利分校电气工程
   - Yu-Hung Liao [顶会0/顶刊2] — 与 Chenming Hu 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括半导体器件。 (University of California, Berkeley 2021)
   - Adi Jung — 图内师承记录显示师从Sayeef Salahuddin（University of California, Berkeley，… (University of California, Berkeley 2023)
   - Jason Cheng-Hsiang Hsu — 图内师承记录显示师从Sayeef Salahuddin（University of California, Berkeley，… (University of California, Berkeley 2023)
-  - Saavan Patel (University of California, Berkeley 2023)
+  - Saavan Patel — 图内师承记录显示师从Sayeef Salahuddin（University of California, Berkeley，… (University of California, Berkeley 2023)
   - Nirmaan Shanker [顶会1/顶刊1] — 加州大学伯克利分校 Hu/Salahuddin 器件团队论文作者（图内合著/师承聚类，现职机构与头衔未核），研究晶体管器件等方… (University of California, Berkeley 2024)
   - Jong Ho Park — 与 Chenming Hu 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括半导体器件。 (University of California, Berkeley 2025)
   - Pratik Brahma — 图内师承记录显示师从Sayeef Salahuddin（University of California, Berkeley，… (University of California, Berkeley 2025)
@@ -8020,7 +8125,7 @@ Scott Shenker
   - Lloyd Brown — 图内师承记录显示师从Scott Shenker（University of California, Berkeley，2025… (University of California, Berkeley 2025)
   - Wen Zhang (University of California, Berkeley 2025)
   - Zhihong Luo [顶会0/顶刊1] — 与 Benjamin Lau 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括DPLL。 (University of California, Berkeley 2025)
-  - Sam Son (University of California, Berkeley 2026)
+  - Sam Son — 图内师承记录显示师从Scott Shenker（University of California, Berkeley，2026… (University of California, Berkeley 2026)
   - Sarah McClure (University of California, Berkeley 2026)
 Sebastian Hoyos [顶会6/顶刊6] — Sebastian Hoyos 是得克萨斯 A&M 大学电气与计算机工程教授，研究无线与有线通信、RF/模拟/混合信号/数字联…
   - Ehab Ahmed Sobhy Abdel Ghany — 图内师承记录显示师从Sebastian Hoyos（Texas A&M University，2012 年，博士学位记录）（现… (Texas A&M University 2012)
@@ -8374,7 +8479,7 @@ Stuart J. Russell
   - Charles Ronald Musick, Jr. — 图内师承记录显示师从Stuart J. Russell（University of California, Berkeley，… (University of California, Berkeley 1994)
   - Geoffrey G. Zweig — 图内师承记录显示师从Stuart J. Russell（University of California, Berkeley，… (University of California, Berkeley 1998)
   - Othar Hansson — 图内师承记录显示师从Stuart J. Russell（University of California, Berkeley，… (University of California, Berkeley 1998)
-  - Ronald E. Parr (University of California, Berkeley 1998)
+  - Ronald E. Parr — 图内师承记录显示师从Stuart J. Russell（University of California, Berkeley，… (University of California, Berkeley 1998)
   - Timothy T.-M. Huang (University of California, Berkeley 1999)
   - Nikunj C. Oza — 图内师承记录显示师从Stuart J. Russell（University of California, Berkeley，… (University of California, Berkeley 2001)
   - Jeffrey R. N. Forbes — 图内师承记录显示师从Stuart J. Russell（University of California, Berkeley，… (University of California, Berkeley 2002)
@@ -8393,14 +8498,14 @@ Stuart J. Russell
   - David Moore [顶会1/顶刊0] — 图内师承记录显示师从David D. Wentzloff（University of Michigan，2018 年，博士学位… (University of California, Berkeley 2016)
   - Nicholas Hay — 图内师承记录显示师从Stuart J. Russell（University of California, Berkeley，… (University of California, Berkeley 2016)
   - Yi Wu [顶会0/顶刊3] — 与 Fanyi Meng 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括射频收发机与射频电路、模拟与混合信… (University of California, Berkeley 2019)
-  - Rohin Shah (University of California, Berkeley 2020)
+  - Rohin Shah — 图内师承记录显示师从Anca Dragan（University of California, Berkeley，2020 年… (University of California, Berkeley 2020)
   - Dylan Hadfield-Menell — 图内师承记录显示师从Anca Dragan（University of California, Berkeley，2021 年… (University of California, Berkeley 2021)
   - Thanard Kurutach (University of California, Berkeley 2021)
   - Adam Gleave — 图内师承记录显示师从Stuart J. Russell（University of California, Berkeley，… (University of California, Berkeley 2022)
   - Michael Dennis — 图内师承记录显示师从Stuart J. Russell（University of California, Berkeley，… (University of California, Berkeley 2022)
   - Paria Rashidinejad — 图内师承记录显示师从Jiantao Jiao（University of California, Berkeley，2022 … (University of California, Berkeley 2022)
   - Daniel Filan — 图内师承记录显示师从Stuart J. Russell（University of California, Berkeley，… (University of California, Berkeley 2024)
-  - Sam Toyer (University of California, Berkeley 2024)
+  - Sam Toyer — 图内师承记录显示师从Stuart J. Russell（University of California, Berkeley，… (University of California, Berkeley 2024)
   - Anand Kumar Siththaranjan — 图内师承记录显示师从Claire J. Tomlin（University of California, Berkeley，2… (University of California, Berkeley 2025)
   - Scott Emmons (University of California, Berkeley 2025)
   - Hanlin Zhu — 图内师承记录显示师从Jiantao Jiao（University of California, Berkeley，2026 … (University of California, Berkeley 2026)
@@ -8458,12 +8563,12 @@ Sylvia Ratnasamy
   - Sangjin Han (University of California, Berkeley 2019)
   - Aisha Mushtaq — 图内师承记录显示师从Scott Shenker（University of California, Berkeley，2022… (University of California, Berkeley 2022)
   - Zhihong Luo [顶会0/顶刊1] — 与 Benjamin Lau 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括DPLL。 (University of California, Berkeley 2025)
-  - Sam Son (University of California, Berkeley 2026)
+  - Sam Son — 图内师承记录显示师从Scott Shenker（University of California, Berkeley，2026… (University of California, Berkeley 2026)
   - Sarah McClure (University of California, Berkeley 2026)
 T. Kenneth Gustafson
   - Ching H. Lin — 图内师承记录显示师从T. Kenneth Gustafson（University of California, Berkel… (University of California, Berkeley 1971)
   - Ravinder K. A. Jain — 图内师承记录显示师从T. Kenneth Gustafson（University of California, Berkel… (University of California, Berkeley 1975)
-  - Sadeg M. Faris (University of California, Berkeley 1976)
+  - Sadeg M. Faris — 图内师承记录显示师从T. Kenneth Gustafson（University of California, Berkel… (University of California, Berkeley 1976)
   - Shih Yuan Wang (University of California, Berkeley 1977)
   - Bunsen Fan — 图内师承记录显示师从T. Kenneth Gustafson（University of California, Berkel… (University of California, Berkeley 1978)
   - Daniel P.-W. Siu — 图内师承记录显示师从T. Kenneth Gustafson（University of California, Berkel… (University of California, Berkeley 1978)
@@ -8505,7 +8610,7 @@ Theodore S. Rappaport
     - Rikai Huang — 图内师承记录显示师从Gregory D. Durgin（Georgia Institute of Technology，200… (Georgia Institute of Technology 2008) [ms]
     - Joshua D. Griffin — 西北拿撒勒大学工程系副教授，佐治亚理工博士（2009），曾在 Disney Research 工作，研究射频识别（RFID）与… (Georgia Institute of Technology 2009)
     - Patrick Graf — 图内师承记录显示师从Gregory D. Durgin（Georgia Institute of Technology，201… (Georgia Institute of Technology 2010) [ms]
-    - Ryan J. Pirkl (Georgia Institute of Technology 2010)
+    - Ryan J. Pirkl — 图内师承记录显示师从Gregory D. Durgin（Georgia Institute of Technology，201… (Georgia Institute of Technology 2010)
     - Gregory A. Koo — 图内师承记录显示师从Gregory D. Durgin（Georgia Institute of Technology，201… (Georgia Institute of Technology 2011) [ms]
     - Matthew S. Trotter — 图内师承记录显示师从Gregory D. Durgin（Georgia Institute of Technology，201… (Georgia Institute of Technology 2011)
     - Christopher Valenta — 佐治亚理工博士（2014），曾任佐治亚理工研究所（GTRI）研究科学家，研究 5.8 GHz 微波能量收集与无源反向散射器件。 (Georgia Institute of Technology 2014)
@@ -8524,7 +8629,7 @@ Thomas A. Henzinger — Thomas A. Henzinger 是计算机科学家，曾任奥地
   - Sriram K. Rajamani (University of California, Berkeley 1999)
   - Freddy Y. C. Mang — 图内师承记录显示师从Thomas A. Henzinger（University of California, Berkele… (University of California, Berkeley 2002)
   - Benjamin Horowitz — 图内师承记录显示师从Thomas A. Henzinger（University of California, Berkele… (University of California, Berkeley 2003)
-  - Rupak Majumdar (University of California, Berkeley 2003)
+  - Rupak Majumdar — 图内师承记录显示师从Thomas A. Henzinger（University of California, Berkele… (University of California, Berkeley 2003)
   - Ranjit Jhala — 图内师承记录显示师从Thomas A. Henzinger（University of California, Berkele… (University of California, Berkeley 2004)
   - Arindam Chakrabarti — 图内师承记录显示师从Thomas A. Henzinger（University of California, Berkele… (University of California, Berkeley 2007)
   - Krishnendu Chatterjee — 图内师承记录显示师从Thomas A. Henzinger（University of California, Berkele… (University of California, Berkeley 2007)
@@ -8563,47 +8668,47 @@ Thomas L. Grettenberg
   - 陈晓 (Xiao Chen) (Tsinghua University 2015)
 Tobias Kippenberg
   - Stefan Weis (École Polytechnique Fédérale de Lausanne 2012)
-  - Emanuel Gavartin (École Polytechnique Fédérale de Lausanne 2013)
+  - Emanuel Gavartin — 图内师承记录显示师从Tobias Kippenberg（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2013)
   - Tobias Herr (École Polytechnique Fédérale de Lausanne 2013)
   - Xiaoqing Zhou (École Polytechnique Fédérale de Lausanne 2013)
   - Victor Brasch (École Polytechnique Fédérale de Lausanne 2016)
   - Vivishek Sudhir (École Polytechnique Fédérale de Lausanne 2016)
-  - Hendrik Schütz (École Polytechnique Fédérale de Lausanne 2017)
-  - Amir Hossein Ghadimi (École Polytechnique Fédérale de Lausanne 2018)
-  - László Dániel Tóth (École Polytechnique Fédérale de Lausanne 2018)
-  - Martin Hubert Peter Pfeiffer (École Polytechnique Fédérale de Lausanne 2018)
-  - Ryan Daniel Schilling (École Polytechnique Fédérale de Lausanne 2018)
-  - Clément Christian Javerzac (École Polytechnique Fédérale de Lausanne 2019)
-  - Erwan Guillaume Albert Lucas (École Polytechnique Fédérale de Lausanne 2019)
-  - Katharina Schmeing (École Polytechnique Fédérale de Lausanne 2019)
-  - Nathan Rafaël Bernier (École Polytechnique Fédérale de Lausanne 2019)
-  - Junqiu Liu (École Polytechnique Fédérale de Lausanne 2020)
-  - Liu Qiu (École Polytechnique Fédérale de Lausanne 2020)
-  - Maxim Karpov (École Polytechnique Fédérale de Lausanne 2020)
-  - Philippe Andreas Rölli (École Polytechnique Fédérale de Lausanne 2020)
+  - Hendrik Schütz — 图内师承记录显示师从Tobias Kippenberg（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2017)
+  - Amir Hossein Ghadimi — 图内师承记录显示师从Tobias Kippenberg（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2018)
+  - László Dániel Tóth — 图内师承记录显示师从Tobias Kippenberg（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2018)
+  - Martin Hubert Peter Pfeiffer — 图内师承记录显示师从Tobias Kippenberg（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2018)
+  - Ryan Daniel Schilling — 图内师承记录显示师从Tobias Kippenberg（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2018)
+  - Clément Christian Javerzac — 图内师承记录显示师从Tobias Kippenberg（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2019)
+  - Erwan Guillaume Albert Lucas — 图内师承记录显示师从Tobias Kippenberg（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2019)
+  - Katharina Schmeing — 图内师承记录显示师从Tobias Kippenberg（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2019)
+  - Nathan Rafaël Bernier — 图内师承记录显示师从Tobias Kippenberg（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2019)
+  - Junqiu Liu — 图内师承记录显示师从Tobias Kippenberg（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2020)
+  - Liu Qiu — 图内师承记录显示师从Tobias Kippenberg（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2020)
+  - Maxim Karpov — 图内师承记录显示师从Tobias Kippenberg（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2020)
+  - Philippe Andreas Rölli — 图内师承记录显示师从Tobias Kippenberg（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2020)
   - Sergey Fedorov (École Polytechnique Fédérale de Lausanne 2021)
   - Simon Benjamin Klaus Hönl (École Polytechnique Fédérale de Lausanne 2021)
-  - Mohammad Bereyhi (École Polytechnique Fédérale de Lausanne 2022)
-  - Alberto Beccari (École Polytechnique Fédérale de Lausanne 2023)
-  - Anton Lukashchuk (École Polytechnique Fédérale de Lausanne 2023)
-  - Arslan Sajid Raja (École Polytechnique Fédérale de Lausanne 2023)
-  - Miles Anderson (École Polytechnique Fédérale de Lausanne 2023)
-  - Alberto Nardi (École Polytechnique Fédérale de Lausanne 2024)
-  - Aleksandr Tusnin (École Polytechnique Fédérale de Lausanne 2024)
-  - Amir Youssefi (École Polytechnique Fédérale de Lausanne 2024)
-  - Guanhao Huang (École Polytechnique Fédérale de Lausanne 2024)
-  - Mikhail Churaev (École Polytechnique Fédérale de Lausanne 2024)
-  - Anat Siddharth (École Polytechnique Fédérale de Lausanne 2025)
-  - Annina Irina Riedhauser (École Polytechnique Fédérale de Lausanne 2025)
-  - Alisa Davydova (École Polytechnique Fédérale de Lausanne 2026)
-  - Amirali Arabmoheghi (École Polytechnique Fédérale de Lausanne 2026)
-  - Jiahe Pan (École Polytechnique Fédérale de Lausanne 2026)
-  - Mahdi Chegnizadeh (École Polytechnique Fédérale de Lausanne 2026)
-  - Nikolai Kuznetsov (École Polytechnique Fédérale de Lausanne 2026)
+  - Mohammad Bereyhi — 图内师承记录显示师从Tobias Kippenberg（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2022)
+  - Alberto Beccari — 图内师承记录显示师从Tobias Kippenberg（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2023)
+  - Anton Lukashchuk — 图内师承记录显示师从Tobias Kippenberg（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2023)
+  - Arslan Sajid Raja — 图内师承记录显示师从Tobias Kippenberg（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2023)
+  - Miles Anderson — 图内师承记录显示师从Tobias Kippenberg（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2023)
+  - Alberto Nardi — 图内师承记录显示师从Tobias Kippenberg（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2024)
+  - Aleksandr Tusnin — 图内师承记录显示师从Tobias Kippenberg（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2024)
+  - Amir Youssefi — 图内师承记录显示师从Tobias Kippenberg（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2024)
+  - Guanhao Huang — 图内师承记录显示师从Tobias Kippenberg（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2024)
+  - Mikhail Churaev — 图内师承记录显示师从Tobias Kippenberg（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2024)
+  - Anat Siddharth — 图内师承记录显示师从Tobias Kippenberg（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2025)
+  - Annina Irina Riedhauser — 图内师承记录显示师从Tobias Kippenberg（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2025)
+  - Alisa Davydova — 图内师承记录显示师从Tobias Kippenberg（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2026)
+  - Amirali Arabmoheghi — 图内师承记录显示师从Tobias Kippenberg（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2026)
+  - Jiahe Pan — 图内师承记录显示师从Tobias Kippenberg（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2026)
+  - Mahdi Chegnizadeh — 图内师承记录显示师从Tobias Kippenberg（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2026)
+  - Nikolai Kuznetsov — 图内师承记录显示师从Tobias Kippenberg（École Polytechnique Fédérale de Lau… (École Polytechnique Fédérale de Lausanne 2026)
   - Terence Blésin (École Polytechnique Fédérale de Lausanne 2026)
   - Viacheslav Snigirev (École Polytechnique Fédérale de Lausanne 2026)
   - Zheru Qiu (École Polytechnique Fédérale de Lausanne 2026)
-  - Zihan Li [顶会0/顶刊1] (École Polytechnique Fédérale de Lausanne 2026)
+  - Zihan Li [顶会0/顶刊1] — 与 Fanyi Meng 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括模拟与混合信号电路。 (École Polytechnique Fédérale de Lausanne 2026)
 Tomás Palacios [顶会11/顶刊7] — MIT 电气工程与计算机科学系 Clarence J. LeBel 讲席教授、微系统技术实验室（MTL）主任，研究宽禁带半导体…
   - Bin Lu — 图内师承记录显示师从Tomás Palacios（Massachusetts Institute of Technology，… (Massachusetts Institute of Technology 2013)
   - Dong Seup Lee — 图内师承记录显示师从Tomás Palacios（Massachusetts Institute of Technology，… (Massachusetts Institute of Technology 2014)
@@ -8654,10 +8759,10 @@ Trevor Darrell
   - Yang Gao (University of California, Berkeley 2019)
   - Coline Devin — 图内师承记录显示师从Pieter Abbeel（University of California, Berkeley，2020… (University of California, Berkeley 2020)
   - Eric Tzeng — 图内师承记录显示师从Trevor Darrell（University of California, Berkeley，202… (University of California, Berkeley 2020)
-  - Ronghang Hu (University of California, Berkeley 2020)
-  - Xin Wang [顶会7/顶刊2] — 与 Ka-Meng Lei 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括振荡器、模数/数模转换器。 (University of California, Berkeley 2020)
+  - Ronghang Hu — 图内师承记录显示师从Trevor Darrell（University of California, Berkeley，202… (University of California, Berkeley 2020)
+  - Xin Wang [顶会9/顶刊2] — 与 Ka-Meng Lei 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括振荡器、模数/数模转换器。 (University of California, Berkeley 2020)
   - Huazhe Xu — 图内师承记录显示师从Trevor Darrell（University of California, Berkeley，202… (University of California, Berkeley 2021)
-  - Samaneh Azadi (University of California, Berkeley 2021)
+  - Samaneh Azadi — 图内师承记录显示师从Trevor Darrell（University of California, Berkeley，202… (University of California, Berkeley 2021)
   - Vijay Govindarajan (University of California, Berkeley 2021)
   - Dequan Wang — 图内师承记录显示师从Trevor Darrell（University of California, Berkeley，202… (University of California, Berkeley 2022)
   - Parsa Mahmoudieh — 图内师承记录显示师从Trevor Darrell（University of California, Berkeley，202… (University of California, Berkeley 2022)
@@ -8825,7 +8930,7 @@ Vivek Subramanian
   - Hongki Kang — 图内师承记录显示师从Vivek Subramanian（University of California, Berkeley，… (University of California, Berkeley 2013)
   - Jaewon Jang — 图内师承记录显示师从Vivek Subramanian（University of California, Berkeley，… (University of California, Berkeley 2013)
   - Kyle Braam — 图内师承记录显示师从Vivek Subramanian（University of California, Berkeley，… (University of California, Berkeley 2014)
-  - Rungrot Kitsomboonloha (University of California, Berkeley 2014)
+  - Rungrot Kitsomboonloha — 图内师承记录显示师从Vivek Subramanian（University of California, Berkeley，… (University of California, Berkeley 2014)
   - Jake Sadie — 图内师承记录显示师从Vivek Subramanian（University of California, Berkeley，… (University of California, Berkeley 2015)
   - Sarah Swisher (University of California, Berkeley 2015)
   - Gerd Grau — 图内师承记录显示师从Vivek Subramanian（University of California, Berkeley，… (University of California, Berkeley 2016)
@@ -8841,7 +8946,7 @@ Vladimir Stojanovic [顶会7/顶刊6] — 加州大学伯克利分校 EECS 系�
   - Zhipeng Li (Massachusetts Institute of Technology 2015)
   - Sen Lin (University of California, Berkeley 2017)
   - Krishna Settaluri — 图内师承记录显示师从Vladimir Stojanovic（University of California, Berkele… (University of California, Berkeley 2018)
-  - Sajjad Moazeni (University of California, Berkeley 2018)
+  - Sajjad Moazeni — 图内师承记录显示师从Vladimir Stojanovic（University of California, Berkele… (University of California, Berkeley 2018)
   - Nandish Mehta — 图内师承记录显示师从Vladimir Stojanovic（University of California, Berkele… (University of California, Berkeley 2019)
   - Taehwan Kim [顶会0/顶刊1] — 与 Heechun Park 等合作的论文作者（图内合著聚类，现职机构与头衔未核）。研究方向包括电源管理与功率电路。 (University of California, Berkeley 2019)
   - Christos Adamopoulos [顶会2/顶刊2] — 与 Vladimir Stojanovic 等合作的论文作者（图内合著聚类，现职机构与头衔未核），研究收发机、雷达与感知、传感… (University of California, Berkeley 2021)
@@ -8982,7 +9087,7 @@ William G. Oldham — William G. Oldham 是加州大学伯克利分校电气工�
     - David He — 图内师承记录显示师从Charles G. Sodini（Massachusetts Institute of Technolo… (Massachusetts Institute of Technology)
     - Eric Winokur — 图内师承记录显示师从Charles G. Sodini（Massachusetts Institute of Technolo… (Massachusetts Institute of Technology)
     - Joohyun Seo — 图内师承记录显示师从Charles G. Sodini（Massachusetts Institute of Technolo… (Massachusetts Institute of Technology) [co-advised]
-    - Sabino Pietrangelo (Massachusetts Institute of Technology) [co-advised]
+    - Sabino Pietrangelo — 图内师承记录显示师从Charles G. Sodini（Massachusetts Institute of Technolo… (Massachusetts Institute of Technology) [co-advised]
   - Chi-Hung Hui — 图内师承记录显示师从William G. Oldham（University of California, Berkeley，… (University of California, Berkeley 1983)
   - John L. Reynolds — 图内师承记录显示师从Andrew R. Neureuther（University of California, Berkel… (University of California, Berkeley 1983)
   - Siu-Weng S. Wong (University of California, Berkeley 1983)
