@@ -8,18 +8,18 @@
 
 | 入图学者 Scholars | 已证实师承边 Verified mentorship edges | 合作边 Collaboration edges | 入图论文 Papers |
 |---:|---:|---:|---:|
-| **24,249** | **9,952** | **112,434** | **9,006**（种子 seed 1,295 + 补充 extra，查重/别名合并后入图） |
+| **24,560** | **10,052** | **114,035** | **9,162**（种子 seed 1,295 + 补充 extra，查重/别名合并后入图） |
 
-每条师承边都带证据链接；抽检 50 条关系，50/50 可溯源。中文名仅在有公开证据时填写（当前 1,017 条证据记录（含知名学者通行译名 18，译名标「译」与本名区分；中文界面优先显示、支持中文搜索）。15,881 条中英简介，领域标签含 rfid/rfic/trx（50/596/577 人，搜索 rf/rfic/RFID/TRX/transceiver/收发机互通）；人物卡带顶会顶刊库内计数（分 venue+一作/通讯）、角色加权分构成（venue 权重 T1=10…T6=1 × 作者角色系数：通讯/一作 1.0、共同一作/共同通讯 0.8、第二作者 0.5、其他 0.3，公开分档表见 docs/data-model.md）、带来源的 h-index（3,132 人）与 Google 学术检索跳转链接；领域标签只标有证据者（pll 1,168 人，无证据为空标签）。站点另有两人距离/共同祖先查询（师承图 BFS）、[师承树](https://ai4icer.github.io/silicon-genealogy/tree.html)（世代分层、学生按毕业年份时序、折叠/搜索定位）与[排名板块](https://ai4icer.github.io/silicon-genealogy/rankings.html)（角色加权分/近五年加权/一作通讯加权/通讯加权/顶会顶刊计数/近五年活跃/学生数/一作/通讯/h-index 多榜单，十二领域+未标注筛选；库内覆盖口径，非全生涯记录、非学术质量排名）。
+每条师承边都带证据链接；抽检 50 条关系，50/50 可溯源。中文名仅在有公开证据时填写（当前 1,021 条证据记录（含知名学者通行译名 18，译名标「译」与本名区分；中文界面优先显示、支持中文搜索）。16,101 条中英简介，领域标签含 rfid/rfic/trx（50/596/577 人，搜索 rf/rfic/RFID/TRX/transceiver/收发机互通）；人物卡带顶会顶刊库内计数（分 venue+一作/通讯）、角色加权分构成（venue 权重 T1=10…T6=1 × 作者角色系数：通讯/一作 1.0、共同一作/共同通讯 0.8、第二作者 0.5、其他 0.3，公开分档表见 docs/data-model.md）、带来源的 h-index（3,139 人）与 Google 学术检索跳转链接；领域标签只标有证据者（pll 1,168 人，无证据为空标签）。站点另有两人距离/共同祖先查询（师承图 BFS）、[师承树](https://ai4icer.github.io/silicon-genealogy/tree.html)（世代分层、学生按毕业年份时序、折叠/搜索定位）与[排名板块](https://ai4icer.github.io/silicon-genealogy/rankings.html)（角色加权分/近五年加权/一作通讯加权/通讯加权/顶会顶刊计数/近五年活跃/学生数/一作/通讯/h-index 多榜单，十二领域+未标注筛选；库内覆盖口径，非全生涯记录、非学术质量排名）。
 Every mentorship edge carries an evidence link; in a spot check of 50
 relations, 50/50 traced back to a source. Chinese names are shown only
-where a public source verifies them (1,017 evidence records, including 18 established transliterations of well-known scholars, marked 译).
-15,881 bilingual bios;
+where a public source verifies them (1,021 evidence records, including 18 established transliterations of well-known scholars, marked 译).
+16,101 bilingual bios;
 field tags include rfid/rfic/trx (50/596/577 people;
 rf/rfic/RFID/TRX/transceiver search aliases). Profile cards show top-venue counts within this library
 (per-venue, first/last-author split), a venue-weighted score with tier
 breakdown (public T1=10…T6=1 table, see docs/data-model.md), sourced
-h-index values (3,132 scholars) and a Google Scholar search
+h-index values (3,139 scholars) and a Google Scholar search
 link; field tags are evidence-based only (pll: 1,168 people, otherwise
 unlabeled). The site also offers advisor-graph distance / common-ancestor
 queries, an [advisor tree](https://ai4icer.github.io/silicon-genealogy/tree.html)
