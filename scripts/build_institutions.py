@@ -8,7 +8,8 @@ named in bio (zh/en; occurrence-level past/degree guards, explicit
 现任/转任/起任/后任 transitions win, part-time 兼职/adjunct is last resort),
 (2) strict generic bio extraction for institutions outside CANON,
 (3) paper-affiliation institution, normalized, (4) clean raw affiliation
-segment. Uncertain/ambiguous variants are NOT merged (e.g. bare
+segment, (5) per-DOI collected paper affiliation
+(data/institutions_expand*.csv, evidence URL per row). Uncertain/ambiguous variants are NOT merged (e.g. bare
 "Institute of Microelectronics", "University of California" with no campus,
 "Institute of Science" with no Tokyo). Degree institutions are never counted
 as current role. Coverage disclosed in meta.
@@ -5397,6 +5398,17 @@ if os.path.exists(audit_path):
             audit[name] = (sorted(occ, key=lambda x: (x[0], -(x[1] - x[0])))[0][2]
                            if occ else norm_affil(cur))
 
+# expand65: paper-affiliation attributions collected per DOI (OpenAlex
+# authorships, evidence URL per row in data/institutions_expand*.csv).
+# Fallback only: audit/bio/graph affiliation above win; names are
+# graph-unique at collection time, uncertain common names disclosed in
+# docs/institutions-expand65.md.
+import glob as _glob
+expand_inst = {}
+for _p in sorted(_glob.glob(os.path.join(ROOT, 'data/institutions_expand*.csv'))):
+    for row in csv.DictReader(open(_p)):
+        expand_inst[row['name']] = row['institution']
+
 # bios.csv fallback for graph persons whose bio was not merged into graph
 bios_csv = {}
 bios_path = os.path.join(ROOT, 'data/bios.csv')
@@ -5450,6 +5462,8 @@ for pid, p in persons.items():
             if raw:
                 primary[pid], source[pid] = raw, 'affiliation-raw'
                 break
+    if pid not in primary and name in expand_inst:
+        primary[pid], source[pid] = expand_inst[name], 'paper-affiliation-collected'
 
 students = collections.Counter(e['advisor'] for e in g['advisor_edges'])
 members = collections.defaultdict(list)
@@ -5509,7 +5523,8 @@ meta = {'persons': len(g['persons']), 'covered': len(primary),
         'method': 'one primary institution per scholar: affiliation audit '
                   '(deceased/retired excluded) first, else bio current role '
                   '(past/degree mentions excluded, uncertain variants not '
-                  'merged), else paper affiliation (normalized)'}
+                  'merged), else paper affiliation (normalized), else per-DOI '
+                  'collected paper affiliation (evidence URL per row)'}
 out = {'meta': meta, 'institutions': insts, 'members': mem}
 open(os.path.join(ROOT, 'site/inst-data.js'), 'w').write(
     'window.INST=' + json.dumps(out, ensure_ascii=False) + ';\n')
