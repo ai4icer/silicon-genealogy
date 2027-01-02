@@ -1,0 +1,41 @@
+name,institution,evidence_url,source
+Neha Gupta,IIT Roorkee,https://openalex.org/W4312978570,openalex_authorship_pool70_doi:10.1109/iscas48785.2022.9937908
+Ashish Joshi,IIT Roorkee,https://openalex.org/W4312978570,openalex_authorship_pool70_doi:10.1109/iscas48785.2022.9937908
+Jwalant Mishra,Intel,https://openalex.org/W4312978570,openalex_authorship_pool70_doi:10.1109/iscas48785.2022.9937908
+Rajat Kohli,NXP,https://openalex.org/W4312978570,openalex_authorship_pool70_doi:10.1109/iscas48785.2022.9937908
+Sandeep Miryala,Brookhaven National Laboratory,https://openalex.org/W4312978570,openalex_authorship_pool70_doi:10.1109/iscas48785.2022.9937908
+Rajiv Joshi,IBM,https://openalex.org/W4312978570,openalex_authorship_pool70_doi:10.1109/iscas48785.2022.9937908
+Khoirom Johnson Singh,IIT Roorkee,https://openalex.org/W4313137214,openalex_authorship_pool70_doi:10.1109/iscas48785.2022.9937975
+Lomash Chandra Acharya,IIT Roorkee,https://openalex.org/W4313137214,openalex_authorship_pool70_doi:10.1109/iscas48785.2022.9937975
+Michele Caselli,KU Leuven,https://openalex.org/W4312661286,openalex_authorship_pool70_doi:10.1109/iscas48785.2022.9937613
+Debjyoti Bhattacharjee,imec,https://openalex.org/W4312661286,openalex_authorship_pool70_doi:10.1109/iscas48785.2022.9937613
+Subhali Subhechha,imec,https://openalex.org/W4312585333,openalex_authorship_pool70_doi:10.1109/iscas48785.2022.9937962
+Qiuyang Lin,imec,https://openalex.org/W4360605375,openalex_authorship_pool70_doi:10.1109/isscc42615.2023.10067298
+Wim Sijbers,imec,https://openalex.org/W4360605375,openalex_authorship_pool70_doi:10.1109/isscc42615.2023.10067298
+Christina Avdikou,imec,https://openalex.org/W4360605375,openalex_authorship_pool70_doi:10.1109/isscc42615.2023.10067298
+Didac Gomez,imec,https://openalex.org/W4360605375,openalex_authorship_pool70_doi:10.1109/isscc42615.2023.10067298
+Bernardo Tacca,imec,https://openalex.org/W4360605375,openalex_authorship_pool70_doi:10.1109/isscc42615.2023.10067298
+Alperen Yasar,Boston University,https://openalex.org/W4360605854,openalex_authorship_pool70_doi:10.1109/isscc42615.2023.10067519
+Furkan Ercan,Boston University,https://openalex.org/W4360605854,openalex_authorship_pool70_doi:10.1109/isscc42615.2023.10067519
+Wei An,MIT,https://openalex.org/W4360605854,openalex_authorship_pool70_doi:10.1109/isscc42615.2023.10067519
+Jonathan Ngo,Boston University,https://openalex.org/W4360605854,openalex_authorship_pool70_doi:10.1109/isscc42615.2023.10067519
+Kevin Galligan,Maynooth University,https://openalex.org/W4360605854,openalex_authorship_pool70_doi:10.1109/isscc42615.2023.10067519
+Abhishek Kumar,IIT Roorkee,https://openalex.org/W4404563522,openalex_authorship_pool70_doi:10.1109/jeds.2024.3503283
+Shruti Mehrotra,GlobalFoundries,https://openalex.org/W4404563522,openalex_authorship_pool70_doi:10.1109/jeds.2024.3503283
+Avirup Dasgupta,IIT Roorkee,https://openalex.org/W4404563522,openalex_authorship_pool70_doi:10.1109/jeds.2024.3503283
+Muhammad Musab Farooq,Lahore University of Management Sciences,https://openalex.org/W3108313229,openalex_authorship_pool70_doi:10.1109/lmwc.2020.3037137
+Ahmad Khairi,Intel,https://openalex.org/W4404469528,openalex_authorship_pool70_doi:10.1109/ojsscs.2024.3501975
+Amir Laufer,Intel,https://openalex.org/W4404469528,openalex_authorship_pool70_doi:10.1109/ojsscs.2024.3501975
+Yoel Krupnik,Intel,https://openalex.org/W4404469528,openalex_authorship_pool70_doi:10.1109/ojsscs.2024.3501975
+Jihwan Kim,Intel,https://openalex.org/W4404469528,openalex_authorship_pool70_doi:10.1109/ojsscs.2024.3501975
+Tali Warshavsky Grafi,Intel,https://openalex.org/W4404469528,openalex_authorship_pool70_doi:10.1109/ojsscs.2024.3501975
+Ajay Balankutty,Intel,https://openalex.org/W4404469528,openalex_authorship_pool70_doi:10.1109/ojsscs.2024.3501975
+Yaniv Sabag,Intel,https://openalex.org/W4404469528,openalex_authorship_pool70_doi:10.1109/ojsscs.2024.3501975
+Yoav Segal,Intel,https://openalex.org/W4404469528,openalex_authorship_pool70_doi:10.1109/ojsscs.2024.3501975
+Udi Virobnik,Intel,https://openalex.org/W4404469528,openalex_authorship_pool70_doi:10.1109/ojsscs.2024.3501975
+Mike Peng Li,Intel,https://openalex.org/W4404469528,openalex_authorship_pool70_doi:10.1109/ojsscs.2024.3501975
+Itamar Levin,Intel,https://openalex.org/W4404469528,openalex_authorship_pool70_doi:10.1109/ojsscs.2024.3501975
+Ariel Cohen,Intel,https://openalex.org/W4404469528,openalex_authorship_pool70_doi:10.1109/ojsscs.2024.3501975
+Yunzhu Chen,KU Leuven,https://openalex.org/W7169179286,openalex_authorship_pool70_doi:10.1109/tbcas.2026.3714087
+Xiaolin Yang,imec,https://openalex.org/W7169179286,openalex_authorship_pool70_doi:10.1109/tbcas.2026.3714087
+Arvind Sharma,imec,https://openalex.org/W4396598809,openalex_authorship_pool70_doi:10.1109/tcad.2024.3396432
